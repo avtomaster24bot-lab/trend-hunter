@@ -736,6 +736,41 @@
 ],
 "url": "https://github.com/alicexixi85/geo-seo-mcp-pro"
 },
+"alienatedaliens/epistemic-guard": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install epistemic-guard",
+"npx -y @modelcontextprotocol/server-filesystem ."
+],
+"description": "Checks what an AI agent says it did against signed records of what its tools did, and flags the claims the records don't support.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795909000.5645936,
+"full": "AlienatedAliens/epistemic-guard",
+"homepage": "https://rollsolo.app/epistemic-guard",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T21:53:50Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 1,
+"topics": [
+"ai-agents",
+"ai-security",
+"ed25519",
+"guardrails",
+"mcp",
+"mcp-proxy",
+"openvino",
+"provenance"
+],
+"url": "https://github.com/AlienatedAliens/epistemic-guard"
+},
 "anthropics/claude-code": {
 "archived": false,
 "branch": "main",
@@ -1643,6 +1678,43 @@
 ],
 "url": "https://github.com/chromium/chromium"
 },
+"chsharoze/enforced-approval": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node test/run.mjs",
+"node test/blackbox.mjs",
+"node test/e2e-server-issued.mjs",
+"node test/e2e-http.mjs",
+"node test/e2e-origin.mjs",
+"node test/e2e-nondisclosure.mjs"
+],
+"description": "Enforced Approval: server-side approval of exact agent actions. Draft specification, conformance tests, test vectors and a sandbox server.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795909000.5399704,
+"full": "chsharoze/enforced-approval",
+"homepage": "https://sharozeiftikhar.com/enforced-approval/",
+"language": "JavaScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-26T20:27:11Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"audit-log",
+"authorization",
+"human-in-the-loop",
+"mcp",
+"model-context-protocol",
+"specification"
+],
+"url": "https://github.com/chsharoze/enforced-approval"
+},
 "chszlab/agenticalgorithmengineering": {
 "archived": false,
 "branch": "main",
@@ -1870,6 +1942,35 @@
 "stars": 9,
 "topics": [],
 "url": "https://github.com/convex/convex-backend-skill"
+},
+"cosmicrouter/eyedom": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g github:cosmicrouter/eyedom",
+"npx github:cosmicrouter/eyedom setup",
+"npx github:cosmicrouter/eyedom open http://localhost:3000",
+"claude mcp add eyedom -- eyedom mcp",
+"npm install",
+"npm test"
+],
+"description": "Click any broken DOM/CSS element in your browser and stream it straight to Claude Code, Cursor, Antigravity, Windsurf, VS Code, Codex, OpenCode & any AI CLI via MCP. Zero extensions.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795909000.5439293,
+"full": "cosmicrouter/eyedom",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T21:28:38Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/cosmicrouter/eyedom"
 },
 "crab-grass/zenith-code-examples": {
 "archived": false,
@@ -9887,6 +9988,39 @@
 "stars": 897,
 "topics": [],
 "url": "https://github.com/yandex-cloud/k8s-csi-s3"
+},
+"yezk-code/wipecode": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm -w web run dev        # http://localhost:5173, with hot reload",
+"npm run typecheck      # every workspace",
+"npm run build          # every workspace; the site lands in web/dist",
+"npm test               # unit and property tests in every workspace",
+"npm run verify:assets  # the real Kiro assets and MCP server in a temporary copy, then the docs link check",
+"npm run check          # typecheck, build, test and cdk synth",
+"npm run deploy         # owner only: checks account and zone, then cdk deploy (add -- --diff to preview)",
+"npm run test:e2e       # builds the site, then runs the Playwright suite",
+"npm run readme:shots   # rebuilds the images in docs/img (see below)"
+],
+"description": "Wipecode is a fun project made for the [Kiroween hackathon](https://kiroween.devpost.com/). It is affectionate satire of spec-driven development, and it is not affiliated with or endorsed by Kiro or AWS.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795909000.5733385,
+"full": "yezk-code/wipecode",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T23:22:35Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/yezk-code/wipecode"
 },
 "yjid/kensaku": {
 "archived": false,
