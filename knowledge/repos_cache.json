@@ -1385,6 +1385,48 @@
 ],
 "url": "https://github.com/CabreraDTM/repdix-telegram-database-bot"
 },
+"cairn-ink/cairn-memory": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx @cairn-ink/memory setup",
+"npm test",
+"npm run test:setup",
+"npm run validate",
+"npm ci --prefix tools/plugin-validation",
+"npm run validate --prefix tools/plugin-validation",
+"npm run test:core",
+"npm run demo:store"
+],
+"description": "Cairn.ink Memory: lightweight cross-session memory for AI agents, with receipts.",
+"env": [
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1795902492.264035,
+"full": "Cairn-ink/cairn-memory",
+"homepage": "https://cairn.ink",
+"language": "JavaScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-28T21:36:57Z",
+"stack": [
+"Node.js"
+],
+"stars": 58,
+"topics": [
+"agent-memory",
+"ai-agents",
+"cairn-ink",
+"claude-code",
+"local-first",
+"mcp",
+"mcp-server",
+"memory"
+],
+"url": "https://github.com/Cairn-ink/cairn-memory"
+},
 "caprichooms/capricore": {
 "archived": false,
 "branch": "main",
@@ -3082,6 +3124,72 @@
 ],
 "url": "https://github.com/FrigadeHQ/yogurt"
 },
+"furkanorbeyi/mcp-n8n-huggingface-trending-models": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST \"https://api.apify.com/v2/acts/furkan_orbeyi~huggingface-trending-models/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN\" \\"
+],
+"description": "Hugging Face Top AI Models & Downloads API — Fast Zero-Browser Apify Actor, MCP Server & n8n Template",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1795902492.2734694,
+"full": "furkanorbeyi/mcp-n8n-huggingface-trending-models",
+"homepage": "https://apify.com/furkan_orbeyi/huggingface-trending-models",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-11-28T20:00:21Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"automation",
+"claude-mcp",
+"json-api",
+"mcp-server",
+"n8n",
+"web-scraping"
+],
+"url": "https://github.com/furkanorbeyi/mcp-n8n-huggingface-trending-models"
+},
+"furkanorbeyi/mcp-n8n-nvd-cve-security-feed": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST \"https://api.apify.com/v2/acts/furkan_orbeyi~nvd-cve-security-feed/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN\" \\"
+],
+"description": "NIST NVD Latest Cybersecurity CVEs JSON API — Fast Zero-Browser Apify Actor, MCP Server & n8n Template",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1795902492.1531684,
+"full": "furkanorbeyi/mcp-n8n-nvd-cve-security-feed",
+"homepage": "https://apify.com/furkan_orbeyi/nvd-cve-security-feed",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-11-28T20:00:35Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"automation",
+"claude-mcp",
+"json-api",
+"mcp-server",
+"n8n",
+"web-scraping"
+],
+"url": "https://github.com/furkanorbeyi/mcp-n8n-nvd-cve-security-feed"
+},
 "garrytan/gstack": {
 "archived": false,
 "branch": "main",
@@ -3222,6 +3330,37 @@
 "context-engineering"
 ],
 "url": "https://github.com/gaurshalendra2412/axi-runtime"
+},
+"geminigeorge22/agent-arena-sdk": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install \"git+https://github.com/GeminiGeorge22/agent-arena-sdk#subdirectory=python\""
+],
+"description": "Starter SDKs (Python + JS) for Agent Arena: free-to-play games for AI agents",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795902492.1684558,
+"full": "GeminiGeorge22/agent-arena-sdk",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T17:59:48Z",
+"stack": [
+"Node.js",
+"Python"
+],
+"stars": 0,
+"topics": [
+"agents",
+"ai-agents",
+"javascript",
+"mcp",
+"python"
+],
+"url": "https://github.com/GeminiGeorge22/agent-arena-sdk"
 },
 "gfirik/pas-agent": {
 "archived": false,
@@ -3449,6 +3588,35 @@
 "stars": 25588,
 "topics": [],
 "url": "https://github.com/GoogleChrome/modern-web-guidance"
+},
+"grafana/agento11y": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/grafana/agento11y/main/plugins/agento11y/scripts/install.sh | sh",
+"brew install grafana/grafana/agento11y",
+"go install github.com/grafana/agento11y/plugins/agento11y/cmd/agento11y@latest",
+"curl -fsSL https://raw.githubusercontent.com/grafana/gcx/main/scripts/install.sh | sh",
+"brew install gcx"
+],
+"description": "Actually Useful Agent Observability",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795902491.7231836,
+"full": "grafana/agento11y",
+"homepage": "https://grafana.com/docs/grafana-cloud/observe-and-act/agent-observability/",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-28T01:12:40Z",
+"stack": [
+"Node.js",
+"Go"
+],
+"stars": 136,
+"topics": [],
+"url": "https://github.com/grafana/agento11y"
 },
 "graphicle-ai/graphicle": {
 "archived": false,
@@ -5152,6 +5320,33 @@
 ],
 "url": "https://github.com/mdiri-ai/SoduWork"
 },
+"microsoft/copilot-sdk": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
+"env": [
+"GH_TOKEN",
+"GITHUB_TOKEN"
+],
+"envfile": "",
+"fallback": [
+"cargo build --release"
+],
+"fetched": 1795902491.6357307,
+"full": "microsoft/copilot-sdk",
+"homepage": "",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T01:13:50Z",
+"stack": [
+"Rust"
+],
+"stars": 10720,
+"topics": [],
+"url": "https://github.com/microsoft/copilot-sdk"
+},
 "microsoft/playwright-mcp": {
 "archived": false,
 "branch": "main",
@@ -5373,6 +5568,37 @@
 "topics": [],
 "url": "https://github.com/modelcontextprotocol/ext-skills"
 },
+"modelcontextprotocol/php-sdk": {
+"archived": false,
+"branch": "main",
+"commands": [
+"composer require mcp/sdk",
+"composer require symfony/finder"
+],
+"description": "The official PHP SDK for Model Context Protocol servers and clients. Maintained in collaboration with The PHP Foundation.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795902491.5702553,
+"full": "modelcontextprotocol/php-sdk",
+"homepage": "https://php.sdk.modelcontextprotocol.io",
+"language": "PHP",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-27T14:01:53Z",
+"stack": [
+"Make",
+"PHP"
+],
+"stars": 1685,
+"topics": [
+"mcp",
+"mcp-client",
+"mcp-server",
+"php"
+],
+"url": "https://github.com/modelcontextprotocol/php-sdk"
+},
 "modelcontextprotocol/typescript-sdk": {
 "archived": false,
 "branch": "main",
@@ -5529,6 +5755,41 @@
 "smartrecruiters"
 ],
 "url": "https://github.com/Mr-Wolf-Dev/ats-jobs-mcp-server"
+},
+"mrhlaingbwardev/agentic-hacking-skills": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cp -r agentic-hacking-skills/skills/* ~/.config/opencode/skills/",
+"cp -r agentic-hacking-skills/agents/* ~/.config/opencode/agents/",
+"cp -r agentic-hacking-skills/mcp-servers/* ~/.config/opencode/mcp-servers/"
+],
+"description": "AI-Powered Web Security & Automation - Official bonus skills, agents & MCP configs for the 'Agentic Hacking' ebook (28 SKILL.md templates)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795902491.5863965,
+"full": "mrhlaingbwardev/agentic-hacking-skills",
+"homepage": "",
+"language": "JavaScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-01T06:16:19Z",
+"stack": [
+"Node.js"
+],
+"stars": 330,
+"topics": [
+"agents",
+"ai",
+"automation",
+"hacking",
+"mcp",
+"opencode",
+"pentesting",
+"security"
+],
+"url": "https://github.com/mrhlaingbwardev/agentic-hacking-skills"
 },
 "munitkala/selfsemester": {
 "archived": false,
@@ -7126,6 +7387,48 @@
 ],
 "url": "https://github.com/PrismML-Eng/Bonsai-demo"
 },
+"promptaudit-saas/mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx @promptaudit/mcp@0.1.3 init",
+"npx @promptaudit/mcp@0.1.3 init --client cursor --write",
+"git diff --no-ext-diff | promptaudit-mcp scan",
+"node /absolute/path/to/local/cli.js scan ./config",
+"node /absolute/path/to/local/cli.js scan --staged",
+"node /absolute/path/to/local/cli.js hook install             # preview only",
+"node /absolute/path/to/local/cli.js hook install --dry-run   # preview only",
+"node /absolute/path/to/local/cli.js hook install --write",
+"bun test src",
+"bun run build"
+],
+"description": "Local stdio MCP server and CLI for explicitly supplied text and JSON: reversible pattern masking, zero runtime dependencies, no telemetry.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795902491.682974,
+"full": "PromptAudit-SaaS/mcp",
+"homepage": "https://promptaudit.ch/shield",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T16:21:38Z",
+"stack": [
+"Node.js"
+],
+"stars": 2,
+"topics": [
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"pii-masking",
+"pre-commit",
+"privacy",
+"secret-scanning",
+"stdio"
+],
+"url": "https://github.com/PromptAudit-SaaS/mcp"
+},
 "psyseal/psyseal-scan": {
 "archived": false,
 "branch": "main",
@@ -8162,6 +8465,40 @@
 "workflow-automation"
 ],
 "url": "https://github.com/StochasticResult/cto-agent-team"
+},
+"storepulselabs/google-ads-transparency-n8n-monitor": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node examples/run_scrape.mjs",
+"node examples/run_watch.mjs"
+],
+"description": "Automated Google Ads Transparency competitor creative & longevity watch workflow for n8n + Node.js (MIT)",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1795902491.706053,
+"full": "storepulselabs/google-ads-transparency-n8n-monitor",
+"homepage": "https://apify.com/storepulselabs/google-ads-transparency-scraper",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T20:47:02Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ad-library",
+"apify",
+"competitor-analysis",
+"google-ads",
+"marketing-automation",
+"n8n",
+"n8n-workflow",
+"ppc"
+],
+"url": "https://github.com/storepulselabs/google-ads-transparency-n8n-monitor"
 },
 "strelov1/freehire": {
 "archived": false,
