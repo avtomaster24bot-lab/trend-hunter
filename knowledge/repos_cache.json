@@ -146,6 +146,38 @@
 ],
 "url": "https://github.com/AbuZar-Ansarii/Jarvis"
 },
+"adobe/skills": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add adobe/skills --list           # list the skills",
+"npx skills add adobe/skills --skill aem-cli  # install one",
+"npx skills add adobe/skills --all            # install all",
+"gh extension install ai-ecoverse/gh-upskill",
+"gh upskill adobe/skills --all"
+],
+"description": "Adobe Skills for Agents",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795879528.2632027,
+"full": "adobe/skills",
+"homepage": "https://www.adobe.com/ai/overview.html",
+"language": "JavaScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-28T06:48:10Z",
+"stack": [
+"Node.js"
+],
+"stars": 338,
+"topics": [
+"adobe",
+"ai-agents",
+"skills"
+],
+"url": "https://github.com/adobe/skills"
+},
 "aevonix/flashalign": {
 "archived": false,
 "branch": "main",
@@ -3543,6 +3575,30 @@
 "stars": 13459,
 "topics": [],
 "url": "https://github.com/HackerNews/API"
+},
+"harrywalkr/dextrading-skills": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http dextrading https://dextrading.com/api/mcp",
+"npx skills add harrywalkr/dextrading-skills",
+"node examples/bnb-chain-smart-money.mjs 5"
+],
+"description": "Official DexTrading agent skills and MCP server config: copy trading and smart-money data for AI agents on BNB Chain, Solana, Base and more.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795879528.232738,
+"full": "harrywalkr/dextrading-skills",
+"homepage": "",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-17T20:43:24Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/harrywalkr/dextrading-skills"
 },
 "haydenschmitty/floorplan": {
 "archived": false,
@@ -7604,6 +7660,30 @@
 "claude-code"
 ],
 "url": "https://github.com/shogunakatsukiremedy/capri-ai-desktop"
+},
+"signalcheckerhq/mcp-server": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -s https://signalcheckerhq.org/mcp -H 'content-type: application/json' \\"
+],
+"description": "Free remote MCP server: AI assistants check crypto sgnal calls after fees, liquidation price, position sze and safe leverage on real prices.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795879528.2782357,
+"full": "signalcheckerhq/mcp-server",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T03:14:30Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/signalcheckerhq/mcp-server"
 },
 "simplexai-labs/linger": {
 "archived": false,
