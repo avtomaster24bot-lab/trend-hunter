@@ -542,6 +542,26 @@
 ],
 "url": "https://github.com/akshaypatel-ai/ai-automations"
 },
+"alan-333333/n8n-b2b-lead-enrichment-template": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795935953.7489522,
+"full": "Alan-333333/n8n-b2b-lead-enrichment-template",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-11-27T10:04:22Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Alan-333333/n8n-b2b-lead-enrichment-template"
+},
 "alchaincyf/huashu-motion": {
 "archived": false,
 "branch": "main",
@@ -1198,6 +1218,50 @@
 "video-generation"
 ],
 "url": "https://github.com/avtomaster24bot-lab/trend-hunter"
+},
+"azureskyproject/tlproject-intel-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node src/cli.js --self-test",
+"node src/cli.js --list-tools",
+"node src/cli.js --list-tools --json",
+"node src/cli.js --help",
+"npm test",
+"docker build -t tlproject-intel-mcp .",
+"docker run -i --rm tlproject-intel-mcp"
+],
+"description": "Zero-config E-Commerce & Website Intelligence MCP Server (Shopify, WooCommerce, SEO/Tech Stack, Chrome Web Store) for Claude, Cursor & AI Agents",
+"env": [
+"APIFY_TOKEN",
+"RAPIDAPI_KEY",
+"ZYLA_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1795935953.689211,
+"full": "AzureSkyProject/tlproject-intel-mcp",
+"homepage": "https://tlprojectlab.xyz/tools/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-29T06:52:01Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"apify",
+"chrome-web-store",
+"claude-desktop",
+"cursor",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"seo"
+],
+"url": "https://github.com/AzureSkyProject/tlproject-intel-mcp"
 },
 "balanov/uncut": {
 "archived": false,
@@ -5344,6 +5408,47 @@
 "topics": [],
 "url": "https://github.com/lockin2026ethan-pixel/druve-agents"
 },
+"lokeshkamarath-web/bill-shock-auditor": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m bill_shock_auditor run --provider demo          # unattended run, dashboard at http://127.0.0.1:8765",
+"python -m bill_shock_auditor verify-audit                  # recompute the SHA-256 audit chain",
+"python -m unittest discover -s tests -v                    # 87 tests, ~20 s",
+"python tests/run_trap_pack.py                              # official Trap Pack, 20 files x 2 providers, ~2 s",
+"cp .env.example .env        # put GEMINI_API_KEY=... in .env (never committed)",
+"python -m bill_shock_auditor run --provider gemini                     # failover on 429/5xx: gemini-3.5-flash-lite → gemini-3.1-flash-lite → gemma-4-26b-a4b-it → gemma-4-31b-it",
+"python -m bill_shock_auditor run --provider gemini --offline-fallback  # + local Ollama gemma3:4b as the last tier",
+"python -m bill_shock_auditor run --provider ollama                     # fully offline (ollama pull gemma3:4b)",
+"python tests/run_trap_pack.py --provider gemini --limit 3              # quick subset; 4 s between calls by default (--pace N)",
+"python tests/run_trap_pack.py --provider gemini --only 03 --only 08    # specific files"
+],
+"description": "Model Proposes. Python Decides. A safety-first household bill and subscription auditor agent (Agentware 2026, Life Admin track).",
+"env": [
+"GEMINI_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1795935953.7736447,
+"full": "lokeshkamarath-web/bill-shock-auditor",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T15:15:07Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agents",
+"agentware",
+"ai-safety",
+"gemini",
+"python"
+],
+"url": "https://github.com/lokeshkamarath-web/bill-shock-auditor"
+},
 "longdang2072/mcp-crm-demo": {
 "archived": false,
 "branch": "main",
@@ -5767,6 +5872,36 @@
 "php"
 ],
 "url": "https://github.com/modelcontextprotocol/php-sdk"
+},
+"modelcontextprotocol/servers": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y @modelcontextprotocol/server-memory",
+"uvx mcp-server-git",
+"pip install mcp-server-git",
+"python -m mcp_server_git",
+"npx @modelcontextprotocol/inspector uvx mcp-server-git",
+"npx @modelcontextprotocol/server-everything streamableHttp   # or: uvx mcp-server-time --transport streamable-http",
+"npx @modelcontextprotocol/inspector --transport http --server-url http://localhost:3001/mcp"
+],
+"description": "Model Context Protocol Reference Servers",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795935953.7379055,
+"full": "modelcontextprotocol/servers",
+"homepage": "https://modelcontextprotocol.io",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-27T10:34:05Z",
+"stack": [
+"Node.js"
+],
+"stars": 92335,
+"topics": [],
+"url": "https://github.com/modelcontextprotocol/servers"
 },
 "modelcontextprotocol/typescript-sdk": {
 "archived": false,
@@ -6948,6 +7083,40 @@
 "openai-api"
 ],
 "url": "https://github.com/openai/openai-cookbook"
+},
+"openai/openai-python": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install openai",
+"pip install openai[aiohttp]",
+"export OPENAI_LOG=info",
+"pip install 'openai[bedrock]'"
+],
+"description": "The official Python library for the OpenAI API",
+"env": [
+"OPENAI_API_KEY",
+"OPENAI_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1795935953.8034694,
+"full": "openai/openai-python",
+"homepage": "https://pypi.org/project/openai/",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-29T06:11:08Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 32278,
+"topics": [
+"openai",
+"python"
+],
+"url": "https://github.com/openai/openai-python"
 },
 "openbin-ai/binny": {
 "archived": false,
@@ -9396,6 +9565,36 @@
 "llm"
 ],
 "url": "https://github.com/tsahospital-beep/wa-mcp"
+},
+"tthanh2k6/mcp-diet": {
+"archived": false,
+"branch": "master",
+"commands": [
+"npx mcp-diet audit",
+"node bin/mcp-diet.mjs audit",
+"npx mcp-diet audit --strict --skills-max 16 --rules-max-kb 15",
+"npx mcp-diet audit --strict --fail-on-scripts",
+"npm test",
+"claude     :  16 skills  (~1289 frontmatter tokens  ) [OK]",
+"claude     : active=[workspace-mcp, turbo-browser, basic-memory]"
+],
+"description": "Zero-dependency CLI auditor for MCP server context tax, active skill frontmatter bloat, duplicate tool categories, and always-loaded rule files",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795935953.7287292,
+"full": "Tthanh2k6/mcp-diet",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-29T06:01:10Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Tthanh2k6/mcp-diet"
 },
 "tthanh2k6/turbo-android": {
 "archived": false,
