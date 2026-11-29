@@ -1851,6 +1851,35 @@
 ],
 "url": "https://github.com/CHSZLab/AgenticAlgorithmEngineering"
 },
+"cline/cline": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm i -g cline",
+"npm install @cline/sdk",
+"git diff origin/main | cline \"Review these changes for issues\""
+],
+"description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+"env": [
+"BOT_TOKEN",
+"SLACK_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1795959307.204813,
+"full": "cline/cline",
+"homepage": "https://cline.bot",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-28T14:56:15Z",
+"stack": [
+"Node.js"
+],
+"stars": 71980,
+"topics": [],
+"url": "https://github.com/cline/cline"
+},
 "cloudmail-hq/cloudmail": {
 "archived": false,
 "branch": "main",
@@ -5127,6 +5156,44 @@
 "topics": [],
 "url": "https://github.com/klad-app/klad"
 },
+"kronvex/kronvex-cli": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node bin/kronvex.mjs doctor",
+"irm https://kronvex.org/cli/install.ps1 | iex",
+"curl -fsSL https://kronvex.org/cli/install.sh | sh",
+"source <(kronvex completion bash)",
+"source <(kronvex completion zsh)",
+"npm test"
+],
+"description": "Official KRONVEX Terminal CLI (kronvex / kvx) - 33-capability zero-dep agent-native CLI, live MCP client, security/SEO auditors and terminal Arcade.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795959307.2220798,
+"full": "KRONVEX/kronvex-cli",
+"homepage": "https://kronvex.org/cli",
+"language": "JavaScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-27T22:02:53Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"cli",
+"kronvex",
+"mcp",
+"nodejs",
+"security-scanner",
+"seo-audit",
+"terminal"
+],
+"url": "https://github.com/KRONVEX/kronvex-cli"
+},
 "kukemc/bili-cli": {
 "archived": false,
 "branch": "main",
@@ -8017,6 +8084,26 @@
 ],
 "url": "https://github.com/reason-machines/reason-network"
 },
+"refactorroom/bot-team-loop-engineering": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "LEAD Principle is a bot-team playbook",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795959307.1633904,
+"full": "refactorroom/bot-team-loop-engineering",
+"homepage": "",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-29T09:12:11Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/refactorroom/bot-team-loop-engineering"
+},
 "replit/amuse": {
 "archived": false,
 "branch": "main",
@@ -8168,6 +8255,39 @@
 ],
 "url": "https://github.com/rodri-oliveira-dev/agentic-engineering-skills"
 },
+"root0ne/gguf-radar": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install git+https://github.com/Root0ne/gguf-radar"
+],
+"description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795959307.0968063,
+"full": "Root0ne/gguf-radar",
+"homepage": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-29T13:23:18Z",
+"stack": [
+"Python"
+],
+"stars": 348,
+"topics": [
+"cdr",
+"chat-template",
+"gguf",
+"huggingface",
+"llm-security",
+"malware-analysis",
+"safetensors",
+"supply-chain-security"
+],
+"url": "https://github.com/Root0ne/gguf-radar"
+},
 "s17anushka/tripwire": {
 "archived": false,
 "branch": "main",
@@ -8265,6 +8385,44 @@
 "stars": 9,
 "topics": [],
 "url": "https://github.com/salute-developers/gigachat4"
+},
+"sandscale/agent-quickstart": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node --env-file=.env run.mjs examples/untrusted.py",
+"node --env-file=.env run.mjs examples/runaway.py",
+"npm install",
+"cp .env.example .env    # then paste your key into .env",
+"node --env-file=.env agent/demo-agent.mjs"
+],
+"description": "Run the code your AI agent writes in a fresh Sandscale Firecracker microVM. TypeScript SDK and REST.",
+"env": [
+"SANDSCALE_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1795959307.1724112,
+"full": "sandscale/agent-quickstart",
+"homepage": "https://sandscale.dev",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-22T07:43:45Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"ai-sandbox",
+"code-sandbox",
+"firecracker",
+"javascript",
+"microvm",
+"sandbox"
+],
+"url": "https://github.com/sandscale/agent-quickstart"
 },
 "sanmen87/cce-verified-continuity": {
 "archived": false,
