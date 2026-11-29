@@ -595,6 +595,47 @@
 ],
 "url": "https://github.com/alchaincyf/huashu-motion"
 },
+"alexar76/warden": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y @aimarket/warden@0.40.0 scan",
+"npx -y @aimarket/warden            # bin: warden-mcp",
+"npm run build && node dist/mcp-server.js",
+"npx -y @aimarket/warden@0.40.0 scan --project --lock warden.lock.json --update-lock   # write it, after reading the definitions",
+"git add warden.lock.json",
+"npx -y @aimarket/warden@0.40.0 scan --project --lock warden.lock.json                 # exit 1: a server is new, starts differently or lists other tools",
+"npm install @aimarket/warden",
+"npm install && npm run build && npm test"
+],
+"description": "WARDEN — MCP security firewall: vets an MCP server's tool definitions against static-scan rules, a signed threat feed, origin and tool-def pinning before any tool reaches the model. Zero-dependency TypeScript library.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795983878.112434,
+"full": "alexar76/warden",
+"homepage": "https://warden.modelmarket.dev",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T13:43:02Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"firewall",
+"mcp",
+"mcp-security",
+"model-context-protocol",
+"prompt-injection",
+"security",
+"tool-poisoning",
+"typescript"
+],
+"url": "https://github.com/alexar76/warden"
+},
 "alexgaoth/awesome-reverse-engineered": {
 "archived": false,
 "branch": "main",
@@ -3783,6 +3824,53 @@
 ],
 "url": "https://github.com/glincker/awesome-selfhosted-ai"
 },
+"google-gemini/gemini-cli": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx @google/gemini-cli",
+"npm install -g @google/gemini-cli",
+"brew install gemini-cli",
+"sudo port install gemini-cli",
+"conda create -y -n gemini_env -c conda-forge nodejs",
+"conda activate gemini_env",
+"cd new-project/",
+"npm install -g @google/gemini-cli@preview",
+"npm install -g @google/gemini-cli@latest",
+"npm install -g @google/gemini-cli@nightly"
+],
+"description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+"env": [
+"GEMINI_API_KEY",
+"GOOGLE_API_KEY",
+"YOUR_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1795983877.6418366,
+"full": "google-gemini/gemini-cli",
+"homepage": "https://geminicli.com",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-29T01:16:33Z",
+"stack": [
+"Node.js",
+"Docker",
+"Make"
+],
+"stars": 109374,
+"topics": [
+"ai",
+"ai-agents",
+"cli",
+"gemini",
+"gemini-api",
+"mcp-client",
+"mcp-server"
+],
+"url": "https://github.com/google-gemini/gemini-cli"
+},
 "google/adk-python": {
 "archived": false,
 "branch": "main",
@@ -5581,6 +5669,10 @@
 "openai"
 ],
 "url": "https://github.com/m-mustufa/ai-api-cost-mcp"
+},
+"magna56/ai_daily_run": {
+"fetched": 1795983877.3752177,
+"ok": false
 },
 "maziyarpanahi/openmed": {
 "archived": false,
@@ -8046,6 +8138,41 @@
 ],
 "url": "https://github.com/qybaihe/bla"
 },
+"rayyer220/copyhold": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cp .env.example .env          # optional: put ONE model key in it (see below)",
+"pnpm install",
+"pnpm eval all                       # Copyhold, 8 scenarios, a fresh sandbox each",
+"pnpm eval --agent baseline all      # the naive agent, same scenarios",
+"pnpm traps                          # tests/trap-pack/RESULTS.md from the s06 run",
+"pnpm render                         # the numbers above"
+],
+"description": "CC it on the thread and walk away: an email agent that gets people in different time zones into one meeting, and only you can widen the circle.",
+"env": [
+"ANTHROPIC_API_KEY",
+"OPENAI_API_KEY",
+"OPENROUTER_API_KEY",
+"VENICE_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1795983877.6794565,
+"full": "RaYYeR220/copyhold",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-29T20:09:21Z",
+"stack": [
+"Node.js",
+"Docker Compose"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/RaYYeR220/copyhold"
+},
 "reason-machines/reason-network": {
 "archived": false,
 "branch": "main",
@@ -8181,6 +8308,49 @@
 "knowledge-base"
 ],
 "url": "https://github.com/richarvey/OmniMem"
+},
+"rim-platform/rim-ui": {
+"archived": false,
+"branch": "master",
+"commands": [
+"npm ci",
+"npm run tauri dev            # the desktop app with hot reload",
+"npm run tauri build          # installers for this platform",
+"npm run dev",
+"sudo apt-get install libwebkit2gtk-4.1-dev libssl-dev libdbus-1-dev pkg-config \\",
+"sudo dnf install webkit2gtk4.1-devel openssl-devel dbus-devel pkgconf-pkg-config \\",
+"python3 docs/specs/backup-endpoint-reference.py --dir ~/rim-backup --bearer <token>",
+"npm run lint                 # ESLint, 0 errors required",
+"npm run format:check         # Prettier",
+"npm run build                # TypeScript check and Vite build"
+],
+"description": "RIM desktop and web client: a programmable communication workspace",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1795983877.6753514,
+"full": "rim-platform/rim-ui",
+"homepage": "https://rim-platform.org",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-28T20:54:15Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"chat",
+"mls",
+"plugins",
+"react",
+"rim",
+"self-hosted",
+"tauri",
+"typescript"
+],
+"url": "https://github.com/rim-platform/rim-ui"
 },
 "rociiu/talorys": {
 "archived": false,
@@ -8899,6 +9069,31 @@
 "self-improving-agents"
 ],
 "url": "https://github.com/Speedrunlab/reverse-engineer-anything-self-learning-loop"
+},
+"spikeyjr/agent-autopilot-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"./install.sh                  # runs selftest, then installs cron entries (idempotent)",
+"mkdir -p ops/hooks && cp examples/daily_summary.py ops/hooks/"
+],
+"description": "",
+"env": [
+"ANTHROPIC_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1795983877.5972059,
+"full": "spikeyjr/agent-autopilot-kit",
+"homepage": "",
+"language": "Shell",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-29T20:03:55Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/spikeyjr/agent-autopilot-kit"
 },
 "stablevoy/stablevoy-mcp": {
 "archived": false,
@@ -10776,6 +10971,28 @@
 ],
 "url": "https://github.com/yun87457-web/website-contacts-pricing-mcp"
 },
+"yushman/phasm": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Native macOS Agentic IDE built around CLI AI agents",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795983877.8648975,
+"full": "yushman/phasm",
+"homepage": "",
+"language": "Swift",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-29T16:13:49Z",
+"stack": [
+"Swift"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/yushman/phasm"
+},
 "zeekk0/openamika": {
 "archived": false,
 "branch": "main",
@@ -10814,6 +11031,40 @@
 "text-to-speech"
 ],
 "url": "https://github.com/zeekk0/OpenAmika"
+},
+"zinverno/veynrel": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Local vault checks, semantic search, connection review and spaced repetition for Obsidian.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1795983877.7735667,
+"full": "zinverno/veynrel",
+"homepage": "https://github.com/zinverno/veynrel/blob/a25427589443d23997243b3b532caa8b20ed5d25/docs/wiki/Home.md",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-29T16:35:07Z",
+"stack": [
+"Node.js"
+],
+"stars": 34,
+"topics": [
+"ai",
+"embeddings",
+"fsrs",
+"graph-visualization",
+"knowledge-base",
+"knowledge-graph",
+"knowledge-management-system",
+"llm"
+],
+"url": "https://github.com/zinverno/veynrel"
 },
 "zseven-w/dsh-game-studio": {
 "archived": false,

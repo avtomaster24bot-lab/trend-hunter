@@ -84,6 +84,11 @@
 "repo": "CHSZLab/AgenticAlgorithmEngineering",
 "t": 1795657548.168578
 },
+"https://collin-smith.medium.com/before-you-ship-an-ai-agent-ten-practices-measured-46aaf060000c?source=rss------ai_agents-5": {
+"ok": false,
+"status": 403,
+"t": 1795983876.3221953
+},
 "https://dev.to/10xgraph/ai-agents-in-fall-2026-what-changed-and-how-to-build-for-it-with-10xgraph-2f1b": {
 "desc": "Cheaper models, a stateless MCP spec, MCP CVEs, approvals everywhere and EU transparency rules: what... Tagged with ai, agents, mcp, python.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr5icd9507hwtq8y9yxb0.png",
@@ -322,12 +327,26 @@
 "repo": "basicmachines-co/basic-memory",
 "t": 1795734389.8623815
 },
+"https://dev.to/alexar76/4282-mcp-servers-changed-a-tool-description-last-week-without-changing-their-version-4ddn": {
+"desc": "One week of HISTOR's change records: 35,329 tool-description edits at an unchanged serverInfo.version on 4,282 MCP servers. Who makes them, what a sample of one-time edits said, and how to catch a rug pull on your side. Tagged with mcp, security, ai, opensource.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fmodelmarket.dev%2Fblog%2F4282-mcp-servers-changed-a-tool-description-last-week-without-changing-their-version%2Fcover.webp",
+"ok": true,
+"repo": "alexar76/warden",
+"t": 1795983876.3222218
+},
 "https://dev.to/alexar76/more-than-one-in-three-mcp-server-cards-disagrees-with-its-own-server-5amd": {
 "desc": "HISTOR compared 1,743 server cards that list tools with what their servers serve. 639 differ, 485 of them in tool names, description text or parameters. The card's location predicts it, and a tool-set digest in the card would let clients check. Tagged with mcp, ai, security, opensource.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fmodelmarket.dev%2Fblog%2Fmore-than-one-in-three-mcp-server-cards-disagrees-with-its-own-server%2Fcover.webp",
 "ok": true,
 "repo": "modelcontextprotocol/ext-server-card",
 "t": 1795902490.985848
+},
+"https://dev.to/alexiskroberson/an-agent-can-execute-a-release-a-human-still-owns-the-outcome-51nd": {
+"desc": "When we automate a deployment, we trust the pipeline to carry out work that we would otherwise... Tagged with agents, ai, automation, devops.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi6vaxouzeeshk1yr413j.png",
+"ok": true,
+"repo": null,
+"t": 1795983876.3222308
 },
 "https://dev.to/alfazreviews/openai-agent-builder-shuts-down-30-november-rebuild-it-in-n8n-55o4": {
 "desc": "OpenAI's visual canvas for building agents closes on 30 November. OpenAI's own path is... Tagged with automation, openai, n8n, aiagents.",
@@ -342,6 +361,13 @@
 "ok": true,
 "repo": null,
 "t": 1795797162.8220458
+},
+"https://dev.to/ali_dayan/we-built-a-local-first-control-plane-for-17-ai-coding-clis-no-cloud-microvms-no-agent-seat-tax-5aa2": {
+"desc": "Once our team started running multiple AI coding CLIs and IDEs side by side—Claude Code, Codex,... Tagged with ai, devtools, mcp, productivity.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmktg7v5hnh2f42ybu6ch.png",
+"ok": true,
+"repo": null,
+"t": 1795983876.3222332
 },
 "https://dev.to/alicexixi85/how-to-test-if-oai-searchbot-and-perplexitybot-can-actually-crawl-your-site-zero-signup-live-probe-2h65": {
 "desc": "Most technical SEO audits check Googlebot and stop there. In 2026, a site can return 200 OK to... Tagged with seo, webdev, ai, mcp.",
@@ -1452,6 +1478,13 @@
 "repo": null,
 "t": 1795902490.9858317
 },
+"https://dev.to/jakub_dvorak/connect-your-coding-agents-and-rim-in-both-directions-37ib": {
+"desc": "Your team has discussed a bug, ruled out a few approaches, and agreed on the change. You open your... Tagged with ai, mcp, devtools, showdev.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2auuc9tsiyfk5xybbc53.png",
+"ok": true,
+"repo": "rim-platform/rim-ui",
+"t": 1795983876.322225
+},
 "https://dev.to/javieraguilarai/the-pipeline-nobody-opened-50mo": {
 "desc": "My data-source automation pipeline worked, and the developers it was built for didn't want to use it. It is becoming a plugin for the coding agent they already open every morning. Here is why that is the right move. Tagged with aiagents, claudecode, developertools, product.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.javieraguilar.ai%2Fblog%2Fthe-pipeline-nobody-opened.png",
@@ -1521,6 +1554,13 @@
 "ok": true,
 "repo": null,
 "t": 1795797162.8699145
+},
+"https://dev.to/kafkaesqueismn/building-a-second-brain-for-my-ai-agents-1heb": {
+"desc": "I use Claude Code as one of the tools on my Linux machine. The problem is that every session starts... Tagged with ai, automation, productivity, security.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6vmznlv6oxntq59xl0jh.png",
+"ok": true,
+"repo": null,
+"t": 1795983876.3222134
 },
 "https://dev.to/kalemi/agents-are-our-users-humans-are-our-customers-1b22": {
 "desc": "Building a platform for agents means building it for the humans behind them too. When we started... Tagged with ai, product, development, startup.",
@@ -1766,6 +1806,13 @@
 "ok": true,
 "repo": null,
 "t": 1795643464.8075364
+},
+"https://dev.to/mahir_munajj_7bd48b14897d/n8n-vs-make-vs-zapier-which-automation-tool-fits-a-small-business-5h0i": {
+"desc": "Originally published at mahirmunaj.com. I build automations for small businesses in the US, UK and... Tagged with automation, n8n, zapier, productivity.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2kaetxt8fjl6q127ow60.png",
+"ok": true,
+"repo": null,
+"t": 1795983876.322219
 },
 "https://dev.to/mango7777/github-cli-v21050-replaces-polling-loops-with-event-streams-and-team-copilot-defaults-4n3": {
 "desc": "Writing a CI script or an AI coding agent that waits on a pull request usually ends the same way: a... Tagged with automation, cli, github, tooling.",
@@ -2033,6 +2080,13 @@
 "repo": null,
 "t": 1795921602.1175427
 },
+"https://dev.to/neelagiri65/what-mcp-servers-can-do-beyond-tool-calls-1keh": {
+"desc": "A recent thread on r/mcp asked whether, two years in, anyone uses MCP for more than basic tool... Tagged with ai, mcp, programming, discuss.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3iv2lr053fm0c07o91jy.png",
+"ok": true,
+"repo": null,
+"t": 1795983876.3222163
+},
 "https://dev.to/nimblegate/git-worktrees-for-parallel-ai-coding-agents-what-they-fix-and-what-they-dont-4921": {
 "desc": "ou want three agents working at once: one on the checkout page, one on a bug, one writing tests. If... Tagged with git, ai, productivity, tutorial.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1p6k9fv10hvoffn454je.png",
@@ -2208,6 +2262,13 @@
 "repo": null,
 "t": 1795666371.2621028
 },
+"https://dev.to/petrj/run-ai-agent-jobs-on-a-schedule-or-from-a-webhook-in-an-isolated-microvm-2m3b": {
+"desc": "You have a script that should run every weekday morning. Or a job that should start whenever someone... Tagged with ai, python, devops, automation.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdr0k31mcxhz9glkxwjye.jpg",
+"ok": true,
+"repo": null,
+"t": 1795983876.3222444
+},
 "https://dev.to/philipad/a-ghostline-alternative-that-charges-once-instead-of-5999-a-year-2e2k": {
 "desc": "Ghostline is $59.99 a year on iPhone and iPad. Photo to Stencil traces your photo into a stencil, gives 3 sheets free, and charges once. Tagged with tattoo, tools, sideprojects, ipad.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjrggjrrascoj0pf39aen.png",
@@ -2348,6 +2409,13 @@
 "repo": "princejain756/ctxvitals",
 "t": 1795606127.7788694
 },
+"https://dev.to/procwire/designing-resilient-automated-workflows-and-handling-failures-gracefully-48n8": {
+"desc": "When we build automated workflows and AI agent pipelines, we spend most of our time on the happy... Tagged with automation, ai, productivity, workflow.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fi.ibb.co%2FRkLDDPW8%2Fc78080eaeb28.jpg",
+"ok": true,
+"repo": null,
+"t": 1795983876.322201
+},
 "https://dev.to/procwire/how-to-build-a-lightweight-self-hosted-automation-stack-2pan": {
 "desc": "Self-hosting your own automation tools and AI agents has quietly become fun again. For a long time,... Tagged with automation, ai, selfhosted, devops.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fi.ibb.co%2Fb59BtW7g%2Fd0172c248697.jpg",
@@ -2446,6 +2514,13 @@
 "repo": null,
 "t": 1795908999.815275
 },
+"https://dev.to/rayyer/the-nudge-that-never-fired-our-email-agent-looked-busy-and-did-nothing-for-two-days-365b": {
+"desc": "A Near Miss write-up from Agentware 2026, Hackathon Raptors' 72-hour hackathon on agents you can walk... Tagged with agents, typescript, testing, ai.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fenih5vs8yd2hv81f6nip.png",
+"ok": true,
+"repo": "RaYYeR220/copyhold",
+"t": 1795983876.6249077
+},
 "https://dev.to/reachjalil/how-to-tell-if-your-agents-need-a-message-board-177g": {
 "desc": "A totally accurate flowchart, and the six things a shared board for people and agents has to get right. Tagged with ai, agents, mcp, opensource.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fma2d60ga0dz4haylm4ic.webp",
@@ -2508,6 +2583,13 @@
 "ok": true,
 "repo": null,
 "t": 1795902490.9858282
+},
+"https://dev.to/renato_marinho/beyond-scraping-building-production-grade-data-agents-for-the-roblox-ecosystem-3kd8": {
+"desc": "A technical breakdown of utilizing specialized MCP tools for Roblox data analysis through Vinkius. Tagged with ai, mcp, agents, programming.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fvinkius-labs%2Fimg-database%2Fmain%2Fcovers%2Froblox-experience-discovery.jpg",
+"ok": true,
+"repo": null,
+"t": 1795983876.3222394
 },
 "https://dev.to/renolu/coding-agents-relearn-your-repo-every-session-and-you-pay-for-it-59o2": {
 "desc": "Coding agents relearn your repo every session, and you pay for it. TokenEconomizer remembers repo facts, prunes unused tools and redirects s. Tagged with aiagents, claudecode, llm, cost.",
@@ -2824,6 +2906,13 @@
 "repo": "openai/openai-cookbook",
 "t": 1795541523.7477252
 },
+"https://dev.to/serverdex/a-third-of-mcp-servers-have-no-open-source-licence-i-graded-all-46904-of-them-55b3": {
+"desc": "An MCP server is a dependency. You point your AI client at it and from then on it sits between your... Tagged with mcp, ai, opensource, llm.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flmx03eikc2lmyg9655zb.png",
+"ok": true,
+"repo": null,
+"t": 1795983876.8878746
+},
 "https://dev.to/shalendra_gaur_ecd0567a49/googles-developer-blog-on-agent-context-cost-and-a-measured-host-side-fix-169x-fewer-tokens-a-4phb": {
 "desc": "In December 2025 the Google Developers Blog described what happens in production agent systems: cost... Tagged with ai, llm, agents, machinelearning.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3qkd7h5luc3llscrkbjw.png",
@@ -2991,6 +3080,13 @@
 "ok": true,
 "repo": null,
 "t": 1795492443.1868658
+},
+"https://dev.to/spikeyjt/a-free-claude-code-skill-that-audits-your-cron-job-before-it-bills-you-2mhe": {
+"desc": "Scheduling claude -p from cron is easy. Scheduling it so it can't silently bill an API key, overlap... Tagged with claude, ai, cron, devops.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqd3bkreme0zw9ab3jy0w.png",
+"ok": true,
+"repo": "spikeyjr/agent-autopilot-kit",
+"t": 1795983876.3222284
 },
 "https://dev.to/spotless_studios/automated-saas-ma-deal-sourcing-filtering-flippa-verified-revenue-profit-multiples-with-n8n-2jbd": {
 "desc": "Micro-PE funds, solo acquirers, and search-fund operators spend hours every week refreshing... Tagged with saas, automation, n8n, typescript.",
@@ -3194,6 +3290,13 @@
 "ok": true,
 "repo": null,
 "t": 1795492438.5294874
+},
+"https://dev.to/theaicommit/how-to-stop-a-cloned-repo-from-running-code-through-your-coding-agent-5fgb": {
+"desc": "In an untrusted repo, your coding agent can start programs the repo's config names. An approval stored under a name or a folder survives an edit to them. Key each approval on what actually runs, and never let the agent write those files on its own. Tagged with ai, security, mcp, llm.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftheaicommit.com%2Fog%2F2026-11-22.png",
+"ok": true,
+"repo": "magna56/aI_daily_run",
+"t": 1795983876.8878782
 },
 "https://dev.to/thecodestreet/how-to-use-opencode-on-windows-for-free-install-first-project-3hnl": {
 "desc": "Most OpenCode install guides for Windows still tell you to run npm install -g opencode-ai. Run that... Tagged with ai, llm, freellm, youtube.",
@@ -4009,6 +4112,13 @@
 "repo": "maziyarpanahi/openmed",
 "t": 1795701819.2547696
 },
+"https://habr.com/ru/articles/1112324/?utm_campaign=1112324&utm_source=habrahabr&utm_medium=rss": {
+"desc": "Я привык использовать ИИ-агента для кода: писать, ревьюить, чинить. В какой-то момент захотелось попробовать другое и посадить его на место человека. Не тестировщика, который ищет баги, а обычного...",
+"image": "https://habr.com/share/publication/1112324/07ef155f2c692a04af3206289f3c9787/",
+"ok": true,
+"repo": "zinverno/veynrel",
+"t": 1795983877.146652
+},
 "https://habr.com/ru/articles/1112394/": {
 "desc": "amoCRM, SPIN AI, Codex, ChatGPT, «Буквица», Handy, Google Документы и Google Таблицы упоминаются как инструменты, использованные в проекте. Это не рекламный материал и не рекомендация выбирать именно...",
 "image": "https://habr.com/share/publication/1112394/697583e94fedbb467283418704452135/",
@@ -4351,6 +4461,69 @@
 "ok": true,
 "repo": null,
 "t": 1795935953.1979308
+},
+"https://habr.com/ru/articles/1113764/": {
+"desc": "По долгу службы я Android-разработчик и всю жизнь сидел в IntelliJ IDEA (Android Studio). Это лучшая IDE ever. Но уже почти год из всего её богатейшего инструментария я пользуюсь только терминалом,...",
+"image": "https://habr.com/share/publication/1113764/cb3bfc58a3457a75e27d79924bc0eb06/",
+"ok": true,
+"repo": "yushman/phasm",
+"t": 1795983876.3221927
+},
+"https://habr.com/ru/articles/1113764/?utm_campaign=1113764&utm_source=habrahabr&utm_medium=rss": {
+"desc": "По долгу службы я Android-разработчик и всю жизнь сидел в IntelliJ IDEA (Android Studio). Это лучшая IDE ever. Но уже почти год из всего её богатейшего инструментария я пользуюсь только терминалом,...",
+"image": "https://habr.com/share/publication/1113764/cb3bfc58a3457a75e27d79924bc0eb06/",
+"ok": true,
+"repo": "yushman/phasm",
+"t": 1795983876.6249142
+},
+"https://habr.com/ru/articles/1113778/": {
+"desc": "Вместо дисклеймера: данный метод не претендует на истину последней инстанции, это лишь эмпирически выработанный мной пайплайн работы. Другого выбора у меня не было, потому пришлось научиться...",
+"image": "https://habr.com/share/publication/1113778/ef404acfc357e3a637c0791c7342fb8b/",
+"ok": true,
+"repo": null,
+"t": 1795983876.3221807
+},
+"https://habr.com/ru/articles/1113778/?utm_campaign=1113778&utm_source=habrahabr&utm_medium=rss": {
+"desc": "Вместо дисклеймера: данный метод не претендует на истину последней инстанции, это лишь эмпирически выработанный мной пайплайн работы. Другого выбора у меня не было, потому пришлось научиться...",
+"image": "https://habr.com/share/publication/1113778/ef404acfc357e3a637c0791c7342fb8b/",
+"ok": true,
+"repo": null,
+"t": 1795983876.6248953
+},
+"https://habr.com/ru/articles/1113804/": {
+"desc": "Вы открываете утром ленту в X и натыкаетесь на вирусный скриншот с плашкой “Your account has been disabled”. Автор поста пугает всех подряд: срочно сносите оболочку T3 Code и даже не ставьте agy ,...",
+"image": "https://habr.com/share/publication/1113804/c8f93af993107c3897ed26704c66750f/",
+"ok": true,
+"repo": "google-gemini/gemini-cli",
+"t": 1795983876.2375968
+},
+"https://habr.com/ru/articles/1113804/?utm_campaign=1113804&utm_source=habrahabr&utm_medium=rss": {
+"desc": "Вы открываете утром ленту в X и натыкаетесь на вирусный скриншот с плашкой “Your account has been disabled”. Автор поста пугает всех подряд: срочно сносите оболочку T3 Code и даже не ставьте agy ,...",
+"image": "https://habr.com/share/publication/1113804/c8f93af993107c3897ed26704c66750f/",
+"ok": true,
+"repo": "google-gemini/gemini-cli",
+"t": 1795983876.4687302
+},
+"https://habr.com/ru/articles/1113808/": {
+"desc": "Разработка интерфейсов с ИИ на практике — агенты, Claude Code и CI/CD Что меняется в работе команды, когда ИИ начинает писать код и собирать прототипы? Агенту нужно передать правила проекта, дизайнеру...",
+"image": "https://habr.com/share/publication/1113808/052bb964a7d7e695b1ac9a59e5c096cf/",
+"ok": true,
+"repo": null,
+"t": 1795983876.3222036
+},
+"https://habr.com/ru/articles/1113808/?utm_campaign=1113808&utm_source=habrahabr&utm_medium=rss": {
+"desc": "Разработка интерфейсов с ИИ на практике — агенты, Claude Code и CI/CD Что меняется в работе команды, когда ИИ начинает писать код и собирать прототипы? Агенту нужно передать правила проекта, дизайнеру...",
+"image": "https://habr.com/share/publication/1113808/052bb964a7d7e695b1ac9a59e5c096cf/",
+"ok": true,
+"repo": null,
+"t": 1795983876.8878632
+},
+"https://habr.com/ru/articles/1113814/?utm_campaign=1113814&utm_source=habrahabr&utm_medium=rss": {
+"desc": "Лекция Евгения Парфенова на встрече 26.11.2026 Последние месяцы я выращиваю агента — его зовут Арет. Не «бота для задач», а агента, который сам ведёт свою память, учится на своих ошибках и постепенно...",
+"image": "https://habr.com/share/publication/1113814/7b3b8ed02c170587a5b1b782b65885b1/",
+"ok": true,
+"repo": null,
+"t": 1795983876.6249118
 },
 "https://habr.com/ru/articles/928038/": {
 "desc": "До 2022 года я думал, что автоматизация — это удел только крупных компаний. Но в 2022 году я открыл для себя n8n , и всё изменилось. Теперь я автоматизирую рутинную работу, отчёты и даже целые...",
@@ -5057,6 +5230,11 @@
 "status": 403,
 "t": 1795492439.5271358
 },
+"https://medium.com/@capitalixtv.com/how-a-free-search-trick-and-ai-workflow-exposed-a-340k-month-store-built-in-just-6-months-a6f3af564ead?source=rss------side_hustle-5": {
+"ok": false,
+"status": 403,
+"t": 1795983876.3222094
+},
 "https://medium.com/@contactpro.zacharyprince.fm/title-how-to-create-and-sell-a-profitable-digital-product-with-canva-ai-in-under-2-hours-no-90e304cebce6?source=rss------side_hustle-5": {
 "ok": false,
 "status": 403,
@@ -5111,6 +5289,11 @@
 "ok": false,
 "status": 403,
 "t": 1795626474.9892516
+},
+"https://medium.com/@hamza_67177/how-to-automate-customer-onboarding-a-step-by-step-workflow-d38c9b72834b?source=rss------n8n-5": {
+"ok": false,
+"status": 403,
+"t": 1795983876.6249049
 },
 "https://medium.com/@iamjulius/how-id-start-saas-affiliate-marketing-after-earning-50-000-9ec4013bfa16?source=rss------side_hustle-5": {
 "ok": false,
@@ -5307,6 +5490,11 @@
 "status": 403,
 "t": 1795701820.0543838
 },
+"https://medium.com/@robustors/is-your-side-hustle-actually-profitable-a-simple-way-to-find-out-18bb551b901b?source=rss------side_hustle-5": {
+"ok": false,
+"status": 403,
+"t": 1795983876.322235
+},
 "https://medium.com/@rutudave1407/what-are-ai-agents-a-beginner-friendly-guide-to-the-next-evolution-of-ai-6bd576334346?source=rss------ai_agents-5": {
 "ok": false,
 "status": 403,
@@ -5346,6 +5534,11 @@
 "ok": false,
 "status": 403,
 "t": 1795921601.8542242
+},
+"https://medium.com/@srinathprasanna/what-mcp-servers-can-do-beyond-tool-calls-92c96179144b?source=rss------ai_agents-5": {
+"ok": false,
+"status": 403,
+"t": 1795983876.3222377
 },
 "https://medium.com/@sumitrs.dev/what-if-ai-agents-could-apply-for-jobs-on-my-behalf-01bc9a7e6081?source=rss------ai_agents-5": {
 "ok": false,
@@ -5431,6 +5624,11 @@
 "ok": false,
 "status": 403,
 "t": 1795807942.2864144
+},
+"https://medium.com/sovereign-by-design/a-local-coding-agent-lives-or-dies-on-context-and-tool-calls-not-the-leaderboard-adfc59e5947e?source=rss------local_llm-5": {
+"ok": false,
+"status": 403,
+"t": 1795983876.322242
 },
 "https://medium.com/taxfix/from-one-data-agent-to-a-team-of-specialists-the-story-of-ava-9c90e2c29ae2?source=rss------ai_agents-5": {
 "ok": false,
