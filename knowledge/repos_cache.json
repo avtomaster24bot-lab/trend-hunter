@@ -2604,6 +2604,38 @@
 ],
 "url": "https://github.com/DIYgod/pinky"
 },
+"dmitry-fedotov-dev/kontakt": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -LO https://go.dev/dl/go1.24.7.linux-amd64.tar.gz",
+"sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.24.7.linux-amd64.tar.gz",
+"git pull",
+"bash scripts/radio.sh update  # из другого окна: git pull + перезапуск радио, адрес туннеля прежний",
+"curl -s localhost:8091/admin/journal | jq                         # журнал: yellow / ban / unban, ключ записи",
+"curl -s -XPOST 'localhost:8091/admin/ban?key=<ключ>&zone=all'      # бан; calls/all сразу выгоняет из разговора",
+"curl -s -XPOST 'localhost:8091/admin/unban?id=<кука kontakt_id>&zone=calls'",
+"curl -s localhost:8091/admin/stats | jq .moderation                # баны и карточки по зонам",
+"docker compose -f monitoring/docker-compose.yml up -d   # http://localhost:3002, + --profile linux-host для машины"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795989075.4957328,
+"full": "Dmitry-Fedotov-Dev/kontakt",
+"homepage": "",
+"language": "Go",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-11-13T22:40:34Z",
+"stack": [
+"Go"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Dmitry-Fedotov-Dev/kontakt"
+},
 "docker/mcp-gateway": {
 "archived": false,
 "branch": "main",
