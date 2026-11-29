@@ -280,6 +280,43 @@
 ],
 "url": "https://github.com/agentes-chat/agentes-chat"
 },
+"agentgeex/agentgeex_core": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd agentgeex",
+"./agx.sh",
+"./mcp.sh start          # default 127.0.0.1:31890",
+"./mcp.sh check          # handshake once against each of the three endpoints",
+"./agx.sh --wakeup"
+],
+"description": "Self-hosted agent control plane for the agent runtimes you already operate: identity, tasks, dependency plans, watchdog supervision, audit trail. MCP-native.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795921603.2211554,
+"full": "agentgeex/agentgeex_core",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-28T06:36:37Z",
+"stack": [
+"Python"
+],
+"stars": 81,
+"topics": [
+"agent-management",
+"agent-orchestration",
+"agentic-ai",
+"ai-agents",
+"ai-orchestration",
+"claude-code",
+"control-plane",
+"fastmcp"
+],
+"url": "https://github.com/agentgeex/agentgeex_core"
+},
 "agno-agi/agno": {
 "archived": false,
 "branch": "main",
@@ -2283,6 +2320,37 @@
 "security"
 ],
 "url": "https://github.com/dbx0/executioner"
+},
+"deadinternetstudios/100x-engineer-skill": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add DeadInternetStudios/100x-engineer-skill --skill '*' -g"
+],
+"description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795921602.972855,
+"full": "DeadInternetStudios/100x-engineer-skill",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T20:53:45Z",
+"stack": [
+"Node.js"
+],
+"stars": 1825,
+"topics": [
+"agent-skills",
+"ai-agents",
+"claude-code",
+"codex",
+"cursor",
+"formal-verification"
+],
+"url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
 },
 "developerz-ai/db-mcp-gateway": {
 "archived": false,
@@ -6277,6 +6345,50 @@
 ],
 "url": "https://github.com/NVIDIA/Megatron-LM"
 },
+"oliveiratc/grid402": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -s -H \"X-Payment: demo\" \\",
+"npx -y @smithery/cli install grid402-mcp --client claude",
+"npx -y @smithery/cli install grid402-mcp --client cursor",
+"npx -y grid402-mcp",
+"pip install grid402",
+"php scripts/verify_storage_integrity.php",
+"php tests/test_maturity_and_m2m_controls.php",
+"php tests/test_concurrency_and_load.php",
+"php tests/test_session_pass_statement.php",
+"php tests/test_agentkit_integration.php"
+],
+"description": "31 Verifiable Public Data, KYB & AI Utility APIs (OFAC, LEI, SEC EDGAR, Web-to-Markdown, CNPJ, DNS/SSL) via HTTP x402 v2 (Base/Polygon/Arbitrum/Solana), 33-tool MCP Server & RapidAPI USD.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1795921603.1360142,
+"full": "oliveiratc/Grid402",
+"homepage": "https://grid402.online",
+"language": "PHP",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-29T02:58:12Z",
+"stack": [
+"Node.js",
+"Docker",
+"PHP"
+],
+"stars": 1,
+"topics": [
+"ai-agents",
+"ai-commerce",
+"base",
+"claude-desktop",
+"cnpj",
+"coinbase-agentkit",
+"cursor",
+"kyb"
+],
+"url": "https://github.com/oliveiratc/Grid402"
+},
 "oll4com/spaceapp": {
 "archived": false,
 "branch": "main",
@@ -7163,6 +7275,32 @@
 ],
 "url": "https://github.com/pavel-logachev/ai-tender-radar"
 },
+"peroenajak123/sportmicro-odds-comparison-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install"
+],
+"description": "",
+"env": [
+"SPORTMICRO_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1795921603.830441,
+"full": "peroenajak123/sportmicro-odds-comparison-mcp",
+"homepage": "",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-29T01:08:29Z",
+"stack": [
+"Node.js"
+],
+"stars": 2,
+"topics": [],
+"url": "https://github.com/peroenajak123/sportmicro-odds-comparison-mcp"
+},
 "phone-harness/mcp": {
 "archived": false,
 "branch": "main",
@@ -7408,6 +7546,40 @@
 "git"
 ],
 "url": "https://github.com/plandex-ai/plandex"
+},
+"pqthangv/autointernshipclaude": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Claude skills that find internships, tailor your resume, fill applications and track them",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1795921603.014319,
+"full": "pqthangv/AutoInternshipClaude",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-29T00:55:13Z",
+"stack": [
+"Python"
+],
+"stars": 255,
+"topics": [
+"automation",
+"chrome-extension",
+"claude",
+"claude-skills",
+"internships",
+"job-search",
+"resume"
+],
+"url": "https://github.com/pqthangv/AutoInternshipClaude"
 },
 "princejain756/ctxvitals": {
 "archived": false,
@@ -9507,6 +9679,46 @@
 "topics": [],
 "url": "https://github.com/vaibhavsw942/LLM-Chatbot"
 },
+"vikram-1318/agent-handoff-contract-kit": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Handoff contract + machine-checkable validator for multi-agent work. $19 Agensi skill.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795921603.255622,
+"full": "VIKRAM-1318/agent-handoff-contract-kit",
+"homepage": "",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-28T19:51:44Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/VIKRAM-1318/agent-handoff-contract-kit"
+},
+"vikram-1318/mcp-server-security-scanner": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Scan an MCP server config + tool list for prompt-injection, exfiltration, and over-privileged tool risks — severity-ranked report with a fix for every finding. $15 Agensi skill.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795921603.8143172,
+"full": "VIKRAM-1318/mcp-server-security-scanner",
+"homepage": "",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-28T20:07:12Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/VIKRAM-1318/mcp-server-security-scanner"
+},
 "vladimir-pirotskiy/mcp-commerce-evals": {
 "archived": false,
 "branch": "main",
@@ -9652,6 +9864,30 @@
 "mobile-agent"
 ],
 "url": "https://github.com/wangzan101/Mika"
+},
+"wayfarer6/rpa-sandbox-for-ai-agent": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 -m venv .venv"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795921603.9950595,
+"full": "wayfarer6/RPA-SANDBOX-for-AI-Agent",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-29T03:02:54Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/wayfarer6/RPA-SANDBOX-for-AI-Agent"
 },
 "webmachinelearning/webmcp": {
 "archived": false,
@@ -10108,6 +10344,43 @@
 "stars": 25,
 "topics": [],
 "url": "https://github.com/yossielimelech/BGSimulator"
+},
+"ysunyang4/nexus": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pnpm install",
+"pnpm run build",
+"pnpm --filter @localbridge/desktop dev",
+"pnpm run typecheck",
+"pnpm run test",
+"cargo check --manifest-path apps/desktop/src-tauri/Cargo.toml"
+],
+"description": "Connect web AI assistants to local files, terminals, Git, and desktop tools through MCP, with user-controlled permissions.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1795921603.2578638,
+"full": "ysunyang4/Nexus",
+"homepage": "https://github.com/ysunyang4/Nexus",
+"language": "TypeScript",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-11-27T09:39:09Z",
+"stack": [
+"Node.js"
+],
+"stars": 514,
+"topics": [
+"ai-agent",
+"browser-extension",
+"chrome-extension",
+"llm",
+"local-ai",
+"mcp",
+"webagent"
+],
+"url": "https://github.com/ysunyang4/Nexus"
 },
 "yun87457-web/website-contacts-pricing-mcp": {
 "archived": false,
