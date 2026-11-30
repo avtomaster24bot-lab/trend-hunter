@@ -1185,6 +1185,26 @@
 ],
 "url": "https://github.com/arxhr007/lxask"
 },
+"arzicom/nodtestresult": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Nod app testing results",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796053650.630362,
+"full": "arzicom/nodtestresult",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-11-20T18:24:37Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/arzicom/nodtestresult"
+},
 "aviasoletechnologies/observra-sdk-node": {
 "archived": false,
 "branch": "main",
@@ -1921,6 +1941,49 @@
 "topics": [],
 "url": "https://github.com/cline/cline"
 },
+"clipy-recorder/clipy": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd desktop",
+"pnpm install --frozen-lockfile",
+"pnpm tauri:icon         # once: generates the app icons",
+"pnpm setup:native-deps  # macOS, once: downloads the FFmpeg framework",
+"pnpm tauri:dev          # run it",
+"pnpm tauri:build        # build the app bundle or installer",
+"npm i -g @clipy/cli",
+"export CLIPY_MODEL_PROVIDER=ollama",
+"export CLIPY_MODEL=qwen2.5:3b",
+"pnpm install"
+],
+"description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796053650.6466486,
+"full": "clipy-recorder/clipy",
+"homepage": "https://clipy.online",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-30T13:13:18Z",
+"stack": [
+"Node.js",
+"Rust"
+],
+"stars": 1660,
+"topics": [
+"agent-readable",
+"ai-agents",
+"arec",
+"claude-code",
+"codex",
+"cursor",
+"local-first",
+"macos"
+],
+"url": "https://github.com/clipy-recorder/clipy"
+},
 "cloudmail-hq/cloudmail": {
 "archived": false,
 "branch": "main",
@@ -2269,6 +2332,36 @@
 "web-scraping"
 ],
 "url": "https://github.com/cutetailbud/ff-ruyijs"
+},
+"cyrilleadjalala/deamonize": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm ci                               # installs the dependencies and builds the program",
+"npx playwright install chromium      # the browser used to record and replay; on Linux add --with-deps",
+"npm link                             # makes the `daemonize` command available everywhere",
+"cd kiro-extension",
+"npm ci",
+"npm run package",
+"cd .."
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796053650.7884939,
+"full": "cyrilleadjalala/deamonize",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-30T14:12:53Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/cyrilleadjalala/deamonize"
 },
 "dansugc/reverse-engineer-marketing": {
 "archived": false,
@@ -4768,6 +4861,35 @@
 ],
 "url": "https://github.com/Integuru-AI/Integuru"
 },
+"ipiano/gdb-mcp": {
+"archived": false,
+"branch": "master",
+"commands": [
+"python3 -m pip install --user pipx",
+"python3 -m pipx ensurepath",
+"cd /path/to/gdb-mcp",
+"pipx install .",
+"export GDB_PATH=/usr/local/bin/gdb-13.2",
+"export GDB_MCP_LOG_LEVEL=DEBUG"
+],
+"description": "MCP server for GDB",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796053650.648558,
+"full": "Ipiano/gdb-mcp",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-03-11T20:39:22Z",
+"stack": [
+"Python"
+],
+"stars": 54,
+"topics": [],
+"url": "https://github.com/Ipiano/gdb-mcp"
+},
 "israelbh/ticktock-automation": {
 "archived": false,
 "branch": "main",
@@ -5162,6 +5284,33 @@
 "windows"
 ],
 "url": "https://github.com/juw12/lineup"
+},
+"kajaljainkj/mcp-notes": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uv sync",
+"uv run mcp run server.py --transport streamable-http",
+"uv run python test_client.py",
+"uv run mcp dev server.py"
+],
+"description": "A learning MCP server in Python (SDK v2): tools, resources and prompts with SQLite",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796053650.5844812,
+"full": "kajaljainkj/mcp-notes",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-11-30T15:14:32Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/kajaljainkj/mcp-notes"
 },
 "kanaworksai-hue/audio-studio-mcp": {
 "archived": false,
@@ -5817,6 +5966,40 @@
 "topics": [],
 "url": "https://github.com/longdang2072/mcp-crm-demo"
 },
+"loop474/league-of-legends-client-toolkit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"yarn install --immutable",
+"yarn dev"
+],
+"description": "Free open-source League of Legends client manager, LCU API toolkit, automation and desktop utilities for Windows.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796053651.2742486,
+"full": "loop474/league-of-legends-client-toolkit",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-29T12:06:01Z",
+"stack": [
+"Node.js"
+],
+"stars": 397,
+"topics": [
+"api",
+"automation",
+"desktop",
+"electron",
+"game-tools",
+"gaming",
+"gui",
+"javascript"
+],
+"url": "https://github.com/loop474/league-of-legends-client-toolkit"
+},
 "m-mustufa/ai-api-cost-mcp": {
 "archived": false,
 "branch": "main",
@@ -6170,6 +6353,39 @@
 ],
 "url": "https://github.com/mocasus/unprompted"
 },
+"modelcontextprotocol/ext-apps": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -S @modelcontextprotocol/ext-apps \\",
+"npm install",
+"npm start"
+],
+"description": "Official repo for spec & SDK of MCP Apps protocol - standard for UIs embedded AI chatbots, served by MCP servers",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796053651.2563233,
+"full": "modelcontextprotocol/ext-apps",
+"homepage": "https://apps.extensions.modelcontextprotocol.io/",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-30T13:35:33Z",
+"stack": [
+"Node.js"
+],
+"stars": 3176,
+"topics": [
+"ai",
+"apps",
+"mcp",
+"mcp-apps",
+"modelcontextprotocol",
+"ui"
+],
+"url": "https://github.com/modelcontextprotocol/ext-apps"
+},
 "modelcontextprotocol/ext-server-card": {
 "archived": false,
 "branch": "main",
@@ -6444,6 +6660,39 @@
 ],
 "url": "https://github.com/Mr-Wolf-Dev/ats-jobs-mcp-server"
 },
+"mr-wolf-dev/eu-tenders-mcp-server": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST \"https://api.apify.com/v2/acts/mr.wolf~eu-tenders-mcp-server/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN\" \\",
+"npm run typecheck && npm run lint && npm test && npm run build"
+],
+"description": "HTTP-only Apify Actor & Standby MCP Server for searching, filtering, and normalizing active European public procurement notices (TED Europa).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796053651.3774254,
+"full": "Mr-Wolf-Dev/eu-tenders-mcp-server",
+"homepage": "https://apify.com/mr.wolf/eu-tenders-mcp-server",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-30T09:46:28Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"apify-actor",
+"eu-tenders",
+"mcp-server",
+"public-procurement",
+"ted-europa",
+"typescript"
+],
+"url": "https://github.com/Mr-Wolf-Dev/eu-tenders-mcp-server"
+},
 "mrhlaingbwardev/agentic-hacking-skills": {
 "archived": false,
 "branch": "main",
@@ -6664,6 +6913,39 @@
 ],
 "url": "https://github.com/nace-ai/kapitsa"
 },
+"nacre-work/nacre": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cp .env.example .env",
+"docker compose --profile minimal up -d"
+],
+"description": "Self-hosted permission-aware context layer for agents. MCP + API.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796053650.6185598,
+"full": "nacre-work/nacre",
+"homepage": "https://nacre.work",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-26T21:18:16Z",
+"stack": [
+"Node.js",
+"Docker Compose"
+],
+"stars": 2,
+"topics": [
+"mcp",
+"rag",
+"self-hosted",
+"semantic-search",
+"typescript",
+"vector-database"
+],
+"url": "https://github.com/nacre-work/nacre"
+},
 "nano-collective/nanocoder": {
 "archived": false,
 "branch": "main",
@@ -6696,6 +6978,42 @@
 "openai"
 ],
 "url": "https://github.com/Nano-Collective/nanocoder"
+},
+"network-user/dotlearn": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pnpm install",
+"pnpm dev:web",
+"docker compose up --build -d",
+"docker compose -f docker-compose.yml -f docker-compose.prod.yml pull",
+"docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --no-build",
+"pnpm typecheck",
+"pnpm validate",
+"pnpm test"
+],
+"description": "учимся с помощью вайбкодинга",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796053651.4323425,
+"full": "network-user/DotLearn",
+"homepage": "https://learn.dotcore.lol",
+"language": "MDX",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-10-21T16:05:59Z",
+"stack": [
+"Node.js",
+"Docker Compose",
+"Make",
+"MDX"
+],
+"stars": 9,
+"topics": [
+"dotcore"
+],
+"url": "https://github.com/network-user/DotLearn"
 },
 "nexu-io/opengame": {
 "archived": false,
