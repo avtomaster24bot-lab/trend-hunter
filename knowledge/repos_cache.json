@@ -4498,6 +4498,40 @@
 ],
 "url": "https://github.com/iflytek/astron-rpa"
 },
+"iflytek/ifly-skills": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Official collection of iFLYTEK skills for speech, OCR, translation, proofreading, and multimodal AI capabilities.",
+"env": [
+"IFLY_API_KEY"
+],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1796009636.9950142,
+"full": "iflytek/iFly-Skills",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-25T06:14:51Z",
+"stack": [
+"Python"
+],
+"stars": 217,
+"topics": [
+"agent",
+"iflytek-astron",
+"skill",
+"skill-md",
+"skills"
+],
+"url": "https://github.com/iflytek/iFly-Skills"
+},
 "iflytek/skillhub": {
 "archived": false,
 "branch": "main",
@@ -5313,6 +5347,48 @@
 "terminal"
 ],
 "url": "https://github.com/KRONVEX/kronvex-cli"
+},
+"kubai087/kubai-icons": {
+"archived": false,
+"branch": "master",
+"commands": [
+"make sure SKILL.md exists in that folder, and tell me when it's ready.",
+"npm i kubai-icons-react",
+"node scripts/export.mjs --only 文件夹,日历 --palette 薄荷 --out icons/",
+"node styles/duotone/check.mjs --only mail --with folder,lock     # sheets and findings.md in styles/duotone/check-out/",
+"node styles/duotone/export.mjs --only folder,lock --size 24 --out icons/",
+"node styles/duotone/export.mjs --primary #0EA5E9 --out icons/   # another brand colour; the light tone follows it",
+"node styles/line/check.mjs --only lock --out check-out/lock    # sheets and findings.md",
+"node styles/line/export.mjs --only lock,camera --stroke 1.5 --out icons/",
+"node styles/line/export.mjs --variant line-duo --color #0EA5E9 --out icons/   # the light tone follows the colour",
+"node scripts/check.mjs --only 剪刀,地图 --with 文件夹,邮件,下载"
+],
+"description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for React, Vue and SVG, and a website to browse them.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796009636.887596,
+"full": "kubai087/kubai-icons",
+"homepage": "https://icons.kubai.design",
+"language": "JavaScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-29T10:20:12Z",
+"stack": [
+"Node.js"
+],
+"stars": 1493,
+"topics": [
+"agent-skills",
+"ai-agents",
+"animated-icons",
+"animation",
+"claude",
+"claude-skill",
+"codex",
+"design-system"
+],
+"url": "https://github.com/kubai087/kubai-icons"
 },
 "kukemc/bili-cli": {
 "archived": false,
@@ -6470,6 +6546,39 @@
 "flint"
 ],
 "url": "https://github.com/nace-ai/kapitsa"
+},
+"nano-collective/nanocoder": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g @nanocollective/nanocoder"
+],
+"description": "An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796009636.9425082,
+"full": "Nano-Collective/nanocoder",
+"homepage": "https://docs.nanocollective.org/nanocoder",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-29T04:47:44Z",
+"stack": [
+"Node.js"
+],
+"stars": 2590,
+"topics": [
+"ai",
+"ai-agents",
+"ai-coding",
+"coding-agents",
+"llm",
+"llm-inference",
+"ollama",
+"openai"
+],
+"url": "https://github.com/Nano-Collective/nanocoder"
 },
 "nexu-io/opengame": {
 "archived": false,
@@ -9633,6 +9742,81 @@
 "stars": 5,
 "topics": [],
 "url": "https://github.com/temporal-community/temporal-ai-mcp-gateway"
+},
+"thebiggavin/open-source-growth-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cp -r open-source-growth-kit/skills/github-growth-report ~/.claude/skills/",
+"python3 skills/github-growth-report/scripts/growth_report.py --repo owner/repo --out report.md"
+],
+"description": "Agent skill kit: evidence-based growth reports for open-source projects — channel attribution you can publish, not star-curve guesswork.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796009637.0512788,
+"full": "theBigGavin/open-source-growth-kit",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-16T05:56:56Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agent-skill",
+"attribution",
+"developer-tools",
+"github-analytics",
+"growth-hacking",
+"seo"
+],
+"url": "https://github.com/theBigGavin/open-source-growth-kit"
+},
+"thedotmack/claude-mem": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx claude-mem install",
+"npm : The term 'npm' is not recognized as the name of a cmdlet",
+"npx claude-mem install --ide opencode",
+"npx claude-mem install --ide t3code",
+"npx claude-mem install --ide antigravity",
+"npx claude-mem install --ide omp",
+"npx claude-mem install --ide pi",
+"npx claude-mem install --ide dsh --dsh-profile tui",
+"npx claude-mem install --ide grok-bot",
+"curl -fsSL https://install.cmem.ai/openclaw.sh | bash"
+],
+"description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796009636.9115262,
+"full": "thedotmack/claude-mem",
+"homepage": "https://claude-mem.ai",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-30T00:44:01Z",
+"stack": [
+"Node.js",
+"Docker Compose"
+],
+"stars": 120684,
+"topics": [
+"ai",
+"ai-agents",
+"ai-memory",
+"anthropic",
+"artificial-intelligence",
+"chromadb",
+"claude",
+"claude-agent-sdk"
+],
+"url": "https://github.com/thedotmack/claude-mem"
 },
 "thinkmine/kobo": {
 "archived": false,
