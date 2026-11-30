@@ -2888,6 +2888,41 @@
 ],
 "url": "https://github.com/EL4CTEO/fast-anything"
 },
+"elderrampart/automatic1111-local-ai": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Automatic1111 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.6.1).",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1796025337.36649,
+"full": "elderrampart/automatic1111-local-ai",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-30T03:29:41Z",
+"stack": [
+"Python"
+],
+"stars": 409,
+"topics": [
+"automatic1111",
+"automatic1111-2026",
+"automatic1111-installer",
+"automatic1111-local-ai",
+"automatic1111-portable",
+"automatic1111-pro",
+"automatic1111-setup",
+"automatic1111-windows"
+],
+"url": "https://github.com/elderrampart/automatic1111-local-ai"
+},
 "elevenlabs/elevenlabs-mcp": {
 "archived": true,
 "branch": "main",
@@ -4085,6 +4120,46 @@
 "cursor"
 ],
 "url": "https://github.com/Graphify-Labs/graphify"
+},
+"gregale-dev/mcp-server-typescript-oauth": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm run dev-issuer",
+"npm run build && npm start",
+"curl -s localhost:8080/mcp -H \"authorization: Bearer $TOKEN\" \\",
+"curl -si localhost:8080/mcp -H 'content-type: application/json' -d '{}'",
+"npm test",
+"curl -si https://notes-mcp.gregale.app/mcp -H 'content-type: application/json' -d '{}'",
+"curl -s https://notes-mcp.gregale.app/.well-known/oauth-protected-resource/mcp"
+],
+"description": "Remote MCP server in TypeScript that checks OAuth 2.1 access tokens: RFC 9728 metadata, audience and scope checks. Scales to zero on Gregale.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796025337.3503432,
+"full": "gregale-dev/mcp-server-typescript-oauth",
+"homepage": "https://gregale.dev",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T12:24:24Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"gregale",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"nodejs",
+"oauth2",
+"remote-mcp",
+"scale-to-zero"
+],
+"url": "https://github.com/gregale-dev/mcp-server-typescript-oauth"
 },
 "gyyguguy/b2b-lead-datasets-and-n8n-workflows": {
 "archived": false,
@@ -6052,6 +6127,48 @@
 "konva"
 ],
 "url": "https://github.com/mir-ashiq/canvix"
+},
+"mocasus/unprompted": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx github:mocasus/unprompted",
+"npx skills add mocasus/unprompted",
+"npx github:mocasus/unprompted init-design --archetype atelier --with-tokens",
+"npx github:mocasus/unprompted audit ./src --strict",
+"npx github:mocasus/unprompted audit ./src --gate",
+"npx github:mocasus/unprompted init-design --archetype ledger --with-tokens",
+"npx github:mocasus/unprompted validate-design ./DESIGN.md",
+"npx github:mocasus/unprompted extract-design ./reference.html",
+"npx github:mocasus/unprompted contrast --fg \"#8e96a4\" --bg \"#f6f3ec\"",
+"npx github:mocasus/unprompted init-hook"
+],
+"description": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796025337.3736582,
+"full": "mocasus/unprompted",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-30T05:36:29Z",
+"stack": [
+"Node.js"
+],
+"stars": 460,
+"topics": [
+"agent-skills",
+"anti-slop",
+"antigravity",
+"claude-code",
+"cursor-rules",
+"design-tokens",
+"hermes-agent",
+"openclaw"
+],
+"url": "https://github.com/mocasus/unprompted"
 },
 "modelcontextprotocol/ext-server-card": {
 "archived": false,
@@ -8629,6 +8746,41 @@
 "topics": [],
 "url": "https://github.com/s17anushka/tripwire"
 },
+"saffron-tundra/n8n-ai-workflow-local": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "N8N AI Workflow — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.4.9).",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1796025337.3459885,
+"full": "saffron-tundra/n8n-ai-workflow-local",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-30T03:33:44Z",
+"stack": [
+"Python"
+],
+"stars": 187,
+"topics": [
+"n8n",
+"n8n-ai",
+"n8n-ai-2026",
+"n8n-ai-portable",
+"n8n-ai-windows",
+"n8n-ai-workflow",
+"n8n-ai-workflow-installer",
+"n8n-ai-workflow-local"
+],
+"url": "https://github.com/saffron-tundra/n8n-ai-workflow-local"
+},
 "salespeak-ai/inbox-envoy": {
 "archived": false,
 "branch": "main",
@@ -8974,6 +9126,39 @@
 "automation"
 ],
 "url": "https://github.com/simstudioai/sim"
+},
+"sinamohammadi/mcp-probe": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm i @sinamoohammadi/mcp-probe",
+"npm i -D @sinamoohammadi/mcp-probe",
+"npm i -g @sinamoohammadi/mcp-probe",
+"npx @sinamoohammadi/mcp-probe --help",
+"npx @sinamoohammadi/mcp-probe inspect --transport in-memory --module ./dist/server.js",
+"npx @sinamoohammadi/mcp-probe scan ./my-mcp-project",
+"npx @sinamoohammadi/mcp-probe inspect --mcp-config .cursor/mcp.json --server my-local-mcp",
+"npx @sinamoohammadi/mcp-probe init --with-tests",
+"npx @sinamoohammadi/mcp-probe inspect --transport stdio --command node --args server.js",
+"npx @sinamoohammadi/mcp-probe inspect --transport http --url http://localhost:3000/mcp"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796025338.0534904,
+"full": "SinaMohammadi/mcp-probe",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-30T06:24:33Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/SinaMohammadi/mcp-probe"
 },
 "skyvern-ai/skyvern": {
 "archived": false,
@@ -9742,6 +9927,31 @@
 "stars": 5,
 "topics": [],
 "url": "https://github.com/temporal-community/temporal-ai-mcp-gateway"
+},
+"thebiggavin/agent-office-wars": {
+"archived": false,
+"branch": "master",
+"commands": [],
+"description": "A live pixel office for your AI employees: runtime-agnostic multi-agent status dashboard from one status.json. Open beta free, hosted in prep.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1796025337.4699743,
+"full": "theBigGavin/agent-office-wars",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-23T02:58:56Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/theBigGavin/agent-office-wars"
 },
 "thebiggavin/open-source-growth-kit": {
 "archived": false,
@@ -10958,6 +11168,45 @@
 ],
 "url": "https://github.com/XinaTian/MROffice"
 },
+"xlang-ai/openagents": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "[COLM 2024] OpenAgents: An Open Platform for Language Agents in the Wild",
+"env": [
+"KAGGLE_KEY",
+"OPENAI_API_BASE",
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [
+"docker compose up -d"
+],
+"fetched": 1796025338.0764127,
+"full": "xlang-ai/OpenAgents",
+"homepage": "https://arxiv.org/abs/2310.10634",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-10-27T16:19:29Z",
+"stack": [
+"Docker",
+"Docker Compose",
+"Python"
+],
+"stars": 4868,
+"topics": [
+"agent",
+"assistant-chat-bots",
+"code-generation",
+"executable-langauge-grounding",
+"gpt",
+"hacktoberfest",
+"language-model",
+"language-model-agent"
+],
+"url": "https://github.com/xlang-ai/OpenAgents"
+},
 "yandex-cloud/k8s-csi-s3": {
 "archived": false,
 "branch": "master",
@@ -11247,6 +11496,35 @@
 "text-to-speech"
 ],
 "url": "https://github.com/zeekk0/OpenAmika"
+},
+"zhongweiv/ai-subscription-guide": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "2026 AI Subscription & Top-Up Guide: ChatGPT Plus/Pro, Claude Code Pro/Max 5x/20x, Gemini Ultra, OpenAI Codex & Grok pricing, payment methods without a US card, and troubleshooting.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796025337.353582,
+"full": "zhongweiv/ai-subscription-guide",
+"homepage": "https://zhongweiv.github.io/ai-subscription-guide/",
+"language": "HTML",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-30T06:53:02Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-subscription",
+"chatgpt-plus",
+"claude-code",
+"claude-max",
+"developer-tools",
+"gemini",
+"grok",
+"openai-codex"
+],
+"url": "https://github.com/zhongweiv/ai-subscription-guide"
 },
 "zinverno/veynrel": {
 "archived": false,
