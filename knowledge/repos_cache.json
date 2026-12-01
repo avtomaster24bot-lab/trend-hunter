@@ -109,6 +109,41 @@
 ],
 "url": "https://github.com/a895047059/nodebudget-vps-bench"
 },
+"aapd-studio/omnideck-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g omnideck-mcp",
+"npx omnideck-mcp",
+"claude mcp add omnideck -- npx -y omnideck-mcp"
+],
+"description": "Privacy-first local MCP server: redact secrets, decode JWTs, estimate LLM costs and check AI output — all on your machine, no network calls.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796089764.760038,
+"full": "aapd-studio/omnideck-mcp",
+"homepage": "https://omnideck.cc",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-10-06T22:52:40Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai",
+"claude",
+"developer-tools",
+"jwt",
+"llm",
+"mcp",
+"model-context-protocol",
+"privacy"
+],
+"url": "https://github.com/aapd-studio/omnideck-mcp"
+},
 "abuzar-ansarii/jarvis": {
 "archived": false,
 "branch": "master",
@@ -2579,6 +2614,37 @@
 ],
 "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
 },
+"den-dw/claude-gpt": {
+"archived": false,
+"branch": "main",
+"commands": [
+"mkdir -p secrets",
+"bash scripts/login-chatgpt.sh",
+"docker compose up -d --build",
+"docker compose logs -f litellm",
+"bash scripts/run-claude-code.sh",
+"bash scripts/run-claude-code.sh --resume",
+"bash \"$HOME/myprojects/litellm-claude-code/scripts/run-claude-code.sh\" \"$@\""
+],
+"description": "Setup for running Claude Code with ChatGPT models through a local LiteLLM proxy.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796089764.7517385,
+"full": "den-dw/claude-gpt",
+"homepage": "",
+"language": "Shell",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-27T08:33:18Z",
+"stack": [
+"Docker",
+"Docker Compose"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/den-dw/claude-gpt"
+},
 "developerz-ai/db-mcp-gateway": {
 "archived": false,
 "branch": "main",
@@ -3495,6 +3561,37 @@
 "fetched": 1795492900.5625057,
 "ok": false
 },
+"flintcode12-gif/windows-game-modlist-installer": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Free Windows modlist installer and mod manager for automated Skyrim, Fallout, and Oblivion modding setups.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796089764.7360597,
+"full": "Flintcode12-gif/windows-game-modlist-installer",
+"homepage": "",
+"language": "C#",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-29T10:26:25Z",
+"stack": [
+"C#"
+],
+"stars": 877,
+"topics": [
+"automation",
+"desktop",
+"dotnet",
+"fallout-4",
+"fallout-newvegas",
+"game-mods",
+"gaming",
+"mod-manager"
+],
+"url": "https://github.com/Flintcode12-gif/windows-game-modlist-installer"
+},
 "foxitsoftware/foxit-pdf-api-mcp-server": {
 "archived": false,
 "branch": "main",
@@ -3983,6 +4080,48 @@
 "mcp-server"
 ],
 "url": "https://github.com/glincker/awesome-selfhosted-ai"
+},
+"gogoymh/auto-ontology-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx --from git+https://github.com/gogoymh/auto-ontology-mcp auto-ontology-mcp demo",
+"claude mcp add auto-ontology -- uvx --from git+https://github.com/gogoymh/auto-ontology-mcp auto-ontology-mcp",
+"openclaw mcp set auto-ontology '{\"command\":\"uvx\",\"args\":[\"--from\",\"git+https://github.com/gogoymh/auto-ontology-mcp\",\"auto-ontology-mcp\"]}'",
+"openclaw mcp list",
+"uvx --from git+https://github.com/gogoymh/auto-ontology-mcp auto-ontology-mcp \\",
+"uvx --from git+https://github.com/gogoymh/auto-ontology-mcp --with \"psycopg[binary]\" auto-ontology-mcp \\",
+"export AUTO_ONTOLOGY_SCAN_TABLES=\"STJ_KTP_*,ACB_*,!*_H\"      # default filter for every scan",
+"uvx sqlite-utils insert ~/kb/personal.db spending ~/Downloads/card-export.csv --csv",
+"uvx --from git+https://github.com/gogoymh/auto-ontology-mcp auto-ontology-mcp add personal \"sqlite:///$HOME/kb/personal.db\"",
+"uv sync"
+],
+"description": "NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796089764.1705081,
+"full": "gogoymh/auto-ontology-mcp",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-01T01:47:28Z",
+"stack": [
+"Python"
+],
+"stars": 564,
+"topics": [
+"chatgpt",
+"claude",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"ontology",
+"semantic-layer",
+"text-to-sql"
+],
+"url": "https://github.com/gogoymh/auto-ontology-mcp"
 },
 "google-gemini/gemini-cli": {
 "archived": false,
@@ -4924,6 +5063,37 @@
 ],
 "url": "https://github.com/IsraelBH/ticktock-automation"
 },
+"ivory-73/cyberpunk-2077-modding-framework": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796089764.881992,
+"full": "Ivory-73/cyberpunk-2077-modding-framework",
+"homepage": "",
+"language": "C++",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-29T09:37:56Z",
+"stack": [
+"C++"
+],
+"stars": 885,
+"topics": [
+"automation",
+"cyberpunk",
+"cyberpunk2077",
+"debugging",
+"desktop",
+"developer-tools",
+"framework",
+"game-development"
+],
+"url": "https://github.com/Ivory-73/cyberpunk-2077-modding-framework"
+},
 "jammaru/sakutto": {
 "archived": false,
 "branch": "main",
@@ -5353,6 +5523,48 @@
 "mlx"
 ],
 "url": "https://github.com/kanaworksai-hue/audio-studio-mcp"
+},
+"kennnyz/sandchart": {
+"archived": false,
+"branch": "main",
+"commands": [
+"sudo apt-get install -y build-essential libwebkit2gtk-4.1-dev libxdo-dev libssl-dev \\",
+"cargo build --manifest-path indicators/Cargo.toml --target wasm32-wasip2 --release   # the built-in indicators, embedded in the app",
+"pnpm --dir app/ui install --frozen-lockfile",
+"pnpm --dir app/ui tauri build    # macOS and Linux shell; bundles land in target/release/bundle/",
+"cargo test --workspace",
+"pnpm --dir app/ui test",
+"pnpm --dir app/ui exec playwright install chromium && pnpm --dir app/ui exec playwright test",
+"cargo build --manifest-path indicators/Cargo.toml --target wasm32-wasip2 --release",
+"cargo install --path crates/indicator-cli",
+"gh attestation verify Sandchart_<version>_aarch64.dmg --repo kennnyz/sandchart"
+],
+"description": "Open-source desktop chart terminal in Rust and Tauri: fast Binance charts, a local cache, no accounts, keys or telemetry.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796089764.1725752,
+"full": "kennnyz/sandchart",
+"homepage": "",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-29T09:29:57Z",
+"stack": [
+"Rust"
+],
+"stars": 6,
+"topics": [
+"binance",
+"candlestick",
+"charting",
+"desktop-app",
+"open-source",
+"rust",
+"tauri",
+"trading"
+],
+"url": "https://github.com/kennnyz/sandchart"
 },
 "kenya-west/licenses": {
 "archived": false,
@@ -8307,6 +8519,40 @@
 "topics": [],
 "url": "https://github.com/pig-dot-dev/muscle-mem"
 },
+"pingdotgg/t3code": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://t3.codes/install.sh | sh",
+"irm https://t3.codes/install.ps1 | iex"
+],
+"description": "The best way to control Claude Code, Codex and more from any computer or phone",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796089764.186758,
+"full": "pingdotgg/t3code",
+"homepage": "https://t3.codes",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-01T01:49:01Z",
+"stack": [
+"Node.js"
+],
+"stars": 85098,
+"topics": [
+"agent-orchestration",
+"agents",
+"ai",
+"chatgpt",
+"claude",
+"claude-code",
+"code",
+"vibe-coding"
+],
+"url": "https://github.com/pingdotgg/t3code"
+},
 "piotrzapolski/booksy-mcp": {
 "archived": false,
 "branch": "master",
@@ -8965,6 +9211,43 @@
 ],
 "url": "https://github.com/rociiu/talorys"
 },
+"rocketride-org/rocketride-server": {
+"archived": false,
+"branch": "develop",
+"commands": [
+"docker pull ghcr.io/rocketride-org/rocketride-engine:latest",
+"docker create --name rocketride-engine -p 127.0.0.1:5565:5565 ghcr.io/rocketride-org/rocketride-engine:latest",
+"docker start rocketride-engine",
+"pip install rocketride"
+],
+"description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+"env": [],
+"envfile": ".env.template",
+"fallback": [],
+"fetched": 1796089764.1136231,
+"full": "rocketride-org/rocketride-server",
+"homepage": "https://rocketride.ai",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-01T01:44:58Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 19948,
+"topics": [
+"agent-framework",
+"agent-harness",
+"agent-orchestration",
+"agentic-ai",
+"ai-agents",
+"ai-observability",
+"cpp",
+"document-processing"
+],
+"url": "https://github.com/rocketride-org/rocketride-server"
+},
 "rodri-oliveira-dev/agentic-engineering-skills": {
 "archived": false,
 "branch": "main",
@@ -9033,6 +9316,30 @@
 "supply-chain-security"
 ],
 "url": "https://github.com/Root0ne/gguf-radar"
+},
+"runbook-ai/websandbox": {
+"archived": false,
+"branch": "main",
+"commands": [
+"huggingface-cli download junfengzhou/websandbox --repo-type dataset --local-dir data"
+],
+"description": "Lightweight SQLite + Node websites (store, forum, code hosting, Wikipedia, map) for training and evaluating web agents; rebuilt from WebArena",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796089764.3386676,
+"full": "runbook-ai/websandbox",
+"homepage": "",
+"language": "JavaScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-01T01:17:46Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/runbook-ai/websandbox"
 },
 "s17anushka/tripwire": {
 "archived": false,
@@ -10090,6 +10397,43 @@
 "stars": 95,
 "topics": [],
 "url": "https://github.com/SWE-rebench/SWE-rebench-V2"
+},
+"sybil-solutions/inference-optimisation-skill": {
+"archived": false,
+"branch": "main",
+"commands": [
+"mkdir -p ~/.claude/skills",
+"cp -r inference-optimisation-skill/skills/inference-optimisation ~/.claude/skills/",
+"python3 $S/scripts/ceiling.py $S/examples/ceiling-ornith-b390.json        # ceilings",
+"mkdir -p configs && cp $S/examples/config-existing-server.json configs/base.json   # edit base_url/model",
+"python3 $S/scripts/bench.py run configs/base.json --long 131072            # one run",
+"bash $S/scripts/queue.sh base cand base                                     # interleaved A/B",
+"python3 $S/scripts/bench.py show                                            # ledger table"
+],
+"description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796089764.0686212,
+"full": "sybil-solutions/inference-optimisation-skill",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T14:44:33Z",
+"stack": [
+"Python"
+],
+"stars": 3003,
+"topics": [
+"agent-skill",
+"benchmarking",
+"claude-code",
+"inference",
+"llm",
+"speculative-decoding"
+],
+"url": "https://github.com/sybil-solutions/inference-optimisation-skill"
 },
 "ta0p1/resolvelab": {
 "archived": false,
