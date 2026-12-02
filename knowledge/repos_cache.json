@@ -268,22 +268,31 @@
 "npm test",
 "npm run typecheck"
 ],
-"description": "Open-source x402 toolkit for Solana AI agents: payments, token checks, and Agent402 Bond.",
+"description": "Open-source x402 toolkit: seller helpers, a buyer MCP wallet with spend limits (Solana + Base), and bonded jobs on Solana.",
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1795572869.2749028,
+"fetched": 1796190984.8728602,
 "full": "agent402-dev/agent402-toolkit",
 "homepage": "",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-25T02:08:35Z",
+"pushed": "2026-12-02T04:18:32Z",
 "stack": [
 "Node.js"
 ],
 "stars": 0,
-"topics": [],
+"topics": [
+"agent-skill",
+"agent-skills",
+"ai-agents",
+"claude-code-plugin",
+"escrow",
+"mcp",
+"mcp-server",
+"solana"
+],
 "url": "https://github.com/agent402-dev/agent402-toolkit"
 },
 "agentes-chat/agentes-chat": {
@@ -1199,30 +1208,30 @@
 "mv precision-round4.gguf    ~/.local/share/lxask/precision.gguf",
 "mv embed.gguf docs.sqlite   ~/.local/share/lxask/"
 ],
-"description": "Offline Linux command assistant: a 1.5B model on your machine (About 1 GB disk, 1 GB RAM, no GPU, ~2 s per answer) that checks every command against the man pages and tldr. No cloud, no API key. Rust + llama.cpp",
+"description": "Offline Linux command assistant: a 1.5B model on your machine (About 1 GB disk, 1 GB RAM, no GPU, ~2 s per answer) that checks every command against the man pages and tldr. No cloud, no API key. Rust + llama.cpp. Optional offline cybersecurity version with a curated 177-tool catalogue: recon, web, AD, wireless, forensics, reversing",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795572869.1875424,
+"fetched": 1796190984.9016664,
 "full": "arxhr007/lxask",
 "homepage": "https://arxhr007.github.io/lxask/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-24T20:45:38Z",
+"pushed": "2026-12-01T17:25:56Z",
 "stack": [
 "Python"
 ],
-"stars": 203,
+"stars": 267,
 "topics": [
 "ai",
 "cli",
+"cybersecurity",
+"kali-linux",
 "linux",
 "llm",
 "llm-agent",
-"local-llm",
-"lora",
-"reinforcement-learning"
+"local-llm"
 ],
 "url": "https://github.com/arxhr007/lxask"
 },
@@ -3620,6 +3629,50 @@
 ],
 "url": "https://github.com/fendouai/ViralForge"
 },
+"fetchproof/skill": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add fetchproof/skill",
+"cd skills/viral-hooks",
+"python3 scripts/viral_hooks.py \"home espresso\"                              # YouTube, this month",
+"python3 scripts/viral_hooks.py \"home espresso\" --type shorts --period this_week",
+"python3 scripts/viral_hooks.py \"meal prep\" --platform tiktok",
+"python3 scripts/viral_hooks.py \"home espresso\" --json",
+"cd skills/meta-ad-spy",
+"python3 scripts/meta_ad_spy.py \"Nike\"                       # US, up to 2 pages of active ads",
+"python3 scripts/meta_ad_spy.py \"Gymshark\" --country GB",
+"python3 scripts/meta_ad_spy.py \"Nike\" --page-id 15087023444  # skip the name lookup"
+],
+"description": "Agent Skills for Claude Code, Codex, and Cursor: creator teardowns, viral hook and outlier research (YouTube, TikTok), Meta Ad Library competitor research, and YouTube transcripts. Powered by the Fetchproof API.",
+"env": [
+"FETCHPROOF_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796190984.9082787,
+"full": "fetchproof/skill",
+"homepage": "https://fetchproof.com",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-02T04:19:49Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ad-library",
+"agent-skills",
+"ai-agents",
+"claude",
+"claude-code",
+"claude-skills",
+"codex",
+"competitor-analysis"
+],
+"url": "https://github.com/fetchproof/skill"
+},
 "fidemcheck/mvf-spec": {
 "archived": false,
 "branch": "main",
@@ -3819,6 +3872,47 @@
 "mod-manager"
 ],
 "url": "https://github.com/Flintcode12-gif/windows-game-modlist-installer"
+},
+"flymilkbearman/ai-delta-agents-starter": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export APIFY_TOKEN=\"your_apify_api_token\"",
+"python3 examples/run_delta_agent.py rag --url \"https://docs.python.org/3/tutorial/introduction.html\" --limit 5",
+"python3 examples/run_delta_agent.py ats --boards cloudflare,vercel,figma,stripe --roles AI,Sales,RevOps --delta",
+"python3 examples/run_delta_agent.py shopify --store \"https://allbirds.com\" --limit 50 --delta",
+"python3 examples/run_delta_agent.py hn --query \"alternative to\" --query \"automate workflow\" --delta",
+"python3 examples/run_delta_agent.py ats --dry-run",
+"curl -s -X POST \\"
+],
+"description": "Lightweight pay-per-result AI Data & Delta Agents (Apify + Make.com + n8n + Python starters)",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796190984.8587508,
+"full": "flymilkbearman/ai-delta-agents-starter",
+"homepage": "https://apify.com/flymilkbear?fpr=u0e1o9",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-02T04:21:02Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"automation",
+"make",
+"n8n",
+"rag",
+"shopify",
+"web-scraping"
+],
+"url": "https://github.com/flymilkbearman/ai-delta-agents-starter"
 },
 "foxitsoftware/foxit-pdf-api-mcp-server": {
 "archived": false,
@@ -7768,6 +7862,49 @@
 ],
 "url": "https://github.com/NousResearch/hermes-agent"
 },
+"nvidia/garak": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m pip install -U garak",
+"python -m pip install -U git+https://github.com/NVIDIA/garak.git@main",
+"conda create --name garak \"python>=3.11,<=3.14\"",
+"conda activate garak",
+"gh repo clone NVIDIA/garak",
+"python -m pip install -e .",
+"git remote set-url origin https://github.com/NVIDIA/garak.git",
+"export OPENAI_API_KEY=\"sk-123XXXXXXXXXXXX\"",
+"python3 -m garak --target_type openai --target_name gpt-5-nano --spec probes.encoding",
+"python3 -m garak --target_type huggingface --target_name gpt2 --spec probes.dan.Dan_11_0"
+],
+"description": "the LLM vulnerability scanner",
+"env": [
+"BEDROCK_API_KEY",
+"NIM_API_KEY",
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796190984.8425431,
+"full": "NVIDIA/garak",
+"homepage": "https://discord.gg/uVch4puUCs",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-01T21:59:12Z",
+"stack": [
+"Python"
+],
+"stars": 10277,
+"topics": [
+"ai",
+"llm-evaluation",
+"llm-security",
+"security-scanners",
+"vulnerability-assessment"
+],
+"url": "https://github.com/NVIDIA/garak"
+},
 "nvidia/megatron-lm": {
 "archived": false,
 "branch": "main",
@@ -8025,17 +8162,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795572869.334574,
+"fetched": 1796190984.7789843,
 "full": "onehumanbeing/esp32-iphone-agent",
 "homepage": "https://manina.ai?ref=github",
 "language": "Swift",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-24T18:34:30Z",
+"pushed": "2026-12-02T04:51:39Z",
 "stack": [
 "Swift"
 ],
-"stars": 5320,
+"stars": 5775,
 "topics": [
 "ai-agent",
 "airplay",
