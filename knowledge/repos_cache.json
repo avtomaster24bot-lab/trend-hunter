@@ -420,17 +420,17 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795606129.18824,
+"fetched": 1796281306.6024997,
 "full": "Ahmed-Manai/docs-rag-mcp",
 "homepage": "",
 "language": "C#",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-25T10:58:12Z",
+"pushed": "2026-12-02T20:29:36Z",
 "stack": [
 "C#"
 ],
-"stars": 0,
+"stars": 1,
 "topics": [
 "ai-agents",
 "azure-openai",
@@ -959,17 +959,17 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1795643465.6774368,
+"fetched": 1796281304.878791,
 "full": "anthropics/claude-plugins-official",
 "homepage": "https://code.claude.com/docs/en/plugins",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-25T21:44:47Z",
+"pushed": "2026-12-02T21:28:11Z",
 "stack": [
 "Python"
 ],
-"stars": 48216,
+"stars": 49027,
 "topics": [
 "claude-code",
 "mcp",
@@ -1079,6 +1079,34 @@
 ],
 "url": "https://github.com/apoorvdarshan/dot-bridge"
 },
+"app-z/imagegeneratorapp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"./gradlew assembleDebug                                   # Android",
+"./gradlew :shared:compileKotlinIosSimulatorArm64          # iOS (shared)",
+"./gradlew :shared:testAndroidHostTest                     # unit-тесты (commonTest)"
+],
+"description": "",
+"env": [
+"API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796281307.1608503,
+"full": "app-z/ImageGeneratorApp",
+"homepage": "",
+"language": "Kotlin",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-02T22:55:02Z",
+"stack": [
+"Kotlin"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/app-z/ImageGeneratorApp"
+},
 "aranaragan/kvalah": {
 "archived": false,
 "branch": "main",
@@ -1095,17 +1123,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795643465.7932055,
+"fetched": 1796281304.3110886,
 "full": "AranAragan/kvalah",
 "homepage": "https://github.com/AranAragan/kvalah/releases",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-24T21:47:39Z",
+"pushed": "2026-12-03T01:01:43Z",
 "stack": [
 "Node.js"
 ],
-"stars": 0,
+"stars": 4,
 "topics": [
 "ai-agent",
 "coding-agent",
@@ -1683,6 +1711,56 @@
 ],
 "url": "https://github.com/CabreraDTM/repdix-telegram-database-bot"
 },
+"cachly-dev/cachly-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx @cachly-dev/mcp-server@latest autopilot",
+"Set up cachly for this project. Run: npx @cachly-dev/mcp-server@latest autopilot",
+"claude mcp add --transport http cachly https://mcp.cachly.dev/mcp --header \"Authorization: Bearer <key>\"",
+"npx @cachly-dev/mcp-server@latest autopilot # One command: signs in, configures every editor, fills the Brain from git",
+"npx @cachly-dev/mcp-server@latest skills sync                    # writes .claude/skills/cachly-<topic>/SKILL.md",
+"npx @cachly-dev/mcp-server@latest skills sync --target agents    # .agents/skills/ (Antigravity, Codex)",
+"npx @cachly-dev/mcp-server@latest skills sync --dry-run          # shows what would change, writes nothing",
+"npx @cachly-dev/mcp-server@latest skills sync --check            # for CI: exit 1 if the files are out of date",
+"npx @cachly-dev/mcp-server@latest autopilot --api-url https://cachly.mycorp.internal",
+"npx @cachly-dev/mcp-server@latest autosetup \\"
+],
+"description": "Explain it once. Every AI knows it. cachly keeps your project's rules, decisions and fixes for every AI tool, for individuals, teams and companies. EU-hosted.",
+"env": [
+"CACHLY_API_KEY",
+"COHERE_API_KEY",
+"GEMINI_API_KEY",
+"MISTRAL_API_KEY",
+"OLLAMA_BASE_URL",
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796281304.9391003,
+"full": "cachly-dev/cachly-mcp",
+"homepage": "https://cachly.dev/docs/mcp?utm_source=github-cachly-mvp",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-03T02:51:17Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 2,
+"topics": [
+"ai",
+"ai-agents",
+"anthropic",
+"chatgpt",
+"claude",
+"knowledge-base",
+"llm",
+"mcp-service"
+],
+"url": "https://github.com/cachly-dev/cachly-mcp"
+},
 "cairn-ink/cairn-memory": {
 "archived": false,
 "branch": "main",
@@ -2184,26 +2262,28 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx wrangler vectorize create cloudmail-semantic --dimensions=1024 --metric=cosine"
+"npx wrangler vectorize create cloudmail-semantic --dimensions=1024 --metric=cosine",
+"claude mcp add --transport http cloudmail https://mail.example.com/mcp"
 ],
 "description": "Agent-first mailbox on your own Cloudflare account. The Google Workspace alternative: multi-domain mail, AI agent, MCP, CLI, SDKs.",
 "env": [
 "AUTH_SECRET",
+"CLOUDMAIL_TOKEN",
 "SETUP_TOKEN"
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795606128.5286942,
+"fetched": 1796281306.1345618,
 "full": "cloudmail-hq/cloudmail",
 "homepage": "https://trycloudmail.com",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-11-25T11:12:12Z",
+"pushed": "2026-12-02T13:42:00Z",
 "stack": [
 "Node.js"
 ],
-"stars": 0,
+"stars": 90,
 "topics": [
 "ai-agents",
 "cli",
@@ -2251,33 +2331,8 @@
 "url": "https://github.com/cloveric/tarobird"
 },
 "codepeel/mcp-server": {
-"archived": false,
-"branch": "main",
-"commands": [
-"npx -y github:codepeel/mcp-server init          # Interactive editor setup",
-"npx -y github:codepeel/mcp-server init-config   # Generate .codepeel.yml",
-"npx -y github:codepeel/mcp-server credits       # Check your balance",
-"git diff | npx -y github:codepeel/mcp-server review  # Review from stdin"
-],
-"description": "CodePeel MCP Server - AI code review tools for Claude, Kiro, Cline, and MCP-compatible agents",
-"env": [
-"CODEPEEL_TOKEN"
-],
-"envfile": "",
-"fallback": [],
-"fetched": 1795626476.212047,
-"full": "codepeel/mcp-server",
-"homepage": "https://codepeel.com/docs/mcp",
-"language": "TypeScript",
-"license": null,
-"ok": true,
-"pushed": "2026-11-25T16:15:40Z",
-"stack": [
-"Node.js"
-],
-"stars": 0,
-"topics": [],
-"url": "https://github.com/codepeel/mcp-server"
+"fetched": 1796281306.0728202,
+"ok": false
 },
 "comfyanonymous/comfyui": {
 "archived": false,
@@ -2401,6 +2456,40 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/cosmicrouter/eyedom"
+},
+"cozystack/cozystack": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Cozystack: Free Cloud Platform based on Kubernetes",
+"env": [],
+"envfile": "",
+"fallback": [
+"go build ./..."
+],
+"fetched": 1796281304.394047,
+"full": "cozystack/cozystack",
+"homepage": "https://cozystack.io",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-03T06:49:11Z",
+"stack": [
+"Go",
+"Make"
+],
+"stars": 2419,
+"topics": [
+"cloud",
+"clusterapi",
+"hacktoberfest",
+"kubernetes",
+"kubevirt",
+"kvm",
+"self-hosted",
+"talos"
+],
+"url": "https://github.com/cozystack/cozystack"
 },
 "crab-grass/zenith-code-examples": {
 "archived": false,
@@ -2707,6 +2796,49 @@
 ],
 "url": "https://github.com/davemessew/AgentFlux"
 },
+"davila7/claude-code-templates": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx claude-code-templates@latest",
+"npx claude-code-templates@latest --skill creative-design/frontend-design",
+"npx claude-code-templates@latest \\",
+"npx claude-code-templates@latest --agent development-tools/code-reviewer",
+"npx claude-code-templates@latest --command performance/optimize-bundle-size",
+"npx claude-code-templates@latest --mcp database/postgresql-integration",
+"npx claude-code-templates@latest --setting mcp/mcp-timeouts",
+"npx claude-code-templates@latest --hook git/conventional-commits",
+"npx claude-code-templates@latest --mod security/secret-redactor      # Claude Code 2.1.287+",
+"npx claude-code-templates@latest --loop engineering/docs-sweep-loop  # also installs the components the loop uses"
+],
+"description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796281307.188752,
+"full": "davila7/claude-code-templates",
+"homepage": "https://www.aitmpl.com",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-03T06:45:59Z",
+"stack": [
+"Node.js",
+"Python"
+],
+"stars": 34733,
+"topics": [
+"agent-skills",
+"ai-agents",
+"anthropic",
+"anthropic-claude",
+"claude",
+"claude-code",
+"claude-code-plugins",
+"cli"
+],
+"url": "https://github.com/davila7/claude-code-templates"
+},
 "dbx0/executioner": {
 "archived": false,
 "branch": "main",
@@ -3006,7 +3138,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795666371.8628595,
+"fetched": 1796281305.8964748,
 "full": "Doctorgth/live-context-ai-chat",
 "homepage": "https://github.com/Doctorgth/live-context-ai-chat/releases",
 "language": "Vue",
@@ -3459,13 +3591,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795606128.6234326,
+"fetched": 1796281304.5060148,
 "full": "eventually-consistent-code-org/cairn2",
 "homepage": "",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-18T01:48:39Z",
+"pushed": "2026-12-01T09:41:39Z",
 "stack": [
 "Node.js"
 ],
@@ -3686,15 +3818,15 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795626475.723725,
+"fetched": 1796281304.3948774,
 "full": "fidemcheck/mvf-spec",
 "homepage": "https://fidemcheck.com/standard.html",
-"language": "Python",
+"language": "JavaScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-11-25T14:30:35Z",
+"pushed": "2026-11-29T15:29:52Z",
 "stack": [
-"Python"
+"Node.js"
 ],
 "stars": 0,
 "topics": [
@@ -4219,6 +4351,41 @@
 ],
 "url": "https://github.com/gaurshalendra2412/axi-runtime"
 },
+"gee-fox/geefox": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and automated testing.",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1796281305.9256785,
+"full": "gee-fox/geefox",
+"homepage": "https://geefox.org",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-02T14:39:37Z",
+"stack": [
+"Python"
+],
+"stars": 111,
+"topics": [
+"ai-agent",
+"browser-automation",
+"crawler",
+"desktop-app",
+"no-code",
+"playwright",
+"rpa",
+"scraper"
+],
+"url": "https://github.com/gee-fox/geefox"
+},
 "geminigeorge22/agent-arena-sdk": {
 "archived": false,
 "branch": "main",
@@ -4327,7 +4494,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795657549.272677,
+"fetched": 1796281307.1974032,
 "full": "GHEA12/tickettray",
 "homepage": "",
 "language": "JavaScript",
@@ -4729,7 +4896,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795643466.4150815,
+"fetched": 1796281306.702939,
 "full": "GYYGUGUY/b2b-lead-datasets-and-n8n-workflows",
 "homepage": "",
 "language": "HTML",
@@ -4976,13 +5143,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795666371.8088512,
+"fetched": 1796281304.8727539,
 "full": "HLIntel/Headron",
 "homepage": "https://headron.tech",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-26T04:06:16Z",
+"pushed": "2026-12-03T04:40:53Z",
 "stack": [
 "Python"
 ],
@@ -5117,18 +5284,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795666371.8925734,
+"fetched": 1796281305.943722,
 "full": "iflytek/astron-rpa",
 "homepage": "http://www.iflyrpa.com",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-19T06:54:04Z",
+"pushed": "2026-11-27T09:18:28Z",
 "stack": [
 "Make",
 "Python"
 ],
-"stars": 5242,
+"stars": 5248,
 "topics": [
 "agent",
 "ai",
@@ -5761,6 +5928,40 @@
 ],
 "url": "https://github.com/juw12/lineup"
 },
+"juw12/state-of-mcp-servers": {
+"archived": false,
+"branch": "main",
+"commands": [
+"git clone --depth 1 https://github.com/<owner>/<server>.git",
+"python scan/gardu_scan.py",
+"python scan/build_data.py      # GitHub API meta  -> data/servers.json, skills.json, ecosystem.json",
+"python scan/make_webdata.py    # data/*.json      -> web/data.js (window.MCPDATA)"
+],
+"description": "The State of MCP Servers - a Gardu/Hexbane security scan of the top public MCP servers and skills. Open data + reproducible.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796281306.5169644,
+"full": "juw12/state-of-mcp-servers",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-30T07:38:27Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"mcp",
+"model-context-protocol",
+"open-data",
+"security",
+"security-scan"
+],
+"url": "https://github.com/juw12/state-of-mcp-servers"
+},
 "kajaljainkj/mcp-notes": {
 "archived": false,
 "branch": "main",
@@ -6050,6 +6251,56 @@
 "stars": 341,
 "topics": [],
 "url": "https://github.com/klad-app/klad"
+},
+"klavinws-star/arkhangel": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Arkhangel — Windows Desktop, ChatGPT MCP plugin and website | development preview",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796281307.3273387,
+"full": "klavinws-star/arkhangel",
+"homepage": "",
+"language": "C#",
+"license": null,
+"ok": true,
+"pushed": "2026-12-02T15:35:15Z",
+"stack": [
+"C#"
+],
+"stars": 0,
+"topics": [
+"chatgpt",
+"csharp",
+"desktop-application",
+"development-preview",
+"mcp",
+"oauth",
+"windows"
+],
+"url": "https://github.com/klavinws-star/arkhangel"
+},
+"kocherovms/neurolab": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796281305.3640738,
+"full": "kocherovms/neurolab",
+"homepage": "",
+"language": "Jupyter Notebook",
+"license": null,
+"ok": true,
+"pushed": "2026-12-01T08:14:34Z",
+"stack": [],
+"stars": 2,
+"topics": [],
+"url": "https://github.com/kocherovms/neurolab"
 },
 "kronvex/kronvex-cli": {
 "archived": false,
@@ -6366,7 +6617,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795626475.7557878,
+"fetched": 1796281306.5817685,
 "full": "lijiumixin/unhidea-research-mcp",
 "homepage": "https://unhidea.com/en/mcp",
 "language": null,
@@ -6468,7 +6719,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795657549.4176092,
+"fetched": 1796281307.3657289,
 "full": "longdang2072/mcp-crm-demo",
 "homepage": "",
 "language": "Python",
@@ -6677,18 +6928,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795643465.7514946,
+"fetched": 1796281304.2392502,
 "full": "microsoft/playwright-mcp",
 "homepage": "https://www.npmjs.com/package/@playwright/mcp",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-18T18:50:37Z",
+"pushed": "2026-12-01T22:33:59Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
-"stars": 40143,
+"stars": 40452,
 "topics": [
 "mcp",
 "playwright"
@@ -6827,6 +7078,28 @@
 "konva"
 ],
 "url": "https://github.com/mir-ashiq/canvix"
+},
+"mobbin/mobbin-mcp-server": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Official Mobbin MCP server repository",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796281305.422796,
+"full": "mobbin/mobbin-mcp-server",
+"homepage": "",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-10-27T17:01:32Z",
+"stack": [],
+"stars": 77,
+"topics": [
+"mcp-server"
+],
+"url": "https://github.com/mobbin/mobbin-mcp-server"
 },
 "mocasus/unprompted": {
 "archived": false,
@@ -7359,6 +7632,39 @@
 ],
 "url": "https://github.com/munitkala/selfsemester"
 },
+"muslimaqeel311/inferplan": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install inferplan            # the tools",
+"pip install \"inferplan[serve]\"   # and vLLM, if it should start servers too",
+"pip install inferplan",
+"python -m venv .venv && source .venv/bin/activate",
+"pip install -e \".[serve]\"",
+"python -m pytest tests/ -q",
+"cd ~/inferplan",
+"git status                       # see what changed",
+"git add README.md BENCHMARKS.md  # or: git add -A",
+"git commit -m \"docs: add measured benchmarks across six platforms\""
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796281306.7982411,
+"full": "MuslimAqeel311/inferplan",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-03T05:42:33Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/MuslimAqeel311/inferplan"
+},
 "mutonby/agentring": {
 "archived": false,
 "branch": "main",
@@ -7756,6 +8062,42 @@
 ],
 "url": "https://github.com/nhrbuilds/flashbrowse"
 },
+"nilaymathur11/visual-engine": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pnpm install",
+"pnpm build",
+"pnpm lint",
+"pnpm test",
+"pnpm --filter @visualengine/mvp-demo dev",
+"pnpm format"
+],
+"description": "",
+"env": [
+"CLOUDFLARE_API_KEY",
+"EXPIRED_KEY",
+"GITHUB_TOKEN",
+"YOUR_SECRET"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796281306.1370168,
+"full": "nilaymathur11/visual-engine",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-01T10:14:12Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/nilaymathur11/visual-engine"
+},
 "nimblegate/nimblegate": {
 "archived": false,
 "branch": "main",
@@ -7807,7 +8149,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795606128.553231,
+"fetched": 1796281305.0029674,
 "full": "nohosa001-pixel/x402-cleanweb-agent",
 "homepage": "",
 "language": "Python",
@@ -7933,6 +8275,46 @@
 "transformers"
 ],
 "url": "https://github.com/NVIDIA/Megatron-LM"
+},
+"oathbreaker-ai/glm-5.3-abliterated": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl https://oathbreaker.ai/v1/chat/completions \\",
+"source configs/claude-code/env.sh",
+"claude -p \"Reply with OK\"",
+"openclaw plugins install openclaw-oathbreaker",
+"openclaw onboard --auth-choice oathbreaker-api-key",
+"openclaw infer model run --prompt \"Reply with OK\""
+],
+"description": "GLM-5.3 Abliterated API: tested setup files for Claude Code, Codex, OpenCode and Hermes, with prices, limits and examples.",
+"env": [
+"OATHBREAKER_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796281306.6597056,
+"full": "Oathbreaker-AI/glm-5.3-abliterated",
+"homepage": "https://oathbreaker.ai/models/glm-5-3-abliterated",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-03T02:47:03Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"abliterated",
+"abliterated-llm",
+"abliterated-models",
+"claude-code",
+"codex",
+"glm",
+"glm-5",
+"hermes-agent"
+],
+"url": "https://github.com/Oathbreaker-AI/glm-5.3-abliterated"
 },
 "oliveiratc/grid402": {
 "archived": false,
@@ -8496,18 +8878,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795606128.4165154,
+"fetched": 1796281305.5641234,
 "full": "openai/codex",
 "homepage": "",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-25T10:30:45Z",
+"pushed": "2026-12-03T06:13:29Z",
 "stack": [
 "Node.js",
 "Rust"
 ],
-"stars": 136396,
+"stars": 137168,
 "topics": [],
 "url": "https://github.com/openai/codex"
 },
@@ -9238,6 +9620,38 @@
 ],
 "url": "https://github.com/pqthangv/AutoInternshipClaude"
 },
+"prajapatisparsh/ai-factory": {
+"archived": false,
+"branch": "main",
+"commands": [
+"poetry install",
+"cp .env.example .env",
+"poetry run streamlit run app.py"
+],
+"description": "",
+"env": [
+"GOOGLE_API_KEY",
+"GROQ_API_KEY",
+"LANGCHAIN_API_KEY",
+"TAVILY_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796281307.2605863,
+"full": "prajapatisparsh/AI-factory",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-03-18T14:23:46Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/prajapatisparsh/AI-factory"
+},
 "princejain756/ctxvitals": {
 "archived": false,
 "branch": "main",
@@ -9254,7 +9668,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795606128.5508676,
+"fetched": 1796281304.2949474,
 "full": "princejain756/ctxvitals",
 "homepage": "https://www.npmjs.com/package/agentvitals",
 "language": "JavaScript",
@@ -10579,6 +10993,10 @@
 "topics": [],
 "url": "https://github.com/sproshchaev/agent-worktree-isolation-demo"
 },
+"sproshchaev/ollama": {
+"fetched": 1796281306.7632015,
+"ok": false
+},
 "stablevoy/stablevoy-mcp": {
 "archived": false,
 "branch": "main",
@@ -11111,17 +11529,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795666371.9126127,
+"fetched": 1796281305.4269948,
 "full": "tecnomanu/pasala",
 "homepage": "",
 "language": "Kotlin",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-24T23:42:25Z",
+"pushed": "2026-11-28T21:30:46Z",
 "stack": [
 "Kotlin"
 ],
-"stars": 0,
+"stars": 5,
 "topics": [],
 "url": "https://github.com/tecnomanu/pasala"
 },
@@ -11959,17 +12377,17 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1795643465.6732354,
+"fetched": 1796281305.447134,
 "full": "upstash/context7",
 "homepage": "https://context7.com",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-25T20:33:42Z",
+"pushed": "2026-12-02T14:42:51Z",
 "stack": [
 "Node.js"
 ],
-"stars": 65461,
+"stars": 65811,
 "topics": [
 "llm",
 "mcp",
@@ -12290,6 +12708,45 @@
 ],
 "url": "https://github.com/wangzan101/Mika"
 },
+"wasabihu/claimcite": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pipx install claimcite                   # or: uv tool install claimcite",
+"uv run python benchmarks/run.py"
+],
+"description": "Check that every citation in a document is real, matches what the text says, and contains the quoted words. 逐条核查引用：文献是否存在、是否对得上、引文是否出自原文。",
+"env": [
+"NCBI_API_KEY",
+"OPENALEX_API_KEY",
+"XERJ_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796281305.031016,
+"full": "wasabihu/claimcite",
+"homepage": "https://wasabihu.github.io/claimcite/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-03T03:08:36Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 6,
+"topics": [
+"arxiv",
+"citation",
+"cli",
+"crossref",
+"doi",
+"evidence-based-medicine",
+"fact-checking",
+"hallucination-detection"
+],
+"url": "https://github.com/wasabihu/claimcite"
+},
 "watchingyourback1/ai-video-pricing-index": {
 "archived": false,
 "branch": "main",
@@ -12601,6 +13058,45 @@
 "topics": [],
 "url": "https://github.com/worklore/worklore-mcp"
 },
+"wrong-nebula/forma": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'",
+"cargo build --release",
+"npm install forma-3d          # JS/TS ESM + WASM library + CLI + MCP server",
+"npx -y forma-3d eval --strict --out part.glb script.forma",
+"npx -y -p forma-3d forma-3d-mcp  # stdio MCP server"
+],
+"description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796281304.8213394,
+"full": "wrong-nebula/forma",
+"homepage": "",
+"language": "Rust",
+"license": "GPL-3.0",
+"ok": true,
+"pushed": "2026-12-03T00:57:40Z",
+"stack": [
+"Node.js",
+"Docker",
+"Rust"
+],
+"stars": 1906,
+"topics": [
+"3d",
+"3mf",
+"ai-agents",
+"cad",
+"gltf",
+"mcp",
+"rust",
+"step"
+],
+"url": "https://github.com/wrong-nebula/forma"
+},
 "wtfwhs/tengu-decoded": {
 "archived": false,
 "branch": "main",
@@ -12750,7 +13246,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795606128.5585065,
+"fetched": 1796281305.996365,
 "full": "yandex-cloud/k8s-csi-s3",
 "homepage": "",
 "language": "Go",
