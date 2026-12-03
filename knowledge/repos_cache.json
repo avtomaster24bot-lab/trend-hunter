@@ -9807,6 +9807,33 @@
 ],
 "url": "https://github.com/psyseal/psyseal-scan"
 },
+"qiqll/dsh-task-suite": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node selftest.mjs       # plugin self-test",
+"npm run test:all        # plugin + dashboard + CLI + version check"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796284346.0922074,
+"full": "qiqll/dsh-task-suite",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-03T07:33:19Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [
+"dsh-plugin"
+],
+"url": "https://github.com/qiqll/dsh-task-suite"
+},
 "qwenlm/qwen3-tts": {
 "archived": false,
 "branch": "main",
@@ -12827,6 +12854,42 @@
 "stars": 5080,
 "topics": [],
 "url": "https://github.com/webmachinelearning/webmcp"
+},
+"whale0yep-ai/relayrouter-api-quickstart": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "RelayRouter API quickstart guides and code examples for developers",
+"env": [],
+"envfile": ".env.example",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -r requirements.txt"
+],
+"fetched": 1796284346.490779,
+"full": "relayrouter-ai/RelayRouter",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-01T12:13:53Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-api",
+"api-gateway",
+"claude",
+"deepseek",
+"documentation",
+"gemini",
+"javascript",
+"llm"
+],
+"url": "https://github.com/relayrouter-ai/RelayRouter"
 },
 "wiseyaroslav28/antigravity-features-v2": {
 "archived": false,
