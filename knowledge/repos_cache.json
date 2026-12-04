@@ -2682,6 +2682,45 @@
 "topics": [],
 "url": "https://github.com/cyrilleadjalala/deamonize"
 },
+"dalby-md/okf-todo": {
+"archived": false,
+"branch": "main",
+"commands": [
+"dotnet restore",
+"dotnet run --project ./Okf-Todo/Okf-Todo.csproj",
+"dotnet run --project .\\Okf-Todo\\Okf-Todo.csproj",
+"dotnet build -c Release",
+"dotnet test .\\Okf-Todo.Tests\\Okf-Todo.Tests.csproj -c Release",
+"dotnet tool restore",
+"dotnet tool run dotnet-ef migrations add <MigrationName> --project .\\Okf-Todo\\Okf-Todo.csproj --startup-project .\\Okf-Todo\\Okf-Todo.csproj --output-dir Migrations"
+],
+"description": "An open-source, offline To-Do application for developers and supporters built with SQLite. It can be accessed and manipulated by AI through Open Knowledge Format and MCP.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796370421.5413094,
+"full": "dalby-md/OKF-Todo",
+"homepage": "",
+"language": "C#",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-03T20:00:13Z",
+"stack": [
+"C#"
+],
+"stars": 5,
+"topics": [
+"codex",
+"dotnet",
+"dotnet-core",
+"jquery",
+"linux",
+"local-first",
+"macos",
+"mcp"
+],
+"url": "https://github.com/dalby-md/OKF-Todo"
+},
 "dansugc/reverse-engineer-marketing": {
 "archived": false,
 "branch": "main",
@@ -9983,6 +10022,39 @@
 "dsh-plugin"
 ],
 "url": "https://github.com/qiqll/dsh-task-suite"
+},
+"qq136692547-cmyk/geo-score": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm test",
+"npx geoscore https://example.com",
+"npx geoscore https://example.com --json",
+"npx geoscore https://example.com --fix",
+"npx geoscore https://example.com --quiet",
+"cd worker",
+"npm install",
+"npx wrangler deploy",
+"npm run dev",
+"npm run build"
+],
+"description": "GEO audit tool for AI search visibility",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796370421.4470072,
+"full": "qq136692547-cmyk/geo-score",
+"homepage": "https://geoscore.help/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-30T03:05:11Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/qq136692547-cmyk/geo-score"
 },
 "qwenlm/qwen3-tts": {
 "archived": false,
