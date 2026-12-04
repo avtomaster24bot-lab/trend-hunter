@@ -77,6 +77,37 @@
 ],
 "url": "https://github.com/21stware/bowel"
 },
+"a4webdev/tiacommander-mcp": {
+"archived": false,
+"branch": "master",
+"commands": [
+"Claude Desktop / Code · Cursor · VS Code / Copilot · Windsurf · Codex CLI · Gemini CLI"
+],
+"description": "Connects any MCP-compatible AI assistant to Siemens TIA Portal via the Openness API",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796404180.0034506,
+"full": "a4webdev/tiacommander-mcp",
+"homepage": "https://tiacommander.com/",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-20T11:46:13Z",
+"stack": [],
+"stars": 73,
+"topics": [
+"ai-agent",
+"claude-code",
+"claude-desktop",
+"dotnet",
+"factory-automation",
+"industrial-automation",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/a4webdev/tiacommander-mcp"
+},
 "a895047059/nodebudget-vps-bench": {
 "archived": false,
 "branch": "main",
@@ -1693,7 +1724,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795769369.0649493,
+"fetched": 1796404179.534382,
 "full": "business-science/ai-data-science-team",
 "homepage": "",
 "language": "Python",
@@ -1703,7 +1734,7 @@
 "stack": [
 "Python"
 ],
-"stars": 5518,
+"stars": 5526,
 "topics": [
 "agents",
 "ai",
@@ -3298,6 +3329,36 @@
 ],
 "url": "https://github.com/Dokploy/mcp"
 },
+"dontsovcmc/mcp-server-tochka-bank": {
+"archived": false,
+"branch": "master",
+"commands": [
+"curl -LsSf https://astral.sh/uv/install.sh | sh",
+"claude mcp add tochka-bank \\",
+"pip install mcp-server-tochka-bank",
+"claude mcp remove tochka-bank",
+"export TOCHKA_TOKEN=ваш_токен"
+],
+"description": "MCP сервер банка \"Точка\", чтобы работать в личном кабинете предпринимателя с помощью ИИ",
+"env": [
+"TOCHKA_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796404180.4890437,
+"full": "dontsovcmc/mcp-server-tochka-bank",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-04-29T19:16:27Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/dontsovcmc/mcp-server-tochka-bank"
+},
 "dunhkpcc/claude-guardian": {
 "archived": false,
 "branch": "main",
@@ -3345,7 +3406,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795797164.050401,
+"fetched": 1796404178.996835,
 "full": "e2b-dev/mcp-server",
 "homepage": "",
 "language": "JavaScript",
@@ -3483,7 +3544,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1795769369.5261886,
+"fetched": 1796404180.4479005,
 "full": "elevenlabs/elevenlabs-mcp",
 "homepage": "https://elevenlabs.io/blog/introducing-elevenlabs-mcp",
 "language": "Python",
@@ -3494,7 +3555,7 @@
 "Python",
 "Docker"
 ],
-"stars": 1558,
+"stars": 1560,
 "topics": [
 "elevenlabs",
 "elevenlabs-api",
@@ -4330,6 +4391,42 @@
 "web-scraping"
 ],
 "url": "https://github.com/furkanorbeyi/mcp-n8n-nvd-cve-security-feed"
+},
+"gabrielsdg/normstack-cli": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx normstack-cli https://normstack.io",
+"npm install -g normstack-cli"
+],
+"description": "Official zero-dependency NormStack Web Compliance CLI, GitHub Action PR Gate & Remote MCP Server docs (WCAG 2.2/EAA, EU AI Act Art. 50, GDPR/LGPD & OWASP).",
+"env": [
+"NORMSTACK_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796404179.4198112,
+"full": "GabrielSDG/normstack-cli",
+"homepage": "https://normstack.io",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-04T16:17:24Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"accessibility",
+"cli",
+"compliance",
+"eaa",
+"eu-ai-act",
+"gdpr",
+"github-action",
+"lgpd"
+],
+"url": "https://github.com/GabrielSDG/normstack-cli"
 },
 "garrytan/gstack": {
 "archived": false,
@@ -5240,13 +5337,13 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1795797164.5630095,
+"fetched": 1796404179.073076,
 "full": "himanshu748/n8n-nodes-gmicloud",
 "homepage": "",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-26T19:21:25Z",
+"pushed": "2026-11-29T19:16:23Z",
 "stack": [
 "Node.js"
 ],
@@ -5491,19 +5588,19 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795769369.0926769,
+"fetched": 1796404178.9732597,
 "full": "iflytek/skillhub",
 "homepage": "https://skill.xfyun.cn",
 "language": "Java",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-27T08:44:29Z",
+"pushed": "2026-12-04T11:34:36Z",
 "stack": [
 "Docker Compose",
 "Make",
 "Java"
 ],
-"stars": 5505,
+"stars": 5530,
 "topics": [
 "agent-framework",
 "ai-agent",
@@ -5774,6 +5871,39 @@
 "tauri"
 ],
 "url": "https://github.com/janhq/jan"
+},
+"john201-del/phrasesplice": {
+"archived": false,
+"branch": "main",
+"commands": [
+".\\Start-PhraseSplice.cmd"
+],
+"description": "PhraseSplice · 用语言，把素材剪成作品。Open-source AI video editor with editable timelines, local media tools, cloud video and voiceover. Windows preview.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796404179.465468,
+"full": "John201-del/phrasesplice",
+"homepage": "",
+"language": "C++",
+"license": "GPL-3.0",
+"ok": true,
+"pushed": "2026-11-17T07:35:52Z",
+"stack": [
+"C++"
+],
+"stars": 134,
+"topics": [
+"ai-video-editor",
+"codex",
+"cpp",
+"local-first",
+"mcp",
+"ollama",
+"qt",
+"video-editor"
+],
+"url": "https://github.com/John201-del/phrasesplice"
 },
 "johnwayneeee/free-seo-mcp": {
 "archived": false,
@@ -6286,6 +6416,42 @@
 "topics": [],
 "url": "https://github.com/kgluszczyk/mac-studio-local-agent-bench"
 },
+"khoap1220-hue/a2a-registry-bridge-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"docker build -t a2a-registry-bridge-mcp .",
+"docker run --rm -i a2a-registry-bridge-mcp",
+"pip install git+https://github.com/khoap1220-hue/a2a-registry-bridge-mcp.git"
+],
+"description": "Zero-dependency Bidirectional A2A v1.0.1 <-> MCP Bridge, Multi-Registry Discovery & Pure-Python RFC 8032 Ed25519 + RFC 8785 JCS AgentCard Signer (.mcpb)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796404179.913553,
+"full": "khoap1220-hue/a2a-registry-bridge-mcp",
+"homepage": "https://khoaphan.dev/a2a-iq/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-04T15:26:12Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"a2a",
+"agent-card",
+"agent2agent",
+"ai-agents",
+"claude-desktop",
+"ed25519",
+"jcs",
+"json-rpc"
+],
+"url": "https://github.com/khoap1220-hue/a2a-registry-bridge-mcp"
+},
 "khorshedobs/macos-php-laravel-toolkit": {
 "archived": false,
 "branch": "main",
@@ -6369,7 +6535,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795769368.9962494,
+"fetched": 1796404179.027924,
 "full": "kkvlabs/ga4-gsc-mcp",
 "homepage": "https://www.npmjs.com/package/ga4-gsc-mcp",
 "language": "TypeScript",
@@ -7666,13 +7832,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795797164.5882785,
+"fetched": 1796404178.9719868,
 "full": "Mr-Wolf-Dev/ats-jobs-mcp-server",
 "homepage": "https://apify.com/mr.wolf/ats-jobs-mcp-server",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-27T15:56:27Z",
+"pushed": "2026-12-03T09:36:20Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -8137,21 +8303,21 @@
 "npm run build:studio",
 "npm start"
 ],
-"description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+"description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795797164.0649393,
+"fetched": 1796404178.9402652,
 "full": "nexu-io/opengame",
 "homepage": "",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-27T16:26:27Z",
+"pushed": "2026-12-04T16:44:34Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1979,
+"stars": 5425,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -10713,6 +10879,39 @@
 "topics": [],
 "url": "https://github.com/Sanmen87/cce-verified-continuity"
 },
+"sarvarbekabdupattoyev/dictator-win": {
+"archived": false,
+"branch": "main",
+"commands": [
+"winget install JRSoftware.InnoSetup                          # once",
+"uv sync --extra all --extra dev          # with an NVIDIA GPU also: --extra cuda",
+"uv run ruff check src tests scripts",
+"uv run pytest -q"
+],
+"description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796404180.1399248,
+"full": "sarvarbekabdupattoyev/dictator-win",
+"homepage": "https://diktator.uz",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-04T12:32:42Z",
+"stack": [
+"Python"
+],
+"stars": 750,
+"topics": [
+"ai-agent",
+"dictation",
+"telegram",
+"whisper",
+"windows"
+],
+"url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
+},
 "seearms/keystone": {
 "archived": false,
 "branch": "main",
@@ -12253,77 +12452,12 @@
 "url": "https://github.com/TPECKA180/living-planet"
 },
 "truonggiang0111/google-news-url-decoder": {
-"archived": false,
-"branch": "main",
-"commands": [
-"node decode-gnews-url.mjs --self-test",
-"npx skills add truonggiang0111/b2b-ai-mcp-skills --skill google-news-real-url-rag"
-],
-"description": "Decode opaque news.google.com/rss CBMi links into real publisher URLs for AI RAG, Claude MCP & n8n (Node.js CLI + MCP quickstart)",
-"env": [],
-"envfile": "",
-"fallback": [],
-"fetched": 1795797164.0186658,
-"full": "truonggiang0111/google-news-url-decoder",
-"homepage": "https://truonggiang0111.github.io/mcp/",
-"language": "JavaScript",
-"license": "MIT",
-"ok": true,
-"pushed": "2026-11-27T05:59:12Z",
-"stack": [
-"Node.js"
-],
-"stars": 0,
-"topics": [
-"ai-agents",
-"apify",
-"b2b-leads",
-"claude-code",
-"cursor",
-"google-news",
-"google-news-rss",
-"llm"
-],
-"url": "https://github.com/truonggiang0111/google-news-url-decoder"
+"fetched": 1796404179.1478791,
+"ok": false
 },
 "truonggiang0111/n8n-nodes-b2b-market-intel": {
-"archived": false,
-"branch": "main",
-"commands": [
-"export N8N_COMMUNITY_PACKAGES_ALLOW_TOOL_USAGE=true",
-"npm run build",
-"node --test test/smoke.test.js",
-"cd ~/.n8n/nodes",
-"npm install github:truonggiang0111/n8n-nodes-b2b-market-intel"
-],
-"description": "Zero-dependency n8n Community Node & AI Agent Tool: Google News URL decoder, UK Gov Tenders, ClinicalTrials.gov + 15 Apify B2B Market Intel Actors",
-"env": [
-"APIFY_TOKEN"
-],
-"envfile": "",
-"fallback": [],
-"fetched": 1795797164.6243622,
-"full": "truonggiang0111/n8n-nodes-b2b-market-intel",
-"homepage": "https://truonggiang0111.github.io/mcp/",
-"language": "TypeScript",
-"license": "MIT",
-"ok": true,
-"pushed": "2026-11-27T16:10:02Z",
-"stack": [
-"Node.js"
-],
-"stars": 0,
-"topics": [
-"ai-agents",
-"apify",
-"b2b-leads",
-"clinical-trials",
-"competitive-intelligence",
-"google-news",
-"government-procurement",
-"lead-generation"
-],
-"url": "https://github.com/truonggiang0111/n8n-nodes-b2b-market-intel"
+"fetched": 1796404179.637221,
+"ok": false
 },
 "tsahospital-beep/wa-mcp": {
 "archived": false,
@@ -12956,6 +13090,40 @@
 ],
 "url": "https://github.com/volcengine/OpenViking"
 },
+"vovala14/cael": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m pip install -r requirements-unified.txt",
+"python -m cael_unified --download",
+"python -m cael_unified --ui",
+"git clone https://github.com/fchollet/ARC-AGI",
+"python evaluate_arc.py --data ARC-AGI/data/evaluation --out results/my_arc_eval",
+"python datasets/verified_reasoning/generate.py --out mydata --n 100000 --seed 123"
+],
+"description": "A chat assistant with no neural network: cellular automata, rules and retrieval, on CPU",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796404179.712034,
+"full": "Vovala14/CAEL",
+"homepage": "",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-30T18:52:26Z",
+"stack": [
+"Python"
+],
+"stars": 8,
+"topics": [
+"cellular-automata",
+"non-neural",
+"story-generation",
+"symbolic-ai"
+],
+"url": "https://github.com/Vovala14/CAEL"
+},
 "voyager-so/vork": {
 "archived": false,
 "branch": "main",
@@ -13536,7 +13704,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1795769369.0811968,
+"fetched": 1796404179.4693797,
 "full": "wtfwhs/tengu-decoded",
 "homepage": "",
 "language": "JavaScript",
@@ -13546,7 +13714,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 107,
+"stars": 110,
 "topics": [],
 "url": "https://github.com/wtfwhs/tengu-decoded"
 },
@@ -13564,17 +13732,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795769369.5490625,
+"fetched": 1796404179.651407,
 "full": "x402-foundation/x402",
 "homepage": "https://x402.org",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-26T18:54:37Z",
+"pushed": "2026-12-04T13:29:25Z",
 "stack": [
 "Node.js"
 ],
-"stars": 6834,
+"stars": 6848,
 "topics": [],
 "url": "https://github.com/x402-foundation/x402"
 },
@@ -13654,6 +13822,34 @@
 "language-model-agent"
 ],
 "url": "https://github.com/xlang-ai/OpenAgents"
+},
+"xmichupl/nodedrop-free-blueprints": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Free production-tested n8n & Make.com AI workflow JSON blueprints (MIT)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796404180.1646764,
+"full": "xmichupl/nodedrop-free-blueprints",
+"homepage": "https://getnodedrop.com",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-04T16:32:41Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-automation",
+"gemini-api",
+"make-com",
+"n8n",
+"n8n-workflows",
+"nocode",
+"workflow-automation"
+],
+"url": "https://github.com/xmichupl/nodedrop-free-blueprints"
 },
 "yandex-cloud/k8s-csi-s3": {
 "archived": false,
@@ -13795,7 +13991,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795797164.027645,
+"fetched": 1796404180.2198453,
 "full": "yossielimelech/BGSimulator",
 "homepage": "",
 "language": "C#",
@@ -14098,30 +14294,30 @@
 "export YARDLET_PROVISIONING_PROFILE=\"$HOME/Library/Developer/Yardlet/Yardlet_Browser_Host_Developer_ID.provisionprofile\"",
 "export YARDLET_PATCH_CEF_WEBAUTHN_GROUP=1"
 ],
-"description": "Lightweight, non-intrusive, yet versatile ADE. Run Claude Code, Codex and Antigravity side by side in one native Mac app, with no hooks, no wrappers and nothing written into their settings.",
+"description": "Lightweight, non-intrusive, yet versatile ADE and coding agent multiplexer. Native Mac app (Apple silicon & Intel) for Claude Code, Codex, Antigravity, OpenCode and 6 more CLIs, with iOS/Android remote.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795769369.2040603,
+"fetched": 1796404180.1108046,
 "full": "zzunkie/yardlet",
 "homepage": "https://yardlet.app",
 "language": "Swift",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-27T08:48:51Z",
+"pushed": "2026-12-04T12:11:27Z",
 "stack": [
 "Swift"
 ],
-"stars": 47,
+"stars": 49,
 "topics": [
+"ade",
+"agent-multiplexer",
 "agent-orchestration",
 "agentic",
-"ai",
+"agentic-development-environment",
 "ai-agents",
 "ai-workbench",
-"anthropic-claude",
-"claude-code",
-"codex"
+"anthropic-claude"
 ],
 "url": "https://github.com/zzunkie/yardlet"
 }
