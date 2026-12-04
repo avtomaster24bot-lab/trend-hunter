@@ -1630,6 +1630,41 @@
 ],
 "url": "https://github.com/BOHDANukr7777/gatrends-mcp"
 },
+"bolt-123/necro95-os": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd frontend",
+"npm install",
+"cd backend",
+"pip install -r requirements.txt",
+"python main.py",
+"npm run dev",
+"npm run build",
+"npm test",
+"python -m pytest tests/ -v",
+".\\start-dev.ps1"
+],
+"description": "",
+"env": [
+"GEMINI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796417075.837476,
+"full": "Bolt-123/necro95-os",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-02T14:25:43Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Bolt-123/necro95-os"
+},
 "brunnojob/cifuse": {
 "archived": false,
 "branch": "main",
@@ -3359,6 +3394,40 @@
 "topics": [],
 "url": "https://github.com/dontsovcmc/mcp-server-tochka-bank"
 },
+"dubeychandan996/alertondown-sdk": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install @alertondown/sdk",
+"npm install github:dubeychandan996/alertondown-sdk"
+],
+"description": "Zero-dependency JavaScript/TypeScript SDK for AlertOnDown.com: cron heartbeat wrappers, deploy markers, monitors & edge diagnostics.",
+"env": [
+"ALERTONDOWN_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796417076.2698789,
+"full": "dubeychandan996/alertondown-sdk",
+"homepage": "https://alertondown.com/docs/api",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-04T16:58:38Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"alertondown",
+"cron",
+"heartbeat",
+"sdk",
+"typescript",
+"uptime-monitoring"
+],
+"url": "https://github.com/dubeychandan996/alertondown-sdk"
+},
 "dunhkpcc/claude-guardian": {
 "archived": false,
 "branch": "main",
@@ -3769,18 +3838,18 @@
 "env": [],
 "envfile": "env.example",
 "fallback": [],
-"fetched": 1795807942.9092393,
+"fetched": 1796417075.8629355,
 "full": "exa-labs/exa-mcp-server",
 "homepage": "https://exa.ai/docs/reference/exa-mcp",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-21T00:16:23Z",
+"pushed": "2026-12-02T01:44:22Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
-"stars": 5274,
+"stars": 5299,
 "topics": [
 "code-search",
 "codesearch",
@@ -4063,18 +4132,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795807942.976131,
+"fetched": 1796417076.2831697,
 "full": "firecrawl/firecrawl-mcp-server",
 "homepage": "https://firecrawl.dev",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-27T18:43:32Z",
+"pushed": "2026-12-04T20:40:06Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
-"stars": 7933,
+"stars": 7994,
 "topics": [
 "batch-processing",
 "claude",
@@ -4234,6 +4303,38 @@
 ],
 "url": "https://github.com/founden-bot/almighty-blender-workflow"
 },
+"founden-bot/glp1-price-index": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http glp1prices https://glp1prices.co/api/mcp",
+"curl \"https://glp1prices.co/api/v1/prices?medication=semaglutide&limit=5&source=my-app\""
+],
+"description": "Daily US cash prices of tirzepatide and semaglutide by provider, compounded and brand: remote MCP server, keyless JSON API and open data (CC BY 4.0). GLP1Prices.co",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796417075.840957,
+"full": "founden-bot/glp1-price-index",
+"homepage": "https://glp1prices.co",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-04T19:39:33Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"api",
+"dataset",
+"drug-prices",
+"glp-1",
+"health-insurance",
+"healthcare",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/founden-bot/glp1-price-index"
+},
 "foxitsoftware/foxit-pdf-api-mcp-server": {
 "archived": false,
 "branch": "main",
@@ -4391,6 +4492,39 @@
 "web-scraping"
 ],
 "url": "https://github.com/furkanorbeyi/mcp-n8n-nvd-cve-security-feed"
+},
+"furkanorbeyi/mcp-n8n-us-treasury-fx-rates": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST \"https://api.apify.com/v2/acts/furkan_orbeyi~us-treasury-fx-rates/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN\" \\"
+],
+"description": "US Treasury Official Exchange Rates JSON API — Fast Zero-Browser Apify Actor, MCP Server & n8n Template",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796417075.835995,
+"full": "furkanorbeyi/mcp-n8n-us-treasury-fx-rates",
+"homepage": "https://apify.com/furkan_orbeyi/us-treasury-fx-rates",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-11-29T14:33:35Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"automation",
+"claude-mcp",
+"json-api",
+"mcp-server",
+"n8n",
+"web-scraping"
+],
+"url": "https://github.com/furkanorbeyi/mcp-n8n-us-treasury-fx-rates"
 },
 "gabrielsdg/normstack-cli": {
 "archived": false,
@@ -8343,7 +8477,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795807942.9102468,
+"fetched": 1796417075.8842678,
 "full": "NGirchev/minibank-bench",
 "homepage": "",
 "language": "Python",
@@ -8538,6 +8672,47 @@
 "codex"
 ],
 "url": "https://github.com/NousResearch/hermes-agent"
+},
+"nslsolver/nslsolver-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add nslsolver -e NSLSOLVER_API_KEY=YOUR_API_KEY -- npx -y nslsolver-mcp",
+"npm install",
+"npm run build",
+"npx @modelcontextprotocol/inspector -e NSLSOLVER_API_KEY=YOUR_API_KEY node dist/index.js"
+],
+"description": "Official NSLSolver MCP server: let AI agents (Claude, Cursor, VS Code) solve Cloudflare Turnstile, cf_clearance, Kasada, Akamai and reCAPTCHA v3",
+"env": [
+"NSLSOLVER_API_KEY",
+"NSL_API_KEY",
+"YOUR_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796417075.9375076,
+"full": "NSLSolver/NSLSolver-MCP",
+"homepage": "https://nslsolver.com/mcp",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-29T01:26:16Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"akamai",
+"captcha-solver",
+"cf-clearance",
+"claude",
+"cloudflare-bypass",
+"cloudflare-turnstile",
+"cursor"
+],
+"url": "https://github.com/NSLSolver/NSLSolver-MCP"
 },
 "nvidia/garak": {
 "archived": false,
