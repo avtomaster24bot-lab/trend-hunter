@@ -6817,6 +6817,42 @@
 "topics": [],
 "url": "https://github.com/kgluszczyk/mac-studio-local-agent-bench"
 },
+"khanglvm/releasegate": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node --test test/*.test.mjs",
+"node bin/releasegate-mcp.mjs evaluate v2-14-payments-hotfix",
+"node bin/releasegate-mcp.mjs evaluate v3-1-mobile-auth",
+"node bin/releasegate-mcp.mjs evaluate v2-15-search-index",
+"node bin/releasegate-mcp.mjs handoff v2-14-payments-hotfix",
+"node bin/releasegate-mcp.mjs mcp"
+],
+"description": "Atlassian Forge + Rovo MCP & Skill release readiness, blocker graph, and Confluence spec-drift auditor (Codegeist 2026)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796503363.4790637,
+"full": "khanglvm/releasegate",
+"homepage": "https://khanglvm.github.io/releasegate/web/",
+"language": "JavaScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-05T18:25:40Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"atlassian-forge",
+"codegeist",
+"confluence",
+"jira",
+"mcp",
+"rovo"
+],
+"url": "https://github.com/khanglvm/releasegate"
+},
 "khoap1220-hue/a2a-registry-bridge-mcp": {
 "archived": false,
 "branch": "main",
@@ -7623,6 +7659,51 @@
 ],
 "url": "https://github.com/mdiri-ai/SoduWork"
 },
+"mesher589/paydlux": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y @paydlux/agent setup      # makes a spend-limited vault and prints the agent key",
+"npx -y @paydlux/agent mcp        # runs the MCP server over stdio",
+"npm install -g @paydlux/agent",
+"npm i",
+"npx tsx stellar/demo.ts                    # 17 checks, live testnet",
+"npx tsx stellar/story.ts --tls --split     # https://desk.paydlux.com; approve on your phone",
+"npx -y @paydlux/agent mcp --file /absolute/path/to/paydlux-vault.json",
+"npx tsx stellar/phone-check.ts       # 17 checks: seller alone cannot pay; phone alone cannot pay",
+"npx tsx stellar/e2e-phone.ts         # desk with no approver key still settles",
+"npx tsx phone-app/xdr-check.ts       # 32 checks: the phone's own decoder is byte-exact with the SDK"
+],
+"description": "Metered preflight for 402 pay-per-call endpoints: read a stranger API's payment terms on Stellar mainnet before your agent pays. Spend-limited agent vaults, MCP server, x402-compatible probing. check.paydlux.com",
+"env": [
+"AGENT_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796503363.5305088,
+"full": "Mesher589/paydlux",
+"homepage": "https://paydlux.com",
+"language": "Solidity",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-30T00:34:10Z",
+"stack": [
+"Node.js",
+"Solidity"
+],
+"stars": 1,
+"topics": [
+"402-payment-required",
+"agent-payments",
+"ai-agents",
+"machine-payments",
+"mcp-server",
+"micropayments",
+"stablecoins",
+"stellar"
+],
+"url": "https://github.com/Mesher589/paydlux"
+},
 "microsoft/copilot-sdk": {
 "archived": false,
 "branch": "main",
@@ -8363,6 +8444,41 @@
 "security"
 ],
 "url": "https://github.com/mrhlaingbwardev/agentic-hacking-skills"
+},
+"munendra07-tech/agent-crashtest": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install \"agent-crashtest[local]\""
+],
+"description": "Crash-test your AI agent's MCP tool calls: when a response is lost or the connection drops, does the refund happen once, twice, or not at all? Local fake refund tool, PostgreSQL ground truth, PASS/FAIL in CI.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796503363.4489095,
+"full": "munendra07-tech/agent-crashtest",
+"homepage": "https://github.com/munendra07-tech/agent-crashtest/releases/latest",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-05T20:32:10Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose"
+],
+"stars": 2,
+"topics": [
+"agent-testing",
+"ai-agents",
+"chaos-engineering",
+"crash-testing",
+"fault-injection",
+"github-actions",
+"idempotency",
+"langgraph"
+],
+"url": "https://github.com/munendra07-tech/agent-crashtest"
 },
 "munitkala/selfsemester": {
 "archived": false,
@@ -12611,6 +12727,39 @@
 "speculative-decoding"
 ],
 "url": "https://github.com/sybil-solutions/inference-optimisation-skill"
+},
+"synthuxapp/synthux": {
+"archived": false,
+"branch": "main",
+"commands": [
+"brew install ollama",
+"ollama pull gemma4         # Gemma 4 — recommended (Multimodal Vision)",
+"ollama pull gemma4:e4b     # Gemma 4 E4B — fast, low RAM vision model",
+"ollama pull qwen3.8        # Qwen 3.8 — top structured JSON & code fixes",
+"ollama pull qwen3.5        # Qwen 3.5 — multimodal vision alternative",
+"ollama pull llama4:scout   # Meta Llama 4 Scout — multimodal MoE",
+"ollama pull deepseek-r1    # DeepSeek R1 — deep reasoning model",
+"export OLLAMA_ORIGINS=\"*\" && ollama serve",
+"npm install",
+"npm run build"
+],
+"description": "Open-source AI-powered UX testing Chrome extension. Uses local Ollama + Gemma to evaluate interfaces with Nielsen's heuristics and synthetic user personas.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796503363.7075295,
+"full": "synthuxapp/synthux",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-23T19:29:40Z",
+"stack": [
+"Node.js"
+],
+"stars": 3,
+"topics": [],
+"url": "https://github.com/synthuxapp/synthux"
 },
 "ta0p1/resolvelab": {
 "archived": false,
