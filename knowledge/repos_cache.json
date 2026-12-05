@@ -178,6 +178,42 @@
 ],
 "url": "https://github.com/aapd-studio/omnideck-mcp"
 },
+"aaryanparveen/blackout": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd web",
+"npm install",
+"npm run dev        # http://localhost:5178",
+"node --test        # the test suite (3 tests need a local axios checkout)",
+"npm run eval       # how often the compaction check is right",
+"npx -y blackout-ledger mcp     # the MCP server, for any MCP client",
+"npx -y blackout-ledger help    # the CLI"
+],
+"description": "Keeps your coding agent's rules through context compaction. An MCP server and Kiro power, drawn as a haunted city. ",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796432733.6039097,
+"full": "aaryanparveen/blackout",
+"homepage": "https://blackout.aaryanparveen.com/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-04T22:00:04Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"kiro",
+"kiroween",
+"kiroween-2026",
+"mcp",
+"thereejs"
+],
+"url": "https://github.com/aaryanparveen/blackout"
+},
 "abgitdev/llmmini": {
 "archived": false,
 "branch": "main",
@@ -208,6 +244,40 @@
 "gguf"
 ],
 "url": "https://github.com/abgitdev/LLMmini"
+},
+"abmserrut/thinkit-saas": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Social platform for everyday thoughts featuring a custom Qwen 2.5 7B AI synthesis engine, private journal, anonymous wall, and pgvector semantic crossing.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1796432733.7796586,
+"full": "abmserrut/thinkit-saas",
+"homepage": "https://thinkit-saas.vercel.app",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-04T01:07:37Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [
+"ai",
+"fastapi",
+"ollama",
+"pgvector",
+"postgresql",
+"pwa",
+"python",
+"qwen"
+],
+"url": "https://github.com/abmserrut/thinkit-saas"
 },
 "abuzar-ansarii/jarvis": {
 "archived": false,
@@ -1781,6 +1851,41 @@
 "generative-ai"
 ],
 "url": "https://github.com/business-science/ai-data-science-team"
+},
+"byjameson/stream-finetune": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install streamft",
+"python scripts/serve_static.py --port 8765",
+"python scripts/measured_row.py --row \"<json line>\" --config checkpoints/<model>"
+],
+"description": "streamft: low-VRAM NF4/LoRA fine-tuning. Stream transformer blocks from disk and train adapters on a 6 GB GPU.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796432733.7047644,
+"full": "byjameson/stream-finetune",
+"homepage": "https://pypi.org/project/streamft/1.0.1/",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-05T00:25:34Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"adapters",
+"bitsandbytes",
+"fine-tuning",
+"llm",
+"lora",
+"low-vram",
+"nf4",
+"pytorch"
+],
+"url": "https://github.com/byjameson/stream-finetune"
 },
 "cabreradtm/repdix-telegram-database-bot": {
 "archived": false,
@@ -5746,6 +5851,43 @@
 "enterprise-ai"
 ],
 "url": "https://github.com/iflytek/skillhub"
+},
+"incendies/imageat-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm run build",
+"npx @modelcontextprotocol/inspector node dist/index.js"
+],
+"description": "Official MCP server for imageat — AI image and video generation for AI assistants. Generate images and videos, and use 20+ editing tools (background remove/replace, inpainting, object eraser, relight, virtual try-on) directly from Claude, ChatGPT, Cursor, or any MCP-compatible client.",
+"env": [
+"IMAGEAT_API_KEY",
+"IMAGEAT_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796432734.1857,
+"full": "incendies/imageat-mcp",
+"homepage": "https://imageat.com/mcp",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T14:55:20Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"gemini-cli-extension",
+"image-generation",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"video-generation"
+],
+"url": "https://github.com/incendies/imageat-mcp"
 },
 "infosave2007/cmf": {
 "archived": false,
@@ -10337,6 +10479,45 @@
 ],
 "url": "https://github.com/psyseal/psyseal-scan"
 },
+"qingyuna/answer-me-with-html": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add QingYunA/answer-me-with-html",
+"cp -R /tmp/answer-me-with-html/skills/answer-me-with-html ~/.claude/skills/answer-me-with-html",
+"npm install",
+"npm test          # run the tests",
+"npm run smoke:install # install for real with npx skills and validate the plugin manifests (needs network)",
+"npm run build     # after changing src/, rebuild skills/answer-me-with-html/scripts/am.mjs",
+"npm run snapshot  # compare rendered HTML with origin/main (refactors must not change it)"
+],
+"description": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796432733.600706,
+"full": "QingYunA/answer-me-with-html",
+"homepage": "https://answer-me-with-html.com/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-04T12:26:21Z",
+"stack": [
+"Node.js"
+],
+"stars": 6828,
+"topics": [
+"agent-skill",
+"ai-agent",
+"claude-code",
+"claude-code-skill",
+"claude-skill",
+"claude-skills",
+"cli",
+"diagram"
+],
+"url": "https://github.com/QingYunA/answer-me-with-html"
+},
 "qiqll/dsh-task-suite": {
 "archived": false,
 "branch": "main",
@@ -13108,6 +13289,71 @@
 "stars": 4,
 "topics": [],
 "url": "https://github.com/VBDUnit/intergentum"
+},
+"vertovhq/omniframe": {
+"archived": false,
+"branch": "main",
+"commands": [
+"bash install.sh     # Windows: powershell -ExecutionPolicy Bypass -File install.ps1",
+"uvx --from git+https://github.com/vertovhq/omniframe omniframe"
+],
+"description": "Your AI directs. OmniFrame sees, hears and cuts. Any style, from scratch.",
+"env": [
+"ELEVENLABS_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796432733.7156897,
+"full": "vertovhq/omniframe",
+"homepage": "",
+"language": "Python",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-04T07:14:36Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-video-editor",
+"elevenlabs",
+"ffmpeg",
+"kiro",
+"kiroween",
+"mcp",
+"mcp-server",
+"python"
+],
+"url": "https://github.com/vertovhq/omniframe"
+},
+"vhnamgau/bayxa-mcp-server": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y bayxa-mcp-server",
+"npm install",
+"npm run build",
+"npx @modelcontextprotocol/inspector node build/index.js"
+],
+"description": "",
+"env": [
+"BAYXA_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796432733.6800811,
+"full": "vhnamgau/bayxa-mcp-server",
+"homepage": "",
+"language": "TypeScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-03T16:46:26Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/vhnamgau/bayxa-mcp-server"
 },
 "vikram-1318/agent-handoff-contract-kit": {
 "archived": false,
