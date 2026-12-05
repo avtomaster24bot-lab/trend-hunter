@@ -3925,6 +3925,39 @@
 "topics": [],
 "url": "https://github.com/esantus/agents-in-the-wild-kdd2026"
 },
+"estimatorsuite/construction-calculators": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install @estimatorsuite/calculators"
+],
+"description": "42 React construction calculators (concrete, roofing, HVAC, etc.) with pure calculation functions. Built by EstimatorSuite.com",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796468153.4960394,
+"full": "estimatorsuite/construction-calculators",
+"homepage": "https://estimatorsuite.github.io/construction-calculators/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-07-05T05:51:52Z",
+"stack": [
+"Node.js"
+],
+"stars": 6,
+"topics": [
+"calculator",
+"concrete",
+"construction",
+"contractors",
+"estimating",
+"open-source",
+"react",
+"roofing"
+],
+"url": "https://github.com/estimatorsuite/construction-calculators"
+},
 "eventually-consistent-code-org/cairn2": {
 "archived": false,
 "branch": "main",
@@ -5654,6 +5687,46 @@
 "code-verification"
 ],
 "url": "https://github.com/HLIntel/Headron"
+},
+"hooosberg/sop.md": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 scripts/sop_cli.py validate examples/",
+"python3 scripts/sop_cli.py validate-graph examples/multi-project-network/sop-workspace.yaml",
+"python3 scripts/sop_cli.py activate examples/multi-project-network/sop-workspace.yaml --query \"software release\"",
+"python3 scripts/sop_cli.py smell examples/multi-project-network/sop-workspace.yaml",
+"python3 scripts/sop_cli.py trail examples/multi-project-network/sop-workspace.yaml + release-mirror-a \"Canary verified\"",
+"python3 scripts/sop_cli.py impact examples/multi-project-network/sop-workspace.yaml shared/privacy-sanitize",
+"python3 scripts/sop_cli.py graph examples/multi-project-network/sop-workspace.yaml",
+"python3 scripts/sop_cli.py sanitize ."
+],
+"description": "A domain-agnostic, plain-text open specification for stateful information flows and Procedural Memory Graphs in AI agents.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796468153.2440135,
+"full": "hooosberg/SOP.md",
+"homepage": "",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-05T10:30:29Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agentskills",
+"ai-agents",
+"human-in-the-loop",
+"information-flow",
+"markdown-standard",
+"procedural-memory",
+"sop",
+"tacit-knowledge"
+],
+"url": "https://github.com/hooosberg/SOP.md"
 },
 "hyphatech/spindle": {
 "archived": false,
@@ -10603,6 +10676,26 @@
 "stars": 1,
 "topics": [],
 "url": "https://github.com/qq136692547-cmyk/geo-score"
+},
+"quickstackmedia/ai-agent-vps-blueprints": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Hardened 2026 Docker Compose & Dev Container blueprints for 24/7 AI coding agents and n8n Queue Mode on KVM VPS.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796468153.2706275,
+"full": "quickstackmedia/ai-agent-vps-blueprints",
+"homepage": "",
+"language": "Shell",
+"license": null,
+"ok": true,
+"pushed": "2026-12-04T13:09:21Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/quickstackmedia/ai-agent-vps-blueprints"
 },
 "qwenlm/qwen3-tts": {
 "archived": false,
