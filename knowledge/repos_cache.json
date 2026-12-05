@@ -1242,6 +1242,31 @@
 "topics": [],
 "url": "https://github.com/app-z/ImageGeneratorApp"
 },
+"aproli90/codelegate": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1796455666.9522114,
+"full": "aproli90/codelegate",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-04T23:38:50Z",
+"stack": [
+"Node.js"
+],
+"stars": 18,
+"topics": [],
+"url": "https://github.com/aproli90/codelegate"
+},
 "aranaragan/kvalah": {
 "archived": false,
 "branch": "main",
@@ -3232,19 +3257,19 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795834138.3049088,
+"fetched": 1796455667.0088007,
 "full": "different-ai/openmessageboard",
 "homepage": "",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-28T02:26:19Z",
+"pushed": "2026-12-01T08:50:27Z",
 "stack": [
 "Node.js",
 "Docker",
 "Make"
 ],
-"stars": 1,
+"stars": 3,
 "topics": [
 "ai-agents",
 "collaboration",
@@ -4066,17 +4091,17 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1795829003.1062815,
+"fetched": 1796455666.9675243,
 "full": "fendouai/ViralForge",
 "homepage": "https://wearai.net/ai-video-generator",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-23T09:36:24Z",
+"pushed": "2026-12-01T08:29:47Z",
 "stack": [
 "Node.js"
 ],
-"stars": 559,
+"stars": 571,
 "topics": [
 "ai-agent",
 "ai-agents",
@@ -4703,6 +4728,7 @@
 "branch": "main",
 "commands": [
 "python fuck_data_brokers.py",
+"pip install fuck-data-brokers",
 "python fuck_data_brokers.py auto",
 "python fuck_data_brokers.py noid req-1a2b3c4d",
 "python fuck_data_brokers.py find \"people\"",
@@ -4711,21 +4737,21 @@
 "python fuck_data_brokers.py add \"Some Broker\" privacy@somebroker.example",
 "python -m unittest"
 ],
-"description": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+"description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795829002.7807605,
+"fetched": 1796455667.0174024,
 "full": "gary23w/f-ck_data_brokers",
 "homepage": "https://agent.garrettstimpson.ca/remove",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-27T22:09:21Z",
+"pushed": "2026-12-05T01:26:49Z",
 "stack": [
 "Python"
 ],
-"stars": 696,
+"stars": 4599,
 "topics": [
 "ccpa",
 "cli",
@@ -6740,13 +6766,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795834138.3160915,
+"fetched": 1796455666.9955258,
 "full": "khorshedobs/macos-php-laravel-toolkit",
 "homepage": "https://stratosapp.dev",
 "language": null,
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-24T17:53:58Z",
+"pushed": "2026-12-03T02:11:30Z",
 "stack": [],
 "stars": 0,
 "topics": [
