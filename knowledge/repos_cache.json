@@ -1110,6 +1110,32 @@
 ],
 "url": "https://github.com/anthropics/claude-plugins-official"
 },
+"anthropics/single-agent-loop-kit": {
+"archived": false,
+"branch": "release",
+"commands": [
+"cd single-agent-loop-kit/examples/support-desk",
+"cp -r single-agent-loop-kit/skill <your repo>/.claude/skills/single-agent-loop",
+"python3 -m unittest discover tests"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796502057.214945,
+"full": "anthropics/single-agent-loop-kit",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-10-21T13:14:57Z",
+"stack": [
+"Python"
+],
+"stars": 624,
+"topics": [],
+"url": "https://github.com/anthropics/single-agent-loop-kit"
+},
 "antoniocardenas/unmistakable": {
 "archived": false,
 "branch": "main",
@@ -1920,15 +1946,15 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795871856.7278287,
+"fetched": 1796502057.7116988,
 "full": "CabreraDTM/repdix-telegram-database-bot",
 "homepage": "",
 "language": "HTML",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-28T09:58:10Z",
+"pushed": "2026-12-05T16:12:17Z",
 "stack": [],
-"stars": 180,
+"stars": 162,
 "topics": [
 "aiogram-bot",
 "anilist",
@@ -2327,17 +2353,17 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1795871857.3609483,
+"fetched": 1796502056.8409085,
 "full": "chromium/chromium",
 "homepage": "https://chromium.googlesource.com/chromium/src/",
 "language": null,
 "license": "BSD-3-Clause",
 "ok": true,
-"pushed": "2026-11-28T13:12:16Z",
+"pushed": "2026-12-05T20:18:09Z",
 "stack": [
 "Node.js"
 ],
-"stars": 25456,
+"stars": 25511,
 "topics": [
 "browser",
 "chromium"
@@ -5462,7 +5488,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795879528.232738,
+"fetched": 1796502057.7931683,
 "full": "harrywalkr/dextrading-skills",
 "homepage": "",
 "language": null,
@@ -5590,18 +5616,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795871856.759126,
+"fetched": 1796502056.8670907,
 "full": "hermes-hq/hermes-ide",
 "homepage": "https://hermes-ide.com",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-11-23T12:09:23Z",
+"pushed": "2026-11-30T12:09:22Z",
 "stack": [
 "Node.js",
 "Make"
 ],
-"stars": 361,
+"stars": 363,
 "topics": [
 "ai",
 "developer-tools",
@@ -7180,7 +7206,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795871856.7785335,
+"fetched": 1796502056.898897,
 "full": "laserdata/laser-sdk-plugin",
 "homepage": "",
 "language": null,
@@ -7623,6 +7649,45 @@
 "stars": 10720,
 "topics": [],
 "url": "https://github.com/microsoft/copilot-sdk"
+},
+"microsoft/freehand": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh",
+"pip install freehand-ai",
+"cd your/project",
+"npm install",
+"npm run app        # builds desktop/dist/mac-arm64/Freehand.app; `npm start` runs it without building",
+"uv sync --extra dev",
+"uv run pyflakes src tests",
+"uv run pytest -q"
+],
+"description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796502057.7029831,
+"full": "microsoft/FreeHand",
+"homepage": "https://microsoft.github.io/FreeHand/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-05T19:52:08Z",
+"stack": [
+"Python"
+],
+"stars": 2385,
+"topics": [
+"agent-harness",
+"agentopt",
+"ai-agents",
+"cli",
+"coding-agent",
+"llm-agents",
+"terminal-agent"
+],
+"url": "https://github.com/microsoft/FreeHand"
 },
 "microsoft/playwright-mcp": {
 "archived": false,
@@ -9115,33 +9180,34 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx --yes run-spaceapp@latest install"
+"npx --yes run-spaceapp@latest install",
+"npx --yes run-spaceapp@latest workspace add /path/to/your/repo"
 ],
 "description": "Self-hosted workspace that runs several AI coding CLIs (OpenCode, Codex, Claude Code, Gemini) side by side in persistent rooms.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795871856.7754025,
+"fetched": 1796502057.75211,
 "full": "oll4com/spaceapp",
 "homepage": "https://spaceapp.dev",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-28T10:49:06Z",
+"pushed": "2026-12-05T19:48:16Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
 "stars": 30,
 "topics": [
+"agent-orchestration",
 "agentic-ai",
 "ai-agents",
 "ai-coding",
+"ai-workspace",
 "claude-code",
 "codex",
-"coding-agents",
-"developer-tools",
-"docker"
+"coding-agents"
 ],
 "url": "https://github.com/oll4com/spaceapp"
 },
@@ -10068,6 +10134,46 @@
 "topics": [],
 "url": "https://github.com/peroenajak123/sportmicro-odds-comparison-mcp"
 },
+"petarjs/ploink": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm start",
+"npm run dist",
+"claude mcp add --transport http --scope user ploink http://127.0.0.1:47321/mcp --header \"Authorization: Bearer plk_…\"",
+"npm run preview   # the UI in a normal browser with fake projects and fake deploys",
+"npm test          # runner, detection and project matching tests"
+],
+"description": "Hold one button, ship the fix. A deploy console for your Mac, with an MCP server so coding agents can deploy with your permission.",
+"env": [
+"PLOINK_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796502057.3300617,
+"full": "petarjs/ploink",
+"homepage": "https://ploink.dev",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-24T04:25:14Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"claude-code",
+"codex",
+"deploy",
+"developer-tools",
+"electron",
+"launcher",
+"mac-app",
+"macos"
+],
+"url": "https://github.com/petarjs/ploink"
+},
 "phone-harness/mcp": {
 "archived": false,
 "branch": "main",
@@ -10205,43 +10311,8 @@
 "url": "https://github.com/pingdotgg/t3code"
 },
 "piotrzapolski/booksy-mcp": {
-"archived": false,
-"branch": "master",
-"commands": [
-"npx -y booksy-biz-mcp setup",
-"npm ci",
-"npm run build",
-"npx -y booksy-biz-mcp extension ~/booksy-mcp/extension",
-"claude mcp add booksy --scope user -- npx -y booksy-biz-mcp",
-"npm run check   # lint, typecheck, tests"
-],
-"description": "Booksy MCP server and unofficial Booksy API access for AI agents. Claude Code, Codex and Claude Desktop read your Booksy Biz calendar, clients, staff and payments through your own logged-in Chrome tab. Free, MIT, self-hosted, no token extraction.",
-"env": [],
-"envfile": "",
-"fallback": [],
-"fetched": 1795871857.2783463,
-"full": "PiotrZapolski/booksy-mcp",
-"homepage": "https://piotrzapolski.com/booksy-mcp/",
-"language": "TypeScript",
-"license": "MIT",
-"ok": true,
-"pushed": "2026-11-28T11:52:58Z",
-"stack": [
-"Node.js",
-"Docker"
-],
-"stars": 2,
-"topics": [
-"ai-agents",
-"appointment-scheduling",
-"barbershop",
-"booksy",
-"booksy-api",
-"booksy-automation",
-"booksy-biz",
-"booksy-mcp"
-],
-"url": "https://github.com/PiotrZapolski/booksy-mcp"
+"fetched": 1796502057.0562475,
+"ok": false
 },
 "pipelex/pipelex": {
 "archived": false,
@@ -10422,6 +10493,43 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/prajapatisparsh/AI-factory"
+},
+"premmannava/sayshape": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y sayshape-mcp",
+"npm install sayshape",
+"npm install",
+"npm run dev     # the playground, with live reload",
+"npm test"
+],
+"description": "Open-source generative UI library: your AI answers with interactive screens instead of text. Works in Claude, ChatGPT, Cursor and VS Code, or in your own app. MIT licensed, zero-dependency engine.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796502057.3316996,
+"full": "premmannava/sayshape",
+"homepage": "https://premmannava.github.io/sayshape/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-05T18:25:50Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [
+"agent-ui",
+"ai",
+"ai-ui",
+"canvas",
+"chatgpt",
+"claude",
+"generative-ui",
+"generative-ui-library"
+],
+"url": "https://github.com/premmannava/sayshape"
 },
 "princejain756/ctxvitals": {
 "archived": false,
@@ -10864,6 +10972,42 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/refactorroom/bot-team-loop-engineering"
+},
+"reillywalter/win-dev-doctor": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uv tool install win-dev-doctor",
+"uvx --from win-dev-doctor wdd check",
+"pip install win-dev-doctor"
+],
+"description": "Fast, modular CLI & MCP doctor for Windows developers — audit PATH, kill stuck ports, check dev config, and connect to Claude Code / Cursor.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796502056.7963114,
+"full": "reillywalter/win-dev-doctor",
+"homepage": "https://pypi.org/project/win-dev-doctor/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-05T19:48:24Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 1,
+"topics": [
+"ai-agents",
+"cache-cleaner",
+"claude",
+"claude-code",
+"cli",
+"developer-tools",
+"diagnostics",
+"good-first-issues"
+],
+"url": "https://github.com/reillywalter/win-dev-doctor"
 },
 "replit/amuse": {
 "archived": false,
@@ -11387,6 +11531,39 @@
 ],
 "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
 },
+"scrossen/agent-crystals": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm test",
+"npm run demo",
+"node src/cli.mjs compile examples/project-memory.md --approve",
+"node src/cli.mjs run project-memory --query \"freshness security\"",
+"node src/cli.mjs run project-memory --section core_engineering_rules",
+"node src/cli.mjs run project-memory --verifyLinks",
+"node src/cli.mjs compile examples/check-module.md --approve",
+"node src/cli.mjs run check-module --inputs '{\"module\":\"runner\"}'",
+"node src/mcp-shim.mjs --workspace /path/to/repo",
+"node integrations/antigravity/install.mjs"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796502057.3238096,
+"full": "scrossen/agent-crystals",
+"homepage": "",
+"language": "JavaScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-04T21:43:26Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/scrossen/agent-crystals"
+},
 "seearms/keystone": {
 "archived": false,
 "branch": "main",
@@ -11547,13 +11724,13 @@
 "commands": [
 "curl -s https://signalcheckerhq.org/mcp -H 'content-type: application/json' \\"
 ],
-"description": "Free remote MCP server: AI assistants check crypto sgnal calls after fees, liquidation price, position sze and safe leverage on real prices.",
+"description": "Free remote MCP server: AI assistants check crypto signal calls on real prices after fees, plus liquidation price, position size and which leverage survived.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795879528.2782357,
+"fetched": 1796502056.8316364,
 "full": "signalcheckerhq/mcp-server",
-"homepage": "",
+"homepage": "https://signalcheckerhq.org/mcp-server/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
@@ -11562,7 +11739,16 @@
 "Node.js"
 ],
 "stars": 0,
-"topics": [],
+"topics": [
+"chatgpt",
+"claude",
+"crypto",
+"liquidation",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"trading"
+],
 "url": "https://github.com/signalcheckerhq/mcp-server"
 },
 "simplexai-labs/linger": {
@@ -11673,6 +11859,45 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/SinaMohammadi/mcp-probe"
+},
+"skalaskalolaz/llama-runner": {
+"archived": false,
+"branch": "master",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/SkalaSkalolaz/llama-runner/master/install.sh | sh",
+"curl -fsSL .../install.sh | sh -s -- --version v1.11.5 --with-agents --with-default-model",
+"go build -o llama-runner ./cmd/llama-runner",
+"./llama-runner                  # llama-server + Claude Code (default)",
+"./llama-runner -server          # llama-server only",
+"./llama-runner -webui-mcp-proxy # + search MCP server",
+"./llama-runner \\",
+"./llama-runner -download ~/GGUF/https://huggingface.co/org/repo/resolve/main/model.gguf",
+"./llama-runner -alias qwen2.5-0.5b -claude-dir ~/my-project",
+"./llama-runner -p auto -max-retries 2 -repo-map -preflight \\"
+],
+"description": "Program to run Claude Code with a single command using llama-server",
+"env": [
+"ANTHROPIC_API_KEY",
+"ANTHROPIC_BASE_URL",
+"HF_TOKEN",
+"OPENAI_API_KEY",
+"ORCAROUTER_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796502057.3060315,
+"full": "SkalaSkalolaz/llama-runner",
+"homepage": "",
+"language": "Go",
+"license": "BSD-3-Clause",
+"ok": true,
+"pushed": "2026-12-05T14:28:11Z",
+"stack": [
+"Go"
+],
+"stars": 2,
+"topics": [],
+"url": "https://github.com/SkalaSkalolaz/llama-runner"
 },
 "skyvern-ai/skyvern": {
 "archived": false,
@@ -12857,6 +13082,41 @@
 ],
 "url": "https://github.com/TIGER-AI-Lab/WebsiteBench"
 },
+"tikzyre8-cmyk/ats-jobs-extractor": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Zero-browser ATS Job Board Scraper API & MCP server (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee) in 128 MB RAM — $2/1k jobs.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1796502057.5129445,
+"full": "tikzyre8-cmyk/ats-jobs-extractor",
+"homepage": "https://apify.com/deliberate_gratitude_shj/ats-jobs-extractor",
+"language": "TypeScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-05T18:24:28Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify-actor",
+"ashby",
+"ats",
+"automation",
+"career-page-scraper",
+"greenhouse",
+"hiring-signals"
+],
+"url": "https://github.com/tikzyre8-cmyk/ats-jobs-extractor"
+},
 "tonydzi/clawrush": {
 "archived": false,
 "branch": "main",
@@ -13721,13 +13981,13 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1795871857.4879801,
+"fetched": 1796502056.8470387,
 "full": "vscarpenter/gsd-task-manager",
 "homepage": "https://gsd.vinny.dev/",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-27T15:55:28Z",
+"pushed": "2026-12-04T21:45:20Z",
 "stack": [
 "Node.js"
 ],
