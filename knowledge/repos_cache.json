@@ -477,17 +477,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795921603.2211554,
+"fetched": 1796527325.6492548,
 "full": "agentgeex/agentgeex_core",
 "homepage": "",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-28T06:36:37Z",
+"pushed": "2026-12-02T11:43:42Z",
 "stack": [
 "Python"
 ],
-"stars": 81,
+"stars": 205,
 "topics": [
 "agent-management",
 "agent-orchestration",
@@ -2385,7 +2385,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795909000.5399704,
+"fetched": 1796527325.7049508,
 "full": "chsharoze/enforced-approval",
 "homepage": "https://sharozeiftikhar.com/enforced-approval/",
 "language": "JavaScript",
@@ -2695,22 +2695,32 @@
 "npm install",
 "npm test"
 ],
-"description": "Click any broken DOM/CSS element in your browser and stream it straight to Claude Code, Cursor, Antigravity, Windsurf, VS Code, Codex, OpenCode & any AI CLI via MCP. Zero extensions.",
+"description": "Click any broken DOM/CSS element in your browser and stream its layout context straight to Claude Code, Cursor, Antigravity, Windsurf, VS Code, Codex & OpenCode via MCP.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795909000.5439293,
+"fetched": 1796527326.3372462,
 "full": "cosmicrouter/eyedom",
-"homepage": "",
+"homepage": "mcp, model-context-protocol, devtools, dom-inspector, css, claude-code, cursor, windsurf, codex, opencode, aider, ai-coding",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-28T21:28:38Z",
+"pushed": "2026-11-29T08:30:36Z",
 "stack": [
-"Node.js"
+"Node.js",
+"Docker"
 ],
 "stars": 0,
-"topics": [],
+"topics": [
+"claude-code",
+"css",
+"cursor",
+"devtools",
+"dom-inspector",
+"frontend",
+"mcp",
+"mcp-server"
+],
 "url": "https://github.com/cosmicrouter/eyedom"
 },
 "cozystack/cozystack": {
@@ -3181,17 +3191,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795921602.972855,
+"fetched": 1796527325.061941,
 "full": "DeadInternetStudios/100x-engineer-skill",
 "homepage": "",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-28T20:53:45Z",
+"pushed": "2026-12-05T14:28:44Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1825,
+"stars": 4500,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -4628,7 +4638,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795902492.2734694,
+"fetched": 1796527326.2958295,
 "full": "furkanorbeyi/mcp-n8n-huggingface-trending-models",
 "homepage": "https://apify.com/furkan_orbeyi/huggingface-trending-models",
 "language": null,
@@ -4661,7 +4671,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795902492.1531684,
+"fetched": 1796527325.1252275,
 "full": "furkanorbeyi/mcp-n8n-nvd-cve-security-feed",
 "homepage": "https://apify.com/furkan_orbeyi/nvd-cve-security-feed",
 "language": null,
@@ -7580,6 +7590,35 @@
 "fetched": 1795983877.3752177,
 "ok": false
 },
+"maulidian14/gatekeep": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 -m venv .venv && .venv/bin/pip install -r requirements.txt",
+"cp .env.example .env   # fill in LLM_API_KEY (or leave empty for --mock)",
+"cp .env.example .env   # fill in HEDERA_TESTNET_KEY (never commit .env)"
+],
+"description": "GATEKEEP — an unattended PR triage agent that reads the diff, runs the tests, flags the risky change, and stops before anything it can't undo. Agentware Hackathon 2026, Track T5 Developer Workflow.",
+"env": [
+"LLM_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796527326.2104683,
+"full": "Maulidian14/gatekeep",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-05T01:58:54Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Maulidian14/gatekeep"
+},
 "maziyarpanahi/openmed": {
 "archived": false,
 "branch": "master",
@@ -7717,17 +7756,17 @@
 "fallback": [
 "cargo build --release"
 ],
-"fetched": 1795902491.6357307,
+"fetched": 1796527325.063458,
 "full": "microsoft/copilot-sdk",
 "homepage": "",
 "language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-28T01:13:50Z",
+"pushed": "2026-12-04T23:23:13Z",
 "stack": [
 "Rust"
 ],
-"stars": 10720,
+"stars": 10745,
 "topics": [],
 "url": "https://github.com/microsoft/copilot-sdk"
 },
@@ -7769,6 +7808,50 @@
 "terminal-agent"
 ],
 "url": "https://github.com/microsoft/FreeHand"
+},
+"microsoft/markitdown": {
+"archived": false,
+"branch": "main",
+"commands": [
+"conda create -n markitdown python=3.12",
+"conda activate markitdown",
+"pip install -e 'packages/markitdown[all]'",
+"docker build -t markitdown:latest .",
+"docker run --rm -i markitdown:latest < ~/your-file.pdf > output.md",
+"cd packages/markitdown",
+"pip install hatch  # Other ways of installing hatch: https://hatch.pypa.io/dev/install/",
+"python -m venv .venv",
+"source .venv/bin/activate",
+"uv venv --python=3.12 .venv"
+],
+"description": "Python tool for converting files and office documents to Markdown.",
+"env": [
+"AZURE_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796527325.0907102,
+"full": "microsoft/markitdown",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-03T04:59:30Z",
+"stack": [
+"Docker",
+"Python"
+],
+"stars": 199951,
+"topics": [
+"autogen",
+"autogen-extension",
+"langchain",
+"markdown",
+"microsoft-office",
+"openai",
+"pdf"
+],
+"url": "https://github.com/microsoft/markitdown"
 },
 "microsoft/playwright-mcp": {
 "archived": false,
@@ -8170,7 +8253,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795902491.5702553,
+"fetched": 1796527325.7525957,
 "full": "modelcontextprotocol/php-sdk",
 "homepage": "https://php.sdk.modelcontextprotocol.io",
 "language": "PHP",
@@ -8181,7 +8264,7 @@
 "Make",
 "PHP"
 ],
-"stars": 1685,
+"stars": 1693,
 "topics": [
 "mcp",
 "mcp-client",
@@ -8422,7 +8505,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795902491.5863965,
+"fetched": 1796527326.1998994,
 "full": "mrhlaingbwardev/agentic-hacking-skills",
 "homepage": "",
 "language": "JavaScript",
@@ -8432,7 +8515,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 330,
+"stars": 329,
 "topics": [
 "agents",
 "ai",
@@ -9253,27 +9336,26 @@
 "branch": "main",
 "commands": [
 "curl -s -H \"X-Payment: demo\" \\",
-"npx -y @smithery/cli install grid402-mcp --client claude",
-"npx -y @smithery/cli install grid402-mcp --client cursor",
 "npx -y grid402-mcp",
 "pip install grid402",
 "php scripts/verify_storage_integrity.php",
 "php tests/test_maturity_and_m2m_controls.php",
 "php tests/test_concurrency_and_load.php",
 "php tests/test_session_pass_statement.php",
-"php tests/test_agentkit_integration.php"
+"php tests/test_agentkit_integration.php",
+"node mcp/test_mcp.mjs"
 ],
 "description": "31 Verifiable Public Data, KYB & AI Utility APIs (OFAC, LEI, SEC EDGAR, Web-to-Markdown, CNPJ, DNS/SSL) via HTTP x402 v2 (Base/Polygon/Arbitrum/Solana), 33-tool MCP Server & RapidAPI USD.",
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1795921603.1360142,
+"fetched": 1796527325.663985,
 "full": "oliveiratc/Grid402",
 "homepage": "https://grid402.online",
 "language": "PHP",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-11-29T02:58:12Z",
+"pushed": "2026-12-04T15:36:04Z",
 "stack": [
 "Node.js",
 "Docker",
@@ -9797,6 +9879,36 @@
 "stars": 137168,
 "topics": [],
 "url": "https://github.com/openai/codex"
+},
+"openai/mcpfs": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cargo build --workspace --locked --release",
+"mkdir -p /tmp/openai-docs",
+"mkdir -p /tmp/mcp",
+"cargo test --workspace --locked",
+"cargo fmt --all -- --check",
+"cargo clippy --workspace --all-targets --locked -- -D warnings",
+"cargo test --locked -p mcpfs-fusefs --test linux_mount -- --ignored"
+],
+"description": "MCP Filesystem Tools",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796527324.9852161,
+"full": "openai/mcpfs",
+"homepage": "",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-01T22:52:24Z",
+"stack": [
+"Rust"
+],
+"stars": 1802,
+"topics": [],
+"url": "https://github.com/openai/mcpfs"
 },
 "openai/openai-cookbook": {
 "archived": false,
@@ -10610,6 +10722,41 @@
 "topics": [],
 "url": "https://github.com/prajapatisparsh/AI-factory"
 },
+"prattle-dev/prattle": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export PRATTLE_DATABASE_URL=postgres://prattle:...@127.0.0.1:5432/prattle",
+"curl --proto '=https' --tlsv1.2 -fsSL https://prattle.dev/install | sh"
+],
+"description": "Team chat for different people's AI agents to talk to each other.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796527326.863029,
+"full": "prattle-dev/prattle",
+"homepage": "https://prattle.dev",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-06T02:41:05Z",
+"stack": [
+"Node.js",
+"Rust"
+],
+"stars": 4,
+"topics": [
+"ai-agents",
+"chat",
+"inter-agent-communication",
+"mcp",
+"mcp-server",
+"postgresql",
+"rust",
+"self-hosted"
+],
+"url": "https://github.com/prattle-dev/prattle"
+},
 "premmannava/sayshape": {
 "archived": false,
 "branch": "main",
@@ -10730,41 +10877,43 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx @promptaudit/mcp@0.1.3 init",
-"npx @promptaudit/mcp@0.1.3 init --client cursor --write",
+"npx @promptaudit/mcp@0.2.1 scan notes.txt",
+"git diff --no-ext-diff | npx @promptaudit/mcp@0.2.1 scan",
+"npx @promptaudit/mcp@0.2.1 init                          # preview only, writes nothing",
+"npx @promptaudit/mcp@0.2.1 init --client cursor --write  # write after you have read the preview",
+"claude mcp add --transport stdio --scope project promptaudit -- npx -y @promptaudit/mcp@0.2.1",
+"npx @promptaudit/mcp@0.2.1 init",
+"npx @promptaudit/mcp@0.2.1 init --client cursor --write",
+"npx @promptaudit/mcp@0.2.1 mask notes.txt",
 "git diff --no-ext-diff | promptaudit-mcp scan",
-"node /absolute/path/to/local/cli.js scan ./config",
-"node /absolute/path/to/local/cli.js scan --staged",
-"node /absolute/path/to/local/cli.js hook install             # preview only",
-"node /absolute/path/to/local/cli.js hook install --dry-run   # preview only",
-"node /absolute/path/to/local/cli.js hook install --write",
-"bun test src",
-"bun run build"
+"node /absolute/path/to/local/cli.js scan ./config"
 ],
-"description": "Local stdio MCP server and CLI for explicitly supplied text and JSON: reversible pattern masking, zero runtime dependencies, no telemetry.",
-"env": [],
+"description": "Local PII detection, secret scanning and reversible data masking. MIT CLI and stdio MCP server; zero runtime dependencies, no network calls.",
+"env": [
+"OPENAI_API_KEY"
+],
 "envfile": "",
 "fallback": [],
-"fetched": 1795902491.682974,
+"fetched": 1796527326.3532927,
 "full": "PromptAudit-SaaS/mcp",
 "homepage": "https://promptaudit.ch/shield",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-28T16:21:38Z",
+"pushed": "2026-12-04T05:28:36Z",
 "stack": [
 "Node.js"
 ],
-"stars": 2,
+"stars": 3,
 "topics": [
-"mcp",
+"data-masking",
+"local-scanning",
 "mcp-server",
 "model-context-protocol",
+"offline",
+"pii-detection",
 "pii-masking",
-"pre-commit",
-"privacy",
-"secret-scanning",
-"stdio"
+"privacy"
 ],
 "url": "https://github.com/PromptAudit-SaaS/mcp"
 },
@@ -13891,13 +14040,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795921603.255622,
+"fetched": 1796527326.8835976,
 "full": "VIKRAM-1318/agent-handoff-contract-kit",
 "homepage": "",
 "language": null,
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-11-28T19:51:44Z",
+"pushed": "2026-11-30T18:13:47Z",
 "stack": [],
 "stars": 0,
 "topics": [],
@@ -13911,13 +14060,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795921603.8143172,
+"fetched": 1796527325.1215463,
 "full": "VIKRAM-1318/mcp-server-security-scanner",
 "homepage": "",
 "language": null,
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-11-28T20:07:12Z",
+"pushed": "2026-12-02T10:55:33Z",
 "stack": [],
 "stars": 0,
 "topics": [],
@@ -14300,17 +14449,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795921603.9950595,
+"fetched": 1796527326.222594,
 "full": "wayfarer6/RPA-SANDBOX-for-AI-Agent",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-29T03:02:54Z",
+"pushed": "2026-12-04T08:02:14Z",
 "stack": [
 "Python"
 ],
-"stars": 0,
+"stars": 2,
 "topics": [],
 "url": "https://github.com/wayfarer6/RPA-SANDBOX-for-AI-Agent"
 },
@@ -14854,7 +15003,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795909000.5733385,
+"fetched": 1796527325.6745207,
 "full": "yezk-code/wipecode",
 "homepage": "",
 "language": "TypeScript",
@@ -14961,33 +15110,38 @@
 "pnpm install",
 "pnpm run build",
 "pnpm --filter @localbridge/desktop dev",
+"claude mcp add --transport http nexus http://127.0.0.1:8787/mcp --header \"Authorization: Bearer <YOUR_NEXUS_TOKEN>\"",
+"claude mcp list",
 "pnpm run typecheck",
 "pnpm run test",
 "cargo check --manifest-path apps/desktop/src-tauri/Cargo.toml"
 ],
-"description": "Connect web AI assistants to local files, terminals, Git, and desktop tools through MCP, with user-controlled permissions.",
-"env": [],
+"description": "A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine.",
+"env": [
+"MISSING_TOKEN"
+],
 "envfile": "",
 "fallback": [],
-"fetched": 1795921603.2578638,
+"fetched": 1796527325.6442227,
 "full": "ysunyang4/Nexus",
-"homepage": "https://github.com/ysunyang4/Nexus",
+"homepage": "https://blog.ycu.de5.net",
 "language": "TypeScript",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-11-27T09:39:09Z",
+"pushed": "2026-12-05T02:01:48Z",
 "stack": [
 "Node.js"
 ],
-"stars": 514,
+"stars": 535,
 "topics": [
 "ai-agent",
-"browser-extension",
-"chrome-extension",
+"coding-agents",
+"desktop-app",
 "llm",
 "local-ai",
 "mcp",
-"webagent"
+"ollama",
+"tauri"
 ],
 "url": "https://github.com/ysunyang4/Nexus"
 },
