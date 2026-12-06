@@ -733,7 +733,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795935953.7489522,
+"fetched": 1796541132.9490852,
 "full": "Alan-333333/n8n-b2b-lead-enrichment-template",
 "homepage": "",
 "language": null,
@@ -1553,8 +1553,11 @@
 "node src/cli.js --list-tools --json",
 "node src/cli.js --help",
 "npm test",
+"docker run -i --rm ghcr.io/azureskyproject/tlproject-intel-mcp:1.2.0",
 "docker build -t tlproject-intel-mcp .",
-"docker run -i --rm tlproject-intel-mcp"
+"docker run -i --rm tlproject-intel-mcp",
+"npx @modelcontextprotocol/inspector npx -y github:AzureSkyProject/tlproject-intel-mcp",
+"curl -sS -X POST https://mcp.tlprojectlab.xyz/mcp \\"
 ],
 "description": "Zero-config E-Commerce & Website Intelligence MCP Server (Shopify, WooCommerce, SEO/Tech Stack, Chrome Web Store) for Claude, Cursor & AI Agents",
 "env": [
@@ -1564,13 +1567,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795935953.689211,
+"fetched": 1796541132.896705,
 "full": "AzureSkyProject/tlproject-intel-mcp",
 "homepage": "https://tlprojectlab.xyz/tools/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-29T06:52:01Z",
+"pushed": "2026-12-04T08:53:18Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -2441,6 +2444,38 @@
 "claude-code"
 ],
 "url": "https://github.com/CHSZLab/AgenticAlgorithmEngineering"
+},
+"cli/cli": {
+"archived": false,
+"branch": "trunk",
+"commands": [
+"gh skill install cli/cli gh --scope user",
+"gh skill update gh",
+"gh at verify -R cli/cli gh_2.62.0_macOS_arm64.zip"
+],
+"description": "GitHub’s official command line tool",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796541133.3363714,
+"full": "cli/cli",
+"homepage": "https://cli.github.com",
+"language": "Go",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-06T00:47:12Z",
+"stack": [
+"Go",
+"Make"
+],
+"stars": 47538,
+"topics": [
+"cli",
+"git",
+"github-api-v4",
+"golang"
+],
+"url": "https://github.com/cli/cli"
 },
 "cline/cline": {
 "archived": false,
@@ -7466,7 +7501,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1795935953.7736447,
+"fetched": 1796541132.9846613,
 "full": "lokeshkamarath-web/bill-shock-auditor",
 "homepage": "",
 "language": "Python",
@@ -8289,17 +8324,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795935953.7379055,
+"fetched": 1796541132.9216776,
 "full": "modelcontextprotocol/servers",
 "homepage": "https://modelcontextprotocol.io",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-11-27T10:34:05Z",
+"pushed": "2026-12-05T09:05:23Z",
 "stack": [
 "Node.js"
 ],
-"stars": 92335,
+"stars": 92576,
 "topics": [],
 "url": "https://github.com/modelcontextprotocol/servers"
 },
@@ -9953,18 +9988,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795935953.8034694,
+"fetched": 1796541132.978286,
 "full": "openai/openai-python",
 "homepage": "https://pypi.org/project/openai/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-29T06:11:08Z",
+"pushed": "2026-12-06T06:47:10Z",
 "stack": [
 "Python",
 "Node.js"
 ],
-"stars": 32278,
+"stars": 32317,
 "topics": [
 "openai",
 "python"
@@ -13548,13 +13583,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795935953.7287292,
+"fetched": 1796541132.928942,
 "full": "Tthanh2k6/mcp-diet",
 "homepage": "",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-29T06:01:10Z",
+"pushed": "2026-11-30T02:01:47Z",
 "stack": [
 "Node.js"
 ],
@@ -14404,6 +14439,48 @@
 "hallucination-detection"
 ],
 "url": "https://github.com/wasabihu/claimcite"
+},
+"wasabihu/sessfork": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/wasabihu/sessfork/v0.4.1/install.sh | bash",
+"curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/wasabihu/sessfork/v0.4.1/install.sh | bash -s -- github.com linear.app",
+"uvx --from git+https://github.com/wasabihu/sessfork sessfork github.com",
+"uv tool install git+https://github.com/wasabihu/sessfork.git",
+"uv tool install -e .",
+"brew install wasabihu/tap/sessfork-mcp",
+"curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/wasabihu/sessfork/v0.4.1/install.sh | bash -s -- --rust-mcp-only",
+"cargo install --git https://github.com/wasabihu/sessfork sessfork-mcp",
+"python3 scripts/stress_test.py --heavy-compare",
+"npx -y playwright-core install chromium-headless-shell"
+],
+"description": "Fork live Chrome auth into headless AI MCP browsers (zero focus theft) + ~1.18 MiB Rust CDP MCP (-85% tokens, Profile Vaults, serve-api, 29/29 security checks).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796541133.4139671,
+"full": "wasabihu/sessfork",
+"homepage": "https://wasabihu.github.io/sessfork/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-06T05:01:11Z",
+"stack": [
+"Python"
+],
+"stars": 39,
+"topics": [
+"ai-agent",
+"antigravity",
+"browser-automation",
+"cdp",
+"chrome",
+"chrome-devtools",
+"claude-code",
+"cookies"
+],
+"url": "https://github.com/wasabihu/sessfork"
 },
 "watchingyourback1/ai-video-pricing-index": {
 "archived": false,
