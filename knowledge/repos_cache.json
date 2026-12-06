@@ -316,6 +316,39 @@
 ],
 "url": "https://github.com/AbuZar-Ansarii/Jarvis"
 },
+"adarshverma21/ai-rag-chatbot": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -r requirements.txt",
+"uvicorn main:app --reload"
+],
+"description": "Retrieval-Augmented Generation (RAG) chatbot powered by LLMs.",
+"env": [
+"GROQ_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796594295.2035823,
+"full": "AdarshVerma21/AI-RAG-Chatbot",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-06T20:05:49Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"chatbot",
+"llm",
+"python",
+"rag",
+"vector-search"
+],
+"url": "https://github.com/AdarshVerma21/AI-RAG-Chatbot"
+},
 "adobe/skills": {
 "archived": false,
 "branch": "main",
@@ -782,12 +815,12 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx -y @aimarket/warden@0.40.0 scan",
+"npx -y @aimarket/warden@0.42.0 scan",
 "npx -y @aimarket/warden            # bin: warden-mcp",
 "npm run build && node dist/mcp-server.js",
-"npx -y @aimarket/warden@0.40.0 scan --project --lock warden.lock.json --update-lock   # write it, after reading the definitions",
+"npx -y @aimarket/warden@0.42.0 scan --project --lock warden.lock.json --update-lock   # write it, after reading the definitions",
 "git add warden.lock.json",
-"npx -y @aimarket/warden@0.40.0 scan --project --lock warden.lock.json                 # exit 1: a server is new, starts differently or lists other tools",
+"npx -y @aimarket/warden@0.42.0 scan --project --lock warden.lock.json                 # exit 1: a server is new, starts differently or lists other tools",
 "npm install @aimarket/warden",
 "npm install && npm run build && npm test"
 ],
@@ -795,13 +828,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795983878.112434,
+"fetched": 1796594295.8238606,
 "full": "alexar76/warden",
 "homepage": "https://warden.modelmarket.dev",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-28T13:43:02Z",
+"pushed": "2026-12-06T19:34:02Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -1511,6 +1544,32 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/arzicom/nodtestresult"
+},
+"asappresearch/abcd": {
+"archived": false,
+"branch": "master",
+"commands": [],
+"description": "Official repository for \"Action-Based Conversations Dataset: A Corpus for Building More In-Depth Task-Oriented Dialogue Systems\"",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1796594294.9025238,
+"full": "asappresearch/abcd",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2022-01-26T13:24:36Z",
+"stack": [
+"Python"
+],
+"stars": 93,
+"topics": [],
+"url": "https://github.com/asappresearch/abcd"
 },
 "aviasoletechnologies/observra-sdk-node": {
 "archived": false,
@@ -3515,7 +3574,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795989075.4957328,
+"fetched": 1796594295.0315974,
 "full": "Dmitry-Fedotov-Dev/kontakt",
 "homepage": "",
 "language": "Go",
@@ -7798,7 +7857,7 @@
 "url": "https://github.com/m-mustufa/ai-api-cost-mcp"
 },
 "magna56/ai_daily_run": {
-"fetched": 1795983877.3752177,
+"fetched": 1796594294.4672282,
 "ok": false
 },
 "maulidian14/gatekeep": {
@@ -11690,18 +11749,18 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1795983877.6753514,
+"fetched": 1796594295.0100098,
 "full": "rim-platform/rim-ui",
 "homepage": "https://rim-platform.org",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-28T20:54:15Z",
+"pushed": "2026-12-06T21:38:45Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
-"stars": 0,
+"stars": 1,
 "topics": [
 "chat",
 "mls",
@@ -12843,13 +12902,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795983877.5972059,
+"fetched": 1796594295.1852686,
 "full": "spikeyjr/agent-autopilot-kit",
 "homepage": "",
 "language": "Shell",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-11-29T20:03:55Z",
+"pushed": "2026-12-02T20:19:39Z",
 "stack": [],
 "stars": 0,
 "topics": [],
@@ -12883,6 +12942,43 @@
 "sproshchaev/ollama": {
 "fetched": 1796281306.7632015,
 "ok": false
+},
+"squonkstack/ui": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install @squonkstack/ui",
+"npx @squonkstack/ui --yes",
+"npm install zod",
+"node -p \"require.resolve('@squonkstack/ui/skill')\"         # skills/use-squonk-ui/SKILL.md",
+"node -p \"require.resolve('@squonkstack/ui/catalog.json')\"  # component catalog for this version"
+],
+"description": "React 19 component library on React Aria, with an MCP server for coding agents",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796594294.9655216,
+"full": "squonkstack/ui",
+"homepage": "https://ui.squonkstack.io/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-06T21:53:48Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"accessibility",
+"ai-agents",
+"component-library",
+"css-modules",
+"dark-mode",
+"design-system",
+"mcp",
+"react"
+],
+"url": "https://github.com/squonkstack/ui"
 },
 "stablevoy/stablevoy-mcp": {
 "archived": false,
@@ -15782,6 +15878,33 @@
 "deepseek"
 ],
 "url": "https://github.com/yzx00123/llm-api-monitor"
+},
+"zambodotdev/langchain-zambo": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install langchain-zambo",
+"export ZAMBO_KEY=<your trial or pass key>   # see \"Trial and pricing\""
+],
+"description": "Zambo tools for LangChain agents: run real jobs, get a verifiable receipt for every call.",
+"env": [
+"ZAMBO_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796594295.5661833,
+"full": "zambodotdev/langchain-zambo",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-06T20:50:02Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/zambodotdev/langchain-zambo"
 },
 "zeekk0/openamika": {
 "archived": false,
