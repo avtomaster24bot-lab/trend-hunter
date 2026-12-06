@@ -1052,6 +1052,49 @@
 ],
 "url": "https://github.com/AlienatedAliens/epistemic-guard"
 },
+"andreykholomeev/apify-jobs-and-willhaben-scrapers": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -r requirements.txt",
+"export APIFY_TOKEN=\"apify_api_...\"   # Windows PowerShell: $env:APIFY_TOKEN=\"apify_api_...\"",
+"python quickstart.py ats        # Unified ATS (Greenhouse, Lever, Ashby, Workable)",
+"python quickstart.py remote     # RemoteOK + WeWorkRemotely + Remotive",
+"python quickstart.py willhaben  # Willhaben.at Vienna apartments",
+"python quickstart.py linkedin   # LinkedIn Jobs fast_cards",
+"export WEBFLOW_TOKEN=\"wf_...\"",
+"python quickstart.py webflow"
+],
+"description": "Fast Apify Actors & MCP Servers: Webflow SEO/AEO MCP, LinkedIn Jobs, Greenhouse/Lever/Ashby/Workable ATS, RemoteOK/WWR/Remotive & Willhaben.at with n8n templates.",
+"env": [
+"APIFY_TOKEN",
+"WEBFLOW_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796588669.1693969,
+"full": "AndreyKholomeev/apify-jobs-and-willhaben-scrapers",
+"homepage": "https://apify.com/ak_scrapers",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-06T18:17:17Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"aeo",
+"apify",
+"greenhouse-api",
+"mcp",
+"mcp-server",
+"n8n",
+"n8n-workflow",
+"python"
+],
+"url": "https://github.com/AndreyKholomeev/apify-jobs-and-willhaben-scrapers"
+},
 "anthropics/claude-code": {
 "archived": false,
 "branch": "main",
@@ -3520,6 +3563,30 @@
 "stars": 1658,
 "topics": [],
 "url": "https://github.com/docker/mcp-gateway"
+},
+"docker/mcp-registry": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Official Docker MCP registry ",
+"env": [],
+"envfile": "",
+"fallback": [
+"go build ./..."
+],
+"fetched": 1796588669.1820426,
+"full": "docker/mcp-registry",
+"homepage": "",
+"language": "Go",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-06T05:09:18Z",
+"stack": [
+"Go"
+],
+"stars": 596,
+"topics": [],
+"url": "https://github.com/docker/mcp-registry"
 },
 "doctorgth/live-context-ai-chat": {
 "archived": false,
@@ -6908,6 +6975,44 @@
 "stars": 1,
 "topics": [],
 "url": "https://github.com/Kenya-West/licenses"
+},
+"keptlive/vin-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y @smithery/cli install @keptlive/vin-mcp --client claude",
+"curl https://mcp.vin/api/vin/1HGCM82633A004352",
+"npm install",
+"node server.mjs --http --port 3200",
+"node server.mjs"
+],
+"description": "VIN decoding and vehicle data through MCP and HTTP APIs",
+"env": [
+"VIN_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796588669.1610181,
+"full": "keptlive/vin-mcp",
+"homepage": "https://mcp.vin",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-06T19:57:50Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [
+"mcp",
+"model-context-protocol",
+"nhtsa",
+"recalls",
+"vehicle-data",
+"vin",
+"vin-decoder"
+],
+"url": "https://github.com/keptlive/vin-mcp"
 },
 "kgluszczyk/mac-studio-local-agent-bench": {
 "archived": false,
@@ -11709,6 +11814,44 @@
 ],
 "url": "https://github.com/rocketride-org/rocketride-server"
 },
+"rodman682262/b2b-web-intel-mcp-n8n-templates": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "MCP Server configs, n8n workflows & REST API templates for B2B Website SEO/GEO Audits, Shopify Store Intel, SEC EDGAR & Broken Link Monitoring",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1796588669.1750941,
+"full": "rodman682262/b2b-web-intel-mcp-n8n-templates",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-06T18:14:39Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"mcp-server",
+"n8n",
+"rapidapi",
+"sec-edgar",
+"seo-audit",
+"shopify-scraper"
+],
+"url": "https://github.com/rodman682262/b2b-web-intel-mcp-n8n-templates"
+},
 "rodri-oliveira-dev/agentic-engineering-skills": {
 "archived": false,
 "branch": "main",
@@ -12151,6 +12294,53 @@
 "model-context-protocol"
 ],
 "url": "https://github.com/shawn1905/zero-proxy-mcp-suite"
+},
+"shimpeiws/yuurei": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g yuurei",
+"npx skills add shimpeiws/yuurei",
+"claude setup-token",
+"export ANTHROPIC_AUTH_TOKEN='<token from claude setup-token>'",
+"export ANTHROPIC_API_KEY='<api-key>'",
+"export OPENAI_API_KEY='<api-key>'",
+"export OPENROUTER_API_KEY='<api-key>'",
+"Export OPENAI_API_KEY in this shell and re-run `yuurei doctor`. ...",
+"mkdir yuurei-demo",
+"cd yuurei-demo"
+],
+"description": "Isolated, reproducible runtime environments for coding agents (Claude Code, Codex)",
+"env": [
+"ANTHROPIC_API_KEY",
+"CODEX_API_KEY",
+"OPENAI_API_KEY",
+"OPENROUTER_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796588669.1497052,
+"full": "shimpeiws/yuurei",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-03T22:30:34Z",
+"stack": [
+"Node.js"
+],
+"stars": 2,
+"topics": [
+"ai-agents",
+"claude-code",
+"cli",
+"codex",
+"coding-agent",
+"isolation",
+"reproducibility",
+"typescript"
+],
+"url": "https://github.com/shimpeiws/yuurei"
 },
 "shinyobjectz/raea": {
 "archived": false,
