@@ -1941,6 +1941,44 @@
 ],
 "url": "https://github.com/byjameson/stream-finetune"
 },
+"cabloy/cabloy": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm create cabloy@latest",
+"npm run init",
+"npm run db:reset",
+"npm run dev",
+"npm run tsc",
+"npm run test",
+"npm run build"
+],
+"description": "Cabloy is a Node.js fullstack framework for AI-native vibe coding and spec-driven development, with agent-driven business automation through MCP.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796564608.2349708,
+"full": "cabloy/cabloy",
+"homepage": "https://cabloy.com",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-06T13:18:39Z",
+"stack": [
+"Node.js"
+],
+"stars": 987,
+"topics": [
+"framework",
+"full-stack",
+"fullstack",
+"nodejs",
+"spec-driven-development",
+"typescript",
+"vibe-coding"
+],
+"url": "https://github.com/cabloy/cabloy"
+},
 "cabreradtm/repdix-telegram-database-bot": {
 "archived": false,
 "branch": "main",
@@ -4727,6 +4765,39 @@
 ],
 "url": "https://github.com/furkanorbeyi/mcp-n8n-nvd-cve-security-feed"
 },
+"furkanorbeyi/mcp-n8n-remoteok-dev-jobs-feed": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST \"https://api.apify.com/v2/acts/furkan_orbeyi~remoteok-dev-jobs-feed/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN\" \\"
+],
+"description": "RemoteOK Structured Engineering Jobs & Salary Feed — Fast Zero-Browser Apify Actor, MCP Server & n8n Template",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796564608.0472744,
+"full": "furkanorbeyi/mcp-n8n-remoteok-dev-jobs-feed",
+"homepage": "https://apify.com/furkan_orbeyi/remoteok-dev-jobs-feed",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-06T12:27:40Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"automation",
+"claude-mcp",
+"json-api",
+"mcp-server",
+"n8n",
+"web-scraping"
+],
+"url": "https://github.com/furkanorbeyi/mcp-n8n-remoteok-dev-jobs-feed"
+},
 "furkanorbeyi/mcp-n8n-us-treasury-fx-rates": {
 "archived": false,
 "branch": "main",
@@ -7134,7 +7205,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795959307.2220798,
+"fetched": 1796564608.0595777,
 "full": "KRONVEX/kronvex-cli",
 "homepage": "https://kronvex.org/cli",
 "language": "JavaScript",
@@ -7778,6 +7849,47 @@
 ],
 "url": "https://github.com/Mesher589/paydlux"
 },
+"meshuoffice/meshu-oss": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cp src/.env.example src/.env",
+"docker compose up -d",
+"docker exec meshu-laravel-app composer install",
+"docker exec meshu-laravel-app php artisan key:generate",
+"docker exec meshu-laravel-app php artisan migrate --seed",
+"docker exec meshu-laravel-app mkdir -p storage/framework/cache/data storage/framework/views storage/framework/sessions storage/logs bootstrap/cache",
+"docker exec meshu-laravel-app chmod -R 777 storage bootstrap/cache"
+],
+"description": "特定の企業に運営を独占させない。中立な非営利技術コンソーシアム運営を目指す、オープンソースのB2B取引プラットフォーム。",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796564607.6112788,
+"full": "meshuoffice/MESHu-OSS",
+"homepage": "https://meshu.org",
+"language": "PHP",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-05T02:11:58Z",
+"stack": [
+"Docker",
+"Docker Compose",
+"PHP"
+],
+"stars": 0,
+"topics": [
+"agplv3",
+"b2b",
+"docker",
+"edi",
+"japan",
+"laravel",
+"open-source",
+"order-management"
+],
+"url": "https://github.com/meshuoffice/MESHu-OSS"
+},
 "microsoft/copilot-sdk": {
 "archived": false,
 "branch": "main",
@@ -8417,6 +8529,39 @@
 "dsh"
 ],
 "url": "https://github.com/modelflare-ai/AnyModelBot"
+},
+"mohamedaminehamdi/agents-wrapped": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y https://github.com/mohamedaminehamdi/agents-wrapped/releases/latest/download/agents-wrapped.tgz",
+"npx -y https://github.com/mohamedaminehamdi/agents-wrapped/releases/latest/download/agents-wrapped.tgz keep-logs"
+],
+"description": "Your year with AI coding agents as a story of shareable cards. Reads the logs Claude Code and Codex already keep on your machine. Nothing leaves your laptop.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796564607.5082903,
+"full": "mohamedaminehamdi/agents-wrapped",
+"homepage": "",
+"language": "HTML",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-06T13:19:26Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude-code",
+"cli",
+"codex",
+"developer-tools",
+"wrapped",
+"year-in-review"
+],
+"url": "https://github.com/mohamedaminehamdi/agents-wrapped"
 },
 "morganlinton/beautifulrust": {
 "archived": false,
@@ -10691,6 +10836,40 @@
 ],
 "url": "https://github.com/plandex-ai/plandex"
 },
+"pokushko/evonova-causal-guard": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -e .",
+"pip install pytest ruff"
+],
+"description": "Zero-dependency Pearl do-calculus DAG verifier, Tabu memory archive, and multi-agent debate arbiter for curbing LLM causal hallucinations.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796564608.1161854,
+"full": "pokushko/evonova-causal-guard",
+"homepage": "https://pokushko.github.io",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-23T13:17:15Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-resilience",
+"causal-inference",
+"do-calculus",
+"evonova-labs",
+"hallucination-guard",
+"multi-agent-debate",
+"neuro-symbolic",
+"pearl-dag"
+],
+"url": "https://github.com/pokushko/evonova-causal-guard"
+},
 "pqthangv/autointernshipclaude": {
 "archived": false,
 "branch": "main",
@@ -11261,15 +11440,15 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1795959307.1633904,
+"fetched": 1796564607.4547725,
 "full": "refactorroom/bot-team-loop-engineering",
 "homepage": "",
 "language": null,
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-29T09:12:11Z",
+"pushed": "2026-12-01T04:31:34Z",
 "stack": [],
-"stars": 0,
+"stars": 2,
 "topics": [],
 "url": "https://github.com/refactorroom/bot-team-loop-engineering"
 },
@@ -11429,6 +11608,32 @@
 "typescript"
 ],
 "url": "https://github.com/rim-platform/rim-ui"
+},
+"rindig/icm-architect": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1796564607.3430681,
+"full": "RinDig/icm-architect",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-10-24T02:19:43Z",
+"stack": [
+"Python"
+],
+"stars": 6718,
+"topics": [],
+"url": "https://github.com/RinDig/icm-architect"
 },
 "rociiu/talorys": {
 "archived": false,
@@ -13737,6 +13942,34 @@
 "topics": [],
 "url": "https://github.com/TVD2100/sagaai-platform"
 },
+"tym83/agent-proof": {
+"archived": false,
+"branch": "main",
+"commands": [
+"gh release download v0.4.0 --repo tym83/agent-proof --pattern 'agent-proof_0.4.0_darwin_arm64'",
+"gh attestation verify agent-proof_0.4.0_darwin_arm64 --repo tym83/agent-proof",
+"claude plugin marketplace add tym83/agent-proof",
+"claude plugin install agent-proof@agent-proof"
+],
+"description": "Make AI coding agents prove their work: CI-enforced acceptance, anti-cheating test checks, a Claude Code plugin and principles for design, code, tests and security",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796564607.3827863,
+"full": "tym83/agent-proof",
+"homepage": "",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-05T09:29:22Z",
+"stack": [
+"Go",
+"Make"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/tym83/agent-proof"
+},
 "tym83/claude-dashboard": {
 "archived": false,
 "branch": "main",
@@ -14369,6 +14602,45 @@
 "coding-agent"
 ],
 "url": "https://github.com/w01fb0ss/PiBot"
+},
+"wangdada8208/finhot-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node examples/mcp-demo.mjs",
+"python3 examples/mcp-python.py",
+"python3 examples/rest-demo.py",
+"python3 examples/selected-mirror.py --state /tmp/finhot-selected-mirror.json",
+"python3 examples/watchlist-alerts.py --q Nvidia --state /tmp/finhot-nvidia-watchlist.json",
+"python3 examples/hot-topics-minimal.py --lang en --limit 5",
+"python3 examples/story-lifecycle.py --state /tmp/finhot-story-lifecycle.json",
+"python3 examples/agent-discovery-audit.py",
+"claude mcp add --transport http finhot https://finhot.wangdada8208.xyz/api/mcp"
+],
+"description": "Free remote MCP server, REST API v1, llms.txt & bilingual RSS feeds for FinHot — China & global financial market intelligence",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796564607.4503367,
+"full": "wangdada8208/finhot-mcp",
+"homepage": "https://finhot.wangdada8208.xyz/en",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-06T13:16:42Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"china-finance",
+"claude",
+"cursor",
+"finance-api",
+"financial-data",
+"financial-news",
+"fintech"
+],
+"url": "https://github.com/wangdada8208/finhot-mcp"
 },
 "wangzan101/mika": {
 "archived": false,
