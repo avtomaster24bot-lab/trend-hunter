@@ -3128,6 +3128,39 @@
 ],
 "url": "https://github.com/dalby-md/OKF-Todo"
 },
+"danielwh2/sprite-stacking": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add danielwh2/sprite-stacking",
+"python3 skills/sprite-stacking/scripts/views_to_slices.py views.png slices.png \\",
+"python3 tests/check.py"
+],
+"description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796614693.2012208,
+"full": "danielwh2/sprite-stacking",
+"homepage": "",
+"language": "HTML",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T19:43:57Z",
+"stack": [],
+"stars": 1616,
+"topics": [
+"agent-skills",
+"claude-code",
+"codex",
+"cursor",
+"fake-3d",
+"gamedev",
+"pixel-art",
+"sprite-stacking"
+],
+"url": "https://github.com/danielwh2/sprite-stacking"
+},
 "dansugc/reverse-engineer-marketing": {
 "archived": false,
 "branch": "main",
@@ -5207,6 +5240,40 @@
 ],
 "url": "https://github.com/GeminiGeorge22/agent-arena-sdk"
 },
+"gewumind/gewumind-boot": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export SPRING_DATASOURCE_USERNAME=root",
+"export SPRING_DATASOURCE_PASSWORD='你的数据库密码'",
+"mvn clean package -DskipTests",
+"bash scripts/start.sh",
+"java -jar target/gewumind-boot-app.jar --spring.profiles.active=online",
+"bash scripts/start.sh --dev",
+"mvn spring-boot:run",
+"bash scripts/stop.sh          # 必须先停：实例运行期间覆盖 fat jar 会让运行中的实例 404",
+"bash scripts/build-dist.sh    # → dist/gewumind-boot-app-<版本>.tar.gz + .zip",
+"curl -X POST http://localhost:9089/system/ai-keys/save \\"
+],
+"description": "AI 驱动的低代码后端容器 / AI-driven low-code backend container",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796614693.3000975,
+"full": "gewumind/gewumind-boot",
+"homepage": "",
+"language": "MAXScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-16T09:38:50Z",
+"stack": [
+"Java",
+"MAXScript"
+],
+"stars": 3,
+"topics": [],
+"url": "https://github.com/gewumind/gewumind-boot"
+},
 "gfirik/pas-agent": {
 "archived": false,
 "branch": "main",
@@ -5775,6 +5842,33 @@
 "codex-plugin"
 ],
 "url": "https://github.com/haydenschmitty/floorplan"
+},
+"hazel-comet-87-8484/second-opinion-desk": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 run.py \"中小企業が生成AIを導入するとき、投資対効果が最も高いのはどの業務からか\"",
+"python3 run.py --demo            # built-in sample question (above)",
+"python3 run.py \"Will the Bank of Japan raise rates in December 2026?\"",
+"source type, cited figures, cross-source corroboration"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796614693.4908915,
+"full": "hazel-comet-87-8484/second-opinion-desk",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-11-30T00:20:29Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/hazel-comet-87-8484/second-opinion-desk"
 },
 "henadzh/airpulsar-mcp": {
 "archived": false,
@@ -7411,17 +7505,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796009636.887596,
+"fetched": 1796614693.2180853,
 "full": "kubai087/kubai-icons",
 "homepage": "https://icons.kubai.design",
 "language": "JavaScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-11-29T10:20:12Z",
+"pushed": "2026-12-05T08:01:06Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1493,
+"stars": 1827,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -8278,6 +8372,10 @@
 "grok-bot"
 ],
 "url": "https://github.com/milind-soni/OpenMausBot"
+},
+"mininglamp-ai/octo": {
+"fetched": 1796614692.902134,
+"ok": false
 },
 "mir-ashiq/canvix": {
 "archived": false,
@@ -12696,6 +12794,26 @@
 ],
 "url": "https://github.com/Skyvern-AI/skyvern"
 },
+"smart-remote-gigs/ai-video-credit-budgeting": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Unit economics, credit-burn math, and retry budgeting tables for AI video generation workflows (Runway Gen-4.5, Gen-4 Turbo, Kling, and Pika).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796614693.2877126,
+"full": "Smart-Remote-Gigs/ai-video-credit-budgeting",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-07T02:12:47Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Smart-Remote-Gigs/ai-video-credit-budgeting"
+},
 "smhanov/laconic": {
 "archived": false,
 "branch": "main",
@@ -13477,6 +13595,10 @@
 "post-training"
 ],
 "url": "https://github.com/Ta0p1/ResolveLab"
+},
+"tanramisu/tanramisu-platform": {
+"fetched": 1796614692.960396,
+"ok": false
 },
 "tariqosmani/smai-leadgen": {
 "archived": false,
@@ -15478,6 +15600,41 @@
 "stars": 6848,
 "topics": [],
 "url": "https://github.com/x402-foundation/x402"
+},
+"xgbtxy/ap": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/xgbtxy/ap/main/install.sh | sh"
+],
+"description": "Zero-dependency pure-Rust 37-tool MCP server (io.github.xgbtxy/ap), CLI & Antigravity plugin — AST read/edit, FTS5 log sieve, headless CDP QA & Win32 sandbox.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796614693.5346034,
+"full": "xgbtxy/ap",
+"homepage": "https://xgbtxy.github.io/",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-07T03:19:40Z",
+"stack": [
+"Node.js",
+"Docker",
+"Rust"
+],
+"stars": 2,
+"topics": [
+"agent-skills",
+"ai-agents",
+"antigravity",
+"antigravity-plugin",
+"claude-code",
+"codex",
+"coding-agent",
+"context-engineering"
+],
+"url": "https://github.com/xgbtxy/ap"
 },
 "xinatian/mroffice": {
 "archived": false,
