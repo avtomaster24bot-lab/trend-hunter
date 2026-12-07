@@ -7167,6 +7167,30 @@
 ],
 "url": "https://github.com/keptlive/vin-mcp"
 },
+"kestrelmoss/eu-vat-validator": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST https://evaluative-windbreak--eu-vat-validator-mcp.apify.actor/mcp \\"
+],
+"description": "MCP server to validate EU VAT numbers via the official EU VIES service. MIT license.",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796629664.5398579,
+"full": "kestrelmoss/eu-vat-validator",
+"homepage": "",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-07T07:42:15Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/kestrelmoss/eu-vat-validator"
+},
 "kgluszczyk/mac-studio-local-agent-bench": {
 "archived": false,
 "branch": "main",
@@ -7262,6 +7286,41 @@
 "json-rpc"
 ],
 "url": "https://github.com/khoap1220-hue/a2a-registry-bridge-mcp"
+},
+"khoap1220-hue/mcp-tool-guard": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills@latest add khoap1220-hue/mcp-tool-guard",
+"uvx --from https://github.com/khoap1220-hue/mcp-tool-guard/releases/latest/download/mcp_tool_guard-1.0.0-py3-none-any.whl mcp-tool-guard"
+],
+"description": "Zero-dependency security scanner, GitHub Action & Agent Skill for Claude Code, Cursor & MCP servers — catch leaked keys, npx -y rug-pulls & prompt injection offline in <50ms.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796629664.6556718,
+"full": "khoap1220-hue/mcp-tool-guard",
+"homepage": "https://khoaphan.dev/mcp/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-07T07:06:48Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"a2a",
+"agent-skills",
+"ai-security",
+"claude-code",
+"cursor",
+"devsecops",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/khoap1220-hue/mcp-tool-guard"
 },
 "khorshedobs/macos-php-laravel-toolkit": {
 "archived": false,
