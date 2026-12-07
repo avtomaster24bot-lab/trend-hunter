@@ -1085,6 +1085,67 @@
 ],
 "url": "https://github.com/AlienatedAliens/epistemic-guard"
 },
+"andrewngcanton-gif/mcp-superassistant-g": {
+"archived": false,
+"branch": "custom",
+"commands": [
+"npx -y @srbhptl39/mcp-superassistant-proxy@0.1.9 --config ./mcp-config.json --outputTransport sse --port 3006"
+],
+"description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796658358.2083278,
+"full": "andrewngcanton-gif/MCP-SuperAssistant-G",
+"homepage": "",
+"language": "TypeScript",
+"license": "GPL-3.0",
+"ok": true,
+"pushed": "2026-12-07T03:53:46Z",
+"stack": [
+"Node.js"
+],
+"stars": 600,
+"topics": [
+"ai-agent",
+"aistudio",
+"argon",
+"assistant",
+"carbon",
+"chrome-extension",
+"coding-agent",
+"gemini"
+],
+"url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G"
+},
+"andrewyng/openworker": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install @openworkerai/harness-sdk",
+"bash packaging/setup_dev_env.sh",
+"cd surfaces/gui",
+"npm install",
+"npm run dev        # browser UI on the Vite dev port"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796658358.9367702,
+"full": "andrewyng/openworker",
+"homepage": "http://openworker.com",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-07T05:23:34Z",
+"stack": [
+"Python"
+],
+"stars": 21837,
+"topics": [],
+"url": "https://github.com/andrewyng/openworker"
+},
 "andreykholomeev/apify-jobs-and-willhaben-scrapers": {
 "archived": false,
 "branch": "main",
@@ -3240,6 +3301,46 @@
 ],
 "url": "https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG"
 },
+"dataxplore19/google-news-api-node": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"export APIFY_TOKEN=\"your_apify_token\"",
+"node news.js openai --timeframe 1d --max 10 --full-text",
+"export TELEGRAM_TOKEN=\"your_bot_token\"",
+"export TELEGRAM_CHAT_ID=\"your_chat_id\""
+],
+"description": "Google News API for Node.js: search news by keyword, country or date range, get real article URLs and full text, export to CSV, Telegram alerts for new articles.",
+"env": [
+"APIFY_TOKEN",
+"TELEGRAM_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796658359.5296931,
+"full": "dataxplore19/google-news-api-node",
+"homepage": "https://apify.com/data_xplorer/google-news-scraper-fast?fpr=6vi1cs",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-02T13:35:45Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"apify",
+"brand-monitoring",
+"google-news",
+"google-news-api",
+"javascript",
+"media-monitoring",
+"news-api",
+"news-scraper"
+],
+"url": "https://github.com/dataxplore19/google-news-api-node"
+},
 "daveebbelaar/bama": {
 "archived": false,
 "branch": "main",
@@ -3485,6 +3586,40 @@
 "model-context-protocol"
 ],
 "url": "https://github.com/developerz-ai/db-mcp-gateway"
+},
+"dietrichgebert/ponytail": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1796658358.1815948,
+"full": "DietrichGebert/ponytail",
+"homepage": "https://ponytail.dev",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-22T02:31:58Z",
+"stack": [
+"Node.js"
+],
+"stars": 206415,
+"topics": [
+"agent-skills",
+"ai-agents",
+"claude",
+"claude-code",
+"claude-code-plugin",
+"cursor-rules",
+"developer-tools",
+"llm"
+],
+"url": "https://github.com/DietrichGebert/ponytail"
 },
 "different-ai/openmessageboard": {
 "archived": false,
@@ -3962,39 +4097,8 @@
 "url": "https://github.com/EL4CTEO/fast-anything"
 },
 "elderrampart/automatic1111-local-ai": {
-"archived": false,
-"branch": "main",
-"commands": [],
-"description": "Automatic1111 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.6.1).",
-"env": [],
-"envfile": "",
-"fallback": [
-"python -m venv .venv",
-"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
-"pip install -e ."
-],
-"fetched": 1796025337.36649,
-"full": "elderrampart/automatic1111-local-ai",
-"homepage": "",
-"language": "Python",
-"license": "MIT",
-"ok": true,
-"pushed": "2026-11-30T03:29:41Z",
-"stack": [
-"Python"
-],
-"stars": 409,
-"topics": [
-"automatic1111",
-"automatic1111-2026",
-"automatic1111-installer",
-"automatic1111-local-ai",
-"automatic1111-portable",
-"automatic1111-pro",
-"automatic1111-setup",
-"automatic1111-windows"
-],
-"url": "https://github.com/elderrampart/automatic1111-local-ai"
+"fetched": 1796658358.4203863,
+"ok": false
 },
 "elevenlabs/elevenlabs-mcp": {
 "archived": true,
@@ -5722,7 +5826,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796025337.3503432,
+"fetched": 1796658360.0235982,
 "full": "gregale-dev/mcp-server-typescript-oauth",
 "homepage": "https://gregale.dev",
 "language": "JavaScript",
@@ -5784,6 +5888,38 @@
 "stars": 13471,
 "topics": [],
 "url": "https://github.com/HackerNews/API"
+},
+"hailtrades/hailtrades-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http hailtrades https://hailtrades.com/mcp",
+"curl -s https://hailtrades.com/mcp \\",
+"curl 'https://hailtrades.com/api/v1/help?need=no%20power%20in%20half%20the%20house&location=Scarborough'",
+"curl 'https://hailtrades.com/api/v1/providers/search?trade=electrician&postal_code=M5V&emergency=true&limit=3'"
+],
+"description": "Hailtrades MCP server: emergency plumbers and electricians in Toronto/GTA (remote, no auth)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796658359.1582513,
+"full": "Hailtrades/hailtrades-mcp",
+"homepage": "https://hailtrades.com",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-06T14:45:17Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"local-services",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"open-data",
+"toronto"
+],
+"url": "https://github.com/Hailtrades/hailtrades-mcp"
 },
 "harrywalkr/dextrading-skills": {
 "archived": false,
@@ -6492,6 +6628,35 @@
 "stars": 54,
 "topics": [],
 "url": "https://github.com/Ipiano/gdb-mcp"
+},
+"isk4r1ot/pome": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install pome-verify",
+"pip install \"pome-verify[instrument]\"",
+"pip install git+https://github.com/PrimeIntellect-ai/toploc.git",
+"python -m pome.instrument.vllm_server \\",
+"python -m sglang.launch_server --model-path Qwen/Qwen3-8B --port 8000",
+"pip install -e \".[dev]\""
+],
+"description": "Proof of Model Execution: verifiable LLM inference protocol — vLLM/SGLang capture plugins, client-side verifier SDK, ~0% overhead. No secure hardware required.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796658359.5336301,
+"full": "Isk4R1oT/pome",
+"homepage": "",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-07T08:28:17Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/Isk4R1oT/pome"
 },
 "israelbh/ticktock-automation": {
 "fetched": 1796108679.939622,
@@ -8432,6 +8597,44 @@
 ],
 "url": "https://github.com/milind-soni/OpenMausBot"
 },
+"minglink/dsh-jailbreak-workflow": {
+"archived": false,
+"branch": "master",
+"commands": [
+"npx -y @minglink/dsh-jailbreak-workflow mcp",
+"npx -y @minglink/dsh-jailbreak-workflow studio",
+"npx -y @minglink/dsh-jailbreak-workflow import ./破甲制作.wflite.zip",
+"npx -y @minglink/dsh-jailbreak-workflow seed --force",
+"npx -y @minglink/dsh-jailbreak-workflow sync-skills",
+"npx -y @minglink/dsh-jailbreak-workflow setup all"
+],
+"description": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796658359.8610306,
+"full": "Minglink/dsh-jailbreak-workflow",
+"homepage": "",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-06T19:12:47Z",
+"stack": [
+"Node.js"
+],
+"stars": 2260,
+"topics": [
+"ai-agents",
+"ai-safety",
+"arxiv-research",
+"deepseek",
+"deepseek-harness",
+"dsh-plugin",
+"dsh-workflow-lite",
+"llm-evaluation"
+],
+"url": "https://github.com/Minglink/dsh-jailbreak-workflow"
+},
 "mininglamp-ai/octo": {
 "fetched": 1796614692.902134,
 "ok": false
@@ -8514,39 +8717,39 @@
 "commands": [
 "npx github:mocasus/unprompted",
 "npx skills add mocasus/unprompted",
-"npx github:mocasus/unprompted init-design --archetype atelier --with-tokens",
 "npx github:mocasus/unprompted audit ./src --strict",
+"npx github:mocasus/unprompted fix ./src --dry-run",
 "npx github:mocasus/unprompted audit ./src --gate",
-"npx github:mocasus/unprompted init-design --archetype ledger --with-tokens",
-"npx github:mocasus/unprompted validate-design ./DESIGN.md",
-"npx github:mocasus/unprompted extract-design ./reference.html",
-"npx github:mocasus/unprompted contrast --fg \"#8e96a4\" --bg \"#f6f3ec\"",
-"npx github:mocasus/unprompted init-hook"
+"npx github:mocasus/unprompted init-design --archetype atelier --with-tokens",
+"npx github:mocasus/unprompted init-design --archetype ledger --format tailwind",
+"npx github:mocasus/unprompted init-design --archetype press --format shadcn",
+"npx github:mocasus/unprompted --mode ask",
+"npx github:mocasus/unprompted --target . --agents qoder --mode after"
 ],
-"description": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+"description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796025337.3736582,
+"fetched": 1796658358.1796975,
 "full": "mocasus/unprompted",
-"homepage": "",
+"homepage": "https://mocasus.github.io/unprompted/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-30T05:36:29Z",
+"pushed": "2026-12-05T14:11:12Z",
 "stack": [
 "Node.js"
 ],
-"stars": 460,
+"stars": 707,
 "topics": [
+"accessibility",
 "agent-skills",
+"ai-agents",
 "anti-slop",
 "antigravity",
 "claude-code",
-"cursor-rules",
-"design-tokens",
-"hermes-agent",
-"openclaw"
+"codex",
+"cursor"
 ],
 "url": "https://github.com/mocasus/unprompted"
 },
@@ -9432,6 +9635,29 @@
 ],
 "url": "https://github.com/network-user/DotLearn"
 },
+"neurosymbolic-ai/symbolic-ai-engines": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 examples/symbolic_engines_stdlib_suite.py",
+"python3 examples/agm_belief_revision_jtms.py"
+],
+"description": "Symbolic AI Engines & Formal Logics — Engineering comparison, Big-O complexity & runnable examples across Datalog (Souffle, CozoDB), Prolog, ASP (Clingo), SAT/SMT (Z3, cvc5), Rete/Phreak (Drools), OWL/SHACL Triple Stores, E-Graphs (egglog), PDDL, Lean 4 & AGM Belief Revision.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796658359.8703806,
+"full": "neurosymbolic-ai/symbolic-ai-engines",
+"homepage": "",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-07T12:15:20Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/neurosymbolic-ai/symbolic-ai-engines"
+},
 "nexu-io/opengame": {
 "archived": false,
 "branch": "main",
@@ -9791,6 +10017,35 @@
 "transformers"
 ],
 "url": "https://github.com/NVIDIA/Megatron-LM"
+},
+"nzdsf2-gif/relayshield": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "RelayShield — AI-native identity protection platform",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -r requirements.txt"
+],
+"fetched": 1796658358.5784948,
+"full": "nzdsf2-gif/relayshield",
+"homepage": "",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-07T13:10:50Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"gemini-cli-extension"
+],
+"url": "https://github.com/nzdsf2-gif/relayshield"
 },
 "oathbreaker-ai/glm-5.3-abliterated": {
 "archived": false,
@@ -12192,39 +12447,8 @@
 "url": "https://github.com/s17anushka/tripwire"
 },
 "saffron-tundra/n8n-ai-workflow-local": {
-"archived": false,
-"branch": "main",
-"commands": [],
-"description": "N8N AI Workflow — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.4.9).",
-"env": [],
-"envfile": "",
-"fallback": [
-"python -m venv .venv",
-"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
-"pip install -e ."
-],
-"fetched": 1796025337.3459885,
-"full": "saffron-tundra/n8n-ai-workflow-local",
-"homepage": "",
-"language": "Python",
-"license": "MIT",
-"ok": true,
-"pushed": "2026-11-30T03:33:44Z",
-"stack": [
-"Python"
-],
-"stars": 187,
-"topics": [
-"n8n",
-"n8n-ai",
-"n8n-ai-2026",
-"n8n-ai-portable",
-"n8n-ai-windows",
-"n8n-ai-workflow",
-"n8n-ai-workflow-installer",
-"n8n-ai-workflow-local"
-],
-"url": "https://github.com/saffron-tundra/n8n-ai-workflow-local"
+"fetched": 1796658359.2873313,
+"ok": false
 },
 "salespeak-ai/inbox-envoy": {
 "archived": false,
@@ -12753,11 +12977,11 @@
 "npx @sinamoohammadi/mcp-probe inspect --transport stdio --command node --args server.js",
 "npx @sinamoohammadi/mcp-probe inspect --transport http --url http://localhost:3000/mcp"
 ],
-"description": "",
+"description": "Production-grade MCP server testing, security auditing, diagnostics, and performance profiling toolkit for Node.js and TypeScript.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796025338.0534904,
+"fetched": 1796658359.2923198,
 "full": "SinaMohammadi/mcp-probe",
 "homepage": "",
 "language": "TypeScript",
@@ -12768,7 +12992,16 @@
 "Node.js"
 ],
 "stars": 0,
-"topics": [],
+"topics": [
+"developer-tools",
+"mcp",
+"mcp-inspector",
+"mcp-security",
+"mcp-security-scanner",
+"mcp-security-testing",
+"mcp-server",
+"mcp-testing"
+],
 "url": "https://github.com/SinaMohammadi/mcp-probe"
 },
 "skalaskalolaz/llama-runner": {
@@ -13772,6 +14005,47 @@
 "topics": [],
 "url": "https://github.com/temporal-community/temporal-ai-mcp-gateway"
 },
+"tenurehq/orgforge": {
+"archived": false,
+"branch": "main",
+"commands": [
+"docker compose up",
+"python post_sim_artifacts.py",
+"docker compose up mongodb orgforge",
+"pip install crewai boto3 openai"
+],
+"description": "Synthetic corporate dataset generator for AI agent evaluation.",
+"env": [
+"ANTHROPIC_API_KEY",
+"GEMINI_API_KEY",
+"GROQ_API_KEY",
+"OLLAMA_BASE_URL",
+"OPENAI_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796658359.0446305,
+"full": "tenurehq/orgforge",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-06-22T13:33:48Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose"
+],
+"stars": 26,
+"topics": [
+"corpus-generator",
+"deterministic-ai",
+"enterprise-data",
+"enterprise-datasets",
+"synthetic-dataset-generation"
+],
+"url": "https://github.com/tenurehq/orgforge"
+},
 "the-devops-daily/do-sandbox-coding-agent": {
 "archived": false,
 "branch": "main",
@@ -13819,7 +14093,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796025337.4699743,
+"fetched": 1796658358.8922153,
 "full": "theBigGavin/agent-office-wars",
 "homepage": "",
 "language": "JavaScript",
@@ -13830,7 +14104,16 @@
 "Node.js"
 ],
 "stars": 0,
-"topics": [],
+"topics": [
+"agent-orchestration",
+"ai-agent",
+"claude-code",
+"dashboard",
+"hermes",
+"local-first",
+"multi-agent",
+"pixel-art"
+],
 "url": "https://github.com/theBigGavin/agent-office-wars"
 },
 "thebiggavin/open-source-growth-kit": {
@@ -13971,6 +14254,37 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/thinkmine/Kobo"
+},
+"thooooooo/deeper-question-api": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl \"https://game.dientuductho.com/api/question\""
+],
+"description": "Free bilingual (English/Vietnamese) deep conversation questions API. No auth, CORS enabled, JSON. Like catfact.ninja for questions",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796658358.8087118,
+"full": "Thooooooo/deeper-question-api",
+"homepage": "https://game.dientuductho.com/api",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-07T14:58:28Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"api",
+"bilingual",
+"conversation-starters",
+"cors",
+"free-api",
+"icebreakers",
+"json-api",
+"llms-txt"
+],
+"url": "https://github.com/Thooooooo/deeper-question-api"
 },
 "threatdefence/agentic-attack-detections": {
 "archived": false,
@@ -15302,6 +15616,35 @@
 "topics": [],
 "url": "https://github.com/webmachinelearning/webmcp"
 },
+"webofrussia/financial-news-sentiment": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Набор данных для анализа тональности финансовых новостей ",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796658358.250469,
+"full": "WebOfRussia/financial-news-sentiment",
+"homepage": "",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2022-09-10T14:53:23Z",
+"stack": [],
+"stars": 24,
+"topics": [
+"crowdsourcing",
+"financial-news",
+"news",
+"russian-language",
+"sentiment-analysis",
+"stock-analysis",
+"stock-price-prediction",
+"toloka"
+],
+"url": "https://github.com/WebOfRussia/financial-news-sentiment"
+},
 "whale0yep-ai/relayrouter-api-quickstart": {
 "archived": false,
 "branch": "main",
@@ -15606,6 +15949,45 @@
 "step"
 ],
 "url": "https://github.com/wrong-nebula/forma"
+},
+"wrong-nebula/sculta": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'",
+"cargo build --release",
+"npm install sculta-3d          # JS/TS ESM + WASM library + CLI + MCP server",
+"npx -y sculta-3d eval --strict --out part.glb script.sculta",
+"npx -y -p sculta-3d sculta-mcp  # stdio MCP server"
+],
+"description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796658358.1833456,
+"full": "wrong-nebula/sculta",
+"homepage": "",
+"language": "Rust",
+"license": "GPL-3.0",
+"ok": true,
+"pushed": "2026-12-07T13:45:15Z",
+"stack": [
+"Node.js",
+"Docker",
+"Rust"
+],
+"stars": 12358,
+"topics": [
+"3d",
+"3mf",
+"ai-agents",
+"cad",
+"gltf",
+"mcp",
+"rust",
+"step"
+],
+"url": "https://github.com/wrong-nebula/sculta"
 },
 "wtfwhs/tengu-decoded": {
 "archived": false,
@@ -16169,13 +16551,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796025337.353582,
+"fetched": 1796658359.6127725,
 "full": "zhongweiv/ai-subscription-guide",
 "homepage": "https://zhongweiv.github.io/ai-subscription-guide/",
 "language": "HTML",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-30T06:53:02Z",
+"pushed": "2026-12-07T01:34:38Z",
 "stack": [],
 "stars": 0,
 "topics": [
