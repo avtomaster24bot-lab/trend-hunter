@@ -1085,6 +1085,78 @@
 ],
 "url": "https://github.com/AlienatedAliens/epistemic-guard"
 },
+"alvinxiao2/qianyuan-guard": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://qianyuan.ltd/install.sh | bash",
+"irm https://qianyuan.ltd/install.ps1 | iex",
+"python server.py                           $ python server.py"
+],
+"description": "Autonomous immune system & native lifecycle hooks for Claude Code, OpenClaw & Cursor — intercept errors fast, scrub secrets locally, and stop runaway token loops.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796706739.8198483,
+"full": "alvinxiao2/qianyuan-guard",
+"homepage": "https://qianyuan.ltd",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-07T15:41:29Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude-code",
+"cursor",
+"debugging",
+"developer-tools",
+"mcp",
+"openclaw"
+],
+"url": "https://github.com/alvinxiao2/qianyuan-guard"
+},
+"andrew-babo/muse4ai": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd desktop            # Node.js 22+, no native modules",
+"npm install",
+"npm test              # 1,243 tests",
+"npm run build && npm start",
+"npm run package:win   # Windows ZIP + installer inputs",
+"npm run package:linux # Linux x64 tar.gz (experimental)"
+],
+"description": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796706739.7034767,
+"full": "andrew-babo/muse4ai",
+"homepage": "https://muse4ai.andrewbabo.com",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-08T03:55:17Z",
+"stack": [
+"Node.js"
+],
+"stars": 1233,
+"topics": [
+"agent-skills",
+"ai-agents",
+"ai-employees",
+"ai-workforce",
+"automation",
+"cli",
+"desktop-app",
+"electron"
+],
+"url": "https://github.com/andrew-babo/muse4ai"
+},
 "andrewngcanton-gif/mcp-superassistant-g": {
 "archived": false,
 "branch": "custom",
@@ -6298,6 +6370,42 @@
 ],
 "url": "https://github.com/hermoso-ai/hermoso"
 },
+"himanshu748/llama-index-llms-gmicloud": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install llama-index-llms-gmicloud",
+"pip install -e .",
+"uv sync --group dev",
+"uv run ruff check .",
+"uv run pytest"
+],
+"description": "LlamaIndex LLM integration for GMI Cloud inference",
+"env": [
+"GMI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796706739.8773665,
+"full": "himanshu748/llama-index-llms-gmicloud",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-27T03:13:44Z",
+"stack": [
+"Python",
+"Make"
+],
+"stars": 0,
+"topics": [
+"gmi-cloud",
+"llamaindex",
+"llm",
+"python"
+],
+"url": "https://github.com/himanshu748/llama-index-llms-gmicloud"
+},
 "himanshu748/n8n-nodes-gmicloud": {
 "archived": false,
 "branch": "main",
@@ -7349,6 +7457,48 @@
 ],
 "url": "https://github.com/juw12/state-of-mcp-servers"
 },
+"kadharmfn/forecast-fork": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"cp .env.example .env   # fill in Google Maps key + AWS credentials/Bedrock API key",
+"npm run dev             # stdio MCP server — for Claude Desktop, MCP Inspector",
+"npm run smoke:weather -- \"Chennai, India\"        # geocode + weather only, no Bedrock needed",
+"npm run smoke:restaurants -- \"Chennai, India\"    # + Google Places search, no Bedrock needed",
+"npm run smoke -- \"Chennai, India\"                # full pipeline incl. restaurant chaining, needs Bedrock",
+"npm run demo:weather-impact -- \"Chennai, India\"  # weather-aware vs. weather-blind side-by-side, needs Bedrock",
+"npm run smoke:session -- \"Chennai, India\"        # remember_preference → get → refine, needs Bedrock",
+"npm run http   # Streamable HTTP transport at http://localhost:8787/mcp — leave this running",
+"npm run inspect"
+],
+"description": "MCP server that recommends what to eat right now from live location and weather, reasoning with Claude on Amazon Bedrock. Built for Alexa+.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796706739.760605,
+"full": "kadharmfn/forecast-fork",
+"homepage": "https://kadhar.dev/projects#open-source",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-08T02:56:22Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"alexa",
+"amazon-bedrock",
+"claude",
+"food",
+"llm-agents",
+"mcp",
+"model-context-protocol",
+"typescript"
+],
+"url": "https://github.com/kadharmfn/forecast-fork"
+},
 "kajaljainkj/mcp-notes": {
 "archived": false,
 "branch": "main",
@@ -7541,6 +7691,36 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/kestrelmoss/eu-vat-validator"
+},
+"kftam7/data4agents-client": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -r requirements.txt",
+"npx @modelcontextprotocol/inspector \\",
+"python3 /absolute/path/to/data4agents-client/mcp_server.py",
+"npx @modelcontextprotocol/inspector --cli \\",
+"python3 /absolute/path/to/data4agents-client/mcp_server.py \\"
+],
+"description": "MCP client for data4agents services",
+"env": [
+"DATA4AGENTS_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796706739.8993642,
+"full": "kftam7/data4agents-client",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-01T11:31:49Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/kftam7/data4agents-client"
 },
 "kgluszczyk/mac-studio-local-agent-bench": {
 "archived": false,
@@ -15971,6 +16151,41 @@
 "toloka"
 ],
 "url": "https://github.com/WebOfRussia/financial-news-sentiment"
+},
+"wechat-numbshark/xrelaybot-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -s https://xrelaybot.com/mcp \\"
+],
+"description": "Remote & stdio MCP Server for XRelayBot — connect your archived X (Twitter) long posts, AI summaries, 2T transcripts & visual mindmaps to Claude, Cursor & AI Agents",
+"env": [
+"XRELAY_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796706739.7642176,
+"full": "wechat-numbshark/xrelaybot-mcp",
+"homepage": "https://xrelaybot.com",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-08T03:32:48Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"bookmarks",
+"claude",
+"cursor",
+"knowledge-base",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"remote-mcp"
+],
+"url": "https://github.com/wechat-numbshark/xrelaybot-mcp"
 },
 "whale0yep-ai/relayrouter-api-quickstart": {
 "archived": false,
