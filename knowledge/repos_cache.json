@@ -7253,6 +7253,36 @@
 ],
 "url": "https://github.com/janhq/jan"
 },
+"jayakrishna123/ai-smart-assistant": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m uvicorn app.main:app --reload",
+"python -m venv venv",
+"python -m pip install -r requirements.txt",
+"python -m compileall -q app",
+"python -m app.mcp.client"
+],
+"description": "Intelligent AI assistant using FastAPI, LangChain, LangGraph and Google Gemini",
+"env": [
+"GOOGLE_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796755774.003091,
+"full": "jayakrishna123/ai-smart-assistant",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-08T18:10:35Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/jayakrishna123/ai-smart-assistant"
+},
 "john201-del/phrasesplice": {
 "archived": false,
 "branch": "main",
@@ -8870,6 +8900,40 @@
 "local-llm"
 ],
 "url": "https://github.com/maziyarpanahi/openmed"
+},
+"mcpview/mcpview": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install @mcpview/server",
+"deno add jsr:@mcpview/server"
+],
+"description": "A Deno-first TypeScript framework for building Model Context Protocol (MCP) servers, compatible with Node.js.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796755774.077474,
+"full": "mcpview/mcpview",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-05T13:09:24Z",
+"stack": [
+"Deno",
+"Node.js"
+],
+"stars": 2,
+"topics": [
+"deno",
+"mcp",
+"mcp-apps",
+"mcp-server",
+"model-context-protocol",
+"nodejs",
+"typescript"
+],
+"url": "https://github.com/mcpview/mcpview"
 },
 "mdiri-ai/soduwork": {
 "archived": false,
@@ -12910,6 +12974,40 @@
 "topics": [],
 "url": "https://github.com/RinDig/icm-architect"
 },
+"rishavm713-create/token-zombie": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude plugin marketplace add rishavm713-create/token-zombie && claude plugin install token-zombie@token-zombie"
+],
+"description": "Local-first Claude Code plugin by Rishav Mishra: trims noisy tool output without hiding errors, warns before a chat gets expensive, saves your place for the next chat. Apache 2.0, no analytics.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796755774.033461,
+"full": "rishavm713-create/token-zombie",
+"homepage": "https://rishavm713-create.github.io/token-zombie/",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-08T18:40:35Z",
+"stack": [
+"Node.js",
+"Python"
+],
+"stars": 1,
+"topics": [
+"agent-workflow",
+"ai-agents",
+"ai-coding",
+"anthropic",
+"claude",
+"claude-code",
+"claude-code-hooks",
+"claude-code-mod"
+],
+"url": "https://github.com/rishavm713-create/token-zombie"
+},
 "rociiu/talorys": {
 "archived": false,
 "branch": "main",
@@ -14645,6 +14743,40 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/tariqosmani/smai-leadgen"
+},
+"team-telnyx/telnyx-contact-center-shared": {
+"archived": false,
+"branch": "master",
+"commands": [
+"yarn install",
+"cp sample.env .env.local",
+"yarn ensure:pg",
+"yarn dev",
+"cp docker/production/sample.env docker/production/.env",
+"curl http://localhost:3000/api/health"
+],
+"description": "Shared clone of telnyx-contact-center",
+"env": [
+"APP_BASE_URL",
+"NEXTAUTH_SECRET",
+"TELNYX_API_KEY",
+"WS_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796755774.0059807,
+"full": "team-telnyx/telnyx-contact-center-shared",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-07T20:28:22Z",
+"stack": [
+"Node.js"
+],
+"stars": 16,
+"topics": [],
+"url": "https://github.com/team-telnyx/telnyx-contact-center-shared"
 },
 "technobonal/mcpmultiagentsresearch": {
 "archived": false,
