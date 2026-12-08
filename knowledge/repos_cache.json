@@ -155,7 +155,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796089764.760038,
+"fetched": 1796694574.3878033,
 "full": "aapd-studio/omnideck-mcp",
 "homepage": "https://omnideck.cc",
 "language": "JavaScript",
@@ -1189,6 +1189,38 @@
 ],
 "url": "https://github.com/AndreyKholomeev/apify-jobs-and-willhaben-scrapers"
 },
+"ankita37105/openai-compatible-api-gateways": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Sourced comparison of OpenAI-compatible LLM API gateways (2026): OpenRouter, Requesty, Portkey, LiteLLM, Together, Groq, Anthropic/OpenAI direct, APIClaw. Flat-rate vs per-token. Maintained by the APIClaw team.",
+"env": [
+"ANTHROPIC_BASE_URL",
+"OPENAI_API_BASE"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796694572.5576382,
+"full": "ankita37105/openai-compatible-api-gateways",
+"homepage": "https://apiclaw.biz",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-10-26T07:29:38Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-api",
+"ai-coding",
+"api-gateway",
+"claude-api",
+"claude-code",
+"cline",
+"cursor",
+"flat-rate-api"
+],
+"url": "https://github.com/ankita37105/openai-compatible-api-gateways"
+},
 "anthropics/claude-code": {
 "archived": false,
 "branch": "main",
@@ -1547,6 +1579,43 @@
 ],
 "url": "https://github.com/Arvo-AI/aurora"
 },
+"arwidcool/betterspice": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd ui",
+"npm install",
+"npm run dev            # http://localhost:5173",
+"npm run tauri dev",
+"python tools/test/run_tier.py quick"
+],
+"description": "Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796694574.012544,
+"full": "arwidcool/BetterSPICE",
+"homepage": "https://bspicesim.com",
+"language": "Rust",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-06T11:43:34Z",
+"stack": [
+"Rust"
+],
+"stars": 561,
+"topics": [
+"analog",
+"circuit-simulation",
+"circuit-simulator",
+"eda",
+"electrical-engineering",
+"electronics",
+"kicad",
+"ltspice"
+],
+"url": "https://github.com/arwidcool/BetterSPICE"
+},
 "arxhr007/lxask": {
 "archived": false,
 "branch": "main",
@@ -1594,7 +1663,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796053650.630362,
+"fetched": 1796694572.5989382,
 "full": "arzicom/nodtestresult",
 "homepage": "",
 "language": null,
@@ -2713,40 +2782,40 @@
 "commands": [
 "cd desktop",
 "pnpm install --frozen-lockfile",
-"pnpm tauri:icon         # once: generates the app icons",
 "pnpm setup:native-deps  # macOS, once: downloads the FFmpeg framework",
 "pnpm tauri:dev          # run it",
-"pnpm tauri:build        # build the app bundle or installer",
+"pnpm tauri:build        # build the app bundle, installer or Linux packages",
 "npm i -g @clipy/cli",
 "export CLIPY_MODEL_PROVIDER=ollama",
 "export CLIPY_MODEL=qwen2.5:3b",
-"pnpm install"
+"pnpm install",
+"pnpm build"
 ],
-"description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+"description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796053650.6466486,
+"fetched": 1796694574.5281882,
 "full": "clipy-recorder/clipy",
 "homepage": "https://clipy.online",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-30T13:13:18Z",
+"pushed": "2026-12-07T23:42:18Z",
 "stack": [
 "Node.js",
 "Rust"
 ],
-"stars": 1660,
+"stars": 2117,
 "topics": [
 "agent-readable",
 "ai-agents",
+"ai-screen-recorder",
 "arec",
 "claude-code",
+"claude-code-plugin",
 "codex",
-"cursor",
-"local-first",
-"macos"
+"cursor"
 ],
 "url": "https://github.com/clipy-recorder/clipy"
 },
@@ -3537,7 +3606,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796089764.7517385,
+"fetched": 1796694572.599729,
 "full": "den-dw/claude-gpt",
 "homepage": "",
 "language": "Shell",
@@ -3680,6 +3749,38 @@
 "stars": 1,
 "topics": [],
 "url": "https://github.com/Dima120596/1C_ZIP"
+},
+"dimitrifourny/vibeos": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cargo xtask run                   # boot to the desktop in a QEMU window",
+"cargo xtask run --theme dark      # ... with the dark theme",
+"cargo xtask run --headless        # serial console only: a shell in your terminal",
+"cargo xtask run --ssh --ssh-key KEY.pub    # an ed25519 public key; then: ssh -p 2222 vibe@127.0.0.1",
+"cargo xtask screenshot out.png    # boot headless and save the screen",
+"cargo xtask test      # boot headless: kernel self-tests, then the userspace suite",
+"cargo xtask e2e       # boot headless: check screen pixels and injected input end to end",
+"cargo xtask fstest    # persistence across reboots and power cuts",
+"cargo test -p vibe-gfx    # host unit tests of a pure library (same for the others)"
+],
+"description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796694573.832222,
+"full": "DimitriFourny/vibeOS",
+"homepage": "",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-04T07:41:45Z",
+"stack": [
+"Rust"
+],
+"stars": 868,
+"topics": [],
+"url": "https://github.com/DimitriFourny/vibeOS"
 },
 "diygod/pinky": {
 "archived": false,
@@ -4095,6 +4196,45 @@
 "mcp"
 ],
 "url": "https://github.com/EL4CTEO/fast-anything"
+},
+"el4cteo/rust-blender-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g @el4cteo/rust-blender-mcp   # or: cargo install rust-blender-mcp",
+"claude mcp add --scope user blender -- rust-blender-mcp",
+"cargo build --release",
+"cargo test",
+"cargo test --release -p rust-blender-mcp --test e2e -- --ignored   # needs Blender"
+],
+"description": "Blender MCP, in Rust. 20x faster tool calls.",
+"env": [
+"BMCP_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796694574.4582286,
+"full": "EL4CTEO/rust-blender-mcp",
+"homepage": "",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-07T16:16:12Z",
+"stack": [
+"Rust"
+],
+"stars": 763,
+"topics": [
+"3d",
+"3d-modeling",
+"ai-agents",
+"blender",
+"blender-addon",
+"claude",
+"claude-code",
+"gamedev"
+],
+"url": "https://github.com/EL4CTEO/rust-blender-mcp"
 },
 "elderrampart/automatic1111-local-ai": {
 "fetched": 1796658358.4203863,
@@ -5556,17 +5696,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796089764.1705081,
+"fetched": 1796694573.8262107,
 "full": "gogoymh/auto-ontology-mcp",
-"homepage": "",
+"homepage": "https://goyodrive.com/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-01T01:47:28Z",
+"pushed": "2026-12-08T01:15:22Z",
 "stack": [
 "Python"
 ],
-"stars": 564,
+"stars": 580,
 "topics": [
 "chatgpt",
 "claude",
@@ -6112,6 +6252,52 @@
 ],
 "url": "https://github.com/hermes-hq/hermes-ide"
 },
+"hermoso-ai/hermoso": {
+"archived": false,
+"branch": "main",
+"commands": [
+"docker run -d --name hermoso -p 3000:3000 -v hermoso-data:/data ghcr.io/hermoso-ai/hermoso",
+"docker exec hermoso cat /data/server-token   # the access token for /mcp and /api (the logs show only its first characters)",
+"cp .env.example .env          # add HERMOSO_API_KEY, or your own model keys",
+"docker compose up -d --build  # builds the image from this checkout (again after a git pull)",
+"docker compose exec hermoso cat /data/server-token   # the access token for /mcp and /api",
+"cp .env.example .env && docker compose up -d --build   # then open http://localhost:3000/health",
+"npm install",
+"npm start                     # http://localhost:3000",
+"node packages/mcp/bin/hermoso.js mcp                  # the MCP server over stdio",
+"node packages/mcp/bin/hermoso.js tools schedule       # the CLI: search the tools, call them, chat"
+],
+"description": "The open-source AI marketing platform. Make ads, post everywhere, run paid campaigns, send email, automate DMs and build sites from your own AI. Self-host with Docker.",
+"env": [
+"HERMOSO_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796694573.9273593,
+"full": "hermoso-ai/hermoso",
+"homepage": "https://hermoso.ai",
+"language": "JavaScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-08T01:41:34Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 24,
+"topics": [
+"advertising",
+"ai-ad-generator",
+"ai-agents",
+"ai-marketing-agent",
+"buffer-alternative",
+"email-marketing",
+"gemini-cli-extension",
+"google-ads"
+],
+"url": "https://github.com/hermoso-ai/hermoso"
+},
 "himanshu748/n8n-nodes-gmicloud": {
 "archived": false,
 "branch": "main",
@@ -6615,7 +6801,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796053650.648558,
+"fetched": 1796694572.5606587,
 "full": "Ipiano/gdb-mcp",
 "homepage": "",
 "language": "Python",
@@ -6625,7 +6811,7 @@
 "stack": [
 "Python"
 ],
-"stars": 54,
+"stars": 55,
 "topics": [],
 "url": "https://github.com/Ipiano/gdb-mcp"
 },
@@ -7176,7 +7362,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796053650.5844812,
+"fetched": 1796694573.3307686,
 "full": "kajaljainkj/mcp-notes",
 "homepage": "",
 "language": "Python",
@@ -7243,25 +7429,25 @@
 "cargo test --workspace",
 "pnpm --dir app/ui test",
 "pnpm --dir app/ui exec playwright install chromium && pnpm --dir app/ui exec playwright test",
+"gh attestation verify Sandchart_<version>_aarch64.dmg --repo kennnyz/sandchart",
 "cargo build --manifest-path indicators/Cargo.toml --target wasm32-wasip2 --release",
-"cargo install --path crates/indicator-cli",
-"gh attestation verify Sandchart_<version>_aarch64.dmg --repo kennnyz/sandchart"
+"cargo install --path crates/indicator-cli"
 ],
 "description": "Open-source desktop chart terminal in Rust and Tauri: fast Binance charts, a local cache, no accounts, keys or telemetry.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796089764.1725752,
+"fetched": 1796694572.6504588,
 "full": "kennnyz/sandchart",
 "homepage": "",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-29T09:29:57Z",
+"pushed": "2026-12-07T07:28:39Z",
 "stack": [
 "Rust"
 ],
-"stars": 6,
+"stars": 24,
 "topics": [
 "binance",
 "candlestick",
@@ -8007,6 +8193,35 @@
 "wall-street"
 ],
 "url": "https://github.com/lijiumixin/unhidea-research-mcp"
+},
+"liufeng124lwx-ux/video2mp4-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http --scope user video2mp4 https://mcp.video2mp4.com/mcp"
+],
+"description": "Remote MCP server for video2mp4.com: save video links as MP4/MP3 from Claude, ChatGPT, Codex and Cursor",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796694574.4197557,
+"full": "liufeng124lwx-ux/video2mp4-mcp",
+"homepage": "https://video2mp4.com/mcp/",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-04T08:53:08Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"mp4",
+"remote-mcp",
+"video-downloader"
+],
+"url": "https://github.com/liufeng124lwx-ux/video2mp4-mcp"
 },
 "lockin2026ethan-pixel/druve-agents": {
 "archived": false,
@@ -8765,7 +8980,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796053651.2563233,
+"fetched": 1796694573.1980443,
 "full": "modelcontextprotocol/ext-apps",
 "homepage": "https://apps.extensions.modelcontextprotocol.io/",
 "language": "TypeScript",
@@ -8775,7 +8990,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 3176,
+"stars": 3211,
 "topics": [
 "ai",
 "apps",
@@ -9616,7 +9831,7 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796053651.4323425,
+"fetched": 1796694573.278853,
 "full": "network-user/DotLearn",
 "homepage": "https://learn.dotcore.lol",
 "language": "MDX",
@@ -9629,7 +9844,7 @@
 "Make",
 "MDX"
 ],
-"stars": 9,
+"stars": 10,
 "topics": [
 "dotcore"
 ],
@@ -10803,6 +11018,41 @@
 ],
 "url": "https://github.com/openclaw/openclaw"
 },
+"opfrags/tumaloop": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m unittest discover -s tests -v",
+"python -m compileall -q server.py screen_stream.py recorder.py wda_resolve.py init_config.py",
+"python scripts/build_ipa.py   # rebuild the unsigned IPA from a pinned, checksum-verified upstream"
+],
+"description": "The iPhone plugin for AI agents. Let ChatGPT or Claude see your screen, tap, type, open apps, run whole tasks in one call, and place calls. MCP server.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796694573.780719,
+"full": "opfrags/tumaloop",
+"homepage": "https://tumaloop-app.vercel.app",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-08T00:25:08Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [
+"ai-agents",
+"automation",
+"chatgpt",
+"claude",
+"ios",
+"iphone",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/opfrags/tumaloop"
+},
 "outcrawlai/scout": {
 "archived": false,
 "branch": "main",
@@ -11271,17 +11521,17 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796089764.186758,
+"fetched": 1796694574.270069,
 "full": "pingdotgg/t3code",
 "homepage": "https://t3.codes",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-01T01:49:01Z",
+"pushed": "2026-12-08T01:42:36Z",
 "stack": [
 "Node.js"
 ],
-"stars": 85098,
+"stars": 92461,
 "topics": [
 "agent-orchestration",
 "agents",
@@ -12252,6 +12502,7 @@
 "archived": false,
 "branch": "develop",
 "commands": [
+"claude mcp add --transport http rocketride --scope user https://api.rocketride.ai/mcp",
 "docker pull ghcr.io/rocketride-org/rocketride-engine:latest",
 "docker create --name rocketride-engine -p 127.0.0.1:5565:5565 ghcr.io/rocketride-org/rocketride-engine:latest",
 "docker start rocketride-engine",
@@ -12261,18 +12512,18 @@
 "env": [],
 "envfile": ".env.template",
 "fallback": [],
-"fetched": 1796089764.1136231,
+"fetched": 1796694572.6448362,
 "full": "rocketride-org/rocketride-server",
 "homepage": "https://rocketride.ai",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-01T01:44:58Z",
+"pushed": "2026-12-08T01:43:50Z",
 "stack": [
 "Python",
 "Node.js"
 ],
-"stars": 19948,
+"stars": 19904,
 "topics": [
 "agent-framework",
 "agent-harness",
@@ -13709,6 +13960,32 @@
 "topics": [],
 "url": "https://github.com/superhq-ai/shuru"
 },
+"svime85-code/safari-hands": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add safari --scope user -- node /полный/путь/safari-hands/bridge/server.mjs",
+"claude mcp add safari --scope user -- node /full/path/safari-hands/bridge/server.mjs",
+"Claude Code ──stdio(MCP)──▶ bridge/server.mjs ──WebSocket 127.0.0.1 + токен──▶ расширение Safari"
+],
+"description": "Hands for Claude Code in Safari (macOS): safe browser automation with hard locks — by svime & his bro Claude",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796694573.292659,
+"full": "svime85-code/safari-hands",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-02T08:07:11Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/svime85-code/safari-hands"
+},
 "swapripper/swap-ripper": {
 "archived": false,
 "branch": "main",
@@ -13792,17 +14069,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796089764.0686212,
+"fetched": 1796694573.17933,
 "full": "sybil-solutions/inference-optimisation-skill",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-28T14:44:33Z",
+"pushed": "2026-12-04T23:01:33Z",
 "stack": [
 "Python"
 ],
-"stars": 3003,
+"stars": 3285,
 "topics": [
 "agent-skill",
 "benchmarking",
@@ -13972,6 +14249,28 @@
 "stars": 5,
 "topics": [],
 "url": "https://github.com/tecnomanu/pasala"
+},
+"telegrammessenger/dictator": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796694573.1807368,
+"full": "TelegramMessenger/Dictator",
+"homepage": "",
+"language": "Swift",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-08T00:50:22Z",
+"stack": [
+"Swift"
+],
+"stars": 378,
+"topics": [],
+"url": "https://github.com/TelegramMessenger/Dictator"
 },
 "temporal-community/temporal-ai-mcp-gateway": {
 "archived": false,
@@ -15422,6 +15721,34 @@
 "fintech"
 ],
 "url": "https://github.com/wangdada8208/finhot-mcp"
+},
+"wangguode/llm-prod-bench": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export DASHSCOPE_API_KEY=\"your-api-key\"",
+"python3 suite_v2/suite_v2.py",
+"python3 suite_v2/render_charts.py"
+],
+"description": "",
+"env": [
+"DASHSCOPE_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796694573.7469769,
+"full": "wangguode/llm-prod-bench",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-08T01:18:53Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/wangguode/llm-prod-bench"
 },
 "wangzan101/mika": {
 "archived": false,
