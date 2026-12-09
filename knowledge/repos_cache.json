@@ -382,7 +382,7 @@
 "url": "https://github.com/adobe/skills"
 },
 "advisories/ghsa-r32g-3hfv-h4jj": {
-"fetched": 1796177199.244149,
+"fetched": 1796792065.3798265,
 "ok": false
 },
 "aevonix/flashalign": {
@@ -796,7 +796,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177203.5597153,
+"fetched": 1796792066.6146393,
 "full": "akshaypatel-ai/ai-automations",
 "homepage": "https://www.akshaypatel.in",
 "language": "Shell",
@@ -816,6 +816,46 @@
 "jira"
 ],
 "url": "https://github.com/akshaypatel-ai/ai-automations"
+},
+"akshitkrnagpal/porch": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/akshitkrnagpal/porch/main/scripts/install.sh | sh",
+"curl -fsSL https://raw.githubusercontent.com/akshitkrnagpal/porch/main/scripts/install.sh | PORCH_TRAY=1 sh",
+"irm https://raw.githubusercontent.com/akshitkrnagpal/porch/main/scripts/install.ps1 | iex",
+"python3 porch-*-aarch64-apple-darwin/install.py",
+"cargo install --locked --git https://github.com/akshitkrnagpal/porch porch",
+"cd web                    # a package named web",
+"cargo build --release",
+"cargo test --all-targets"
+],
+"description": "Stable named URLs for your dev servers, on this machine and every machine you pair with. No sudo, no /etc/hosts.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796792064.7665722,
+"full": "akshitkrnagpal/porch",
+"homepage": "https://akshit.io/porch",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-08T22:48:58Z",
+"stack": [
+"Rust"
+],
+"stars": 1,
+"topics": [
+"cli",
+"dev-server",
+"developer-tools",
+"linux",
+"localhost",
+"macos",
+"menu-bar",
+"monorepo"
+],
+"url": "https://github.com/akshitkrnagpal/porch"
 },
 "alan-333333/n8n-b2b-lead-enrichment-template": {
 "archived": false,
@@ -1085,13 +1125,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177199.8799539,
+"fetched": 1796792067.0516188,
 "full": "alicexixi85/geo-seo-mcp-pro",
 "homepage": "https://usethelever.com/tools/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-29T15:31:00Z",
+"pushed": "2026-12-04T21:48:05Z",
 "stack": [
 "Python",
 "Docker"
@@ -1487,13 +1527,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177199.6504543,
+"fetched": 1796792065.689424,
 "full": "apache/httpcomponents-core",
 "homepage": "",
 "language": "Java",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-01T18:57:59Z",
+"pushed": "2026-12-06T14:23:33Z",
 "stack": [
 "Java"
 ],
@@ -2795,6 +2835,46 @@
 ],
 "url": "https://github.com/Cattmonkey/ChaosIntelligence"
 },
+"chanlyccc/automedia-agent": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 -m venv .venv",
+"source .venv/bin/activate",
+"python -m pip install -e \".[desktop]\"",
+"cp -n config.example.json config.json",
+"python -m automedia.configuration init",
+"python -m ga_cli studio"
+],
+"description": "Local-first AI workspace for Xiaohongshu (RedNote) research, content creation, and controlled publishing. 小红书 AI 调研与创作工作台。",
+"env": [
+"VOLC_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796792066.4549494,
+"full": "chanlyccc/AutoMedia-Agent",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-06T12:05:01Z",
+"stack": [
+"Python"
+],
+"stars": 84,
+"topics": [
+"ai-agent",
+"browser-automation",
+"content-creation",
+"content-research",
+"local-first",
+"multimodal",
+"python",
+"rednote"
+],
+"url": "https://github.com/chanlyccc/AutoMedia-Agent"
+},
 "chelslava/mia-padezh": {
 "archived": false,
 "branch": "main",
@@ -3908,6 +3988,44 @@
 ],
 "url": "https://github.com/developerz-ai/db-mcp-gateway"
 },
+"didroai/sap-ui-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y sap-ui-automation setup --extension",
+"npm install -g sap-ui-automation",
+"npm install --save-dev sap-ui-automation",
+"npx sap-ui-automation init                # sap.config.ts, an example test, skills",
+"npx sap-ui-automation test"
+],
+"description": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796792067.9259286,
+"full": "DidroAI/sap-ui-mcp",
+"homepage": "https://docs.didro.ai/sap-ui-automation/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-08T20:57:41Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 81,
+"topics": [
+"agent-skills",
+"ai-agents",
+"browser-automation",
+"chrome-extension",
+"claude",
+"claude-code",
+"claude-desktop",
+"codex"
+],
+"url": "https://github.com/DidroAI/sap-ui-mcp"
+},
 "dietrichgebert/ponytail": {
 "archived": false,
 "branch": "main",
@@ -4128,7 +4246,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177200.484047,
+"fetched": 1796792067.5973365,
 "full": "docker/mcp-gateway",
 "homepage": "",
 "language": "Go",
@@ -4140,7 +4258,7 @@
 "Go",
 "Make"
 ],
-"stars": 1658,
+"stars": 1668,
 "topics": [],
 "url": "https://github.com/docker/mcp-gateway"
 },
@@ -5018,18 +5136,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177199.1740403,
+"fetched": 1796792064.7015636,
 "full": "firecrawl/firecrawl",
 "homepage": "https://firecrawl.dev",
 "language": "TypeScript",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-02T00:27:31Z",
+"pushed": "2026-12-09T03:04:17Z",
 "stack": [
 "Docker Compose",
 "Node.js"
 ],
-"stars": 214585,
+"stars": 218451,
 "topics": [
 "ai",
 "ai-agents",
@@ -5638,6 +5756,8 @@
 "archived": false,
 "branch": "main",
 "commands": [
+"pip install axi-runtime",
+"python3 -c \"from axi.easy import AxiState\"",
 "cd python",
 "python3 quickstart_replay.py",
 "export GEMINI_API_KEY=your_key",
@@ -5651,18 +5771,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177202.470746,
+"fetched": 1796792068.9397624,
 "full": "gaurshalendra2412/axi-runtime",
 "homepage": "https://doi.org/10.5281/zenodo.23958737",
 "language": "Python",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-11-30T12:06:10Z",
+"pushed": "2026-12-08T08:06:44Z",
 "stack": [
 "Python",
 "Rust"
 ],
-"stars": 2,
+"stars": 4,
 "topics": [
 "agent-drift",
 "agent-reliability",
@@ -5821,19 +5941,19 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177202.8937857,
+"fetched": 1796792068.2501757,
 "full": "ggml-org/llama.cpp",
 "homepage": "https://llama.app",
 "language": "C++",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-02T01:19:15Z",
+"pushed": "2026-12-09T04:29:27Z",
 "stack": [
 "Python",
 "Make",
 "C++"
 ],
-"stars": 136950,
+"stars": 138344,
 "topics": [
 "ggml"
 ],
@@ -5999,19 +6119,19 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795983877.6418366,
+"fetched": 1796792068.3945746,
 "full": "google-gemini/gemini-cli",
 "homepage": "https://geminicli.com",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-29T01:16:33Z",
+"pushed": "2026-12-09T01:26:12Z",
 "stack": [
 "Node.js",
 "Docker",
 "Make"
 ],
-"stars": 109374,
+"stars": 109797,
 "topics": [
 "ai",
 "ai-agents",
@@ -6245,6 +6365,31 @@
 "scale-to-zero"
 ],
 "url": "https://github.com/gregale-dev/mcp-server-typescript-oauth"
+},
+"gumko/agentward": {
+"archived": false,
+"branch": "main",
+"commands": [
+"irm https://github.com/Gumko/agentward/releases/latest/download/agentward-windows-x86_64.exe -OutFile agentward.exe; .\\agentward.exe",
+"cargo build --release"
+],
+"description": "Single-binary Rust AI skills (SKILL.md), MCP, hidden Unicode, ML/Pickle, PII & secret leak scanner",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796792067.2436838,
+"full": "Gumko/agentward",
+"homepage": "",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-08T21:08:16Z",
+"stack": [
+"Rust"
+],
+"stars": 4,
+"topics": [],
+"url": "https://github.com/Gumko/agentward"
 },
 "gyyguguy/b2b-lead-datasets-and-n8n-workflows": {
 "archived": false,
@@ -6782,18 +6927,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177202.2554128,
+"fetched": 1796792065.3418548,
 "full": "iflytek/astron-agent",
 "homepage": "http://astron.ai/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-01T10:23:13Z",
+"pushed": "2026-12-08T11:54:48Z",
 "stack": [
 "Make",
 "Python"
 ],
-"stars": 8934,
+"stars": 8947,
 "topics": [
 "agent",
 "agentic-ai",
@@ -6984,18 +7129,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177199.7502553,
+"fetched": 1796792066.2366374,
 "full": "infosave2007/cmf",
 "homepage": "",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-01T15:53:34Z",
+"pushed": "2026-12-08T20:20:48Z",
 "stack": [
 "Rust",
 "Make"
 ],
-"stars": 83,
+"stars": 86,
 "topics": [],
 "url": "https://github.com/infosave2007/cmf"
 },
@@ -8761,7 +8906,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177201.673739,
+"fetched": 1796792064.7254314,
 "full": "m-mustufa/ai-api-cost-mcp",
 "homepage": "https://aisaaswithmustafa.com/tools/ai-api-cost-calculator.html",
 "language": "JavaScript",
@@ -8787,6 +8932,38 @@
 "magna56/ai_daily_run": {
 "fetched": 1796594294.4672282,
 "ok": false
+},
+"marketbrief247-pixel/mcp-budget": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node --test test/analyzer.test.mjs",
+"node scripts/verify-catalog.mjs"
+],
+"description": "MCP Profile & Token Budget Manager for VS Code & Cursor — measure MCP context overhead and switch profiles in one click.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796792067.1885004,
+"full": "marketbrief247-pixel/mcp-budget",
+"homepage": "https://open-vsx.org/extension/marketbrief247-pixel/mcp-budget",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-09T02:05:16Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"cursor",
+"mcp",
+"model-context-protocol",
+"open-vsx",
+"token-budget",
+"vscode-extension"
+],
+"url": "https://github.com/marketbrief247-pixel/mcp-budget"
 },
 "maulidian14/gatekeep": {
 "archived": false,
@@ -9054,6 +9231,43 @@
 "order-management"
 ],
 "url": "https://github.com/meshuoffice/MESHu-OSS"
+},
+"mfzeidan/localcpa": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx localcpa web",
+"pip install localcpa && localcpa web",
+"uvx localcpa mcp --profile full",
+"npx skills add mfzeidan/localcpa"
+],
+"description": "100% local, zero-dependency AI-agent bookkeeping & CPA accounting MCP server (70 deterministic tools): bank CSV/PDF $0.00 tie-outs, Schedule C/1120-S/1065/1099-NEC, Excel audit, US GAAP, GASB & Single Audit (IRC § 7216-safe).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796792066.7576842,
+"full": "mfzeidan/localcpa",
+"homepage": "https://pypi.org/project/localcpa/",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-09T03:00:37Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 3,
+"topics": [
+"accounting",
+"agent-skills",
+"bookkeeping",
+"bookkeeping-automation",
+"claude-code",
+"cpa",
+"double-entry",
+"excel"
+],
+"url": "https://github.com/mfzeidan/localcpa"
 },
 "microsoft/copilot-sdk": {
 "archived": false,
@@ -9624,17 +9838,17 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796177201.0673504,
+"fetched": 1796792065.9416306,
 "full": "modelcontextprotocol/modelcontextprotocol",
 "homepage": "https://modelcontextprotocol.io",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-02T00:29:48Z",
+"pushed": "2026-12-08T21:25:33Z",
 "stack": [
 "Node.js"
 ],
-"stars": 9807,
+"stars": 9872,
 "topics": [
 "docs",
 "mcp",
@@ -9723,17 +9937,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177203.0607035,
+"fetched": 1796792067.7251222,
 "full": "modelcontextprotocol/typescript-sdk",
 "homepage": "https://ts.sdk.modelcontextprotocol.io/v2",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-11-30T13:52:16Z",
+"pushed": "2026-12-08T15:44:58Z",
 "stack": [
 "Node.js"
 ],
-"stars": 13855,
+"stars": 13892,
 "topics": [
 "mcp",
 "mcp-client",
@@ -10097,17 +10311,17 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177200.5566988,
+"fetched": 1796792068.2349615,
 "full": "mutonby/agentring",
 "homepage": "https://agentring.io",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-27T23:18:41Z",
+"pushed": "2026-12-05T13:27:46Z",
 "stack": [
 "Python"
 ],
-"stars": 562,
+"stars": 584,
 "topics": [
 "ai-agents",
 "android",
@@ -10465,21 +10679,21 @@
 "winget install --id Microsoft.VCRedist.2015+.x64 --exact",
 "cargo build --release"
 ],
-"description": "Token-compressed, AXTree-native headless browser and MCP server for AI agents. Sub-100ms CDP automation in pure Rust. Zero Python.",
+"description": "Token-compressed, AXTree-native headless browser controller and MCP server for AI agents. Sub-100ms CDP automation in pure Rust. Zero Python.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177201.0487955,
+"fetched": 1796792067.1147907,
 "full": "nhrbuilds/flashbrowse",
 "homepage": "https://nhrdev.com/flashbrowse",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-30T14:36:30Z",
+"pushed": "2026-12-09T04:34:15Z",
 "stack": [
 "Rust"
 ],
-"stars": 118,
+"stars": 123,
 "topics": [
 "ai-agents",
 "ax-tree",
@@ -10608,20 +10822,20 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796177201.8536315,
+"fetched": 1796792064.7111337,
 "full": "NousResearch/hermes-agent",
-"homepage": "https://hermes-agent.nousresearch.com",
+"homepage": "https://hermesagent.com",
 "language": "Python",
-"license": "MIT",
+"license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-02T01:54:35Z",
+"pushed": "2026-12-09T04:23:52Z",
 "stack": [
 "Python",
 "Node.js",
 "Docker",
 "Docker Compose"
 ],
-"stars": 267539,
+"stars": 269414,
 "topics": [
 "ai",
 "ai-agent",
@@ -11240,18 +11454,18 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1796177202.1118155,
+"fetched": 1796792065.9197457,
 "full": "open-telemetry/semantic-conventions-genai",
 "homepage": "https://opentelemetry.io",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-02T00:58:55Z",
+"pushed": "2026-12-09T02:36:54Z",
 "stack": [
 "Make",
 "Python"
 ],
-"stars": 577,
+"stars": 600,
 "topics": [],
 "url": "https://github.com/open-telemetry/semantic-conventions-genai"
 },
@@ -11393,6 +11607,45 @@
 "stars": 1802,
 "topics": [],
 "url": "https://github.com/openai/mcpfs"
+},
+"openai/openai-agents-python": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m venv .venv",
+"source .venv/bin/activate  # On Windows: .venv\\Scripts\\activate",
+"pip install openai-agents",
+"uv init",
+"uv add openai-agents"
+],
+"description": "A lightweight, powerful framework for multi-agent workflows",
+"env": [
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796792068.5810034,
+"full": "openai/openai-agents-python",
+"homepage": "https://openai.github.io/openai-agents-python/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-09T04:53:58Z",
+"stack": [
+"Python",
+"Make"
+],
+"stars": 31116,
+"topics": [
+"agents",
+"ai",
+"framework",
+"harness",
+"llm",
+"openai",
+"python"
+],
+"url": "https://github.com/openai/openai-agents-python"
 },
 "openai/openai-cookbook": {
 "archived": false,
@@ -11974,17 +12227,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177199.0599291,
+"fetched": 1796792066.6134079,
 "full": "pierridotite/mobile-agent-testers",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-01T18:04:16Z",
+"pushed": "2026-12-07T17:58:26Z",
 "stack": [
 "Python"
 ],
-"stars": 3025,
+"stars": 4104,
 "topics": [
 "accessibility-testing",
 "ai-agents",
@@ -12480,13 +12733,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177201.114558,
+"fetched": 1796792065.3151116,
 "full": "psyseal/psyseal-scan",
 "homepage": "https://psyseal.com",
 "language": "JavaScript",
 "license": "MIT-0",
 "ok": true,
-"pushed": "2026-12-01T02:30:09Z",
+"pushed": "2026-12-08T23:37:40Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -12656,6 +12909,26 @@
 "topics": [],
 "url": "https://github.com/QwenLM/Qwen3-TTS"
 },
+"qwenlm/qwen4": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Qwen4 is the foundation model developed by Qwen Team, Alibaba Group.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796792064.6266139,
+"full": "QwenLM/Qwen4",
+"homepage": "https://qwen.ai",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-04T03:40:15Z",
+"stack": [],
+"stars": 642,
+"topics": [],
+"url": "https://github.com/QwenLM/Qwen4"
+},
 "qybaihe/bla": {
 "archived": false,
 "branch": "main",
@@ -12697,6 +12970,59 @@
 "electron-security"
 ],
 "url": "https://github.com/qybaihe/bla"
+},
+"ragleap/ragleap-core": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install ragleap-rag",
+"pip install ragleap-rag ragleap-graph",
+"pip install ragleap-rag ragleap-vectorstores[chroma]",
+"uv add ragleap-rag ragleap-vectorstores[chroma]",
+"curl -fsSL https://raw.githubusercontent.com/ragleap/ragleap-core/main/install.sh | bash",
+"cp .env.example .env",
+"docker compose up --build -d",
+"mkdir -p /etc/systemd/system/ollama.service.d",
+"irm https://raw.githubusercontent.com/ragleap/ragleap-core/main/install.ps1 | iex",
+"pip install ragleap-rag ragleap-tools"
+],
+"description": "Open-source, self-hosted AI employees that ask before they act. 46 business roles, approval-gated autonomy, untrusted-content safeguards, sandboxed execution, Graph RAG and token budgets. Expanding across memory, voice, security and physical AI. WhatsApp, Telegram, Discord and 20 LLM providers. MIT licensed.",
+"env": [
+"ANTHROPIC_API_KEY",
+"BAIDU_API_KEY",
+"CHEAPERINFERENCE_API_KEY",
+"COHERE_API_KEY",
+"CUSTOM_API_KEY",
+"CUSTOM_BASE_URL",
+"DEEPGRAM_API_KEY",
+"DEEPSEEK_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796792065.20599,
+"full": "ragleap/ragleap-core",
+"homepage": "https://ragleap.com",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-09T04:14:44Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose"
+],
+"stars": 28,
+"topics": [
+"agentic-ai",
+"ai-agents",
+"ai-business-manager",
+"ai-employees",
+"autonomous-agents",
+"business-automations",
+"graph-rag",
+"human-in-the-loop"
+],
+"url": "https://github.com/ragleap/ragleap-core"
 },
 "rayyer220/copyhold": {
 "archived": false,
@@ -13230,7 +13556,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796177199.078938,
+"fetched": 1796792068.3221521,
 "full": "s17anushka/tripwire",
 "homepage": "",
 "language": "Python",
@@ -13370,7 +13696,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177201.6648774,
+"fetched": 1796792067.2878458,
 "full": "Sanmen87/cce-verified-continuity",
 "homepage": "",
 "language": "TypeScript",
@@ -13960,7 +14286,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177202.9151435,
+"fetched": 1796792065.468917,
 "full": "SonawaneMayur/agentscan",
 "homepage": "",
 "language": "Jupyter Notebook",
@@ -14309,7 +14635,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796177202.33825,
+"fetched": 1796792065.8247364,
 "full": "StashDock/StashDock",
 "homepage": "https://stashdock.app",
 "language": "HTML",
@@ -14319,7 +14645,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 843,
+"stars": 1010,
 "topics": [
 "ai",
 "bookmark-manager",
@@ -14691,7 +15017,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177199.8460429,
+"fetched": 1796792066.0684495,
 "full": "Ta0p1/ResolveLab",
 "homepage": "",
 "language": "Python",
@@ -14873,7 +15199,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177201.8832188,
+"fetched": 1796792067.7210822,
 "full": "temporal-community/temporal-ai-mcp-gateway",
 "homepage": "",
 "language": "Python",
@@ -14941,7 +15267,7 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796177199.0880187,
+"fetched": 1796792067.9418135,
 "full": "The-DevOps-Daily/do-sandbox-coding-agent",
 "homepage": "https://devops-daily.com/posts/run-claude-code-digitalocean-sandbox-typescript-sdk",
 "language": "TypeScript",
@@ -14951,7 +15277,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 0,
+"stars": 1,
 "topics": [
 "ai-agents",
 "claude-code",
@@ -15580,24 +15906,27 @@
 "archived": false,
 "branch": "main",
 "commands": [
+"cd SagaAI",
 "pip install -r requirements.lock",
-"pip install -e .",
-"pip install pip-tools",
-"python -m sagaai run --agent dev_agent --task \"Проверь README на опечатки\" --json",
-"export REQUESTS_CA_BUNDLE=/path/to/corporate_ca.pem",
-"streamlit run app.py"
+"streamlit run app.py",
+"cd C:\\SagaAI",
+"python -m pip install --upgrade pip",
+"python -m pip install -r requirements.lock",
+"python -m streamlit run app.py",
+"pip install -e \".[api,documents,selenium,ssh,dev]\"",
+"python3 scripts/ci_check.py"
 ],
 "description": "SagaAI Platform",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177200.3877532,
+"fetched": 1796792066.434415,
 "full": "TVD2100/sagaai-platform",
 "homepage": "",
 "language": "Python",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-11-30T21:27:57Z",
+"pushed": "2026-12-06T13:37:38Z",
 "stack": [
 "Python"
 ],
@@ -16164,37 +16493,36 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"curl -fL https://github.com/voyager-so/vork/releases/latest/download/install.sh -o /tmp/vork-install.sh",
-"sh /tmp/vork-install.sh",
-"export PATH=\"$HOME/.local/bin:$PATH\"",
+"cd my-shot",
+"curl -fsSL https://vork.world/install | sh",
 "sudo apt-get update",
 "sudo apt-get install -y ca-certificates curl tar libvulkan1 libgomp1 ffmpeg",
-"cd my-shot"
+"irm https://vork.world/install.ps1 | iex"
 ],
-"description": "Headless 3D, VFX, and motion graphics engine for agents",
+"description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177199.8823256,
+"fetched": 1796792066.0718343,
 "full": "voyager-so/vork",
-"homepage": "https://voyager.so/vork",
+"homepage": "https://vork.world/",
 "language": "Rust",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-02T00:52:33Z",
+"pushed": "2026-12-08T07:10:56Z",
 "stack": [
 "Rust"
 ],
-"stars": 2184,
+"stars": 2539,
 "topics": [
 "3d",
+"3d-graphics",
+"3d-rendering",
+"agent-skills",
 "ai-agents",
-"gpu",
-"metal",
-"ray-tracing",
-"rendering",
-"rust",
-"slang"
+"animation",
+"blender",
+"claude-code"
 ],
 "url": "https://github.com/voyager-so/vork"
 },
@@ -16644,17 +16972,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177201.2834814,
+"fetched": 1796792068.2598991,
 "full": "WiseYaroslav28/antigravity-features-v2",
 "homepage": "https://github.com/WiseYaroslav28/antigravity-features-v2#readme",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-02T01:50:51Z",
+"pushed": "2026-12-09T03:01:59Z",
 "stack": [
 "Node.js"
 ],
-"stars": 35,
+"stars": 87,
 "topics": [
 "ai-ide",
 "antigravity-2",
@@ -16784,13 +17112,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177202.774484,
+"fetched": 1796792067.2996328,
 "full": "wonderpick/apify-b2b-ecom-automation-kit",
 "homepage": "https://wonderpick.github.io/apify-b2b-ecom-automation-kit/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-01T04:59:30Z",
+"pushed": "2026-12-03T07:59:44Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -16849,13 +17177,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177200.4359217,
+"fetched": 1796792066.7283957,
 "full": "worklore/worklore-mcp",
 "homepage": "",
 "language": "TypeScript",
 "license": null,
 "ok": true,
-"pushed": "2026-11-24T20:20:52Z",
+"pushed": "2026-12-04T16:43:50Z",
 "stack": [
 "Node.js"
 ],
@@ -17330,6 +17658,26 @@
 ],
 "url": "https://github.com/ysunyang4/Nexus"
 },
+"yuminagaoten925-arch/japan-global-mcp-data-apis": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "15 Production-Ready Japan & Global Data APIs + MCP Servers on Apify Store (Yahoo! Shopping, Kakaku, @cosme, PR TIMES, Kabutan, Minkabu, SEC EDGAR, ClinicalTrials, openFDA, Hugging Face)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796792065.2280707,
+"full": "yuminagaoten925-arch/japan-global-mcp-data-apis",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-08T15:52:28Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/yuminagaoten925-arch/japan-global-mcp-data-apis"
+},
 "yun87457-web/website-contacts-pricing-mcp": {
 "archived": false,
 "branch": "main",
@@ -17406,7 +17754,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177201.690488,
+"fetched": 1796792067.7638645,
 "full": "yzx00123/llm-api-monitor",
 "homepage": "https://github.com/yzx00123/llm-api-monitor/releases/latest",
 "language": "TypeScript",
