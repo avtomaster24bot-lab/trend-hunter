@@ -713,6 +713,40 @@
 ],
 "url": "https://github.com/ai-timon/timon"
 },
+"aifansx/antigravity-chrome": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node server/index.mjs --print-token",
+"npm test"
+],
+"description": "反重力Chrome轻量化自动化插件 · Zero-dependency (<1MB), zero-debugger MV3 local MCP with ultra-low token workflows, 3-tab cap, background mode, allowlist/denylist & payment guard",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796851506.178866,
+"full": "AIFansX/Antigravity-Chrome",
+"homepage": "https://github.com/AIFansX/Antigravity-Chrome#readme",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-09T13:40:52Z",
+"stack": [
+"Node.js"
+],
+"stars": 121,
+"topics": [
+"antigravity",
+"browser-automation",
+"chrome-extension",
+"claude",
+"codex",
+"cursor",
+"gemini",
+"google-antigravity"
+],
+"url": "https://github.com/AIFansX/Antigravity-Chrome"
+},
 "aindeev/agent-chrome-relay": {
 "archived": false,
 "branch": "main",
@@ -1939,6 +1973,34 @@
 "topics": [],
 "url": "https://github.com/aviasoletechnologies/observra-sdk-node"
 },
+"avionicharshit-byte/kirana-voice-agent": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uv sync",
+"uv run python src/agent.py download-files"
+],
+"description": "",
+"env": [
+"LIVEKIT_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796851506.3424418,
+"full": "avionicharshit-byte/kirana-voice-agent",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-06T16:00:39Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/avionicharshit-byte/kirana-voice-agent"
+},
 "avtomaster24bot-lab/trend-hunter": {
 "archived": false,
 "branch": "main",
@@ -2550,6 +2612,10 @@
 "pytorch"
 ],
 "url": "https://github.com/byjameson/stream-finetune"
+},
+"bytechef/bytechef": {
+"fetched": 1796851506.4273267,
+"ok": false
 },
 "cabloy/cabloy": {
 "archived": false,
@@ -7161,6 +7227,44 @@
 ],
 "url": "https://github.com/iflytek/skillhub"
 },
+"imbawallet/agent-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y @imba_wallet/agent-mcp-docs@0.1.5",
+"docker build -t imba-agent-docs .",
+"docker run -i --rm imba-agent-docs",
+"docker build -f Dockerfile.spend -t imba-agent-spend .",
+"docker run -i --rm \\"
+],
+"description": "Stdio Docker images for IMBA Agent MCP (docs + spend). npm @imba_wallet/agent-mcp-docs and @imba_wallet/agent-mcp.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796851506.7690527,
+"full": "IMBAwallet/agent-mcp",
+"homepage": "https://imbawallet.com/agent_use_cases_about_en.html",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-08T15:28:59Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"agent",
+"agent-skills",
+"claude-code",
+"docker",
+"dsh",
+"esim",
+"gift-cards",
+"mcp"
+],
+"url": "https://github.com/IMBAwallet/agent-mcp"
+},
 "incendies/imageat-mcp": {
 "archived": false,
 "branch": "main",
@@ -11038,6 +11142,48 @@
 ],
 "url": "https://github.com/NousResearch/hermes-agent"
 },
+"novaspivack/eos": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx epic-operating-system init --dry-run",
+"pip install epic-operating-system",
+"Set up this repo to use EOS by reading and following https://raw.githubusercontent.com/novaspivack/eos/main/instructions/GET_STARTED_PROMPT.md",
+"python3 /path/to/eos/scripts/install.py --destination /path/to/your-repo",
+"python3 /path/to/eos/scripts/install.py --destination /path/to/your-repo --with-starter",
+"python3 /path/to/eos/scripts/install.py --destination /path/to/your-repo --with-module experiments --with-module releases",
+"python3 /path/to/eos/scripts/install_global.py",
+"python3 /path/to/eos/scripts/install_plugin.py --target antigravity",
+"python3 eos/epic.py site serve --writable --port 8765",
+"python3 /path/to/eos/scripts/install_plugin.py --target all --upgrade"
+],
+"description": "Open-source AI software factory control plane. Git-native board, atomic card claims, file locks and verify receipts so Claude Code, Codex, Antigravity, Cursor, OpenClaw and other agents can work in parallel without colliding. Local, free (AGPL-3.0), no database or API keys.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796851506.2308888,
+"full": "novaspivack/eos",
+"homepage": "https://www.novaspivack.com/technology/introducing-eos-epic-operating-system",
+"language": "Python",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-09T19:27:57Z",
+"stack": [
+"Python"
+],
+"stars": 170,
+"topics": [
+"agent-harness",
+"agent-orchestration",
+"agentic-coding",
+"ai-agents",
+"ai-coding",
+"ai-software-factory",
+"antigravity",
+"claude-code"
+],
+"url": "https://github.com/novaspivack/eos"
+},
 "nslsolver/nslsolver-mcp": {
 "archived": false,
 "branch": "main",
@@ -11551,6 +11697,37 @@
 "fetched": 1796367163.8848047,
 "ok": false
 },
+"oonevin/release-note-scribe": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 -m venv .venv && . .venv/bin/activate",
+"pip install -r scribe/requirements.txt",
+"./demo.sh /path/to/flask",
+"export SENTRY_DSN=\"https://<public-key>@<org-id>.ingest.sentry.io/<project-id>\"",
+"python scribe/show_trace.py",
+"python scribe/test_tools.py"
+],
+"description": "A small git release-note agent traced with Sentry Agent Tracing (DEV x Sentry Agent Tracing Challenge)",
+"env": [
+"SCRIBE_BASE_URL"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796851506.1843116,
+"full": "OONevin/release-note-scribe",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-09T21:09:31Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/OONevin/release-note-scribe"
+},
 "open-haul/open-haul-bench": {
 "archived": false,
 "branch": "main",
@@ -11864,6 +12041,34 @@
 "openai-api"
 ],
 "url": "https://github.com/openai/openai-cookbook"
+},
+"openai/openai-go": {
+"archived": false,
+"branch": "main",
+"commands": [
+"go get -u 'github.com/openai/openai-go/v4@v4.4.0'",
+"go get github.com/Azure/azure-sdk-for-go/sdk/azidentity@v1.15.0"
+],
+"description": "The official Go library for the OpenAI API",
+"env": [
+"OPENAI_API_KEY",
+"OPENAI_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796851506.7592432,
+"full": "openai/openai-go",
+"homepage": "",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-09T18:30:54Z",
+"stack": [
+"Go"
+],
+"stars": 3563,
+"topics": [],
+"url": "https://github.com/openai/openai-go"
 },
 "openai/openai-python": {
 "archived": false,
@@ -12298,6 +12503,39 @@
 "python"
 ],
 "url": "https://github.com/pavel-logachev/ai-tender-radar"
+},
+"pavel-up-lab/aireachable": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install @aireachable/core @aireachable/vue @aireachable/provider-openai-compatible"
+],
+"description": "AIReachable is a library for integrating AI-powered actions into applications. The model proposes steps; the application validates their arguments and permissions and, by default, asks for confirmation before executing them. It includes a framework-independent core, a Vue 3 adapter, and a provider for OpenAI-compatible models. ",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796851506.3117583,
+"full": "pavel-up-lab/AIReachable",
+"homepage": "https://aireachable.ru",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-08T21:05:05Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai",
+"ai-agents",
+"function-calling",
+"human-in-the-loop",
+"llm",
+"npm-package",
+"openai-compatible",
+"typescript"
+],
+"url": "https://github.com/pavel-up-lab/AIReachable"
 },
 "peroenajak123/sportmicro-odds-comparison-mcp": {
 "archived": false,
@@ -13757,6 +13995,44 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/runbook-ai/websandbox"
+},
+"ryntar/ryntar": {
+"archived": false,
+"branch": "develop",
+"commands": [
+"docker run -p 9200:9200 -v ryntar-data:/data ryntar/ryntar:1.0.0",
+"curl -s localhost:9200/",
+"cargo build --release -p cdb-server",
+"curl -s localhost:9200/            # {\"version\":{\"number\":\"9.5.7\",...},\"tagline\":\"You Know, for Search\"}",
+"cargo test --workspace",
+"cargo build --release -p cdb-cli && target/release/ryntar help"
+],
+"description": "Elasticsearch-compatible search server and analytical DB core in Rust. Elasticsearch 9 REST API, 31 MB Docker image.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796851506.3104277,
+"full": "ryntar/ryntar",
+"homepage": "https://hub.docker.com/r/ryntar/ryntar",
+"language": "Rust",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-09T16:23:10Z",
+"stack": [
+"Rust"
+],
+"stars": 2,
+"topics": [
+"analytics",
+"database",
+"elasticsearch",
+"full-text-search",
+"geospatial",
+"rust",
+"search-engine",
+"vector-search"
+],
+"url": "https://github.com/ryntar/ryntar"
 },
 "s17anushka/tripwire": {
 "archived": false,
