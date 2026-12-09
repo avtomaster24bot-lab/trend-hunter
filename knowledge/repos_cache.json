@@ -438,13 +438,13 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796190984.8728602,
+"fetched": 1796814175.2841992,
 "full": "agent402-dev/agent402-toolkit",
 "homepage": "",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-02T04:18:32Z",
+"pushed": "2026-12-09T10:38:16Z",
 "stack": [
 "Node.js"
 ],
@@ -988,6 +988,35 @@
 "game-decompilation"
 ],
 "url": "https://github.com/alexgaoth/awesome-reverse-engineered"
+},
+"alexisvon/alxscpt": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cmake -B build -DCMAKE_BUILD_TYPE=Release",
+"cmake --build build -j7",
+"cmake -B build-shared -DALXSCPT_SHARED=ON -DCMAKE_BUILD_TYPE=Release",
+"cmake --build build-shared -j7",
+"cmake -B build",
+"cmake --build build --config Release"
+],
+"description": "Standalone zero-dependency 64-bit C++11+ register-bytecode script engine with built-in LZ4 and AES-256-GCM .axp packaging",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796814174.8673751,
+"full": "AlexisVon/AlxScpt",
+"homepage": "",
+"language": "C++",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-09T10:13:25Z",
+"stack": [
+"C++"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/AlexisVon/AlxScpt"
 },
 "alexsergivan/kwant": {
 "archived": false,
@@ -1813,17 +1842,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796190984.9016664,
+"fetched": 1796814175.3844965,
 "full": "arxhr007/lxask",
 "homepage": "https://arxhr007.github.io/lxask/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-01T17:25:56Z",
+"pushed": "2026-12-08T21:25:05Z",
 "stack": [
 "Python"
 ],
-"stars": 267,
+"stars": 281,
 "topics": [
 "ai",
 "cli",
@@ -2131,6 +2160,63 @@
 "mcp"
 ],
 "url": "https://github.com/basicmachines-co/basic-memory"
+},
+"bbird923/ats-multi-board-jobs-scraper": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Zero-browser Apify Actor scraping live jobs from official public APIs of Greenhouse, Lever, Ashby, SmartRecruiters, and Workable",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -r requirements.txt"
+],
+"fetched": 1796814175.2828672,
+"full": "bbird923/ats-multi-board-jobs-scraper",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-08T18:37:57Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/bbird923/ats-multi-board-jobs-scraper"
+},
+"beskvladimir-create/askbase": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd desktop && uv venv && uv pip install PySide6 sqlglot",
+"ollama pull qwen2.5-coder:7b",
+"uv venv && uv pip install -e '.[dev]'",
+"python scripts/run_bench.py --config configs/screen.yaml --model qwen25-coder-7b \\",
+"python scripts/arm_report.py results/qwen25-coder-7b.base.jsonl",
+"python scripts/make_images.py          # icons and link cards",
+"python scripts/build_site.py           # pages, sitemap, robots, llms.txt"
+],
+"description": "Ask your database in plain language, with the model on your own machine. Benchmark, safety layer and held-out set generator.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796814175.628854,
+"full": "beskvladimir-create/askbase",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-09T07:43:56Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/beskvladimir-create/askbase"
 },
 "better-vault/better-vault": {
 "archived": false,
@@ -4725,26 +4811,28 @@
 "commands": [
 "npx unslop-anything",
 "npx unslop-anything detect src/",
-"npx unslop-anything detect --json ios/ android/   # for agents and CI",
+"npx unslop-anything detect --json src/            # for agents and CI",
 "npx unslop-anything detect --sarif out.sarif src/ # for GitHub code scanning",
 "npx unslop-anything detect --list-rules           # every rule and its fix",
-"npx unslop-anything --version                     # the installed version, for bug reports"
+"npx unslop-anything record src/                   # save every link, field and handler before a redesign",
+"npx unslop-anything record --check                # and list any that went missing after it",
+"npx unslop-anything hook                          # Claude Code runs the detector after every edit"
 ],
 "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796177202.4286225,
+"fetched": 1796814174.6762466,
 "full": "erkamyaman/unslop-anything",
 "homepage": "https://www.npmjs.com/package/unslop-anything",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-02T00:20:58Z",
+"pushed": "2026-12-09T09:39:32Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1898,
+"stars": 3448,
 "topics": [
 "accessibility",
 "agent-skills",
@@ -5055,17 +5143,17 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796190984.9082787,
+"fetched": 1796814174.796576,
 "full": "fetchproof/skill",
 "homepage": "https://fetchproof.com",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-02T04:19:49Z",
+"pushed": "2026-12-07T06:16:33Z",
 "stack": [
 "Python"
 ],
-"stars": 0,
+"stars": 1,
 "topics": [
 "ad-library",
 "agent-skills",
@@ -5296,7 +5384,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796190984.8587508,
+"fetched": 1796814175.4124916,
 "full": "flymilkbearman/ai-delta-agents-starter",
 "homepage": "https://apify.com/flymilkbear?fpr=u0e1o9",
 "language": "Python",
@@ -5306,7 +5394,7 @@
 "stack": [
 "Python"
 ],
-"stars": 0,
+"stars": 1,
 "topics": [
 "ai-agents",
 "apify",
@@ -7006,13 +7094,13 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1796009636.9950142,
+"fetched": 1796814174.8287811,
 "full": "iflytek/iFly-Skills",
 "homepage": "",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-25T06:14:51Z",
+"pushed": "2026-12-09T06:15:16Z",
 "stack": [
 "Python"
 ],
@@ -7252,6 +7340,34 @@
 "stars": 55,
 "topics": [],
 "url": "https://github.com/Ipiano/gdb-mcp"
+},
+"isk4r1ot/expertflow": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -e \".[dev]\"",
+"export EXPERTFLOW_ENABLE=1",
+"export VLLM_PLUGINS=expertflow",
+"export EXPERTFLOW_HOT_SLOTS=120        # Auto-clamped safely via torch.cuda.mem_get_info",
+"export EXPERTFLOW_VRAM_RESERVE_GIB=2.0 # OOM-proof headroom guard"
+],
+"description": "Zero-training, strictly lossless MoE inference acceleration: RMSNorm lookahead (96.7%-99.2%), Roofline PCIe-vs-CPU-Tail dispatch, CUDA-graph-safe Unified Elastic VRAM Pool (KV <-> Experts), and Fused Triton Slot-Indexed MoE FFN.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796814175.7745588,
+"full": "Isk4R1oT/expertflow",
+"homepage": "",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-08T18:33:03Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Isk4R1oT/expertflow"
 },
 "isk4r1ot/pome": {
 "archived": false,
@@ -8398,6 +8514,44 @@
 "topics": [],
 "url": "https://github.com/kocherovms/neurolab"
 },
+"komako-workshop/stringers": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add komako-workshop/stringers",
+"curl -fsSL https://raw.githubusercontent.com/komako-workshop/stringers/main/cli/stringer -o ~/.local/bin/stringer && chmod +x ~/.local/bin/stringer",
+"export STRINGER_KEY=wt_…",
+"claude mcp add --transport http --scope user stringer https://stringers.io/mcp/<token>"
+],
+"description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
+"env": [
+"STRINGER_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796814175.3276176,
+"full": "komako-workshop/stringers",
+"homepage": "https://stringers.io/en/styles/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-08T20:29:44Z",
+"stack": [
+"Python"
+],
+"stars": 591,
+"topics": [
+"agent-skills",
+"app-store",
+"app-store-review",
+"claude-code",
+"codex",
+"cursor",
+"design-md",
+"developer-tools"
+],
+"url": "https://github.com/komako-workshop/stringers"
+},
 "kronvex/kronvex-cli": {
 "archived": false,
 "branch": "main",
@@ -9449,6 +9603,42 @@
 "codex"
 ],
 "url": "https://github.com/microsoft/TokenEconomizer"
+},
+"mikrozar-cell/storeintel-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "MCP Server for 15 browserless Apify B2B Lead Generation, E-Commerce (Shopify, WooCommerce, Etsy), App Store, Reddit, GitHub & Technical SEO Scrapers",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1796814174.8024776,
+"full": "mikrozar-cell/storeintel-mcp",
+"homepage": "https://apify.com/storeintel",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-08T13:17:28Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"apify",
+"b2b-leads",
+"claude",
+"cursor",
+"mcp",
+"model-context-protocol",
+"web-scraping"
+],
+"url": "https://github.com/mikrozar-cell/storeintel-mcp"
 },
 "milind-soni/openmausbot": {
 "archived": false,
@@ -11250,24 +11440,25 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"cp ios/Config/Local.xcconfig.example ios/Config/Local.xcconfig   # set DEVELOPMENT_TEAM and IA_BUNDLE_ID",
-"claude mcp add esp32agent -- npx -y esp32agent mcp"
+"cp ios/Config/Local.xcconfig.example ios/Config/Local.xcconfig",
+"claude mcp add esp32agent -- npx -y esp32agent mcp",
+"npx @midscene/ios-esp32   # start Midscene Connect at http://127.0.0.1:5820"
 ],
 "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796190984.7789843,
+"fetched": 1796814175.862363,
 "full": "onehumanbeing/esp32-iphone-agent",
-"homepage": "https://manina.ai?ref=github",
+"homepage": "https://manina.ai/llm?ref=github",
 "language": "Swift",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-02T04:51:39Z",
+"pushed": "2026-12-07T12:21:26Z",
 "stack": [
 "Swift"
 ],
-"stars": 5775,
+"stars": 6017,
 "topics": [
 "ai-agent",
 "airplay",
@@ -13299,6 +13490,33 @@
 "stars": 6718,
 "topics": [],
 "url": "https://github.com/RinDig/icm-architect"
+},
+"riseandignite/minimail": {
+"archived": false,
+"branch": "main",
+"commands": [
+"bun install",
+"bun run demo",
+"bun run app",
+"bun start"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796814174.714393,
+"full": "riseandignite/minimail",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-09T06:13:34Z",
+"stack": [
+"Node.js"
+],
+"stars": 53,
+"topics": [],
+"url": "https://github.com/riseandignite/minimail"
 },
 "rishavm713-create/token-zombie": {
 "archived": false,
