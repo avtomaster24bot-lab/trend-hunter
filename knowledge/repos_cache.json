@@ -8326,6 +8326,45 @@
 "topics": [],
 "url": "https://github.com/kgluszczyk/mac-studio-local-agent-bench"
 },
+"khanglvm/crosscheck": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd cli",
+"go run . scan ../gno --fail-on medium",
+"Source Hash:  5e77712a72593f0c2a769f76106d4dd6a5add42c42c585c277a491f8410a7277",
+"go run . scan ./testdata/vulnerable --format sarif > crosscheck.sarif",
+"go run . scan ./testdata/vulnerable --fail-on high",
+"go run . attest-cmd ../gno --pkg-path gno.land/r/nym-khanglvm001/crosscheck",
+"go build -o crosscheck ."
+],
+"description": "Static security analyzer, MCP server, and on-chain audit attestation registry for Gno.land smart contracts",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796871205.6719723,
+"full": "khanglvm/crosscheck",
+"homepage": "https://khanglvm.github.io/crosscheck/",
+"language": "Go",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-10T01:32:40Z",
+"stack": [
+"Go"
+],
+"stars": 0,
+"topics": [
+"audit",
+"blockchain",
+"gno",
+"gnoland",
+"go",
+"mcp",
+"mcp-server",
+"sarif"
+],
+"url": "https://github.com/khanglvm/crosscheck"
+},
 "khanglvm/releasegate": {
 "archived": false,
 "branch": "main",
@@ -9151,6 +9190,82 @@
 ],
 "url": "https://github.com/loop474/league-of-legends-client-toolkit"
 },
+"ltvspot/library-of-alexandria-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -s https://api.libraryofalexandria.com/v1/search_books \\"
+],
+"description": "Classic books in 25 languages: remote MCP server, REST API, SDKs and command line. Read-only.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796871205.6998475,
+"full": "ltvspot/library-of-alexandria-mcp",
+"homepage": "https://libraryofalexandria.com/pages/developers",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-10T00:21:54Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"api",
+"audiobooks",
+"books",
+"classics",
+"ebooks",
+"library",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/ltvspot/library-of-alexandria-mcp"
+},
+"lukeckprobierts/hemmingway-bench": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export HEMMINGWAY_API_KEY=\"your_api_key\"",
+"node bin/hemmingway-bench.mjs --model qwen4-35b --runs 5",
+"npx github:lukeckprobierts/hemmingway-bench --model qwen4-35b --runs 5 --format markdown",
+"export HEMMINGWAY_API_KEY=\"your_hemmingway_key\"",
+"export OPENAI_API_KEY=\"your_openai_key\"",
+"node bin/hemmingway-bench.mjs --base-url https://api.openai.com/v1 --model gpt-4o-mini --runs 5",
+"npm test"
+],
+"description": "Zero-dependency Node.js CLI & library for benchmarking OpenAI-compatible LLM TTFT, streaming latency, and tokens/sec (p50/p95).",
+"env": [
+"HEMMINGWAY_API_KEY",
+"HEMMINGWAY_BASE_URL",
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796871205.6935585,
+"full": "lukeckprobierts/hemmingway-bench",
+"homepage": "https://cloud.hemmingway.io",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-09T16:52:10Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"benchmark",
+"cli",
+"coding-agents",
+"inference",
+"llm",
+"nodejs",
+"openai-compatible",
+"qwen"
+],
+"url": "https://github.com/lukeckprobierts/hemmingway-bench"
+},
 "m-mustufa/ai-api-cost-mcp": {
 "archived": false,
 "branch": "main",
@@ -9222,6 +9337,51 @@
 "vscode-extension"
 ],
 "url": "https://github.com/marketbrief247-pixel/mcp-budget"
+},
+"marouane2005/agenttaint": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx agenttaint demo",
+"uvx agenttaint init ~/agenttaint --preset balanced \\",
+"uvx agenttaint connect claude-desktop --config ~/agenttaint/agenttaint.yaml   # or: cursor, claude-code",
+"uvx agenttaint demo          # or: pipx run agenttaint demo",
+"python3 -m venv .venv && source .venv/bin/activate && make install",
+"make demo",
+"make install",
+"make test               # pytest (Postgres, Docker and AgentDojo tests skip unless enabled)",
+"make lint               # ruff; CI also runs `ruff format --check` on the same paths",
+"make typecheck          # mypy (strict)"
+],
+"description": "Tracks where data came from in AI agent workflows and allows, blocks or asks for confirmation before sensitive MCP tool calls run.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796871205.7767212,
+"full": "Marouane2005/AgentTaint",
+"homepage": "https://agenttaint-demo.onrender.com/product/",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-10T02:06:37Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose",
+"Make"
+],
+"stars": 2,
+"topics": [
+"agent-security",
+"ai-agents",
+"ai-security",
+"cedar",
+"information-flow",
+"llm-security",
+"mcp",
+"mcp-proxy"
+],
+"url": "https://github.com/Marouane2005/AgentTaint"
 },
 "maulidian14/gatekeep": {
 "archived": false,
@@ -10547,6 +10707,37 @@
 ],
 "url": "https://github.com/munitkala/selfsemester"
 },
+"musebyforest/mcp-check": {
+"archived": false,
+"branch": "master",
+"commands": [
+"uvx --from git+https://github.com/musebyforest/mcp-check mcp-check"
+],
+"description": "Catch MCP servers and Apify Actors that report success but return nothing: probe calls, output assertions, schema checks, scored reports, CI exit codes.",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796871205.7083051,
+"full": "musebyforest/mcp-check",
+"homepage": "https://musewood.gumroad.com/l/nzrjx",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-10T01:25:46Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"mcp",
+"testing",
+"validation"
+],
+"url": "https://github.com/musebyforest/mcp-check"
+},
 "muslimaqeel311/inferplan": {
 "archived": false,
 "branch": "main",
@@ -11075,6 +11266,50 @@
 "golang"
 ],
 "url": "https://github.com/nimblegate/nimblegate"
+},
+"nohosa001-pixel/security-gate-x402": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python scripts/demo_universal_escrow_lifecycle.py",
+"uvx agent-security-gate-x402",
+"pip install agent-security-gate-x402",
+"python test_interactive.py",
+"bun add @elizaos/plugin-security-gate",
+"pip install -e .",
+"uvicorn app.main:app --port 8000 --reload",
+".\\x_promo_bot.bat",
+"python x_promo_bot.py"
+],
+"description": "The Zero-Trust Safety & Settlement Rail for Autonomous AI Agents. Sub-10ms deterministic guardrails, key leak defense, and cryptographic Proof-of-Safety attestations via x402 on Base ($0.002).",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796871205.8939874,
+"full": "nohosa001-pixel/security-gate-x402",
+"homepage": "https://www.npmjs.com/package/elizaos-plugin-security-gate",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-09T02:37:48Z",
+"stack": [
+"Python",
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 3,
+"topics": [
+"ai-agents",
+"eliza-plugin",
+"elizaos",
+"elizaos-plugin",
+"escrow",
+"guardrails",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/nohosa001-pixel/security-gate-x402"
 },
 "nohosa001-pixel/x402-cleanweb-agent": {
 "archived": false,
