@@ -77,6 +77,41 @@
 ],
 "url": "https://github.com/21stware/bowel"
 },
+"51bodila/all-uncensored-ai": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash",
+"irm https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.ps1 | iex",
+"python3 uai.py"
+],
+"description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796941580.1857243,
+"full": "51bodila/all-uncensored-ai",
+"homepage": "https://0xcodila.com/uncensored-ai/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-10T22:25:38Z",
+"stack": [
+"Python"
+],
+"stars": 587,
+"topics": [
+"abliterated",
+"cli",
+"gguf",
+"llm",
+"local-ai",
+"local-llm",
+"offline-ai",
+"ollama"
+],
+"url": "https://github.com/51bodila/all-uncensored-ai"
+},
 "a4webdev/tiacommander-mcp": {
 "archived": false,
 "branch": "master",
@@ -4053,6 +4088,39 @@
 ],
 "url": "https://github.com/davila7/claude-code-templates"
 },
+"dazevich/go-hybrid-rag": {
+"archived": false,
+"branch": "main",
+"commands": [
+"go vet ./...",
+"go test -race -v ./..."
+],
+"description": "Hybrid RAG engine for code & multilingual docs on PostgreSQL + pgvector with AST chunking, RRF fusion, and graceful lexical degradation",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796941580.327855,
+"full": "dazevich/go-hybrid-rag",
+"homepage": "",
+"language": "Go",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-10T20:06:27Z",
+"stack": [
+"Go"
+],
+"stars": 0,
+"topics": [
+"ai-engineering",
+"full-text-search",
+"golang",
+"llm",
+"pgvector",
+"postgresql",
+"rag"
+],
+"url": "https://github.com/dazevich/go-hybrid-rag"
+},
 "dbx0/executioner": {
 "archived": false,
 "branch": "main",
@@ -4186,6 +4254,32 @@
 "model-context-protocol"
 ],
 "url": "https://github.com/developerz-ai/db-mcp-gateway"
+},
+"dfrausto9/document-apis": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1796941580.565634,
+"full": "dfrausto9/document-apis",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-10T21:40:43Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/dfrausto9/document-apis"
 },
 "didroai/sap-ui-mcp": {
 "archived": false,
@@ -5104,6 +5198,28 @@
 "stars": 2,
 "topics": [],
 "url": "https://github.com/eventually-consistent-code-org/cairn2"
+},
+"evgenyigumnov/freehand-subagents": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add evgenyigumnov/freehand-subagents --skill tmux-subagent"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796941580.2249446,
+"full": "evgenyigumnov/freehand-subagents",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-10T17:09:19Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/evgenyigumnov/freehand-subagents"
 },
 "exa-labs/exa-mcp-server": {
 "archived": false,
@@ -9263,6 +9379,47 @@
 "topics": [],
 "url": "https://github.com/longdang2072/mcp-crm-demo"
 },
+"longsizhuo/openinvest": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http openinvest https://openinvest.involutionhell.com/mcp",
+"openclaw plugins install clawhub:openinvest",
+"claude mcp add openinvest -e INVEST_HOME=~/openInvest -- uvx openinvest-mcp"
+],
+"description": "Research-grade investment decision engine for AI agents: isolated multi-agent committee, auditable verdicts, backtests with lookahead protection, published negative results",
+"env": [
+"DEEPSEEK_API_KEY",
+"EQUIBLES_API_KEY",
+"LLM_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1796941580.3940394,
+"full": "longsizhuo/openInvest",
+"homepage": "https://openinvest.involutionhell.com",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-10T21:57:59Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose"
+],
+"stars": 147,
+"topics": [
+"ai-agents",
+"algorithmic-trading",
+"claude",
+"claude-code-plugin",
+"claude-skills",
+"invest",
+"llm-agents",
+"mcp-server"
+],
+"url": "https://github.com/longsizhuo/openInvest"
+},
 "loop474/league-of-legends-client-toolkit": {
 "archived": false,
 "branch": "main",
@@ -13298,6 +13455,39 @@
 ],
 "url": "https://github.com/pokushko/evonova-causal-guard"
 },
+"pooonggg/signaldelta-n8n-clay-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python signaldelta_probe.py --domains sample_domains.txt --out output/delta.json --csv output/delta.csv",
+"python signaldelta_probe.py --domains sample_domains.txt --out output/delta_week2.json"
+],
+"description": "Zero-proxy multi-ATS stateful hiring-signal delta kit for n8n, Clay, and Python (Greenhouse, Ashby, Lever, Workable, SmartRecruiters)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796941580.3613284,
+"full": "pooonggg/signaldelta-n8n-clay-kit",
+"homepage": "https://pooonggg.github.io/signaldelta-n8n-clay-kit/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-10T19:37:00Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"apify",
+"ats",
+"clay-enrichment",
+"hiring-signals",
+"lead-generation",
+"n8n-workflow",
+"revops"
+],
+"url": "https://github.com/pooonggg/signaldelta-n8n-clay-kit"
+},
 "pqthangv/autointernshipclaude": {
 "archived": false,
 "branch": "main",
@@ -15727,6 +15917,31 @@
 "job-portal"
 ],
 "url": "https://github.com/strelov1/freehire"
+},
+"strive-task/n8n-nodes-kanbano": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1796941580.4037423,
+"full": "Strive-Task/n8n-nodes-kanbano",
+"homepage": "",
+"language": "TypeScript",
+"license": null,
+"ok": true,
+"pushed": "2026-09-24T08:01:11Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Strive-Task/n8n-nodes-kanbano"
 },
 "superhq-ai/shuru": {
 "archived": false,
