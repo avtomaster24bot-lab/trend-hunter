@@ -155,7 +155,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367164.8875825,
+"fetched": 1797000746.6220014,
 "full": "nodebudget/nodebudget-vps-bench",
 "homepage": "https://nodebudget.dev/benchmarks/",
 "language": "Python",
@@ -177,6 +177,31 @@
 "vps-benchmark"
 ],
 "url": "https://github.com/nodebudget/nodebudget-vps-bench"
+},
+"aairom/devcontainer-agentharness": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cp .env.example .env                 # then edit values; .env is git-ignored",
+"uv sync --group dev                  # CPU-only torch, about 2 GB"
+],
+"description": "Agent Harness with Devcontainers (CUGA...) ",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797000747.6248574,
+"full": "aairom/devcontainer-agentharness",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-10T15:34:29Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/aairom/devcontainer-agentharness"
 },
 "aapd-studio/omnideck-mcp": {
 "archived": false,
@@ -606,17 +631,17 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1796367164.2002776,
+"fetched": 1797000747.5295024,
 "full": "agno-agi/agno",
 "homepage": "https://docs.agno.com",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-04T06:45:05Z",
+"pushed": "2026-12-11T14:31:33Z",
 "stack": [
 "Python"
 ],
-"stars": 43389,
+"stars": 43465,
 "topics": [
 "agents",
 "ai",
@@ -1504,17 +1529,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367164.1923642,
+"fetched": 1797000745.8631556,
 "full": "anthropics/claude-code",
 "homepage": "https://code.claude.com/docs/en/overview",
 "language": "TypeScript",
 "license": null,
 "ok": true,
-"pushed": "2026-12-04T01:30:03Z",
+"pushed": "2026-12-11T01:45:08Z",
 "stack": [
 "Node.js"
 ],
-"stars": 158050,
+"stars": 158978,
 "topics": [],
 "url": "https://github.com/anthropics/claude-code"
 },
@@ -1593,18 +1618,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367164.8950956,
+"fetched": 1797000748.1060314,
 "full": "AntonioCardenas/unmistakable",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-30T10:45:15Z",
+"pushed": "2026-12-11T04:33:18Z",
 "stack": [
 "Node.js",
 "Python"
 ],
-"stars": 5,
+"stars": 6,
 "topics": [
 "agent-skills",
 "ai",
@@ -1654,7 +1679,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367164.726149,
+"fetched": 1797000745.795694,
 "full": "apoorvdarshan/dot-bridge",
 "homepage": "",
 "language": "Swift",
@@ -2165,6 +2190,39 @@
 ],
 "url": "https://github.com/AzureSkyProject/tlproject-intel-mcp"
 },
+"backnotprop/pstack": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add backnotprop/pstack"
+],
+"description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797000748.7589586,
+"full": "backnotprop/pstack",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-11T05:44:14Z",
+"stack": [
+"Node.js"
+],
+"stars": 6838,
+"topics": [
+"agent-skills",
+"agentskills",
+"ai-agents",
+"antigravity",
+"backnotprop",
+"claude-code",
+"claude-skills",
+"codex"
+],
+"url": "https://github.com/backnotprop/pstack"
+},
 "balanov/uncut": {
 "archived": false,
 "branch": "main",
@@ -2225,7 +2283,7 @@
 "just package-check-openclaw",
 "npx skills add basicmachines-co/basic-memory/skills -g",
 "openclaw plugins install @basicmemory/openclaw-basic-memory",
-"claude mcp add basic-memory -- uvx basic-memory mcp"
+"pip install 'basic-memory[pydantic-ai]'"
 ],
 "description": "AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN",
 "env": [
@@ -2233,19 +2291,19 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796367163.6102543,
+"fetched": 1797000746.4410448,
 "full": "basicmachines-co/basic-memory",
 "homepage": "https://basicmemory.com",
 "language": "Python",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-04T04:28:41Z",
+"pushed": "2026-12-11T14:40:38Z",
 "stack": [
 "Python",
 "Docker",
 "Docker Compose"
 ],
-"stars": 4831,
+"stars": 4910,
 "topics": [
 "ai",
 "claude",
@@ -2389,6 +2447,42 @@
 "firefox"
 ],
 "url": "https://github.com/bitwarden/clients"
+},
+"bogdanvelesca/bridgebell-relay": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx wrangler deploy",
+"npm test"
+],
+"description": "Zero-knowledge Cloudflare Workers + Durable Objects WebSocket relay for BridgeBell",
+"env": [
+"RELAY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797000747.1527352,
+"full": "bogdanvelesca/bridgebell-relay",
+"homepage": "https://bridgebell.app",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-05T13:15:26Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"bridgebell",
+"claude-code",
+"cloudflare-workers",
+"durable-objects",
+"e2e-encryption",
+"mcp",
+"self-hosted",
+"websocket"
+],
+"url": "https://github.com/bogdanvelesca/bridgebell-relay"
 },
 "bohdanukr7777/gatrends-mcp": {
 "archived": false,
@@ -3581,6 +3675,32 @@
 ],
 "url": "https://github.com/cozystack/cozystack"
 },
+"cpldcpu/touchsynth": {
+"archived": false,
+"branch": "master",
+"commands": [],
+"description": "Analog Monophonic Synthesizer with a touch keyboard. Controller by CH32V00x",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1797000746.420889,
+"full": "cpldcpu/TouchSynth",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-28T08:38:00Z",
+"stack": [
+"Python"
+],
+"stars": 7,
+"topics": [],
+"url": "https://github.com/cpldcpu/TouchSynth"
+},
 "crab-grass/zenith-code-examples": {
 "archived": false,
 "branch": "main",
@@ -3801,13 +3921,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796370421.5413094,
+"fetched": 1797000747.7551308,
 "full": "dalby-md/OKF-Todo",
 "homepage": "",
 "language": "C#",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-03T20:00:13Z",
+"pushed": "2026-12-05T13:46:14Z",
 "stack": [
 "C#"
 ],
@@ -4401,15 +4521,15 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367165.371169,
+"fetched": 1797000745.8594744,
 "full": "Dima120596/1C_ZIP",
 "homepage": "",
 "language": null,
 "license": null,
 "ok": true,
-"pushed": "2026-12-03T20:00:10Z",
+"pushed": "2026-12-08T00:14:56Z",
 "stack": [],
-"stars": 1,
+"stars": 2,
 "topics": [],
 "url": "https://github.com/Dima120596/1C_ZIP"
 },
@@ -5015,7 +5135,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367164.4861968,
+"fetched": 1797000746.4233918,
 "full": "EricJujianZou/rederive",
 "homepage": "https://ericzou.dev/rederive/",
 "language": "Python",
@@ -5025,7 +5145,7 @@
 "stack": [
 "Python"
 ],
-"stars": 2098,
+"stars": 2508,
 "topics": [
 "agent-skills",
 "ai-generated-code",
@@ -5673,13 +5793,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367163.6069899,
+"fetched": 1797000746.9918776,
 "full": "founden-bot/almighty-blender-workflow",
 "homepage": "https://almighty.you/guides/import-glb-fbx-blender",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-04T05:21:43Z",
+"pushed": "2026-12-09T07:53:57Z",
 "stack": [
 "Python"
 ],
@@ -5987,6 +6107,35 @@
 "lgpd"
 ],
 "url": "https://github.com/GabrielSDG/normstack-cli"
+},
+"gal-agent/gal-release": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "General Agent Loop & Executor. An LLM agent you can let loose.  One binary - CLI, GUI, and IM server. Linux, macOS, Windows. Kernel-level safe by default.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797000747.0348175,
+"full": "gal-agent/gal-release",
+"homepage": "https://agent-home.ai",
+"language": "Shell",
+"license": null,
+"ok": true,
+"pushed": "2026-12-10T12:54:45Z",
+"stack": [],
+"stars": 6,
+"topics": [
+"agent",
+"agent-framework",
+"ai",
+"ai-agents",
+"autonomous-agents",
+"cli",
+"developer-tools",
+"llm-agents"
+],
+"url": "https://github.com/gal-agent/gal-release"
 },
 "garrytan/gstack": {
 "archived": false,
@@ -7913,7 +8062,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367164.2756317,
+"fetched": 1797000745.8228366,
 "full": "JohnWayneeee/free-seo-mcp",
 "homepage": "",
 "language": "Python",
@@ -7923,7 +8072,7 @@
 "stack": [
 "Python"
 ],
-"stars": 8,
+"stars": 9,
 "topics": [
 "ahrefs-alternative",
 "claude-code",
@@ -7955,7 +8104,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796367165.2647104,
+"fetched": 1797000747.1394217,
 "full": "Joselier3/kapso-python",
 "homepage": "https://pypi.org/project/kapso-python/",
 "language": "Python",
@@ -9599,6 +9748,45 @@
 "fetched": 1796594294.4672282,
 "ok": false
 },
+"mailtd/mailtd-cli": {
+"archived": false,
+"branch": "main",
+"commands": [
+"brew install mailtd/tap/mailtd",
+"go install github.com/mailtd/mailtd-cli@latest",
+"curl -fsSL https://raw.githubusercontent.com/mailtd/mailtd-cli/main/install.sh | sh",
+"brew upgrade mailtd"
+],
+"description": "Temporary email CLI + MCP server for AI agents — password-protected disposable inboxes, receive emails, and automate workflows.",
+"env": [
+"MAILTD_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797000747.7055871,
+"full": "mailtd/mailtd-cli",
+"homepage": "https://mail.td",
+"language": "Go",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-11T13:04:01Z",
+"stack": [
+"Docker",
+"Go"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"cli",
+"disposable-email",
+"email",
+"mail-td",
+"mcp",
+"mcp-server",
+"model-context-protocol"
+],
+"url": "https://github.com/mailtd/mailtd-cli"
+},
 "marketbrief247-pixel/mcp-budget": {
 "archived": false,
 "branch": "main",
@@ -9763,20 +9951,20 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367163.6757374,
+"fetched": 1797000748.3748,
 "full": "maziyarpanahi/openmed",
 "homepage": "https://openmed.life/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-30T11:20:28Z",
+"pushed": "2026-12-07T08:15:58Z",
 "stack": [
 "Python",
 "Docker",
 "Docker Compose",
 "Make"
 ],
-"stars": 5893,
+"stars": 6200,
 "topics": [
 "android",
 "clinical-nlp",
@@ -10347,6 +10535,39 @@
 "llm-evaluation"
 ],
 "url": "https://github.com/Minglink/dsh-jailbreak-workflow"
+},
+"minia2auk/x402-check": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx @minia2a/x402-check https://minia2a.uk/x402/x402-format-bytes",
+"npx @minia2a/x402-check https://example.com/paid/api --json",
+"npx @minia2a/x402-check \"$URL\" --max-price 0.05 --header \"authorization: Bearer $TOKEN\""
+],
+"description": "Inspect a live x402 endpoint before you pay it: challenge shape, door parity, EIP-712 domain, discovery examples, $1 client-cap trap",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797000746.9623866,
+"full": "minia2auk/x402-check",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-11T07:44:08Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"cli",
+"http-402",
+"payments",
+"usdc",
+"x402"
+],
+"url": "https://github.com/minia2auk/x402-check"
 },
 "mininglamp-ai/octo": {
 "fetched": 1796614692.902134,
@@ -12327,8 +12548,37 @@
 "url": "https://github.com/onlyreadai/onlyread"
 },
 "onlywanggg/weiyi-ai-apify-starter": {
-"fetched": 1796367163.8848047,
-"ok": false
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install apify-client"
+],
+"description": "Zero-bloat Python & MCP starter kit for RAG docs chunking, GEO AI Search audits, and automated webpage/pricing diff monitoring.",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797000748.3504446,
+"full": "OnlyWanggg/weiyi-ai-apify-starter",
+"homepage": "https://apify.com/weiyi-ai",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-10T13:17:54Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"geo",
+"langchain",
+"llm",
+"llms-txt",
+"mcp",
+"openapi"
+],
+"url": "https://github.com/OnlyWanggg/weiyi-ai-apify-starter"
 },
 "oonevin/release-note-scribe": {
 "archived": false,
@@ -12996,7 +13246,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367165.2332985,
+"fetched": 1797000746.4849179,
 "full": "parallel-ai-inc/google-ads-skills",
 "homepage": "https://www.withparallel.ai/skills",
 "language": "Python",
@@ -13043,18 +13293,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367163.6891158,
+"fetched": 1797000746.4545288,
 "full": "Parcha-ai/agentrun",
 "homepage": "https://agentrun.ai",
 "language": "JavaScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-04T06:52:30Z",
+"pushed": "2026-12-11T14:52:14Z",
 "stack": [
 "Node.js",
 "Docker Compose"
 ],
-"stars": 1359,
+"stars": 1390,
 "topics": [],
 "url": "https://github.com/Parcha-ai/agentrun"
 },
@@ -13429,7 +13679,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367164.3803637,
+"fetched": 1797000748.3280418,
 "full": "plainrouter/meta-ads-mcp-benchmarks",
 "homepage": "https://plainrouter.com/library/meta-ads-mcp-options",
 "language": "JavaScript",
@@ -13990,7 +14240,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367164.1278312,
+"fetched": 1797000745.7893534,
 "full": "QwenLM/Qwen3-TTS",
 "homepage": "",
 "language": "Python",
@@ -14000,7 +14250,7 @@
 "stack": [
 "Python"
 ],
-"stars": 14870,
+"stars": 15034,
 "topics": [],
 "url": "https://github.com/QwenLM/Qwen3-TTS"
 },
@@ -14973,39 +15223,34 @@
 "curl -fsSLO https://raw.githubusercontent.com/seeARMS/keystone/main/docker-compose.yml",
 "curl -fsSLO https://raw.githubusercontent.com/seeARMS/keystone/main/scripts/setup-compose.py",
 "python3 setup-compose.py",
-"docker compose up -d",
-"python3 scripts/setup-compose.py",
-"docker compose -f docker-compose.yml -f docker-compose.cuda.yml up -d --build",
-"bash -c \"$(curl -fsSL https://raw.githubusercontent.com/seeARMS/keystone/main/scripts/proxmox-lxc.sh)\"",
-"bash -c \"$(curl -fsSL https://raw.githubusercontent.com/seeARMS/keystone/main/scripts/install.sh)\"",
-"wget -O /boot/config/plugins/dockerMan/templates-user/my-Keystone.xml \\"
+"docker compose up -d"
 ],
-"description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+"description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367164.02729,
+"fetched": 1797000747.1160312,
 "full": "seeARMS/keystone",
 "homepage": "https://keystone.armstr.ng",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-04T04:59:41Z",
+"pushed": "2026-12-11T04:14:53Z",
 "stack": [
 "Python",
 "Docker",
 "Docker Compose"
 ],
-"stars": 282,
+"stars": 1462,
 "topics": [
 "ai-key",
+"ai-port",
 "computer-vision",
+"face-recognition",
 "home-assistant",
 "homelab",
-"local-ai",
-"nvr",
-"ollama",
-"onvif"
+"license-plate-recognition",
+"local-ai"
 ],
 "url": "https://github.com/seeARMS/keystone"
 },
@@ -16085,6 +16330,41 @@
 "topics": [],
 "url": "https://github.com/superhq-ai/shuru"
 },
+"superplanehq/superplane": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Open Source automation engine for building your own software factory.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [
+"go build ./..."
+],
+"fetched": 1797000747.6522307,
+"full": "superplanehq/superplane",
+"homepage": "https://superplane.com",
+"language": "Go",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-11T14:49:00Z",
+"stack": [
+"Docker",
+"Go",
+"Make"
+],
+"stars": 10403,
+"topics": [
+"agent-orchestration",
+"agentic-workflows",
+"ai-agents",
+"ai-coding",
+"ai-software-engineering",
+"developer-tools",
+"go",
+"react"
+],
+"url": "https://github.com/superplanehq/superplane"
+},
 "svime85-code/safari-hands": {
 "archived": false,
 "branch": "main",
@@ -16799,13 +17079,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367164.7166016,
+"fetched": 1797000748.2920437,
 "full": "tidybytetools/agent-cost-saver",
 "homepage": "https://tidybytetools.com/tools/agent-cost-saver/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-02T17:24:38Z",
+"pushed": "2026-12-08T23:47:30Z",
 "stack": [
 "Python"
 ],
@@ -16893,6 +17173,35 @@
 "hiring-signals"
 ],
 "url": "https://github.com/tikzyre8-cmyk/ats-jobs-extractor"
+},
+"todoist/todoist-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -p @todoist/mcp todoist-mcp",
+"npm install @todoist/mcp",
+"claude mcp add --transport http todoist https://ai.todoist.net/mcp",
+"npx -y mcp-remote https://ai.todoist.net/mcp"
+],
+"description": "Tools for AI agents to use Todoist on a user's behalf. Includes MCP support.",
+"env": [
+"TODOIST_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797000747.7776332,
+"full": "todoist/todoist-mcp",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-11T14:08:34Z",
+"stack": [
+"Node.js"
+],
+"stars": 569,
+"topics": [],
+"url": "https://github.com/todoist/todoist-mcp"
 },
 "tonydzi/clawrush": {
 "archived": false,
@@ -17222,17 +17531,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367164.8512387,
+"fetched": 1797000745.9080877,
 "full": "tym83/claude-dashboard",
 "homepage": "",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-30T17:57:11Z",
+"pushed": "2026-12-10T14:52:03Z",
 "stack": [
 "Python"
 ],
-"stars": 0,
+"stars": 1,
 "topics": [],
 "url": "https://github.com/tym83/claude-dashboard"
 },
@@ -18942,7 +19251,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796367165.4411275,
+"fetched": 1797000748.2511146,
 "full": "yun87457-web/website-contacts-pricing-mcp",
 "homepage": "https://yun87457-web.github.io/website-contacts-pricing-mcp/",
 "language": "JavaScript",
