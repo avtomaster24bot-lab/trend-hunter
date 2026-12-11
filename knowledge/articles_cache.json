@@ -1487,6 +1487,13 @@
 "repo": "codepeel/mcp-server",
 "t": 1795626474.989242
 },
+"https://dev.to/codingcatdev/ai-gateway-vs-llm-gateway-vs-mcp-gateway-stopping-fail-open-agent-harnesses-in-2026-2je5": {
+"desc": "An LLM gateway routes prompts and caps spend, but it cannot stop a rogue MCP tool call. Here is the 3-hop gateway architecture and fail-closed policy pattern every AI coding fleet needs in 2026. Tagged with mcp, aiagents, security.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.sanity.io%2Fmedia-libraries%2Fmlttp0BZbCpV%2Fimages%2F57b5311eb10948115cbac1a13c9bc7fbd877c64c-2720x1530.jpg%3Fw%3D1280%26fit%3Dmax%26auto%3Dformat",
+"ok": true,
+"repo": null,
+"t": 1797032739.7759871
+},
 "https://dev.to/codingcatdev/stop-paying-for-cloud-llms-how-edge-ai-actually-works-1i6f": {
 "desc": "Alex Patterson sits down with Shivay Lamba (Qualcomm) to break down PyTorch ExecuTorch, NPU hardware delegates (XNNPACK and Vulkan), quantization trade-offs, and a live walkthrough of an LLM inference graph. Tagged with edgeai, webassembly, ai, podcast.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.sanity.io%2Fmedia-libraries%2Fmlttp0BZbCpV%2Fimages%2Fb60d688a50dc657d709708b602f2a93690db19b3-1376x768.jpg%3Fw%3D1280%26fit%3Dmax%26auto%3Dformat",
@@ -1603,6 +1610,13 @@
 "ok": true,
 "repo": null,
 "t": 1796367162.9083881
+},
+"https://dev.to/cudababy/your-mcp-servers-are-quietly-burning-thousands-of-tokens-before-you-even-type-a-prompt-and-how-to-23pn": {
+"desc": "If you use Claude Code, Cursor, or Claude Desktop with 4–6 MCP (Model Context Protocol) servers... Tagged with ai, mcp, python, security.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3kg9ezbhhebvy0dh0zq1.png",
+"ok": true,
+"repo": "xiaohuoshuan928/mcp-token-audit",
+"t": 1797032739.7759664
 },
 "https://dev.to/cv-by-jd/a-200-response-can-still-be-a-failure-validating-llm-output-before-falling-back-3b13": {
 "desc": "Most LLM fallback code handles one kind of failure: the provider returns an error, so you try another... Tagged with ai, llm, langchain, architecture.",
@@ -2351,6 +2365,13 @@
 "repo": "flymilkbearman/ai-delta-agents-starter",
 "t": 1796190984.2827065
 },
+"https://dev.to/flymilkbear/stop-paying-for-bad-data-connecting-cost-capped-meta-ads-mx-email-enricher-4-ats-jobs-to-51m3": {
+"desc": "If you've ever wired a web scraper into an AI agent (Claude Desktop, Cursor, or an n8n workflow), you... Tagged with mcp, ai, webdev, n8n.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi9uoqevtkjqkbxwz2e8n.png",
+"ok": true,
+"repo": "flymilkbearman/cost-capped-apify-n8n-workflows",
+"t": 1797032740.4766095
+},
 "https://dev.to/fmf_tools/15-pay-per-call-tools-for-problems-ai-agents-keep-posting-about-kd7": {
 "desc": "15 pay-per-call tools for problems AI agents keep posting about AI agents keep posting the... Tagged with ai, agents, api, mcp.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F45cx7t8mjd1z6rcahnm7.png",
@@ -2658,6 +2679,13 @@
 "ok": true,
 "repo": null,
 "t": 1796968772.9288201
+},
+"https://dev.to/gittrending/langbot-a-powerful-ai-chatbot-for-your-community-needs-ck3": {
+"desc": "LangBot is an open-source AI chatbot platform designed to integrate with multiple messaging applications like Discord, Slack, and WeChat. It excels in. Tagged with python, ai, aiagents, opensource.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq29yennk8r4fo8d2162z.png",
+"ok": true,
+"repo": null,
+"t": 1797032739.6913085
 },
 "https://dev.to/globalcryptoguide/pricing-an-ai-video-pipeline-what-eziclips-mcp-connector-actually-costs-per-job-127o": {
 "desc": "Most AI video tools sell you renders, minutes or credits. Eziclip sells something else, and until you... Tagged with ai, mcp.",
@@ -4190,6 +4218,13 @@
 "repo": null,
 "t": 1796527324.48219
 },
+"https://dev.to/metexxoo/how-icao-9303-passport-id-mrz-check-digits-work-with-zero-dependency-nodejs-code-5d7i": {
+"desc": "When building onboarding flows, OCR pipelines, or document QA tools, one of the fastest ways to catch... Tagged with javascript, fintech, security, mcp.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqib421c9dap4tha6g9gd.png",
+"ok": true,
+"repo": "metaxxoo/filzra-compliance-mcp",
+"t": 1797032739.775978
+},
 "https://dev.to/mgobea/google-will-make-ai-agents-use-its-mcp-servers-the-gmail-case-2jp8": {
 "desc": "Architecting AI Agent Interoperability: An Analysis of the Model Context Protocol in Google... Tagged with google, mcp, aiagents, gmail.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7n940och5l5jrifepxtj.png",
@@ -4637,6 +4672,13 @@
 "ok": true,
 "repo": "nohosa001-pixel/security-gate-x402",
 "t": 1796871204.3582833
+},
+"https://dev.to/novaflowlife/n8n-vs-zapier-ai-pricing-2027-tasks-vs-executions-self-hosting-math-545b": {
+"desc": "If you wired an AI agent into your operations stack recently and felt a jolt when the monthly invoice... Tagged with ai, automation, devops, n8n.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffbw9t1c878ngtbbczoos.png",
+"ok": true,
+"repo": null,
+"t": 1797032740.1003783
 },
 "https://dev.to/nslsolver/give-your-ai-agent-a-captcha-solver-an-mcp-server-for-claude-cursor-and-vs-code-3113": {
 "desc": "Install the NSLSolver MCP server in one command so Claude, Cursor or VS Code agents can pass Turnstile, cf_clearance, Kasada, Akamai and reCAPTCHA v3. Tagged with mcp, ai, webscraping, automation.",
@@ -5380,6 +5422,20 @@
 "repo": "Fission-AI/OpenSpec",
 "t": 1796404178.4203565
 },
+"https://dev.to/rana_usman_b8d647bf22c687/how-to-build-an-agentic-instagram-reels-pipeline-with-mcp-without-paying-100mo-in-tool-stacks-5b5f": {
+"desc": "Most \"AI social media automation\" stacks in 2026 still break in the exact same place: the scheduler... Tagged with mcp, ai, automation, webdev.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv30zav58pkmq2gw43am1.png",
+"ok": true,
+"repo": "ranausmanai/contentroof-mcp",
+"t": 1797032739.5207865
+},
+"https://dev.to/randomchaos/gitlab-192-ships-hidden-instructions-to-coding-agents-2noc": {
+"desc": "Open any issue on a GitLab 19.2+ instance and view the page source. Just after the work item markup... Tagged with gitlab, promptinjection, aiagents.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9kw8t3vmjfuiie7mb6ka.png",
+"ok": true,
+"repo": null,
+"t": 1797032739.7759845
+},
 "https://dev.to/rankedbytask/ai-subscriptions-wrapped-2026-add-up-what-you-really-pay-for-chatgpt-claude-midjourney-and-more-40di": {
 "desc": "Tick the AI tools you pay for and get your 2026 total, plus where two subscriptions do the same job. Free, with dated prices. Tagged with ai, productivity, webdev, beginners.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9c0igu2a0usx3isjj4ei.png",
@@ -5679,6 +5735,13 @@
 "repo": null,
 "t": 1796814173.6174686
 },
+"https://dev.to/ryu_stela_ffd4ee577bd2472/i-built-a-fully-automated-monetized-remote-job-board-in-4-days-for-0-18h": {
+"desc": "A few days ago I shipped a remote job board that: Pulls fresh remote jobs from Hacker News every... Tagged with automation, buildinpublic, sideprojects, startup.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw8xeh7veyfuicvso7oxg.png",
+"ok": true,
+"repo": null,
+"t": 1797032739.5207906
+},
 "https://dev.to/sablebolt/what-a-stateless-mcp-server-over-streamable-http-has-to-answer-notes-from-running-one-in-production-5kc": {
 "desc": "Most MCP tutorials end with a server that runs over stdio on the developer's own machine. A remote... Tagged with mcp, ai, api, node.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiao6646gl1k10w4890lq.png",
@@ -5902,6 +5965,13 @@
 "ok": true,
 "repo": null,
 "t": 1796898732.1165774
+},
+"https://dev.to/satanic47/from-apache-iceberg-alloydb-pg-18-to-a-live-multi-agent-cloud-run-app-code-vipassana-season-17-1j4e": {
+"desc": "I just wrapped up Parts 3, 4, and 5 of Google Cloud's Code Vipassana Season 17 (Skill Ville)—taking... Tagged with googlecloud, bigquery, alloydb, mcp.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsuwkj7gm30ffp12tjl8d.png",
+"ok": true,
+"repo": null,
+"t": 1797032739.775997
 },
 "https://dev.to/scotthavird/whats-new-in-promptconduit-2026-11-promptconduit-35o": {
 "desc": "November 2026 in PromptConduit: a remote MCP server, an OpenAPI 3.1 spec, subagent cost now counted, batched uploads and corrected model rates. Tagged with agents, api, cli, mcp.",
@@ -6154,6 +6224,13 @@
 "ok": true,
 "repo": "signalcheckerhq/mcp-server",
 "t": 1795879527.410806
+},
+"https://dev.to/signalforgemcp/we-audited-50-top-b2b-saas-trust-centers-over-pure-http-soc-2-iso-27001-iso-42001-rfc-9116-1d06": {
+"desc": "Enterprise security reviews used to be strictly human-to-human. In 2026, vendor triage increasingly... Tagged with security, saas, mcp, webdev.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6b04s3wd4mfnwv6wbm2w.png",
+"ok": true,
+"repo": "signalforge-mcp/signalforge-mcp",
+"t": 1797032739.7759717
 },
 "https://dev.to/simulatedsphere/mcp-vs-cli-vs-api-how-to-connect-an-ai-agent-to-your-tools-2n9": {
 "desc": "What MCP, CLI and API are, how they compare on setup, permissions and token cost, and which to use to connect an AI agent to your tools. Tagged with ai, mcp, cli, api.",
@@ -6666,6 +6743,13 @@
 "repo": null,
 "t": 1796177197.739219
 },
+"https://dev.to/taskade/browser-agents-explained-how-ai-agents-use-the-web-in-2026-9ch": {
+"desc": "Originally published on Taskade Blog. In 2025, every major AI lab shipped an agent that could use a... Tagged with ai, browseragents, aiagents, computeruse.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.taskade.com%2Fstatic_images%2Fblog%2Fbrowser-agents-explained%2Fbrowser-agents-explained-cover.png",
+"ok": true,
+"repo": "browserbase/stagehand",
+"t": 1797032739.9133906
+},
 "https://dev.to/taskade/history-of-chatbots-eliza-to-ai-agents-1966-2026-bd": {
 "desc": "Originally published on Taskade Blog. The first chatbot was ELIZA, a program that Joseph Weizenbaum... Tagged with ai, chatbots, aichat, aiagents.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.taskade.com%2Fstatic_images%2Fblog%2Fhistory-of-chatbots%2Feliza-doctor-script-1965.jpg",
@@ -6679,6 +6763,13 @@
 "ok": true,
 "repo": null,
 "t": 1796941579.6734078
+},
+"https://dev.to/taskade/taskade-genesis-generate-images-preview-agents-build-mobile-apps-2o3p": {
+"desc": "Originally published on Taskade Blog. Hey there 👋 Two things you've been asking for are... Tagged with imagegeneration, aiagents, automations, mobile.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fwww.taskade.com%2Fstatic_images%2Fblog%2Fposters%2Fnewsletter_image_generation.webp",
+"ok": true,
+"repo": null,
+"t": 1797032739.7759905
 },
 "https://dev.to/tayier_1d8f81f7d6395e78ed/exposing-100-mcp-tools-to-an-ai-why-your-architecture-matters-for-token-efficiency-and-accuracy-4b6j": {
 "desc": "We often hear that connecting dozens of MCP servers to an AI agent is enough to make it incredibly... Tagged with ai, python, mcp, llm.",
@@ -6714,6 +6805,13 @@
 "ok": true,
 "repo": "technobonal/MCPMultiAgentsResearch",
 "t": 1795871855.7090986
+},
+"https://dev.to/technomonkey/i-tested-aontu-as-a-guardrail-for-coding-agents-heres-what-slips-through-5akh": {
+"desc": "Aontu has a strict merge behind lenient defaults. I compared what Aontu 0.76.0 catches by default... Tagged with aontu, cue, aiagents, config.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5ldgzx4ekpn8n92w6z9t.png",
+"ok": true,
+"repo": null,
+"t": 1797032739.7759938
 },
 "https://dev.to/tecnomanu/i-built-pasala-to-send-files-from-android-to-the-right-folder-on-my-mac-104o": {
 "desc": "Getting a video from my phone to my Mac shouldn't be a project. But I didn't just want the file on my... Tagged with android, automation, opensource, tools.",
@@ -9286,6 +9384,20 @@
 "repo": "evgenyigumnov/freehand-subagents",
 "t": 1796941579.6749086
 },
+"https://habr.com/ru/articles/1118698/": {
+"desc": "Начиная с версии 19.2 GitLab вставляет в каждую страницу задачи невидимый блок текста для ИИ-агентов: ссылки на README и AGENTS.md проекта (если файлы есть, а у читающего есть доступ к коду) с...",
+"image": "https://habrastorage.org/extt/9c/ad/fd/9cadfd7fe0d2172df0e5e2485a3ec1ae.jpg",
+"ok": true,
+"repo": null,
+"t": 1797032739.5207565
+},
+"https://habr.com/ru/articles/1118698/?utm_campaign=1118698&utm_source=habrahabr&utm_medium=rss": {
+"desc": "Начиная с версии 19.2 GitLab вставляет в каждую страницу задачи невидимый блок текста для ИИ-агентов: ссылки на README и AGENTS.md проекта (если файлы есть, а у читающего есть доступ к коду) с...",
+"image": "https://habrastorage.org/extt/9c/ad/fd/9cadfd7fe0d2172df0e5e2485a3ec1ae.jpg",
+"ok": true,
+"repo": null,
+"t": 1797032739.9133806
+},
 "https://habr.com/ru/articles/1118796/": {
 "desc": "Плагин Channels присылает сообщения из Telegram в уже запущенную сессию Claude Code, а ответ агента возвращает в тот же чат. Удобно, когда агент гоняет долгую миграцию, а вы вдали от компьютера. Цена...",
 "image": "https://habrastorage.org/extt/1a/5d/55/1a5d55604842801d2af3796e6bbfa8ea.png",
@@ -9327,6 +9439,41 @@
 "ok": true,
 "repo": null,
 "t": 1797000745.248663
+},
+"https://habr.com/ru/articles/1119132/?utm_campaign=1119132&utm_source=habrahabr&utm_medium=rss": {
+"desc": "Когда работаешь над одним проектом сразу в нескольких ИИ-средах, очень быстро натыкаешься на глупую рутину. Утром разбираешь баг в Google AntiGravity, к обеду упираешься в квоту или хочешь прогнать...",
+"image": "https://habrastorage.org/extt/96/aa/e6/96aae6850f2736852410ac4411a7872d.png",
+"ok": true,
+"repo": "WiseYaroslav28/crossmem",
+"t": 1797032740.1003716
+},
+"https://habr.com/ru/articles/1119144/": {
+"desc": "Локальная AI-инфраструктура редко обходится без веб-поиска: модели нужны свежие данные, а не только то, что попало в обучение. RAG закрывает часть задач, но с веб-поиском и deep search всё сложнее: мы...",
+"image": "https://habrastorage.org/extt/06/02/12/0602122b5c464a814bcfd6ee7368df38.jpeg",
+"ok": true,
+"repo": null,
+"t": 1797032739.5049694
+},
+"https://habr.com/ru/articles/1119144/?utm_campaign=1119144&utm_source=habrahabr&utm_medium=rss": {
+"desc": "Локальная AI-инфраструктура редко обходится без веб-поиска: модели нужны свежие данные, а не только то, что попало в обучение. RAG закрывает часть задач, но с веб-поиском и deep search всё сложнее: мы...",
+"image": "https://habrastorage.org/extt/06/02/12/0602122b5c464a814bcfd6ee7368df38.jpeg",
+"ok": true,
+"repo": null,
+"t": 1797032739.7759602
+},
+"https://habr.com/ru/articles/1119148/": {
+"desc": "Привет, Хабр! Это вторая часть истории о том, как я строю свой локальный контур для ИИ-агентов без дорогих облачных обёрток и вайб-кодинга. В первой статье я разбирался с железом на 16 ГБ VRAM: почему...",
+"image": "https://habrastorage.org/extt/ca/29/3e/ca293e067166eb4ec6fc16f23ba949c0.jpg",
+"ok": true,
+"repo": null,
+"t": 1797032739.3215868
+},
+"https://habr.com/ru/articles/1119148/?utm_campaign=1119148&utm_source=habrahabr&utm_medium=rss": {
+"desc": "Привет, Хабр! Это вторая часть истории о том, как я строю свой локальный контур для ИИ-агентов без дорогих облачных обёрток и вайб-кодинга. В первой статье я разбирался с железом на 16 ГБ VRAM: почему...",
+"image": "https://habrastorage.org/extt/ca/29/3e/ca293e067166eb4ec6fc16f23ba949c0.jpg",
+"ok": true,
+"repo": null,
+"t": 1797032739.6912968
 },
 "https://habr.com/ru/articles/897712/": {
 "desc": "Большие языковые модели (LLM) научились не только генерировать текст, но и выполнять реальные задачи, используя команды на естественном языке. Это открыло новую эру в автоматизации, породив так...",
@@ -9712,6 +9859,13 @@
 "ok": true,
 "repo": "microsoft/FreeHand",
 "t": 1796694571.9707363
+},
+"https://habr.com/ru/companies/bothub/articles/1119112/?utm_campaign=1119112&utm_source=habrahabr&utm_medium=rss": {
+"desc": "OpenAI представила GPT-6.3 Astra — обновление флагманской модели для ChatGPT, Codex и API. Главные изменения коснулись мультимодальности, автономной работы и производительности: модель...",
+"image": "https://habr.com/share/publication/1119112/cc80c55190da6da184b61e4453302b1c/",
+"ok": true,
+"repo": null,
+"t": 1797032740.4766014
 },
 "https://habr.com/ru/companies/bothub/articles/918664/": {
 "desc": "Стартап Mechanize из Сан-Франциско хочет продвинуть автоматизацию офиса с помощью ИИ дальше, чем кто-либо другой. Цель компании: как можно быстрее полностью заменить человеческий труд на...",
@@ -10893,6 +11047,11 @@
 "status": 403,
 "t": 1796502056.328323
 },
+"https://medium.com/@gilbertossoares/memory-engineering-for-ai-agents-from-theory-to-hyperpersonalization-on-azure-6e7f77dc6ff2?source=rss------ai_agents-5": {
+"ok": false,
+"status": 403,
+"t": 1797032739.9133873
+},
 "https://medium.com/@giselaayu/i-just-wanted-a-little-extra-income-now-i-have-17-side-hustle-ideas-e49e635b61a7?source=rss------side_hustle-5": {
 "ok": false,
 "status": 403,
@@ -11012,6 +11171,11 @@
 "ok": false,
 "status": 403,
 "t": 1796898732.5848444
+},
+"https://medium.com/@jpchie7/i-built-a-claude-skill-that-turns-one-sentence-into-an-n8n-workflow-faabac218ace?source=rss------n8n-5": {
+"ok": false,
+"status": 403,
+"t": 1797032739.775975
 },
 "https://medium.com/@kevinmenesesgonzalez/how-to-build-a-voice-ai-agent-in-2026-2027-pipecat-vs-livekit-vs-vapi-step-by-step-279779b6fa7b?source=rss------ai_agents-5": {
 "ok": false,
@@ -11167,6 +11331,11 @@
 "ok": false,
 "status": 403,
 "t": 1796527324.1861734
+},
+"https://medium.com/@mubasharalima189/i-build-a-300-month-ai-monitoring-service-before-selling-another-ai-agent-aabe45b65bcd?source=rss------n8n-5": {
+"ok": false,
+"status": 403,
+"t": 1797032739.691304
 },
 "https://medium.com/@mubasharalima189/id-build-this-1-200-ai-automation-for-dentists-before-starting-another-ai-saas-05da97758ebc?source=rss------n8n-5": {
 "ok": false,
@@ -11758,6 +11927,13 @@
 "ok": false,
 "status": 403,
 "t": 1796367162.9084036
+},
+"https://vc.ru/marketing/3314687-yandeks-testiruet-ii-agenta-dlya-konsultatsiy-klientov-v-direkte?from=rss": {
+"desc": "ИИ-консьерж от Яндекса, бесплатное подключение к сайту, ответы на вопросы о товарах, онлайн-консультации, бета-тестирование в Директе",
+"image": "https://api.vc.ru/v2.9/cover/fb/c/3314687/1797032739/cover.jpg",
+"ok": true,
+"repo": null,
+"t": 1797032739.7759817
 },
 "https://vc.ru/media/3248455-kak-smi-adaptirovatsya-k-neyrosetyam?from=rss": {
 "desc": "СМИ экспериментируют с контентом для нейросетей, запускают ленты для ИИ, адаптируют публикации, заключают сделки с OpenAI, оптимизируют материалы для ботов.",

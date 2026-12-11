@@ -2534,7 +2534,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796417075.837476,
+"fetched": 1797032741.0942285,
 "full": "Bolt-123/necro95-os",
 "homepage": "",
 "language": "TypeScript",
@@ -2547,6 +2547,52 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/Bolt-123/necro95-os"
+},
+"browserbase/stagehand": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pnpm add @browserbasehq/stagehand 'zod@~4.4.3'",
+"pip install stagehand",
+"go get github.com/browserbase/stagehand/packages/sdk-go/v4@v4.0.0",
+"npm install -g browse",
+"npx skills add browserbase/stagehand --skill browse",
+"claude mcp add --transport http browserbase https://mcp.browserbase.com/mcp \\",
+"just install",
+"just generate",
+"just build",
+"export OPENAI_API_KEY=\"your-openai-api-key\""
+],
+"description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.",
+"env": [
+"BROWSERBASE_API_KEY",
+"OPENAI_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797032741.61317,
+"full": "browserbase/stagehand",
+"homepage": "https://stagehand.dev",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-11T16:09:18Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 26299,
+"topics": [
+"agents",
+"ai",
+"ai-agents",
+"browser-agent",
+"browser-automation",
+"cdp",
+"cloud-browser",
+"data-extraction"
+],
+"url": "https://github.com/browserbase/stagehand"
 },
 "brunnojob/cifuse": {
 "archived": false,
@@ -2642,7 +2688,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796404179.534382,
+"fetched": 1797032741.6810064,
 "full": "business-science/ai-data-science-team",
 "homepage": "",
 "language": "Python",
@@ -2652,7 +2698,7 @@
 "stack": [
 "Python"
 ],
-"stars": 5526,
+"stars": 5538,
 "topics": [
 "agents",
 "ai",
@@ -4850,7 +4896,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796417076.2698789,
+"fetched": 1797032742.7757435,
 "full": "dubeychandan996/alertondown-sdk",
 "homepage": "https://alertondown.com/docs/api",
 "language": "JavaScript",
@@ -4918,7 +4964,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796404178.996835,
+"fetched": 1797032742.778322,
 "full": "e2b-dev/mcp-server",
 "homepage": "",
 "language": "JavaScript",
@@ -4929,7 +4975,7 @@
 "Node.js",
 "Docker"
 ],
-"stars": 394,
+"stars": 397,
 "topics": [
 "anthropic",
 "claude",
@@ -5069,7 +5115,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796404180.4479005,
+"fetched": 1797032742.1531534,
 "full": "elevenlabs/elevenlabs-mcp",
 "homepage": "https://elevenlabs.io/blog/introducing-elevenlabs-mcp",
 "language": "Python",
@@ -5080,7 +5126,7 @@
 "Python",
 "Docker"
 ],
-"stars": 1560,
+"stars": 1561,
 "topics": [
 "elevenlabs",
 "elevenlabs-api",
@@ -5351,7 +5397,7 @@
 "env": [],
 "envfile": "env.example",
 "fallback": [],
-"fetched": 1796417075.8629355,
+"fetched": 1797032742.1452494,
 "full": "exa-labs/exa-mcp-server",
 "homepage": "https://exa.ai/docs/reference/exa-mcp",
 "language": "TypeScript",
@@ -5362,7 +5408,7 @@
 "Node.js",
 "Docker"
 ],
-"stars": 5299,
+"stars": 5324,
 "topics": [
 "code-search",
 "codesearch",
@@ -5630,13 +5676,13 @@
 "npm install -g firecrawl-mcp",
 "docker run -i --rm -e FIRECRAWL_API_KEY=fc-YOUR_API_KEY ghcr.io/firecrawl/firecrawl-mcp-server:latest",
 "docker run --rm -p 127.0.0.1:3000:3000 \\",
+"claude mcp add --web firecrawl https://mcp.firecrawl.dev/v2/mcp-search",
 "export FIRECRAWL_API_KEY=your-api-key",
 "export FIRECRAWL_API_URL=https://firecrawl.your-domain.com",
 "export FIRECRAWL_API_KEY=your-api-key  # If your instance requires auth",
 "GO cellular component (experimental)",
 "npm install --save-exact firecrawl-mcp zod",
-"npm install",
-"npm run build"
+"npm install"
 ],
 "description": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client.",
 "env": [
@@ -5645,18 +5691,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796417076.2831697,
+"fetched": 1797032743.3258283,
 "full": "firecrawl/firecrawl-mcp-server",
 "homepage": "https://firecrawl.dev",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-04T20:40:06Z",
+"pushed": "2026-12-11T23:42:17Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
-"stars": 7994,
+"stars": 8044,
 "topics": [
 "batch-processing",
 "claude",
@@ -5781,6 +5827,37 @@
 "web-scraping"
 ],
 "url": "https://github.com/flymilkbearman/ai-delta-agents-starter"
+},
+"flymilkbearman/cost-capped-apify-n8n-workflows": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST \"https://api.apify.com/v2/acts/flymilkbear~meta-ad-library-cost-capped-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN\" \\"
+],
+"description": "Cost-capped Apify & n8n workflows for Meta Ad Library, MX-verified B2B email enrichment, and 4-ATS global job search (0% null billing, 0% 403)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797032743.275321,
+"full": "flymilkbearman/cost-capped-apify-n8n-workflows",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-11T21:56:26Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"apify",
+"ashby-api",
+"greenhouse-api",
+"lead-enrichment",
+"mcp",
+"mcp-server",
+"meta-ad-library",
+"n8n"
+],
+"url": "https://github.com/flymilkbearman/cost-capped-apify-n8n-workflows"
 },
 "founden-bot/almighty-blender-workflow": {
 "archived": false,
@@ -6051,7 +6128,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796417075.835995,
+"fetched": 1797032741.848712,
 "full": "furkanorbeyi/mcp-n8n-us-treasury-fx-rates",
 "homepage": "https://apify.com/furkan_orbeyi/us-treasury-fx-rates",
 "language": null,
@@ -7249,7 +7326,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796404179.073076,
+"fetched": 1797032743.3126907,
 "full": "himanshu748/n8n-nodes-gmicloud",
 "homepage": "",
 "language": "JavaScript",
@@ -7540,19 +7617,19 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796404178.9732597,
+"fetched": 1797032741.0301914,
 "full": "iflytek/skillhub",
 "homepage": "https://skill.xfyun.cn",
 "language": "Java",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-04T11:34:36Z",
+"pushed": "2026-12-11T17:33:28Z",
 "stack": [
 "Docker Compose",
 "Make",
 "Java"
 ],
-"stars": 5530,
+"stars": 5570,
 "topics": [
 "agent-framework",
 "ai-agent",
@@ -8772,21 +8849,21 @@
 "archived": false,
 "branch": "main",
 "commands": [
+"uvx --from https://github.com/khoap1220-hue/a2a-registry-bridge-mcp/releases/latest/download/a2a_registry_bridge_mcp-1.0.0-py3-none-any.whl a2a-registry-bridge-mcp selftest",
 "docker build -t a2a-registry-bridge-mcp .",
-"docker run --rm -i a2a-registry-bridge-mcp",
-"pip install git+https://github.com/khoap1220-hue/a2a-registry-bridge-mcp.git"
+"docker run --rm -i a2a-registry-bridge-mcp"
 ],
 "description": "Zero-dependency Bidirectional A2A v1.0.1 <-> MCP Bridge, Multi-Registry Discovery & Pure-Python RFC 8032 Ed25519 + RFC 8785 JCS AgentCard Signer (.mcpb)",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796404179.913553,
+"fetched": 1797032741.248077,
 "full": "khoap1220-hue/a2a-registry-bridge-mcp",
 "homepage": "https://khoaphan.dev/a2a-iq/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-04T15:26:12Z",
+"pushed": "2026-12-07T06:11:47Z",
 "stack": [
 "Python",
 "Docker"
@@ -8922,7 +8999,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796404179.027924,
+"fetched": 1797032742.7591612,
 "full": "kkvlabs/ga4-gsc-mcp",
 "homepage": "https://www.npmjs.com/package/ga4-gsc-mcp",
 "language": "TypeScript",
@@ -10160,6 +10237,40 @@
 ],
 "url": "https://github.com/meshuoffice/MESHu-OSS"
 },
+"metaxxoo/filzra-compliance-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm test"
+],
+"description": "Zero-dependency MCP server for ICAO 9303 MRZ validation, ISO 13616 IBAN/SWIFT MOD-97 checks, bank statement reconciliation & 300DPI layout QA",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797032743.240137,
+"full": "metaxxoo/filzra-compliance-mcp",
+"homepage": "https://www.filzra.com/tools/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-11T22:18:14Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 1,
+"topics": [
+"compliance",
+"fintech",
+"iban",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"mrz",
+"ocr"
+],
+"url": "https://github.com/metaxxoo/filzra-compliance-mcp"
+},
 "mfzeidan/localcpa": {
 "archived": false,
 "branch": "main",
@@ -11156,13 +11267,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796404178.9719868,
+"fetched": 1797032743.5106895,
 "full": "Mr-Wolf-Dev/ats-jobs-mcp-server",
 "homepage": "https://apify.com/mr.wolf/ats-jobs-mcp-server",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-03T09:36:20Z",
+"pushed": "2026-12-11T04:50:26Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -11720,17 +11831,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796404178.9402652,
+"fetched": 1797032742.756261,
 "full": "nexu-io/opengame",
 "homepage": "",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-04T16:44:34Z",
+"pushed": "2026-12-11T17:26:49Z",
 "stack": [
 "Node.js"
 ],
-"stars": 5425,
+"stars": 6705,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -12055,7 +12166,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796417075.9375076,
+"fetched": 1797032742.4710226,
 "full": "NSLSolver/NSLSolver-MCP",
 "homepage": "https://nslsolver.com/mcp",
 "language": "TypeScript",
@@ -14369,6 +14480,37 @@
 ],
 "url": "https://github.com/ragleap/ragleap-core"
 },
+"ranausmanai/contentroof-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http contentroof https://contentroof.com/mcp"
+],
+"description": "Hosted remote MCP server for generating finished narrated 1080p videos, 3D simulations, and microdramas in 14 languages from Claude, ChatGPT, or Cursor.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797032742.163557,
+"full": "ranausmanai/contentroof-mcp",
+"homepage": "https://contentroof.com/mcp",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-09T21:22:29Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-video-generator",
+"chatgpt",
+"claude",
+"cursor",
+"instagram-reels",
+"mcp",
+"mcp-server",
+"youtube-shorts"
+],
+"url": "https://github.com/ranausmanai/contentroof-mcp"
+},
 "rayyer220/copyhold": {
 "archived": false,
 "branch": "main",
@@ -15158,27 +15300,30 @@
 "uv run ruff check src tests scripts",
 "uv run pytest -q"
 ],
-"description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+"description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796404180.1399248,
+"fetched": 1797032741.0980744,
 "full": "sarvarbekabdupattoyev/dictator-win",
-"homepage": "https://diktator.uz",
+"homepage": "https://diktator.uz/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-04T12:32:42Z",
+"pushed": "2026-12-07T16:33:50Z",
 "stack": [
 "Python"
 ],
-"stars": 750,
+"stars": 826,
 "topics": [
+"agent-memory",
 "ai-agent",
+"computer-use",
+"desktop-automation",
 "dictation",
-"telegram",
-"whisper",
-"windows"
+"docker",
+"hermes-agent",
+"mcp"
 ],
 "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
 },
@@ -15443,6 +15588,37 @@
 "trading"
 ],
 "url": "https://github.com/signalcheckerhq/mcp-server"
+},
+"signalforge-mcp/signalforge-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http signalforge-pdf-markdown \\"
+],
+"description": "Open AI Search Readiness (GEO) benchmarks, Streamable HTTP MCP configs, and n8n workflow templates by SignalForge",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797032741.0768194,
+"full": "signalforge-mcp/signalforge-mcp",
+"homepage": "https://apify.com/signalforge_mcp",
+"language": "Shell",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-11T22:04:03Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-search",
+"apify",
+"benchmark",
+"geo",
+"llms-txt",
+"mcp",
+"model-context-protocol",
+"n8n"
+],
+"url": "https://github.com/signalforge-mcp/signalforge-mcp"
 },
 "simplexai-labs/linger": {
 "archived": false,
@@ -17273,11 +17449,11 @@
 "url": "https://github.com/TPECKA180/living-planet"
 },
 "truonggiang0111/google-news-url-decoder": {
-"fetched": 1796404179.1478791,
+"fetched": 1797032743.3808432,
 "ok": false
 },
 "truonggiang0111/n8n-nodes-b2b-market-intel": {
-"fetched": 1796404179.637221,
+"fetched": 1797032740.6538901,
 "ok": false
 },
 "tsahospital-beep/wa-mcp": {
@@ -18029,7 +18205,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796404179.712034,
+"fetched": 1797032741.128536,
 "full": "Vovala14/CAEL",
 "homepage": "",
 "language": "Python",
@@ -18039,7 +18215,7 @@
 "stack": [
 "Python"
 ],
-"stars": 8,
+"stars": 9,
 "topics": [
 "cellular-automata",
 "non-neural",
@@ -18554,6 +18730,48 @@
 ],
 "url": "https://github.com/WiseYaroslav28/antigravity-features-v2"
 },
+"wiseyaroslav28/crossmem": {
+"archived": false,
+"branch": "main",
+"commands": [
+"irm https://raw.githubusercontent.com/WiseYaroslav28/crossmem/main/install.ps1 | iex",
+"curl -fsSL https://raw.githubusercontent.com/WiseYaroslav28/crossmem/main/install.sh | bash",
+"node ~/.crossmem/app/bin/crossmem.js                 # Start stdio MCP server",
+"node ~/.crossmem/app/bin/crossmem.js ui              # Open local Web UI on http://127.0.0.1:39229",
+"node ~/.crossmem/app/bin/crossmem.js setup --dry-run # Preview MCP & SKILL.md changes",
+"node ~/.crossmem/app/bin/crossmem.js setup           # Auto-configure AntiGravity, Codex & Claude (with backup)",
+"node ~/.crossmem/app/bin/crossmem.js index           # Incremental local index across all IDEs",
+"node ~/.crossmem/app/bin/crossmem.js status          # DB stats, detected IDEs, provider summary",
+"node ~/.crossmem/app/bin/crossmem.js search \"query\" --scope all",
+"node ~/.crossmem/app/bin/crossmem.js showcase --preset compact"
+],
+"description": "One local brain for AntiGravity, Codex & Claude Code — <50ms cross-IDE memory search, 3-layer Chronicle, Smart Compact, Zero-Patch Codex Desktop topbar (5h/1w quotas, 12 langs) & Multi-IDE Wrapped.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797032742.7123766,
+"full": "WiseYaroslav28/crossmem",
+"homepage": "https://github.com/WiseYaroslav28/crossmem#readme",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-11T23:12:59Z",
+"stack": [
+"Node.js"
+],
+"stars": 4,
+"topics": [
+"agent-memory",
+"ai-ide",
+"antigravity",
+"chronicle",
+"claude-code",
+"codex",
+"codex-desktop",
+"cross-ide"
+],
+"url": "https://github.com/WiseYaroslav28/crossmem"
+},
 "withcoral/coral": {
 "archived": false,
 "branch": "main",
@@ -18839,7 +19057,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796404179.4693797,
+"fetched": 1797032741.6409621,
 "full": "wtfwhs/tengu-decoded",
 "homepage": "",
 "language": "JavaScript",
@@ -18849,7 +19067,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 110,
+"stars": 113,
 "topics": [],
 "url": "https://github.com/wtfwhs/tengu-decoded"
 },
@@ -18867,17 +19085,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796404179.651407,
+"fetched": 1797032742.2243981,
 "full": "x402-foundation/x402",
 "homepage": "https://x402.org",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-04T13:29:25Z",
+"pushed": "2026-12-10T21:05:07Z",
 "stack": [
 "Node.js"
 ],
-"stars": 6848,
+"stars": 6869,
 "topics": [],
 "url": "https://github.com/x402-foundation/x402"
 },
@@ -18915,6 +19133,40 @@
 "context-engineering"
 ],
 "url": "https://github.com/xgbtxy/ap"
+},
+"xiaohuoshuan928/mcp-token-audit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 mcp_token_audit.py --auto",
+"python3 mcp_token_audit.py --config ~/.cursor/mcp.json --turns-per-day 200",
+"python3 mcp_token_audit.py --tools sample_mcp_tools.json --turns-per-day 200",
+"python3 -m unittest test_audit.py"
+],
+"description": "Zero-dependency Python CLI to audit MCP server tool context token overhead and monthly API burn.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797032741.5597205,
+"full": "xiaohuoshuan928/mcp-token-audit",
+"homepage": "https://lizequan.gumroad.com/l/iyedt",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-11T23:26:18Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude-code",
+"cli",
+"cursor",
+"mcp",
+"python"
+],
+"url": "https://github.com/xiaohuoshuan928/mcp-token-audit"
 },
 "xinatian/mroffice": {
 "archived": false,
@@ -18997,29 +19249,30 @@
 "archived": false,
 "branch": "main",
 "commands": [],
-"description": "Free production-tested n8n & Make.com AI workflow JSON blueprints (MIT)",
+"description": "Free production-ready n8n & Make.com AI automation JSON blueprints with deterministic JS guardrails (Gemini 2.5 Flash free tier, MIT)",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796404180.1646764,
-"full": "xmichupl/nodedrop-free-blueprints",
-"homepage": "https://getnodedrop.com",
+"fetched": 1797032743.241396,
+"full": "xmichupl/getfusedrop-free-blueprints",
+"homepage": "https://getfusedrop.com",
 "language": null,
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-04T16:32:41Z",
+"pushed": "2026-12-06T15:53:47Z",
 "stack": [],
 "stars": 0,
 "topics": [
+"ai-agents",
 "ai-automation",
 "gemini-api",
+"json-blueprints",
 "make-com",
 "n8n",
 "n8n-workflows",
-"nocode",
-"workflow-automation"
+"no-code"
 ],
-"url": "https://github.com/xmichupl/nodedrop-free-blueprints"
+"url": "https://github.com/xmichupl/getfusedrop-free-blueprints"
 },
 "yandex-cloud/k8s-csi-s3": {
 "archived": false,
@@ -19161,7 +19414,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796404180.2198453,
+"fetched": 1797032742.2825065,
 "full": "yossielimelech/BGSimulator",
 "homepage": "",
 "language": "C#",
@@ -19171,7 +19424,7 @@
 "stack": [
 "C#"
 ],
-"stars": 25,
+"stars": 26,
 "topics": [],
 "url": "https://github.com/yossielimelech/BGSimulator"
 },
@@ -19516,17 +19769,17 @@
 "export YARDLET_PROVISIONING_PROFILE=\"$HOME/Library/Developer/Yardlet/Yardlet_Browser_Host_Developer_ID.provisionprofile\"",
 "export YARDLET_PATCH_CEF_WEBAUTHN_GROUP=1"
 ],
-"description": "Lightweight, non-intrusive, yet versatile ADE and coding agent multiplexer. Native Mac app (Apple silicon & Intel) for Claude Code, Codex, Antigravity, OpenCode and 6 more CLIs, with iOS/Android remote.",
+"description": "The lightest desktop app for coding agents. Run Claude Code, Codex, and 8 more real CLIs side by side with multi-account limits, shared MCP, browser, and mobile remote.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796404180.1108046,
+"fetched": 1797032741.6299486,
 "full": "zzunkie/yardlet",
 "homepage": "https://yardlet.app",
 "language": "Swift",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-04T12:11:27Z",
+"pushed": "2026-12-11T17:12:52Z",
 "stack": [
 "Swift"
 ],
