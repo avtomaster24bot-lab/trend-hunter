@@ -7837,6 +7837,35 @@
 "topics": [],
 "url": "https://github.com/jayakrishna123/ai-smart-assistant"
 },
+"jduncan-rva/skill-porter": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g skill-porter",
+"npx skill-porter convert ./my-skill --to gemini",
+"cd ~/.claude/skills/skill-porter",
+"npm install",
+"npm run dev",
+"npm test"
+],
+"description": "Universal tool to convert Claude Code skills to Gemini CLI extensions and vice versa",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796968773.686489,
+"full": "jduncan-rva/skill-porter",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2025-12-02T15:23:52Z",
+"stack": [
+"Node.js"
+],
+"stars": 191,
+"topics": [],
+"url": "https://github.com/jduncan-rva/skill-porter"
+},
 "john201-del/phrasesplice": {
 "archived": false,
 "branch": "main",
@@ -10089,6 +10118,46 @@
 "pdf"
 ],
 "url": "https://github.com/microsoft/markitdown"
+},
+"microsoft/playwright": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm init playwright@latest",
+"npm i -D @playwright/test",
+"npx playwright install",
+"npx playwright test",
+"npm install -g @playwright/cli@latest",
+"claude mcp add playwright npx @playwright/mcp@latest",
+"npm i playwright",
+"npx playwright show-trace trace.zip"
+],
+"description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1796968773.7303722,
+"full": "microsoft/playwright",
+"homepage": "https://playwright.dev",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-11T03:49:42Z",
+"stack": [
+"Node.js"
+],
+"stars": 102298,
+"topics": [
+"automation",
+"chrome",
+"chromium",
+"e2e-testing",
+"electron",
+"end-to-end-testing",
+"firefox",
+"javascript"
+],
+"url": "https://github.com/microsoft/playwright"
 },
 "microsoft/playwright-mcp": {
 "archived": false,
@@ -15797,6 +15866,42 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/Statera-Library/02_Vol_08_AMR_Operations_Deployment_and_MLOps"
+},
+"stimqq/videotextremover-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add videotextremover -- npx -y videotextremover-mcp"
+],
+"description": "Official MCP server for VideoTextRemover.ai: remove burned-in subtitles, captions & on-screen text from videos with AI, and download social videos from Claude, Cursor & Windsurf.",
+"env": [
+"VIDEOTEXTREMOVER_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1796968773.6514754,
+"full": "stimQQ/videotextremover-mcp",
+"homepage": "https://videotextremover.ai/mcp",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-10T16:26:13Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-video",
+"claude",
+"cursor",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"subtitle-remover",
+"video-editing"
+],
+"url": "https://github.com/stimQQ/videotextremover-mcp"
 },
 "stochasticresult/cto-agent-team": {
 "archived": false,
