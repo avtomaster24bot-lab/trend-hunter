@@ -4561,6 +4561,51 @@
 "topics": [],
 "url": "https://github.com/dfrausto9/document-apis"
 },
+"dhruvil-codes/airgap": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y airgap-mcp setup --yes",
+"curl -fsSL https://raw.githubusercontent.com/dhruvil-codes/airgap/main/scripts/install.sh | bash",
+"irm https://raw.githubusercontent.com/dhruvil-codes/airgap/main/scripts/install.ps1 | iex",
+"npx -y airgap-mcp                 # start the stdio MCP server",
+"npx -y airgap-mcp setup --yes     # or run the normal setup flow",
+"claude plugin marketplace add dhruvil-codes/airgap",
+"claude plugin install airgap@useairgap",
+"cargo install --git https://github.com/dhruvil-codes/airgap --locked",
+"cargo fmt --check",
+"cargo check --locked"
+],
+"description": "Open-source Rust MCP server for Claude Code & Cursor: prompt-injection scanning, manifest audits, disposable cloud microVMs, and secret scrubbing.",
+"env": [
+"E2B_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797087360.434969,
+"full": "dhruvil-codes/airgap",
+"homepage": "https://www.useairgap.dev",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-12T12:43:44Z",
+"stack": [
+"Docker",
+"Rust"
+],
+"stars": 33,
+"topics": [
+"agentbox",
+"agentic-coding",
+"ai-agents",
+"ai-security",
+"claude-code",
+"coding-agents",
+"cursor",
+"devsecops"
+],
+"url": "https://github.com/dhruvil-codes/airgap"
+},
 "didroai/sap-ui-mcp": {
 "archived": false,
 "branch": "main",
@@ -5423,7 +5468,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796468153.4960394,
+"fetched": 1797087360.3544035,
 "full": "estimatorsuite/construction-calculators",
 "homepage": "https://estimatorsuite.github.io/construction-calculators/",
 "language": "TypeScript",
@@ -5611,6 +5656,40 @@
 "installer"
 ],
 "url": "https://github.com/Fanqi89/dsh-craft-anything"
+},
+"fatih-inci/tabcrew": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node ~/.claude/skills/tabcrew/src/chrome-agent/install/install.mjs",
+"bash src/tools/e2e.sh"
+],
+"description": "Claude Code, working in your Chrome. A skill with its own open-source Chrome agent: your AI chats (DeepSeek, ChatGPT, Gemini) as one crew, any site, your own logins. No API keys.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797087360.3772967,
+"full": "fatih-inci/tabcrew",
+"homepage": "https://tabcrew.fatihinci.com",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-12T12:36:58Z",
+"stack": [
+"Node.js"
+],
+"stars": 6,
+"topics": [
+"ai-agents",
+"browser-agent",
+"browser-automation",
+"chatgpt",
+"chrome-extension",
+"claude-code",
+"claude-skill",
+"deepseek"
+],
+"url": "https://github.com/fatih-inci/tabcrew"
 },
 "fendouai/viralforge": {
 "archived": false,
@@ -10266,6 +10345,33 @@
 ],
 "url": "https://github.com/mdiri-ai/SoduWork"
 },
+"megdevsols/mcp-tool-lint": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx github:megdevsols/mcp-tool-lint tools.json",
+"npx github:megdevsols/mcp-tool-lint --url http://localhost:3000/mcp",
+"npx github:megdevsols/mcp-tool-lint --url https://example.com/mcp -H \"Authorization: Bearer $TOKEN\"",
+"npm install github:megdevsols/mcp-tool-lint"
+],
+"description": "Lint an MCP server's tool list before you ship it or submit it to a connector directory. Zero dependencies.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797087360.3716033,
+"full": "megdevsols/mcp-tool-lint",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-08T07:02:38Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/megdevsols/mcp-tool-lint"
+},
 "mesher589/paydlux": {
 "archived": false,
 "branch": "main",
@@ -12071,6 +12177,33 @@
 "puppeteer"
 ],
 "url": "https://github.com/nhrbuilds/flashbrowse"
+},
+"nightjarkit-rgb/nightjar-lite": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Run Claude Code headless on a schedule against your own notes folder on Windows: a minimal runner, a morning-brief job and a Markdown memory template. MIT.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797087360.3723614,
+"full": "nightjarkit-rgb/nightjar-lite",
+"homepage": "https://nightjarkit.gumroad.com/l/nightjar-kit",
+"language": "Shell",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-11T07:28:56Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"automation",
+"claude-code",
+"headless",
+"obsidian",
+"task-scheduler",
+"windows"
+],
+"url": "https://github.com/nightjarkit-rgb/nightjar-lite"
 },
 "nilaymathur11/visual-engine": {
 "archived": false,
@@ -14615,6 +14748,35 @@
 "electron-security"
 ],
 "url": "https://github.com/qybaihe/bla"
+},
+"rabbithole-llc/postkey-claude-plugin": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Postkey for Claude: skills for Instagram DM automation, the DM inbox, post scheduling, video editing and results, with the Postkey connector.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797087360.373614,
+"full": "Rabbithole-llc/postkey-claude-plugin",
+"homepage": "https://postkey.pro",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-12T12:38:39Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"claude-plugin",
+"claude-skills",
+"comment-to-dm",
+"dm-automation",
+"instagram",
+"mcp",
+"postkey",
+"scheduling"
+],
+"url": "https://github.com/Rabbithole-llc/postkey-claude-plugin"
 },
 "ragleap/ragleap-core": {
 "archived": false,
