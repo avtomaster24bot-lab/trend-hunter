@@ -1,4 +1,75 @@
 {
+"0xsline/openchatcut": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"cp .env.example .env.local",
+"npm run dev",
+"docker compose up -d --build",
+"docker compose logs -f          # follow the server log",
+"docker compose down             # stop; your data stays in the volume",
+"docker compose up -d --build    # rebuild and restart after `git pull`",
+"docker run --rm -v openchatcut_openchatcut-data:/data -v \"$PWD\":/backup busybox tar czf /backup/openchatcut-data.tgz -C /data .",
+"npm run desktop:dev",
+"npx skills add 0xsline/OpenChatCut"
+],
+"description": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
+"env": [
+"FIRECRAWL_API_KEY",
+"KEENABLE_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797067377.6968107,
+"full": "0xsline/OpenChatCut",
+"homepage": "https://openchatcut.com",
+"language": "TypeScript",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-02T13:36:25Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 3593,
+"topics": [
+"agent-skills",
+"agentic-ai",
+"ai-agent",
+"ai-video-editor",
+"capcut",
+"chatcut",
+"claude-code",
+"codex"
+],
+"url": "https://github.com/0xsline/OpenChatCut"
+},
+"15564412316-blip/brollbase-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -s \"https://brollbase.com/llms.txt?q=traffic+drop&ratio=16:9\" | head -n 35",
+"npx skills add 15564412316-blip/brollbase-mcp",
+"claude mcp add --transport http brollbase https://brollbase.com/api/mcp"
+],
+"description": "Streamable HTTP MCP server & 100 editable transparent motion overlays reference for BrollBase (https://brollbase.com)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797067377.092195,
+"full": "15564412316-blip/brollbase-mcp",
+"homepage": "",
+"language": "Shell",
+"license": null,
+"ok": true,
+"pushed": "2026-12-12T07:55:32Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/15564412316-blip/brollbase-mcp"
+},
 "16bitsega/scraplibra-mcp": {
 "archived": false,
 "branch": "main",
@@ -254,7 +325,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796432733.6039097,
+"fetched": 1797067377.758351,
 "full": "aaryanparveen/blackout",
 "homepage": "https://blackout.aaryanparveen.com/",
 "language": "JavaScript",
@@ -316,13 +387,13 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796432733.7796586,
+"fetched": 1797067378.4398303,
 "full": "abmserrut/thinkit-saas",
 "homepage": "https://thinkit-saas.vercel.app",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-04T01:07:37Z",
+"pushed": "2026-12-06T01:42:06Z",
 "stack": [
 "Node.js"
 ],
@@ -1742,7 +1813,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796455666.9522114,
+"fetched": 1797067377.731859,
 "full": "aproli90/codelegate",
 "homepage": "",
 "language": "TypeScript",
@@ -1752,7 +1823,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 18,
+"stars": 48,
 "topics": [],
 "url": "https://github.com/aproli90/codelegate"
 },
@@ -2004,6 +2075,49 @@
 "stars": 93,
 "topics": [],
 "url": "https://github.com/asappresearch/abcd"
+},
+"augustfu-droid/agent-usage-radar": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx agent-usage-radar scan",
+"npx agent-usage-radar scan --from 2026-11-01 --to 2026-11-30",
+"npx agent-usage-radar ui",
+"npx agent-usage-radar html --out radar-report.html --from 2026-11-01 --to 2026-11-30",
+"npx agent-usage-radar json --out radar-report.json --from 2026-11-01 --to 2026-11-30",
+"npx agent-usage-radar sync-prices",
+"npx agent-usage-radar mcp",
+"npm test",
+"node bin/agent-radar.mjs scan",
+"node bin/agent-radar.mjs status"
+],
+"description": "Local-first AI tool token and credit usage radar for macOS, Windows, Linux and WSL.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797067377.723566,
+"full": "augustfu-droid/agent-usage-radar",
+"homepage": "https://kestreldevtools.site/radar.html",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-12T08:17:30Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"ai-usage",
+"antigravity",
+"claude-code",
+"cli",
+"codex",
+"cursor",
+"developer-tools"
+],
+"url": "https://github.com/augustfu-droid/agent-usage-radar"
 },
 "aviasoletechnologies/observra-sdk-node": {
 "archived": false,
@@ -5520,17 +5634,17 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796455666.9675243,
+"fetched": 1797067378.3915148,
 "full": "fendouai/ViralForge",
 "homepage": "https://wearai.net/ai-video-generator",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-01T08:29:47Z",
+"pushed": "2026-12-07T14:13:49Z",
 "stack": [
 "Node.js"
 ],
-"stars": 571,
+"stars": 582,
 "topics": [
 "ai-agent",
 "ai-agents",
@@ -6257,23 +6371,24 @@
 "python fuck_data_brokers.py letters --match \"people\"",
 "python fuck_data_brokers.py skip \"advertising\"",
 "python fuck_data_brokers.py add \"Some Broker\" privacy@somebroker.example",
-"python -m unittest"
+"python -m unittest",
+"python fuck_data_brokers.py persona"
 ],
 "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796455667.0174024,
+"fetched": 1797067377.8701751,
 "full": "gary23w/f-ck_data_brokers",
 "homepage": "https://agent.garrettstimpson.ca/remove",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-05T01:26:49Z",
+"pushed": "2026-12-11T17:27:17Z",
 "stack": [
 "Python"
 ],
-"stars": 4599,
+"stars": 5444,
 "topics": [
 "ccpa",
 "cli",
@@ -8928,7 +9043,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796455666.9955258,
+"fetched": 1797067377.1138704,
 "full": "khorshedobs/macos-php-laravel-toolkit",
 "homepage": "https://stratosapp.dev",
 "language": null,
@@ -10307,6 +10422,42 @@
 "excel"
 ],
 "url": "https://github.com/mfzeidan/localcpa"
+},
+"microsoft/autogen": {
+"archived": true,
+"branch": "main",
+"commands": [
+"pip install -U \"autogen-agentchat\" \"autogen-ext[openai]\"",
+"pip install -U \"autogenstudio\""
+],
+"description": "A programming framework for agentic AI",
+"env": [
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797067377.0697417,
+"full": "microsoft/autogen",
+"homepage": "https://microsoft.github.io/autogen/",
+"language": "Python",
+"license": "CC-BY-4.0",
+"ok": true,
+"pushed": "2026-11-12T10:19:36Z",
+"stack": [
+"Python"
+],
+"stars": 61987,
+"topics": [
+"agentic",
+"agentic-agi",
+"agents",
+"ai",
+"autogen",
+"autogen-ecosystem",
+"chatgpt",
+"framework"
+],
+"url": "https://github.com/microsoft/autogen"
 },
 "microsoft/copilot-sdk": {
 "archived": false,
@@ -13597,6 +13748,44 @@
 ],
 "url": "https://github.com/petarjs/ploink"
 },
+"pgvector/pgvector": {
+"archived": false,
+"branch": "master",
+"commands": [
+"docker pull pgvector/pgvector:pg19-trixie",
+"docker build --pull --build-arg PG_MAJOR=19 -t myuser/pgvector .",
+"docker run --shm-size=1g ...",
+"cd /tmp",
+"make",
+"make install # may need sudo",
+"set \"PGROOT=C:\\Program Files\\PostgreSQL\\19\"",
+"cd %TEMP%",
+"export PG_CONFIG=/Library/PostgreSQL/19/bin/pg_config",
+"sudo --preserve-env=PG_CONFIG make install"
+],
+"description": "Open-source vector similarity search for Postgres",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797067378.345012,
+"full": "pgvector/pgvector",
+"homepage": "",
+"language": "C",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-11T23:06:55Z",
+"stack": [
+"Docker",
+"Make",
+"C"
+],
+"stars": 24009,
+"topics": [
+"approximate-nearest-neighbor-search",
+"nearest-neighbor-search"
+],
+"url": "https://github.com/pgvector/pgvector"
+},
 "phone-harness/mcp": {
 "archived": false,
 "branch": "main",
@@ -16324,6 +16513,35 @@
 ],
 "url": "https://github.com/stimQQ/videotextremover-mcp"
 },
+"stlify/stlify-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Remote 3D printing MCP server for Claude and ChatGPT — turn a photo or text prompt into a 3D-printable STL, OBJ, or GLB model.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797067377.0891545,
+"full": "stlify/stlify-mcp",
+"homepage": "https://stlify.ai/3d-printing-mcp",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-12T09:03:43Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"3d-modeling",
+"3d-printing",
+"chatgpt",
+"claude",
+"image-to-3d",
+"mcp",
+"mcp-server",
+"remote-mcp"
+],
+"url": "https://github.com/stlify/stlify-mcp"
+},
 "stochasticresult/cto-agent-team": {
 "archived": false,
 "branch": "main",
@@ -16959,6 +17177,40 @@
 "synthetic-dataset-generation"
 ],
 "url": "https://github.com/tenurehq/orgforge"
+},
+"the-best-codes/agent-one": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Best flexible, extensible, and free open-source AI agent",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797067377.093248,
+"full": "The-Best-Codes/agent-one",
+"homepage": "https://www.agent-one.dev",
+"language": "TypeScript",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-12T06:02:48Z",
+"stack": [
+"Node.js"
+],
+"stars": 71,
+"topics": [
+"ai",
+"ai-agent",
+"ai-agents",
+"ai-coding",
+"anthropic",
+"claude",
+"desktop-app",
+"extension"
+],
+"url": "https://github.com/The-Best-Codes/agent-one"
 },
 "the-devops-daily/do-sandbox-coding-agent": {
 "archived": false,
@@ -17982,7 +18234,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796432733.7156897,
+"fetched": 1797067377.1835651,
 "full": "vertovhq/omniframe",
 "homepage": "",
 "language": "Python",
@@ -18020,13 +18272,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796432733.6800811,
+"fetched": 1797067377.7515187,
 "full": "vhnamgau/bayxa-mcp-server",
 "homepage": "",
 "language": "TypeScript",
 "license": null,
 "ok": true,
-"pushed": "2026-12-03T16:46:26Z",
+"pushed": "2026-12-05T03:20:02Z",
 "stack": [
 "Node.js"
 ],
