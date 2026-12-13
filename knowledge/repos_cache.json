@@ -1166,12 +1166,12 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx -y @aimarket/warden@0.42.0 scan",
+"npx -y @aimarket/warden@0.43.4 scan",
 "npx -y @aimarket/warden            # bin: warden-mcp",
 "npm run build && node dist/mcp-server.js",
-"npx -y @aimarket/warden@0.42.0 scan --project --lock warden.lock.json --update-lock   # write it, after reading the definitions",
+"npx -y @aimarket/warden@0.43.4 scan --project --lock warden.lock.json --update-lock   # write it, after reading the definitions",
 "git add warden.lock.json",
-"npx -y @aimarket/warden@0.42.0 scan --project --lock warden.lock.json                 # exit 1: a server is new, starts differently or lists other tools",
+"npx -y @aimarket/warden@0.43.4 scan --project --lock warden.lock.json                 # exit 1: a server is new, starts differently or lists other tools",
 "npm install @aimarket/warden",
 "npm install && npm run build && npm test"
 ],
@@ -1179,13 +1179,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796594295.8238606,
+"fetched": 1797206117.1975274,
 "full": "alexar76/warden",
 "homepage": "https://warden.modelmarket.dev",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-06T19:34:02Z",
+"pushed": "2026-12-13T20:23:15Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -5001,7 +5001,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796594295.0315974,
+"fetched": 1797206117.1410909,
 "full": "Dmitry-Fedotov-Dev/kontakt",
 "homepage": "",
 "language": "Go",
@@ -6326,6 +6326,26 @@
 "n8n"
 ],
 "url": "https://github.com/flymilkbearman/cost-capped-apify-n8n-workflows"
+},
+"forgekit-mcp/mcp-servers": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797206117.0709414,
+"full": "forgekit-mcp/mcp-servers",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-13T22:08:37Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/forgekit-mcp/mcp-servers"
 },
 "founden-bot/almighty-blender-workflow": {
 "archived": false,
@@ -16211,6 +16231,40 @@
 ],
 "url": "https://github.com/seeARMS/keystone"
 },
+"shahnazsantamariaeboc-del/mcp-x402-agent-auditor": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node cli.js https://novalabs.bot.cd",
+"node cli.js https://example.com --json"
+],
+"description": "Zero-dependency auditor for Streamable-HTTP MCP servers, x402 USDC payment endpoints, RFC 9727 /.well-known/api-catalog, OpenAPI & /llms.txt",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797206117.925643,
+"full": "shahnazsantamariaeboc-del/mcp-x402-agent-auditor",
+"homepage": "https://novalabs.bot.cd/tools/mcp-x402-auditor",
+"language": "JavaScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-13T22:40:31Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"agentic-web",
+"api-catalog",
+"apify",
+"llms-txt",
+"mcp",
+"model-context-protocol",
+"rfc-9727",
+"x402"
+],
+"url": "https://github.com/shahnazsantamariaeboc-del/mcp-x402-agent-auditor"
+},
 "shawn1905/zero-proxy-mcp-suite": {
 "archived": false,
 "branch": "main",
@@ -16860,7 +16914,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796594295.1852686,
+"fetched": 1797206117.0653758,
 "full": "spikeyjr/agent-autopilot-kit",
 "homepage": "",
 "language": "Shell",
@@ -19159,6 +19213,43 @@
 "topics": [],
 "url": "https://github.com/vishalmysore/layaToolGuard"
 },
+"vkktask/paara-connector-audit-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install paara-scanner",
+"pip install paara-connector-audit   # or: uvx paara-connector-audit",
+"python3 mcp-server/paara_mcp_server.py",
+"python -m unittest discover -s tests -v          # 20 tests"
+],
+"description": "Open-source audit kit that scores AI/MCP connectors on 7 documented risk factors before you approve them.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797206117.17898,
+"full": "vkktask/paara-connector-audit-kit",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-10T13:37:09Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 1,
+"topics": [
+"agentic-ai",
+"ai-governance",
+"ai-security",
+"connector-audit",
+"dpia",
+"llm-security",
+"mcp",
+"mcp-security"
+],
+"url": "https://github.com/vkktask/paara-connector-audit-kit"
+},
 "vladimir-pirotskiy/mcp-commerce-evals": {
 "archived": false,
 "branch": "main",
@@ -20731,13 +20822,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796594295.5661833,
+"fetched": 1797206117.1591363,
 "full": "zambodotdev/langchain-zambo",
 "homepage": "",
 "language": "Python",
 "license": null,
 "ok": true,
-"pushed": "2026-12-06T20:50:02Z",
+"pushed": "2026-12-13T16:03:51Z",
 "stack": [
 "Python"
 ],
