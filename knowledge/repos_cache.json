@@ -1465,6 +1465,41 @@
 ],
 "url": "https://github.com/AlienatedAliens/epistemic-guard"
 },
+"alkeke45-cpu/lens-extract-x402": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -i \"https://lens-extract-x402.alkeke45.workers.dev/v1/weather?lat=51.5&lon=-0.12\"",
+"curl -i \"https://lens-extract-x402.alkeke45.workers.dev/v1/crypto-prices?symbols=BTC,ETH\"",
+"curl -i -X POST https://lens-extract-x402.alkeke45.workers.dev/v1/extract \\"
+],
+"description": "LensExtract — 23 pay-per-call x402 APIs for AI agents (USDC on Base, $0.001-$0.10/call, no API keys): web extraction, weather, crypto prices/OHLC, gas, BTC fees, token info, domain/email checks, Morpho audit.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797143485.009516,
+"full": "alkeke45-cpu/lens-extract-x402",
+"homepage": "https://lens-extract-x402.alkeke45.workers.dev",
+"language": "JavaScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-13T06:19:23Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"agent-economy",
+"ai-agents",
+"api",
+"base",
+"micropayments",
+"pay-per-call",
+"usdc",
+"x402"
+],
+"url": "https://github.com/alkeke45-cpu/lens-extract-x402"
+},
 "alvinxiao2/qianyuan-guard": {
 "archived": false,
 "branch": "main",
@@ -5148,6 +5183,41 @@
 ],
 "url": "https://github.com/Dokploy/mcp"
 },
+"dontmessdesign-hue/passgeo-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y github:dontmessdesign-hue/passgeo-mcp --check https://yourdomain.com",
+"claude mcp add passgeo -- npx -y github:dontmessdesign-hue/passgeo-mcp"
+],
+"description": "Website Launch Pre-Flight MCP Server for Cursor & Claude Code — Audit ChatGPT/Perplexity AI Search (GEO), 12 AI crawlers, /llms.txt, Schema JSON-LD & WCAG 2.2",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797143484.3184462,
+"full": "dontmessdesign-hue/passgeo-mcp",
+"homepage": "https://getpassgeo.com",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-13T05:25:43Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-seo",
+"claude-code",
+"cursor",
+"geo",
+"llms-txt",
+"mcp",
+"mcp-server",
+"schema-org"
+],
+"url": "https://github.com/dontmessdesign-hue/passgeo-mcp"
+},
 "dontsovcmc/mcp-server-tochka-bank": {
 "archived": false,
 "branch": "master",
@@ -8636,6 +8706,34 @@
 ],
 "url": "https://github.com/JosssphZhou/poki"
 },
+"jparmar4/awesome-youtube-creator-tools": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Curated 2026–2027 directory of free YouTube creator calculators, thumbnail & SEO utilities, audio workflows, WebMCP/llms endpoints, and open-source production software.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797143484.4442315,
+"full": "jparmar4/awesome-youtube-creator-tools",
+"homepage": "https://www.youtubetoolshub.com",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-12T16:40:03Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"awesome",
+"awesome-list",
+"creator-tools",
+"nextjs",
+"video-editing",
+"youtube",
+"youtube-seo"
+],
+"url": "https://github.com/jparmar4/awesome-youtube-creator-tools"
+},
 "jrswab/axe": {
 "archived": false,
 "branch": "master",
@@ -10217,6 +10315,47 @@
 "openai"
 ],
 "url": "https://github.com/m-mustufa/ai-api-cost-mcp"
+},
+"madonamero8-ship-it/learnai-gcc-executive-roi-rag": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 -m venv .venv",
+"source .venv/bin/activate",
+"pip install -r requirements.txt",
+"uvicorn app.main:app --reload",
+"cd worker",
+"npx wrangler deploy",
+"curl -s -X POST http://127.0.0.1:8000/api/roi \\",
+"curl -s -X POST http://127.0.0.1:8000/api/compliance \\",
+"curl -s -X POST http://127.0.0.1:8000/api/boardroom-brief \\"
+],
+"description": "Executive AI ROI Calculator (QAR/AED/SAR/EGP), GCC & Egypt PDPL/SDAIA/QDPPL/DIFC Sovereign RAG Compliance Matrix & Bilingual Boardroom Brief Generator — Learn AI Academy",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797143484.3292518,
+"full": "madonamero8-ship-it/learnai-gcc-executive-roi-rag",
+"homepage": "https://gcc-executive-ai-roi.madonamero8.workers.dev",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-13T05:33:46Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-roi",
+"arabic-rag",
+"egypt-ai",
+"fastapi",
+"learn-ai-academy",
+"n8n",
+"pdpl",
+"qatar-ai"
+],
+"url": "https://github.com/madonamero8-ship-it/learnai-gcc-executive-roi-rag"
 },
 "magna56/ai_daily_run": {
 "fetched": 1796594294.4672282,
@@ -12454,6 +12593,48 @@
 ],
 "url": "https://github.com/nimblegate/nimblegate"
 },
+"nisarg1212/stackx": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx stackx doctor",
+"npx stackx doctor                  # Audit project + user (~/) configs",
+"npx stackx doctor --project-only   # Audit only the current repository",
+"npx stackx doctor --json           # Machine-readable JSON output",
+"npx stackx doctor --fix            # Interactive diff preview + confirmation",
+"npx stackx doctor --fix --dry-run  # Preview changes without writing",
+"npx stackx doctor --fix --yes      # Apply non-interactively",
+"npx stackx use --list                              # Show saved profiles & token overhead",
+"npx stackx use minimal                             # 0 heavy MCPs (cut 20k+ tokens/turn)",
+"npx stackx use full                                # Restore all snapshotted MCPs"
+],
+"description": "Stop burning 20%+ of your context window before your first prompt.  stackx is a fast, 100% local CLI that audits, fixes, and syncs your AI coding configs across Cursor, Claude Code, and Codex / AGENTS.md.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797143484.357811,
+"full": "nisarg1212/StackX",
+"homepage": "https://stackxapp.com/cli",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-12T06:36:45Z",
+"stack": [
+"Node.js"
+],
+"stars": 6,
+"topics": [
+"ai-agents",
+"claude-code",
+"claude-code-skill",
+"claude-code-skills",
+"cli",
+"cli-tool",
+"cursor",
+"developer-tools"
+],
+"url": "https://github.com/nisarg1212/StackX"
+},
 "nohosa001-pixel/security-gate-x402": {
 "archived": false,
 "branch": "main",
@@ -12605,6 +12786,49 @@
 "claude-code"
 ],
 "url": "https://github.com/novaspivack/eos"
+},
+"noveum/api-market-mcp-server": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm run build",
+"npm run inspect",
+"npm install",
+"npx -y @noveum-ai/mcp-server --headers x-magicapi-key:your-api-key",
+"python utils/modify_api.py",
+"python utils/LLM_summary_shortener.py",
+"python utils/manual_summary_shortener.py",
+"npm publish --access public",
+"export OPENAPI_SPEC_PATH=modified_files.txt # optional",
+"export API_BASE_URL=https://api.magicapi.dev/api/v1/ # optional"
+],
+"description": "API Market MCP Servers",
+"env": [
+"API_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797143484.339212,
+"full": "Noveum/api-market-mcp-server",
+"homepage": "https://api.market",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-09T12:14:39Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 4,
+"topics": [
+"ai",
+"ai-api",
+"api",
+"api-market",
+"artificial-intelligence",
+"mcp-server"
+],
+"url": "https://github.com/Noveum/api-market-mcp-server"
 },
 "nslsolver/nslsolver-mcp": {
 "archived": false,
@@ -18105,6 +18329,35 @@
 ],
 "url": "https://github.com/TPECKA180/living-planet"
 },
+"tranduc123work/crawlharbor-apify": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "CrawlHarbor pure-HTTP Apify Actors showcase: n8n automation templates, Apify MCP server recipes, llms.txt & verified sample datasets.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797143484.3376,
+"full": "tranduc123work/crawlharbor-apify",
+"homepage": "https://apify.com/crawlharbor",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-13T06:05:49Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"apify",
+"automation",
+"b2b-leads",
+"mcp",
+"model-context-protocol",
+"n8n",
+"sec-edgar",
+"web-scraping"
+],
+"url": "https://github.com/tranduc123work/crawlharbor-apify"
+},
 "truonggiang0111/google-news-url-decoder": {
 "fetched": 1797032743.3808432,
 "ok": false
@@ -19229,6 +19482,43 @@
 "stars": 2,
 "topics": [],
 "url": "https://github.com/wayfarer6/RPA-SANDBOX-for-AI-Agent"
+},
+"webinstudio-plugins/webin-agent-rules-guard": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx github:webinstudio-plugins/webin-agent-rules-guard .",
+"npx github:webinstudio-plugins/webin-agent-rules-guard . --fix",
+"npx github:webinstudio-plugins/webin-agent-rules-guard . --fail-on high --sarif agent-rules-guard.sarif",
+"npx github:webinstudio-plugins/webin-agent-rules-guard . --json",
+"npx github:webinstudio-plugins/webin-agent-rules-guard [path] [options]"
+],
+"description": "Zero-dep CLI, GitHub Action, Agent Skill & VS Code/Cursor security linter for AGENTS.md, CLAUDE.md, .cursorrules & SKILL.md — blocks BiDi backdoors, prompt injection, secret leaks & token bloat.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797143485.104338,
+"full": "webinstudio-plugins/webin-agent-rules-guard",
+"homepage": "https://marketplace.visualstudio.com/items?itemName=webin-studio.webin-agent-rules-guard",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-13T05:27:28Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"agent-skills",
+"agents-md",
+"claude-md",
+"cli",
+"cursorrules",
+"finops",
+"github-action",
+"prompt-injection"
+],
+"url": "https://github.com/webinstudio-plugins/webin-agent-rules-guard"
 },
 "webmachinelearning/webmcp": {
 "archived": false,
