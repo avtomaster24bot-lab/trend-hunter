@@ -387,6 +387,43 @@
 ],
 "url": "https://github.com/aaryanparveen/blackout"
 },
+"abdalrahmanalqaroot/mcp-inventory": {
+"archived": false,
+"branch": "main",
+"commands": [
+"go build -o mcp-inventory ./cmd/mcp-inventory",
+"git add mcp-baseline.json",
+"go build ./...",
+"go vet ./...",
+"go test ./..."
+],
+"description": "Go CLI that inventories MCP server configs across AI clients offline and flags config hygiene issues, with text, JSON and SARIF output. Early.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797258827.04475,
+"full": "AbdAlrahmanAlQaroot/mcp-inventory",
+"homepage": "https://abdalrahmanalqaroot.github.io/mcp-inventory/",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-14T14:28:36Z",
+"stack": [
+"Go"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"github-action",
+"golang",
+"mcp",
+"mcp-security",
+"model-context-protocol",
+"sarif",
+"security"
+],
+"url": "https://github.com/AbdAlrahmanAlQaroot/mcp-inventory"
+},
 "abgitdev/llmmini": {
 "archived": false,
 "branch": "main",
@@ -16388,6 +16425,26 @@
 ],
 "url": "https://github.com/seeARMS/keystone"
 },
+"seedawn2013/muse-earning-its-keep": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797258826.9781513,
+"full": "seedawn2013/muse-earning-its-keep",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-14T11:56:35Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/seedawn2013/muse-earning-its-keep"
+},
 "shahnazsantamariaeboc-del/mcp-x402-agent-auditor": {
 "archived": false,
 "branch": "main",
@@ -19301,6 +19358,31 @@
 "topics": [],
 "url": "https://github.com/vhnamgau/bayxa-mcp-server"
 },
+"vietcodexcom/vietcodex-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Zero-cloud Windows 10/11 CLI, 12-tool stdio MCP server for Claude/Cursor/Antigravity, and Direct installers for Vietcodex offline utilities.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797258827.0011137,
+"full": "vietcodexcom/vietcodex-mcp",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-12T01:53:43Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/vietcodexcom/vietcodex-mcp"
+},
 "vijay-ps/officepilot-mcp": {
 "archived": false,
 "branch": "main",
@@ -20652,6 +20734,32 @@
 "docx"
 ],
 "url": "https://github.com/XinaTian/MROffice"
+},
+"xingkong0508/botpouch-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "One lightweight MCP server for an ever-growing catalog of public APIs — zero context bloat via find_tool/call_tool, up to 99% JSON token savings, and local-first BYOK.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797258826.9674218,
+"full": "xingkong0508/botpouch-mcp",
+"homepage": "https://botpouch.com",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-05T16:48:55Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/xingkong0508/botpouch-mcp"
 },
 "xlang-ai/openagents": {
 "archived": false,
