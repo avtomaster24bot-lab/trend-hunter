@@ -1678,6 +1678,41 @@
 ],
 "url": "https://github.com/AndreyKholomeev/apify-jobs-and-willhaben-scrapers"
 },
+"animesh0764/toolshed": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx toolshed-cli list                                          # every tool",
+"npx toolshed-cli jwt \"$TOKEN\" --key \"$JWT_SECRET\"              # exit code 1 if the signature is invalid",
+"npx toolshed-cli cron \"0 9 * * 1-5\" --schedule-timezone Asia/Kolkata",
+"npx toolshed-cli gstin 27AAPFU0939F1ZV",
+"claude mcp add toolshed -- npx -y toolshed-mcp",
+"pnpm i",
+"pnpm dev                      # registry watch + site on http://localhost:4321",
+"pnpm test                     # unit, golden, RFC vectors, CLI and MCP tests",
+"pnpm build                    # registry, CLI and MCP bundles, static site and _headers",
+"pnpm e2e                      # Playwright against the built site"
+],
+"description": "",
+"env": [
+"JWT_SECRET"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797256381.34567,
+"full": "Animesh0764/toolshed",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-14T12:34:01Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Animesh0764/toolshed"
+},
 "ankita37105/openai-compatible-api-gateways": {
 "archived": false,
 "branch": "main",
@@ -4286,15 +4321,15 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796614693.2012208,
+"fetched": 1797256380.9270616,
 "full": "danielwh2/sprite-stacking",
 "homepage": "",
 "language": "HTML",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-28T19:43:57Z",
+"pushed": "2026-12-11T22:18:44Z",
 "stack": [],
-"stars": 1616,
+"stars": 2359,
 "topics": [
 "agent-skills",
 "claude-code",
@@ -8320,6 +8355,54 @@
 ],
 "url": "https://github.com/Integuru-AI/Integuru"
 },
+"ionalfaro/loors": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export LOORS_TOKEN=\"$(openssl rand -hex 32)\"",
+"export OPENAI_API_KEY=\"sk-...\"",
+"docker compose -f docker/docker-compose.yml up -d --build loors-server",
+"docker compose -f docker/docker-compose.yml --profile daemon up -d --build",
+"npm ci",
+"npm run tauri dev          # desktop app with hot reload",
+"npm run build              # type-check and build the frontend into dist/",
+"npm run tauri build        # native installer for your platform",
+"cargo build --locked --release --no-default-features --bin loors-cli --manifest-path src-tauri/Cargo.toml",
+"cargo test --locked --no-default-features --manifest-path src-tauri/Cargo.toml --test cli_e2e"
+],
+"description": "Local-first platform for AI agents and repeatable workflows: desktop studio, CLI and self-hosted web panel (Tauri + Rust + llama.cpp). Alpha.",
+"env": [
+"ANTHROPIC_API_KEY",
+"GEMINI_API_KEY",
+"LOORS_TOKEN",
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797256381.3820832,
+"full": "IonAlfaro/loors",
+"homepage": "",
+"language": "Rust",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-14T13:48:10Z",
+"stack": [
+"Node.js",
+"Rust"
+],
+"stars": 197,
+"topics": [
+"ai-agent",
+"gguf",
+"llama-cpp",
+"local-llm",
+"mcp",
+"rust",
+"tauri",
+"workflow-automation"
+],
+"url": "https://github.com/IonAlfaro/loors"
+},
 "ipiano/gdb-mcp": {
 "archived": false,
 "branch": "master",
@@ -8348,6 +8431,30 @@
 "stars": 55,
 "topics": [],
 "url": "https://github.com/Ipiano/gdb-mcp"
+},
+"ishankdev/slugify": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install @sindresorhus/slugify"
+],
+"description": "Slugify a string",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797256380.7161815,
+"full": "IshankDev/slugify",
+"homepage": "",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-10T08:53:10Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/IshankDev/slugify"
 },
 "isk4r1ot/expertflow": {
 "archived": false,
@@ -9457,6 +9564,31 @@
 ],
 "url": "https://github.com/khorshedobs/macos-php-laravel-toolkit"
 },
+"kkdai/kalamos": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Kalamos — a WYSIWYM Markdown editor inspired by Typora (Tauri + CodeMirror 6)",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797256381.4728267,
+"full": "kkdai/Kalamos",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-12T16:30:36Z",
+"stack": [
+"Node.js"
+],
+"stars": 31,
+"topics": [],
+"url": "https://github.com/kkdai/Kalamos"
+},
 "kkkkhazix/agent-autoloop": {
 "archived": false,
 "branch": "main",
@@ -9697,25 +9829,25 @@
 "node styles/duotone/export.mjs --only folder,lock --size 24 --out icons/",
 "node styles/duotone/export.mjs --primary #0EA5E9 --out icons/   # another brand colour; the light tone follows it",
 "node styles/line/check.mjs --only lock --out check-out/lock    # sheets and findings.md",
+"node styles/line/check.mjs --changed                           # only the icons changed since they last passed",
 "node styles/line/export.mjs --only lock,camera --stroke 1.5 --out icons/",
-"node styles/line/export.mjs --variant line-duo --color #0EA5E9 --out icons/   # the light tone follows the colour",
-"node scripts/check.mjs --only 剪刀,地图 --with 文件夹,邮件,下载"
+"node styles/line/export.mjs --variant line-duo --color #0EA5E9 --out icons/   # the light tone follows the colour"
 ],
-"description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for React, Vue and SVG, and a website to browse them.",
+"description": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, and a website to browse them.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796614693.2180853,
+"fetched": 1797256380.654915,
 "full": "kubai087/kubai-icons",
 "homepage": "https://icons.kubai.design",
 "language": "JavaScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-05T08:01:06Z",
+"pushed": "2026-12-13T13:40:59Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1827,
+"stars": 2038,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -11293,7 +11425,7 @@
 "url": "https://github.com/minia2auk/x402-check"
 },
 "mininglamp-ai/octo": {
-"fetched": 1796614692.902134,
+"fetched": 1797256380.23958,
 "ok": false
 },
 "mir-ashiq/canvix": {
@@ -13025,6 +13157,31 @@
 "hermes-agent"
 ],
 "url": "https://github.com/Oathbreaker-AI/glm-5.3-abliterated"
+},
+"ohf-voice/speech-to-phrase": {
+"archived": false,
+"branch": "main",
+"commands": [
+"docker run -it -p 10300:10300 \\",
+"python3 -m speech_to_phrase ... --custom-sentences-dir /path/to/custom_sentences"
+],
+"description": "Fast and personalized local speech-to-text",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797256381.532986,
+"full": "OHF-Voice/speech-to-phrase",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-08T16:58:55Z",
+"stack": [
+"Python"
+],
+"stars": 372,
+"topics": [],
+"url": "https://github.com/OHF-Voice/speech-to-phrase"
 },
 "oliveiratc/grid402": {
 "archived": false,
@@ -18700,6 +18857,49 @@
 "topics": [],
 "url": "https://github.com/TVD2100/sagaai-platform"
 },
+"tw93/mole": {
+"archived": false,
+"branch": "main",
+"commands": [
+"brew install mole",
+"curl -fsSL https://raw.githubusercontent.com/tw93/mole/main/install.sh | bash",
+"npx skills add tw93/Mole -a claude-code codex cursor -g -y",
+"curl -fsSL https://raw.githubusercontent.com/tw93/mole/main/install.sh | bash -s -- 1.75.0",
+"curl -fsSL https://raw.githubusercontent.com/tw93/mole/main/install.sh | bash -s -- main",
+"mkdir -p \"$HOME/.local/bin\"",
+"curl -fsSL https://raw.githubusercontent.com/tw93/mole/main/install.sh | bash -s -- --prefix \"$HOME/.local/bin\"",
+"export PATH=\"$HOME/.local/bin:$PATH\"",
+"nix profile install github:tw93/mole/main#mole",
+"nix profile upgrade mole"
+],
+"description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797256381.416398,
+"full": "tw93/Mole",
+"homepage": "https://mole.fit",
+"language": "Shell",
+"license": "GPL-3.0",
+"ok": true,
+"pushed": "2026-12-14T12:07:15Z",
+"stack": [
+"Go",
+"Make"
+],
+"stars": 78111,
+"topics": [
+"analyzer",
+"appcleaner",
+"clean",
+"cleaner",
+"cleanmymac",
+"command-line",
+"daisydisk",
+"deepseek-harness"
+],
+"url": "https://github.com/tw93/Mole"
+},
 "tym83/agent-proof": {
 "archived": false,
 "branch": "main",
@@ -19179,6 +19379,39 @@
 "stars": 1,
 "topics": [],
 "url": "https://github.com/VIKRAM-1318/mcp-server-security-scanner"
+},
+"vila-lab/dspark": {
+"archived": false,
+"branch": "main",
+"commands": [
+"conda create -n dspark python=3.12",
+"conda activate dspark",
+"pip install -r requirements.txt",
+"pip install gradio==6.14.0",
+"cd LLaDA",
+"python app.py --model_path output_model/dspark_llada",
+"bash data_prepare.sh",
+"cd Dream",
+"python merge_lora.py",
+"sh eval.sh"
+],
+"description": "dSpark: Learning When to Commit for Fast Diffusion Language Models",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797256380.6922314,
+"full": "VILA-Lab/dSpark",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-10-28T12:49:59Z",
+"stack": [
+"Python"
+],
+"stars": 7,
+"topics": [],
+"url": "https://github.com/VILA-Lab/dSpark"
 },
 "vishalmysore/layatoolguard": {
 "archived": false,
@@ -19989,6 +20222,36 @@
 ],
 "url": "https://github.com/withcoral/coral"
 },
+"wolfcw/libfaketime": {
+"archived": false,
+"branch": "master",
+"commands": [],
+"description": "libfaketime modifies the system time for a single application",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797256380.7354877,
+"full": "wolfcw/libfaketime",
+"homepage": "https://github.com/wolfcw/libfaketime",
+"language": "C",
+"license": "GPL-2.0",
+"ok": true,
+"pushed": "2026-12-13T10:38:19Z",
+"stack": [
+"Make",
+"C"
+],
+"stars": 3139,
+"topics": [
+"datetime",
+"hacktoberfest",
+"intercept-calls",
+"ld-preload",
+"reproducible-builds",
+"wrapper"
+],
+"url": "https://github.com/wolfcw/libfaketime"
+},
 "wolfe-jam/mcp-better": {
 "archived": false,
 "branch": "main",
@@ -20285,26 +20548,27 @@
 "xgbtxy/ap": {
 "archived": false,
 "branch": "main",
-"commands": [
-"curl -fsSL https://raw.githubusercontent.com/xgbtxy/ap/main/install.sh | sh"
-],
-"description": "Zero-dependency pure-Rust 37-tool MCP server (io.github.xgbtxy/ap), CLI & Antigravity plugin — AST read/edit, FTS5 log sieve, headless CDP QA & Win32 sandbox.",
+"commands": [],
+"description": "给 Codex、Antigravity 和 Pi + DeepSeek 用的本地工具箱（CLI + MCP）。少翻文件、少写脚本、少重跑测试。两次历史对照中，Codex 新建应用的工具调用从 23 次降到 9 次，Pi + DeepSeek 全栈升级少等 211.5 秒。 Local CLI and MCP server for coding agents.",
 "env": [],
 "envfile": "",
-"fallback": [],
-"fetched": 1796614693.5346034,
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797256380.7233846,
 "full": "xgbtxy/ap",
-"homepage": "https://xgbtxy.github.io/",
+"homepage": "https://github.com/xgbtxy/ap/releases/latest",
 "language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-07T03:19:40Z",
+"pushed": "2026-12-14T11:39:32Z",
 "stack": [
 "Node.js",
 "Docker",
 "Rust"
 ],
-"stars": 2,
+"stars": 11,
 "topics": [
 "agent-skills",
 "ai-agents",
