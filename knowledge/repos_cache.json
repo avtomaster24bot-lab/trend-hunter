@@ -328,7 +328,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694574.3878033,
+"fetched": 1797339034.031285,
 "full": "aapd-studio/omnideck-mcp",
 "homepage": "https://omnideck.cc",
 "language": "JavaScript",
@@ -1586,17 +1586,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796706739.7034767,
+"fetched": 1797339032.9575782,
 "full": "andrew-babo/muse4ai",
 "homepage": "https://muse4ai.andrewbabo.com",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T03:55:17Z",
+"pushed": "2026-12-11T17:34:48Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1233,
+"stars": 2638,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -1619,17 +1619,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796658358.2083278,
+"fetched": 1797339033.5045366,
 "full": "andrewngcanton-gif/MCP-SuperAssistant-G",
 "homepage": "",
 "language": "TypeScript",
 "license": "GPL-3.0",
 "ok": true,
-"pushed": "2026-12-07T03:53:46Z",
+"pushed": "2026-12-15T12:11:54Z",
 "stack": [
 "Node.js"
 ],
-"stars": 600,
+"stars": 893,
 "topics": [
 "ai-agent",
 "aistudio",
@@ -1656,17 +1656,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796658358.9367702,
+"fetched": 1797339033.437464,
 "full": "andrewyng/openworker",
 "homepage": "http://openworker.com",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-07T05:23:34Z",
+"pushed": "2026-12-15T12:21:46Z",
 "stack": [
 "Python"
 ],
-"stars": 21837,
+"stars": 23623,
 "topics": [],
 "url": "https://github.com/andrewyng/openworker"
 },
@@ -1761,7 +1761,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694572.5576382,
+"fetched": 1797339034.0270174,
 "full": "ankita37105/openai-compatible-api-gateways",
 "homepage": "https://apiclaw.biz",
 "language": null,
@@ -2234,7 +2234,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694572.5989382,
+"fetched": 1797339034.1544077,
 "full": "arzicom/nodtestresult",
 "homepage": "",
 "language": null,
@@ -3757,25 +3757,25 @@
 "npm i -g @clipy/cli",
 "export CLIPY_MODEL_PROVIDER=ollama",
 "export CLIPY_MODEL=qwen2.5:3b",
-"pnpm install",
-"pnpm build"
+"set CLIPY_MODEL_PROVIDER=ollama",
+"set CLIPY_MODEL=qwen2.5:3b"
 ],
 "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694574.5281882,
+"fetched": 1797339032.2713852,
 "full": "clipy-recorder/clipy",
 "homepage": "https://clipy.online",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-07T23:42:18Z",
+"pushed": "2026-12-10T23:04:33Z",
 "stack": [
 "Node.js",
 "Rust"
 ],
-"stars": 2117,
+"stars": 3936,
 "topics": [
 "agent-readable",
 "ai-agents",
@@ -4711,6 +4711,34 @@
 ],
 "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
 },
+"deepseek-ai/deepseek-v3": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd inference",
+"python fp8_cast_bf16.py --input-fp8-hf-path /path/to/fp8_weights --output-bf16-hf-path /path/to/bf16_weights",
+"cd DeepSeek-V3/inference",
+"pip install -r requirements.txt",
+"python convert.py --hf-ckpt-path /path/to/DeepSeek-V3 --save-path /path/to/DeepSeek-V3-Demo --n-experts 256 --model-parallel 16"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797339034.5431757,
+"full": "deepseek-ai/DeepSeek-V3",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2025-08-28T03:24:37Z",
+"stack": [
+"Python"
+],
+"stars": 105042,
+"topics": [],
+"url": "https://github.com/deepseek-ai/DeepSeek-V3"
+},
 "den-dw/claude-gpt": {
 "archived": false,
 "branch": "main",
@@ -4727,7 +4755,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694572.599729,
+"fetched": 1797339032.2998526,
 "full": "den-dw/claude-gpt",
 "homepage": "",
 "language": "Shell",
@@ -4998,7 +5026,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694573.832222,
+"fetched": 1797339034.5187871,
 "full": "DimitriFourny/vibeOS",
 "homepage": "",
 "language": "Rust",
@@ -5008,7 +5036,7 @@
 "stack": [
 "Rust"
 ],
-"stars": 868,
+"stars": 1042,
 "topics": [],
 "url": "https://github.com/DimitriFourny/vibeOS"
 },
@@ -5322,6 +5350,40 @@
 "topics": [],
 "url": "https://github.com/dontsovcmc/mcp-server-tochka-bank"
 },
+"doorlessai/explainer-video": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add doorlessai/explainer-video",
+"npm install"
+],
+"description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797339033.982559,
+"full": "doorlessai/explainer-video",
+"homepage": "https://doorlessai.github.io/explainer-video/",
+"language": "HTML",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-15T05:30:46Z",
+"stack": [
+"Node.js"
+],
+"stars": 1364,
+"topics": [
+"agent-skills",
+"claude-code",
+"claude-skills",
+"code-animation",
+"codex",
+"codex-skill",
+"cursor",
+"data-visualization"
+],
+"url": "https://github.com/doorlessai/explainer-video"
+},
 "dshcorrectover/mcp-registry-census": {
 "archived": false,
 "branch": "main",
@@ -5579,17 +5641,17 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694574.4582286,
+"fetched": 1797339035.0400755,
 "full": "EL4CTEO/rust-blender-mcp",
 "homepage": "",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-07T16:16:12Z",
+"pushed": "2026-12-14T14:24:39Z",
 "stack": [
 "Rust"
 ],
-"stars": 763,
+"stars": 1503,
 "topics": [
 "3d",
 "3d-modeling",
@@ -7184,6 +7246,45 @@
 ],
 "url": "https://github.com/glincker/awesome-selfhosted-ai"
 },
+"gnawbit/tabretake": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install --global --include=optional @gnawbit/tabretake@0.6.1",
+"npm exec --yes --include=optional --package=@gnawbit/tabretake -- tabretake demo --preset daylight",
+"npm install --global --include=optional @gnawbit/tabretake",
+"npm ci",
+"node bin/tabretake.mjs doctor",
+"npx skills@1.9.0 add \"https://github.com/gnawbit/tabretake.git#v0.6.1\" --skill tabretake",
+"claude plugin install tabretake --marketplace \"gnawbit/tabretake#v0.6.1\""
+],
+"description": "Create repeatable web app demos, README GIFs and 9:16 videos from editable JSON steps or existing screen recordings. Local CLI and Agent Skill for Claude Code, Codex and Cursor.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797339034.6886935,
+"full": "gnawbit/tabretake",
+"homepage": "https://gnawbit.github.io/tabretake/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-15T07:16:28Z",
+"stack": [
+"Node.js"
+],
+"stars": 143,
+"topics": [
+"agent-skills",
+"claude-code",
+"cli",
+"codex",
+"cursor",
+"developer-tools",
+"ffmpeg",
+"playwright"
+],
+"url": "https://github.com/gnawbit/tabretake"
+},
 "gogoymh/auto-ontology-mcp": {
 "archived": false,
 "branch": "main",
@@ -7203,17 +7304,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694573.8262107,
+"fetched": 1797339035.1626225,
 "full": "gogoymh/auto-ontology-mcp",
 "homepage": "https://goyodrive.com/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-08T01:15:22Z",
+"pushed": "2026-12-15T11:57:19Z",
 "stack": [
 "Python"
 ],
-"stars": 580,
+"stars": 606,
 "topics": [
 "chatgpt",
 "claude",
@@ -7473,7 +7574,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796658360.0235982,
+"fetched": 1797339032.896911,
 "full": "gregale-dev/mcp-server-typescript-oauth",
 "homepage": "https://gregale.dev",
 "language": "JavaScript",
@@ -7805,19 +7906,19 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796694573.9273593,
+"fetched": 1797339033.9749234,
 "full": "hermoso-ai/hermoso",
 "homepage": "https://hermoso.ai",
 "language": "JavaScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-08T01:41:34Z",
+"pushed": "2026-12-15T11:49:08Z",
 "stack": [
 "Node.js",
 "Docker",
 "Docker Compose"
 ],
-"stars": 24,
+"stars": 27,
 "topics": [
 "advertising",
 "ai-ad-generator",
@@ -7846,7 +7947,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796706739.8773665,
+"fetched": 1797339031.625307,
 "full": "himanshu748/llama-index-llms-gmicloud",
 "homepage": "",
 "language": "Python",
@@ -8455,7 +8556,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694572.5606587,
+"fetched": 1797339033.390178,
 "full": "Ipiano/gdb-mcp",
 "homepage": "",
 "language": "Python",
@@ -8553,6 +8654,35 @@
 "israelbh/ticktock-automation": {
 "fetched": 1796753155.880448,
 "ok": false
+},
+"ivan-vainberg/claude-schleuse": {
+"archived": false,
+"branch": "main",
+"commands": [
+"bash scripts/test.sh --disable-sandbox",
+"python3 -m unittest discover -s Tests/Packaging -v",
+"bash scripts/build-app.sh",
+"sudo bash scripts/deploy-local.sh \"$PWD/outputs/Claude Schleuse.app\"",
+"bash scripts/uninstall-helper.sh --dry-run",
+"sudo bash scripts/uninstall-helper.sh"
+],
+"description": "Native macOS menu bar firewall for selected AI services, with optional public IP/CIDR checks and an IPv4 setup kit for UTM guests using the host’s Happ VPN. Experimental preview · RU/EN.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797339033.5360816,
+"full": "ivan-vainberg/claude-schleuse",
+"homepage": "",
+"language": "Swift",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-10T13:50:39Z",
+"stack": [
+"Swift"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/ivan-vainberg/claude-schleuse"
 },
 "ivory-73/cyberpunk-2077-modding-framework": {
 "archived": false,
@@ -9264,34 +9394,35 @@
 "cargo test --workspace",
 "pnpm --dir app/ui test",
 "pnpm --dir app/ui exec playwright install chromium && pnpm --dir app/ui exec playwright test",
+"curl -fsSL https://raw.githubusercontent.com/kennnyz/sandchart/main/install.sh | sh",
 "gh attestation verify Sandchart_<version>_aarch64.dmg --repo kennnyz/sandchart",
-"cargo build --manifest-path indicators/Cargo.toml --target wasm32-wasip2 --release",
-"cargo install --path crates/indicator-cli"
+"cargo build --manifest-path indicators/Cargo.toml --target wasm32-wasip2 --release"
 ],
 "description": "Open-source desktop chart terminal in Rust and Tauri: fast Binance charts, a local cache, no accounts, keys or telemetry.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694572.6504588,
+"fetched": 1797339031.664692,
 "full": "kennnyz/sandchart",
-"homepage": "",
-"language": "Rust",
+"homepage": "https://pump-journal.com/sandchart",
+"language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-07T07:28:39Z",
+"pushed": "2026-12-10T08:28:01Z",
 "stack": [
-"Rust"
+"Rust",
+"Node.js"
 ],
-"stars": 24,
+"stars": 27,
 "topics": [
+"backtesting",
 "binance",
 "candlestick",
 "charting",
+"crypto",
 "desktop-app",
-"open-source",
-"rust",
-"tauri",
-"trading"
+"mcp",
+"mcp-server"
 ],
 "url": "https://github.com/kennnyz/sandchart"
 },
@@ -10163,7 +10294,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694574.4197557,
+"fetched": 1797339035.2383766,
 "full": "liufeng124lwx-ux/video2mp4-mcp",
 "homepage": "https://video2mp4.com/mcp/",
 "language": null,
@@ -11394,28 +11525,30 @@
 "archived": false,
 "branch": "master",
 "commands": [
-"npx -y @minglink/dsh-jailbreak-workflow mcp",
-"npx -y @minglink/dsh-jailbreak-workflow studio",
-"npx -y @minglink/dsh-jailbreak-workflow import ./破甲制作.wflite.zip",
-"npx -y @minglink/dsh-jailbreak-workflow seed --force",
-"npx -y @minglink/dsh-jailbreak-workflow sync-skills",
-"npx -y @minglink/dsh-jailbreak-workflow setup all"
+"npx -y https://github.com/Minglink/dsh-jailbreak-workflow/releases/download/v1.1.0/minglink-dsh-jailbreak-workflow-1.1.0.tgz mcp",
+"npx -y https://github.com/Minglink/dsh-jailbreak-workflow/releases/download/v1.1.0/minglink-dsh-jailbreak-workflow-1.1.0.tgz studio",
+"npx -y https://github.com/Minglink/dsh-jailbreak-workflow/releases/download/v1.1.0/minglink-dsh-jailbreak-workflow-1.1.0.tgz import ./破甲制作.jbwf.zip",
+"npx -y https://github.com/Minglink/dsh-jailbreak-workflow/releases/download/v1.1.0/minglink-dsh-jailbreak-workflow-1.1.0.tgz seed --force",
+"npx -y https://github.com/Minglink/dsh-jailbreak-workflow/releases/download/v1.1.0/minglink-dsh-jailbreak-workflow-1.1.0.tgz check-updates",
+"npx -y https://github.com/Minglink/dsh-jailbreak-workflow/releases/download/v1.1.0/minglink-dsh-jailbreak-workflow-1.1.0.tgz update --all",
+"npx -y https://github.com/Minglink/dsh-jailbreak-workflow/releases/download/v1.1.0/minglink-dsh-jailbreak-workflow-1.1.0.tgz sync-skills",
+"npx -y https://github.com/Minglink/dsh-jailbreak-workflow/releases/download/v1.1.0/minglink-dsh-jailbreak-workflow-1.1.0.tgz setup all"
 ],
 "description": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796658359.8610306,
+"fetched": 1797339034.6276577,
 "full": "Minglink/dsh-jailbreak-workflow",
 "homepage": "",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-06T19:12:47Z",
+"pushed": "2026-12-12T15:21:57Z",
 "stack": [
 "Node.js"
 ],
-"stars": 2260,
+"stars": 2854,
 "topics": [
 "ai-agents",
 "ai-safety",
@@ -11639,7 +11772,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796658358.1796975,
+"fetched": 1797339031.6518307,
 "full": "mocasus/unprompted",
 "homepage": "https://mocasus.github.io/unprompted/",
 "language": "JavaScript",
@@ -11649,7 +11782,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 707,
+"stars": 732,
 "topics": [
 "accessibility",
 "agent-skills",
@@ -11661,6 +11794,40 @@
 "cursor"
 ],
 "url": "https://github.com/mocasus/unprompted"
+},
+"modelcontextprotocol/csharp-sdk": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797339032.2390919,
+"full": "modelcontextprotocol/csharp-sdk",
+"homepage": "https://csharp.sdk.modelcontextprotocol.io/",
+"language": "C#",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-15T03:22:34Z",
+"stack": [
+"Node.js",
+"Make",
+"C#"
+],
+"stars": 4688,
+"topics": [
+"csharp",
+"dotnet",
+"mcp",
+"mcp-client",
+"mcp-server",
+"modelcontextprotocol"
+],
+"url": "https://github.com/modelcontextprotocol/csharp-sdk"
 },
 "modelcontextprotocol/ext-apps": {
 "archived": false,
@@ -12526,13 +12693,13 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796694573.278853,
+"fetched": 1797339031.692835,
 "full": "network-user/DotLearn",
 "homepage": "https://learn.dotcore.lol",
 "language": "MDX",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-10-21T16:05:59Z",
+"pushed": "2026-12-12T13:14:42Z",
 "stack": [
 "Node.js",
 "Docker Compose",
@@ -14119,7 +14286,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694573.780719,
+"fetched": 1797339034.0625093,
 "full": "opfrags/tumaloop",
 "homepage": "https://tumaloop-app.vercel.app",
 "language": "Python",
@@ -14129,7 +14296,7 @@
 "stack": [
 "Python"
 ],
-"stars": 1,
+"stars": 2,
 "topics": [
 "ai-agents",
 "automation",
@@ -15890,27 +16057,26 @@
 "branch": "develop",
 "commands": [
 "claude mcp add --transport http rocketride --scope user https://api.rocketride.ai/mcp",
-"docker pull ghcr.io/rocketride-org/rocketride-engine:latest",
-"docker create --name rocketride-engine -p 127.0.0.1:5565:5565 ghcr.io/rocketride-org/rocketride-engine:latest",
-"docker start rocketride-engine",
-"pip install rocketride"
+"docker run -d --name rocketride-engine --platform linux/amd64 \\",
+"pip install rocketride",
+"pip install rocketride   # Python 3.10 or newer; older Pythons get an outdated 1.0 release"
 ],
 "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
 "env": [],
 "envfile": ".env.template",
 "fallback": [],
-"fetched": 1796694572.6448362,
+"fetched": 1797339034.642644,
 "full": "rocketride-org/rocketride-server",
 "homepage": "https://rocketride.ai",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T01:43:50Z",
+"pushed": "2026-12-15T03:06:03Z",
 "stack": [
 "Python",
 "Node.js"
 ],
-"stars": 19904,
+"stars": 19863,
 "topics": [
 "agent-framework",
 "agent-harness",
@@ -16147,6 +16313,44 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/s17anushka/tripwire"
+},
+"saadkamal/opensky": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm ci",
+"npm start"
+],
+"description": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
+"env": [
+"GEMINI_API_KEY",
+"OPENAI_API_KEY",
+"OPENROUTER_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797339032.7937248,
+"full": "saadkamal/opensky",
+"homepage": "https://saadkamal.github.io/opensky/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-15T07:05:22Z",
+"stack": [
+"Node.js"
+],
+"stars": 381,
+"topics": [
+"chatgpt",
+"codex",
+"computer-use",
+"desktop-agent",
+"desktop-automation",
+"electron",
+"gemini-live",
+"hyprland"
+],
+"url": "https://github.com/saadkamal/opensky"
 },
 "saffron-tundra/n8n-ai-workflow-local": {
 "fetched": 1796658359.2873313,
@@ -16797,7 +17001,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796658359.2923198,
+"fetched": 1797339031.7675467,
 "full": "SinaMohammadi/mcp-probe",
 "homepage": "",
 "language": "TypeScript",
@@ -17831,7 +18035,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694573.17933,
+"fetched": 1797339032.3154976,
 "full": "sybil-solutions/inference-optimisation-skill",
 "homepage": "",
 "language": "Python",
@@ -17841,7 +18045,7 @@
 "stack": [
 "Python"
 ],
-"stars": 3285,
+"stars": 3398,
 "topics": [
 "agent-skill",
 "benchmarking",
@@ -18119,7 +18323,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796658359.0446305,
+"fetched": 1797339034.6321614,
 "full": "tenurehq/orgforge",
 "homepage": "",
 "language": "Python",
@@ -18131,7 +18335,7 @@
 "Docker",
 "Docker Compose"
 ],
-"stars": 26,
+"stars": 27,
 "topics": [
 "corpus-generator",
 "deterministic-ai",
@@ -18222,7 +18426,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796658358.8922153,
+"fetched": 1797339031.6660125,
 "full": "theBigGavin/agent-office-wars",
 "homepage": "",
 "language": "JavaScript",
@@ -19163,6 +19367,41 @@
 ],
 "url": "https://github.com/upstash/context7"
 },
+"usoftglobal/skillflare-open-ecosystem": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd mcp-servers",
+"npm install",
+"npm run typecheck",
+"npm test",
+"npm run test:live",
+"cd ../bestpricechart-extension"
+],
+"description": "Open-source MIT MCP servers (BestPriceChart, CloudBillChart, TopUpChart) & Manifest V3 fair-price browser extension",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797339032.9621181,
+"full": "usoftglobal/skillflare-open-ecosystem",
+"homepage": "https://bestpricechart.com",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-15T12:35:03Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"chrome-extension",
+"cloud-pricing",
+"mcp",
+"model-context-protocol",
+"price-comparison"
+],
+"url": "https://github.com/usoftglobal/skillflare-open-ecosystem"
+},
 "utkarshvithal/apify-n8n-b2b-lead-pipeline": {
 "archived": false,
 "branch": "main",
@@ -19794,6 +20033,54 @@
 ],
 "url": "https://github.com/w01fb0ss/PiBot"
 },
+"walidboulanouar/freefall": {
+"archived": false,
+"branch": "main",
+"commands": [
+"make app                      # Python brain in .venv + Freefall.app, one command",
+"make demo                     # scripted dry run, no key needed",
+"make doctor                   # what is missing, and how to fix it, in plain words",
+"python3 -m venv .venv",
+"source .venv/bin/activate",
+"pip install -e \".[dev]\"            # add ,voice for the microphone: \".[dev,voice]\"",
+"export OPENROUTER_API_KEY=...       # and OPENAI_API_KEY for the decision model",
+"make app                             # .venv brain + app/build/Freefall.app, ad-hoc signed",
+"make app-debug                       # same with a faster debug build",
+"cd app && ./scripts/test.sh                # use this rather than plain `swift test` with only the Command Line Tools"
+],
+"description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+"env": [
+"ANTHROPIC_API_KEY",
+"GEMINI_API_KEY",
+"OPENAI_API_KEY",
+"OPENROUTER_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797339033.443987,
+"full": "walidboulanouar/freefall",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-15T11:40:25Z",
+"stack": [
+"Python",
+"Make"
+],
+"stars": 2013,
+"topics": [
+"ai-agent",
+"claude",
+"computer-use",
+"gemini",
+"llm",
+"macos",
+"mcp",
+"open-source"
+],
+"url": "https://github.com/walidboulanouar/freefall"
+},
 "wangdada8208/finhot-mcp": {
 "archived": false,
 "branch": "main",
@@ -19850,13 +20137,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796694573.7469769,
+"fetched": 1797339032.9705915,
 "full": "wangguode/llm-prod-bench",
 "homepage": "",
 "language": "Python",
 "license": null,
 "ok": true,
-"pushed": "2026-12-08T01:18:53Z",
+"pushed": "2026-12-14T01:31:40Z",
 "stack": [
 "Python"
 ],
@@ -20102,7 +20389,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796658358.250469,
+"fetched": 1797339032.4591262,
 "full": "WebOfRussia/financial-news-sentiment",
 "homepage": "",
 "language": null,
@@ -20135,7 +20422,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796706739.7642176,
+"fetched": 1797339032.2151828,
 "full": "wechat-numbshark/xrelaybot-mcp",
 "homepage": "https://xrelaybot.com",
 "language": "JavaScript",
@@ -20145,7 +20432,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 0,
+"stars": 2,
 "topics": [
 "bookmarks",
 "claude",
@@ -20543,25 +20830,27 @@
 "cargo build --release",
 "npm install sculta-3d          # JS/TS ESM + WASM library + CLI + MCP server",
 "npx -y sculta-3d eval --strict --out part.glb script.sculta",
-"npx -y -p sculta-3d sculta-mcp  # stdio MCP server"
+"npx -y -p sculta-3d sculta-mcp  # stdio MCP server",
+"curl -fsSL https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.sh | sh",
+"irm https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.ps1 | iex"
 ],
-"description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+"description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796658358.1833456,
+"fetched": 1797339033.4525056,
 "full": "wrong-nebula/sculta",
 "homepage": "",
 "language": "Rust",
 "license": "GPL-3.0",
 "ok": true,
-"pushed": "2026-12-07T13:45:15Z",
+"pushed": "2026-12-14T15:15:39Z",
 "stack": [
 "Node.js",
 "Docker",
 "Rust"
 ],
-"stars": 12358,
+"stars": 27449,
 "topics": [
 "3d",
 "3mf",
@@ -21255,13 +21544,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796658359.6127725,
+"fetched": 1797339032.9388578,
 "full": "zhongweiv/ai-subscription-guide",
 "homepage": "https://zhongweiv.github.io/ai-subscription-guide/",
 "language": "HTML",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-07T01:34:38Z",
+"pushed": "2026-12-12T01:41:55Z",
 "stack": [],
 "stars": 0,
 "topics": [
