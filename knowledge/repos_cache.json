@@ -4043,6 +4043,43 @@
 ],
 "url": "https://github.com/cosmicrouter/eyedom"
 },
+"covoyage/covo-agent": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/covoyage/covo-agent/main/install.sh | bash",
+"brew install --cask covoyage/tap/covo-agent",
+"go install github.com/covoyage/covo-agent/cmd/covo-agent@latest",
+"mkdir covoyage && cd covoyage",
+"go build -o bin/covo-agent ./cmd/covo-agent",
+"go work init .",
+"go work use ../covonaut   # sibling checkout of a dependency",
+"cd your-project",
+"go test ./internal/acp -run '^TestStandardACP.*ActualProcess$' -count=1 -v",
+"export COVO_OTEL_ENDPOINT=https://cloud.langfuse.com/api/public/otel"
+],
+"description": "一个用于日常工作、软件开发、自动化和外部系统协作的通用型 AI Agent。A general-purpose AI agent for daily work, software development, automation, and external system collaboration.",
+"env": [
+"CUSTOM_API_KEY",
+"CUSTOM_BASE_URL",
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797342917.8656993,
+"full": "covoyage/covo-agent",
+"homepage": "",
+"language": "Go",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-13T03:34:19Z",
+"stack": [
+"Go"
+],
+"stars": 9,
+"topics": [],
+"url": "https://github.com/covoyage/covo-agent"
+},
 "cozystack/cozystack": {
 "archived": false,
 "branch": "main",
@@ -7533,18 +7570,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795492897.244254,
+"fetched": 1797342917.6693401,
 "full": "Graphify-Labs/graphify",
 "homepage": "graphify.com",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-23T19:14:02Z",
+"pushed": "2026-12-13T21:58:48Z",
 "stack": [
 "Python",
 "Docker"
 ],
-"stars": 152585,
+"stars": 161205,
 "topics": [
 "ai-agents",
 "antigravity",
@@ -10108,6 +10145,40 @@
 ],
 "url": "https://github.com/langchain-ai/design-agent"
 },
+"langchain-ai/langgraph": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -U langgraph"
+],
+"description": "Build resilient agents.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797342917.6647596,
+"full": "langchain-ai/langgraph",
+"homepage": "https://docs.langchain.com/oss/python/langgraph/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-14T23:05:17Z",
+"stack": [
+"Make",
+"Python"
+],
+"stars": 46352,
+"topics": [
+"agents",
+"ai",
+"ai-agents",
+"chatgpt",
+"deepagents",
+"enterprise",
+"framework",
+"gemini"
+],
+"url": "https://github.com/langchain-ai/langgraph"
+},
 "laserdata/laser-sdk-plugin": {
 "archived": false,
 "branch": "main",
@@ -10629,6 +10700,38 @@
 "openai"
 ],
 "url": "https://github.com/m-mustufa/ai-api-cost-mcp"
+},
+"m0d9/moudnakit-showcase": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cp .env.example .env",
+"make doctor   # checks Docker, memory, ports and tools",
+"make demo     # the stack with a demo workspace, no API key needed",
+"python3 examples/minimal_port_example.py"
+],
+"description": "Public showcase of MoudnaKit, a self-hosted multi-tenant AI customer-support SaaS kit: architecture, benchmarks and security testing",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797342917.6656294,
+"full": "m0d9/moudnakit-showcase",
+"homepage": "ttps://www.moudnova.com/moudnakit",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-10T15:17:32Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"arabic",
+"fastapi",
+"multi-tenant",
+"qdrant",
+"rag",
+"saas-boilerplate"
+],
+"url": "https://github.com/m0d9/moudnakit-showcase"
 },
 "madonamero8-ship-it/learnai-gcc-executive-roi-rag": {
 "archived": false,
@@ -12036,17 +12139,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796541132.9216776,
+"fetched": 1797342917.6785557,
 "full": "modelcontextprotocol/servers",
 "homepage": "https://modelcontextprotocol.io",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-05T09:05:23Z",
+"pushed": "2026-12-13T09:08:17Z",
 "stack": [
 "Node.js"
 ],
-"stars": 92576,
+"stars": 92901,
 "topics": [],
 "url": "https://github.com/modelcontextprotocol/servers"
 },
