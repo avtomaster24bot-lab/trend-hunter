@@ -387,6 +387,42 @@
 ],
 "url": "https://github.com/aaryanparveen/blackout"
 },
+"aaryanrwt/athena": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install \"athena-mcp[ast]\"",
+"pip install athena-mcp",
+"uvx athena-mcp --allowed-root /path/to/your/repo"
+],
+"description": "Local-first CLI and MCP server across 14 languages that catches breaking API changes, traces affected callers, selects impacted tests, applies safe fixes or bounded AI repair and verifies changes fail-closed with bit-exact rollback.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797409854.7043056,
+"full": "aaryanrwt/athena",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-16T07:14:48Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 32,
+"topics": [
+"ast",
+"blast-radius",
+"breaking-changes",
+"code-graph",
+"developer-tools",
+"git",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/aaryanrwt/athena"
+},
 "abdalrahmanalqaroot/mcp-inventory": {
 "archived": false,
 "branch": "main",
@@ -3932,6 +3968,35 @@
 "codex"
 ],
 "url": "https://github.com/cloveric/tarobird"
+},
+"clyv/gemma4-agent": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -r requirements.txt",
+"python -m pytest -q",
+"python build.py R0                      # validate and build dist/R0/",
+"python build.py R0 --taskset dev        # eval notebook for tasksets/dev.txt",
+"python build.py R0 --mean-seconds 230   # also gate on a measured mean task time",
+"python build.py --check-all             # validate every bundle"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797409854.7579305,
+"full": "clyv/gemma4-agent",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-10-19T04:57:12Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/clyv/gemma4-agent"
 },
 "codepeel/mcp-server": {
 "fetched": 1796898734.170166,
@@ -13135,6 +13200,31 @@
 ],
 "url": "https://github.com/nightjarkit-rgb/nightjar-lite"
 },
+"niko1221/strata": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh",
+"irm -TimeoutSec 120 https://github.com/Niko1221/Strata/releases/latest/download/install.ps1 | iex"
+],
+"description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797409854.576207,
+"full": "Niko1221/Strata",
+"homepage": "",
+"language": "C++",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-16T06:44:04Z",
+"stack": [
+"C++"
+],
+"stars": 64478,
+"topics": [],
+"url": "https://github.com/Niko1221/Strata"
+},
 "nilaymathur11/visual-engine": {
 "archived": false,
 "branch": "main",
@@ -15657,6 +15747,40 @@
 "mcp"
 ],
 "url": "https://github.com/psyseal/psyseal-scan"
+},
+"qdrant/qdrant": {
+"archived": false,
+"branch": "master",
+"commands": [
+"docker run -p 6333:6333 qdrant/qdrant"
+],
+"description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797409854.706392,
+"full": "qdrant/qdrant",
+"homepage": "https://qdrant.tech",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-16T06:23:58Z",
+"stack": [
+"Docker",
+"Rust"
+],
+"stars": 36059,
+"topics": [
+"ai-search",
+"ai-search-engine",
+"embeddings-similarity",
+"hnsw",
+"hybrid-search",
+"image-search",
+"knn-algorithm",
+"machine-learning"
+],
+"url": "https://github.com/qdrant/qdrant"
 },
 "qingyuna/answer-me-with-html": {
 "archived": false,
