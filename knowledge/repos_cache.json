@@ -1,4 +1,30 @@
 {
+"0xadityaa/blogs": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Articles, research notes, and reproducible benchmark artifacts from 0xadityaa.dev",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1797447684.9091036,
+"full": "0xadityaa/blogs",
+"homepage": "https://www.0xadityaa.dev/blog",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-16T18:08:36Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/0xadityaa/blogs"
+},
 "0xsline/openchatcut": {
 "archived": false,
 "branch": "main",
@@ -562,6 +588,41 @@
 ],
 "url": "https://github.com/AbuZar-Ansarii/Jarvis"
 },
+"activepieces/activepieces": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+"env": [],
+"envfile": ".env.example",
+"fallback": [
+"docker compose up -d"
+],
+"fetched": 1797447683.4786494,
+"full": "activepieces/activepieces",
+"homepage": "https://www.activepieces.com",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-16T18:13:18Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 26140,
+"topics": [
+"ai-agent",
+"ai-agent-tools",
+"ai-agents",
+"ai-agents-framework",
+"mcp",
+"mcp-server",
+"mcp-tools",
+"mcps"
+],
+"url": "https://github.com/activepieces/activepieces"
+},
 "adarshverma21/ai-rag-chatbot": {
 "archived": false,
 "branch": "main",
@@ -684,13 +745,13 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796814175.2841992,
-"full": "agent402-dev/agent402-toolkit",
+"fetched": 1797447685.234708,
+"full": "bondprobe/bondprobe",
 "homepage": "",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-09T10:38:16Z",
+"pushed": "2026-12-16T01:42:35Z",
 "stack": [
 "Node.js"
 ],
@@ -705,7 +766,7 @@
 "mcp-server",
 "solana"
 ],
-"url": "https://github.com/agent402-dev/agent402-toolkit"
+"url": "https://github.com/bondprobe/bondprobe"
 },
 "agentes-chat/agentes-chat": {
 "archived": false,
@@ -1077,6 +1138,46 @@
 "codex"
 ],
 "url": "https://github.com/aindeev/agent-chrome-relay"
+},
+"aisecurityconsortium/aigoat": {
+"archived": false,
+"branch": "main",
+"commands": [
+"docker volume create ollama_models",
+"cd docker",
+"docker compose up --build",
+"export AIGOAT_API=http://localhost:8000",
+"export AIGOAT_TOKEN=$(curl -s -X POST $AIGOAT_API/api/auth/login/ -H 'Content-Type: application/json' \\",
+"Ollama (:11434), Mistral by default"
+],
+"description": "AIGoat - Open-source AI security playground for hands-on LLM red teaming. Explore prompt injection, RAG poisoning, AI agents, MCP security, and OWASP Top 10 for LLM Applications through practical attack labs, CTF challenges, and progressive defenses all running locally.",
+"env": [
+"AIGOAT_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797447685.1179647,
+"full": "AISecurityConsortium/AIGoat",
+"homepage": "https://aigoat.co.in",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-10-18T20:49:39Z",
+"stack": [
+"Python"
+],
+"stars": 595,
+"topics": [
+"ai-goat",
+"ai-playground",
+"ai-security",
+"ai-security-lab",
+"ai-vulnerabilities",
+"aigoat",
+"ctf-challenges",
+"llm-attacks"
+],
+"url": "https://github.com/AISecurityConsortium/AIGoat"
 },
 "akarpetc/agentic-sdd-flow": {
 "archived": false,
@@ -2239,17 +2340,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796814175.3844965,
+"fetched": 1797447683.647303,
 "full": "arxhr007/lxask",
 "homepage": "https://arxhr007.github.io/lxask/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T21:25:05Z",
+"pushed": "2026-12-16T16:24:50Z",
 "stack": [
 "Python"
 ],
-"stars": 281,
+"stars": 333,
 "topics": [
 "ai",
 "cli",
@@ -2307,6 +2408,40 @@
 "stars": 93,
 "topics": [],
 "url": "https://github.com/asappresearch/abcd"
+},
+"attiqkhan/skillops-eval": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node dist/index.js --path examples --models mock/skill-follower --no-skill --trials 1",
+"npx github:AttiqKhan/skillops-eval --path .claude/skills --models anthropic/claude-opus-5-5 --no-skill",
+"npx github:AttiqKhan/skillops-eval --path skills --base origin/main --only-changed",
+"npm ci",
+"npm test          # unit tests, no network",
+"npm run demo      # runs the examples on the offline mock model",
+"npm run build     # bundles to dist/index.js (commit it; the Action runs from dist/)"
+],
+"description": "",
+"env": [
+"ANTHROPIC_API_KEY",
+"GEMINI_API_KEY",
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797447684.2139938,
+"full": "AttiqKhan/skillops-eval",
+"homepage": "",
+"language": "JavaScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-16T17:31:51Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/AttiqKhan/skillops-eval"
 },
 "augustfu-droid/agent-usage-radar": {
 "archived": false,
@@ -2674,7 +2809,7 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -r requirements.txt"
 ],
-"fetched": 1796814175.2828672,
+"fetched": 1797447683.551123,
 "full": "bbird923/ats-multi-board-jobs-scraper",
 "homepage": "",
 "language": "Python",
@@ -2705,7 +2840,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796814175.628854,
+"fetched": 1797447685.299447,
 "full": "beskvladimir-create/askbase",
 "homepage": "",
 "language": "Python",
@@ -5968,23 +6103,23 @@
 "npx unslop-anything detect --list-rules           # every rule and its fix",
 "npx unslop-anything record src/                   # save every link, field and handler before a redesign",
 "npx unslop-anything record --check                # and list any that went missing after it",
-"npx unslop-anything hook                          # Claude Code runs the detector after every edit"
+"npx unslop-anything hook                          # Claude Code runs the detector after each edit, in projects with a .unslop-anything folder"
 ],
 "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796814174.6762466,
+"fetched": 1797447684.2125962,
 "full": "erkamyaman/unslop-anything",
 "homepage": "https://www.npmjs.com/package/unslop-anything",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-09T09:39:32Z",
+"pushed": "2026-12-16T16:00:50Z",
 "stack": [
 "Node.js"
 ],
-"stars": 3448,
+"stars": 4012,
 "topics": [
 "accessibility",
 "agent-skills",
@@ -6350,17 +6485,17 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796814174.796576,
+"fetched": 1797447684.4851859,
 "full": "fetchproof/skill",
 "homepage": "https://fetchproof.com",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-07T06:16:33Z",
+"pushed": "2026-12-13T00:13:26Z",
 "stack": [
 "Python"
 ],
-"stars": 1,
+"stars": 2,
 "topics": [
 "ad-library",
 "agent-skills",
@@ -6591,7 +6726,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796814175.4124916,
+"fetched": 1797447684.253744,
 "full": "flymilkbearman/ai-delta-agents-starter",
 "homepage": "https://apify.com/flymilkbear?fpr=u0e1o9",
 "language": "Python",
@@ -8876,13 +9011,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796814175.7745588,
+"fetched": 1797447685.681056,
 "full": "Isk4R1oT/expertflow",
 "homepage": "",
 "language": "Python",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-08T18:33:03Z",
+"pushed": "2026-12-09T13:57:26Z",
 "stack": [
 "Python"
 ],
@@ -10896,6 +11031,45 @@
 ],
 "url": "https://github.com/lukeckprobierts/hemmingway-bench"
 },
+"lymvista/deskdive": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh",
+"irm https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.ps1 | iex",
+"cargo install --locked --git https://github.com/lymvista/DeskDive",
+"mkdir -p ~/.config/deskdive && chmod 700 ~/.config/deskdive"
+],
+"description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+"env": [
+"DEEPSEEK_API_KEY",
+"GEMINI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797447684.2889605,
+"full": "lymvista/DeskDive",
+"homepage": "https://lymvista.github.io/DeskDive/",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-16T18:11:00Z",
+"stack": [
+"Rust"
+],
+"stars": 854,
+"topics": [
+"codex",
+"computer-use",
+"computer-use-agent",
+"deepseek",
+"desktop-agent",
+"desktop-automation",
+"gemini-live",
+"gui-agent"
+],
+"url": "https://github.com/lymvista/DeskDive"
+},
 "m-mustufa/ai-api-cost-mcp": {
 "archived": false,
 "branch": "main",
@@ -11787,13 +11961,13 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796814174.8024776,
+"fetched": 1797447683.544082,
 "full": "mikrozar-cell/storeintel-mcp",
 "homepage": "https://apify.com/storeintel",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T13:17:28Z",
+"pushed": "2026-12-13T18:30:56Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -13973,17 +14147,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796814175.862363,
+"fetched": 1797447684.94758,
 "full": "onehumanbeing/esp32-iphone-agent",
 "homepage": "https://manina.ai/llm?ref=github",
 "language": "Swift",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-07T12:21:26Z",
+"pushed": "2026-12-16T09:33:51Z",
 "stack": [
 "Swift"
 ],
-"stars": 6017,
+"stars": 6214,
 "topics": [
 "ai-agent",
 "airplay",
@@ -15133,6 +15307,40 @@
 "phone-automation"
 ],
 "url": "https://github.com/phone-harness/mcp"
+},
+"pibotspace/pibot": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pnpm install",
+"pnpm dev        # start the desktop app in development"
+],
+"description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797447684.354647,
+"full": "pibotspace/PiBot",
+"homepage": "https://pibot.space",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-16T17:14:54Z",
+"stack": [
+"Node.js"
+],
+"stars": 994,
+"topics": [
+"acp",
+"agent-client-protocol",
+"ai-agent",
+"ai-team",
+"antigravity",
+"browser-automation",
+"claude-code",
+"codex"
+],
+"url": "https://github.com/pibotspace/PiBot"
 },
 "pierridotite/mobile-agent-testers": {
 "archived": false,
@@ -16394,21 +16602,21 @@
 "bun run app",
 "bun start"
 ],
-"description": "",
+"description": "gmail client for multiple accounts and ai agents",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796814174.714393,
+"fetched": 1797447684.9919043,
 "full": "riseandignite/minimail",
 "homepage": "",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-09T06:13:34Z",
+"pushed": "2026-12-10T12:05:51Z",
 "stack": [
 "Node.js"
 ],
-"stars": 53,
+"stars": 117,
 "topics": [],
 "url": "https://github.com/riseandignite/minimail"
 },
@@ -18668,6 +18876,42 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/tariqosmani/smai-leadgen"
+},
+"taset-neo/taset": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 -m venv .venv && .venv/bin/pip install -e \".[desktop,keychain]\" pytest",
+"curl -fsSL https://raw.githubusercontent.com/taset-neo/taset/main/install.sh | sh",
+"cd ~/Downloads && curl -fLO https://github.com/taset-neo/taset/releases/latest/download/Taset-Neo-Mac.dmg \\"
+],
+"description": "Your agents finally know what you did yesterday. Taset Neo keeps the text of your workday on your Mac for you, Claude Code, Codex and any MCP agent. Text only, local, open source.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797447683.582479,
+"full": "taset-neo/taset",
+"homepage": "https://taset.up.railway.app",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-15T10:24:47Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 2,
+"topics": [
+"accessibility",
+"ai-agents",
+"claude-code",
+"codex",
+"local-first",
+"macos",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/taset-neo/taset"
 },
 "team-telnyx/telnyx-contact-center-shared": {
 "archived": false,
@@ -21170,6 +21414,37 @@
 "rust"
 ],
 "url": "https://github.com/Wolfe-Jam/mcp-better"
+},
+"wolfe-jam/rust-mcp-census": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Every Rust MCP server in the official MCP Registry, counted each week",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1797447683.6275296,
+"full": "Wolfe-Jam/rust-mcp-census",
+"homepage": "https://wolfejam.dev/blog/rust-mcp-story",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-16T14:42:34Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [
+"mcp",
+"mcp-registry",
+"model-context-protocol",
+"rust"
+],
+"url": "https://github.com/Wolfe-Jam/rust-mcp-census"
 },
 "wolfgang186/betterdiscord-auto-installer-plugin-suite": {
 "archived": false,

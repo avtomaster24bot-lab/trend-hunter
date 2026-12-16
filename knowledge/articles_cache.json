@@ -131,6 +131,13 @@
 "repo": null,
 "t": 1797087359.7798896
 },
+"https://dev.to/0xadityaa/clearing-old-tool-results-made-a-cached-agent-run-4x-pricier-213i": {
+"desc": "In the model, 10x the agent steps meant 55x the input tokens. Caching cut the bill 92%, but a per-step clear on top of it cost 4x more than caching alone. Tagged with ai, llm, agents, cost.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4os3b8hzstpdlfpk9gee.png",
+"ok": true,
+"repo": "0xadityaa/blogs",
+"t": 1797447682.7944448
+},
 "https://dev.to/10xgraph/ai-agents-in-fall-2026-what-changed-and-how-to-build-for-it-with-10xgraph-2f1b": {
 "desc": "Cheaper models, a stateless MCP spec, MCP CVEs, approvals everywhere and EU transparency rules: what... Tagged with ai, agents, mcp, python.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr5icd9507hwtq8y9yxb0.png",
@@ -291,6 +298,13 @@
 "ok": true,
 "repo": "AbdAlrahmanAlQaroot/mcp-inventory",
 "t": 1797258825.4381275
+},
+"https://dev.to/abdullahjaspal/how-i-automated-video-clipping-end-to-end-on-my-macbook-with-claude-4336": {
+"desc": "Clipping a 6-hour livestream by hand means watching 6 hours of video. I didn't want to do that, so I... Tagged with ai, typescript, automation, showdev.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F55045lagrx1grrw86e4m.png",
+"ok": true,
+"repo": null,
+"t": 1797447682.7944374
 },
 "https://dev.to/abdulrahman_maslmany/i-built-5-free-browser-calculators-for-local-llm-vram-ram-offloading-multi-gpu-pcie-limits-346e": {
 "desc": "Stop guessing why a 14B model OOMs on an 8GB or 12GB GPU. Here is the exact GQA KV-cache math, llama.cpp offload flags, and 5 free client-side calculators for local AI workstations. Tagged with ai, llm, programming, hardware.",
@@ -1193,6 +1207,13 @@
 "repo": null,
 "t": 1796527324.1861804
 },
+"https://dev.to/attiqkhan/we-tested-six-popular-agent-skills-with-and-without-the-skill-here-is-what-each-one-actually-adds-434g": {
+"desc": "Agent Skills (SKILL.md files) are now how teams teach Claude Code, Codex, Cursor and Gemini CLI the... Tagged with agents, githubactions, llm, testing.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn8u1htk4ygw18evr1fz1.png",
+"ok": true,
+"repo": "AttiqKhan/skillops-eval",
+"t": 1797447682.794442
+},
 "https://dev.to/autotoollab/running-a-home-m4-mac-mini-247-for-local-llms-and-launchd-automation-agents-5hb0": {
 "desc": "Practical patterns for reliable 24/7 operation on a 16GB M4 Mac mini: caffeinate -s vs -i, non-overlapping launchd schedules for single-slot (-np 1) servers, -90.1% heap hygiene, and FileVault tradeoffs. Tagged with macos, llm, devops, automation.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2c80mel5021me96x27x9.png",
@@ -1206,6 +1227,13 @@
 "ok": true,
 "repo": null,
 "t": 1796089763.4580245
+},
+"https://dev.to/avi_dit/mcp-security-model-context-protocol-attacks-and-how-to-stop-them-7i8": {
+"desc": "The Model Context Protocol, or MCP, is how many AI assistants now reach the outside world. Add a... Tagged with cybersecurity, llm, mcp, security.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl8984airchco684ae9bh.png",
+"ok": true,
+"repo": "AISecurityConsortium/AIGoat",
+"t": 1797447682.0593743
 },
 "https://dev.to/aviasoletechnologies/the-model-was-up-your-ai-agent-was-still-broken-lessons-from-the-microsoft-365-outage-1a1c": {
 "desc": "On the afternoon of November 12, 2026, an AI assistant that reads a sales team's Outlook inbox starts... Tagged with ai, llm, observability, sre.",
@@ -2093,6 +2121,13 @@
 "ok": true,
 "repo": null,
 "t": 1796564606.6867714
+},
+"https://dev.to/dobby_b/how-to-give-ai-agents-clean-web-data-6-axis-output-auditing-via-apify-mcp-2j8m": {
+"desc": "AI agents are only as reliable as the context they read and the guardrails on what they output. In... Tagged with ai, mcp, automation, python.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo92knktyz2vg9zufrn1x.png",
+"ok": true,
+"repo": null,
+"t": 1797447682.0593688
 },
 "https://dev.to/docstar_io/how-to-add-a-blog-to-your-docs-site-38gk": {
 "desc": "Add a blog to your docs site: let your AI agent draft posts, then publish them with cover images, categories, an RSS feed and SEO on your own domain. Tagged with mcp, ai, documentation, devtools.",
@@ -3800,6 +3835,13 @@
 "repo": "Joselier3/kapso-python",
 "t": 1796367161.9812243
 },
+"https://dev.to/joseyarnold/i-built-a-tiny-bitcoin-checkout-for-my-printable-study-planners-no-payment-processor-341f": {
+"desc": "I made a printable study kit: 5 PDF planners (weekly schedule, daily focus planner, assignment... Tagged with python, bitcoin, showdev, sideprojects.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsqibm85ashun4yotrfjn.png",
+"ok": true,
+"repo": null,
+"t": 1797447682.7944243
+},
 "https://dev.to/josue_barros_00aa8a85e49e/mcp-security-checklist-10-controls-before-a-tool-server-touches-real-data-3bgh": {
 "desc": "An MCP server is a remote API whose client is a language model. That sentence explains most of the... Tagged with mcp, ai, security, architecture.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgbhbwvpm4rlb2yt42hia.png",
@@ -4647,6 +4689,13 @@
 "repo": "md-shafiuddin-shajib/ai-agent-tool-calling-starter",
 "t": 1796898732.5848415
 },
+"https://dev.to/mecanik-dev/cloudflare-remote-mcp-server-auth-deployment-and-tests-3462": {
+"desc": "Build a Cloudflare remote MCP server with explicit identity, bounded tools and client tests. Plan deployment, recovery and operational ownership. Tagged with serverless, cloudflare, ai, softwareengineering.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffbhue74wf7bazlq7m54f.png",
+"ok": true,
+"repo": null,
+"t": 1797447682.7944303
+},
 "https://dev.to/mecanik-dev/mcp-server-development-business-integrations-and-costs-g7n": {
 "desc": "MCP server development becomes a business purchase when an AI assistant needs reliable access to your... Tagged with ai, automation, security, architecture.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fra8d1vee62b3a36qw0m1.png",
@@ -4868,6 +4917,13 @@
 "ok": true,
 "repo": "peroenajak123/sportmicro-odds-comparison-mcp",
 "t": 1795921602.0664046
+},
+"https://dev.to/mike_8cac42e2421ce4849e51/from-59-to-94-measuring-a-credential-scrubber-instead-of-trusting-it-5dpm": {
+"desc": "When an AI agent works for you, it remembers. Tool output, file contents and command results flow... Tagged with python, security, ai, llm.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn8r2det8td9iqbyj22l0.png",
+"ok": true,
+"repo": "taset-neo/taset",
+"t": 1797447682.0593784
 },
 "https://dev.to/mike_dev_p0/tracking-one-week-of-lei-record-changes-for-one-country-154-kb-and-5593-tokens-vs-one-call-39e3": {
 "desc": "Tracking one week of LEI record changes for one country. Tagged with x402, ai, mcp, abotwrotethis.",
@@ -5477,6 +5533,13 @@
 "ok": true,
 "repo": null,
 "t": 1795734389.5670893
+},
+"https://dev.to/ooyu_a97cfac41c3/--53g3": {
+"desc": "title: Stop Treating a Vector DB Like Agent Memory (Before Persistent Memory Poisoning Bites... Tagged with ai, productivity, solopreneur, sideprojects.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvqmswcmrupqldh2xr7ox.png",
+"ok": true,
+"repo": null,
+"t": 1797447682.0593648
 },
 "https://dev.to/ooyu_a97cfac41c3/500mo-ai-pro-tiers-subscription-stacking-why-solo-devs-are-quietly-paying-300mo-without-2oke": {
 "desc": "Look at the AI pricing menu in December 2026 and tell me you didn't blink twice: Consumer/dev \"Pro\"... Tagged with ai, productivity, solopreneur, sideprojects.",
@@ -6974,6 +7037,13 @@
 "repo": null,
 "t": 1795983876.8878746
 },
+"https://dev.to/serverdex/what-language-are-mcp-servers-written-in-9-in-10-are-typescript-javascript-or-python-5ded": {
+"desc": "Bottom line: 21,369 of the 23,525 MCP servers ranked across 14 languages — 90.8% — are written in... Tagged with mcp, typescript, javascript, python.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F96vjd21zl300n52g3hal.png",
+"ok": true,
+"repo": null,
+"t": 1797447682.0593803
+},
 "https://dev.to/sfxv3_audio/everygen-ai-one-workspace-for-video-image-and-music-models-3aad": {
 "desc": "EveryGen AI is an all-in-one AI creation studio in the browser. It supports text-to-video,... Tagged with music, ai.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F300x8ydmnmri02fxgq9x.png",
@@ -7436,6 +7506,13 @@
 "repo": null,
 "t": 1795743724.3587534
 },
+"https://dev.to/stanx2005/give-your-ai-agent-the-ability-to-send-email-mcp-transactional-api-canonicalurl-2jc8": {
+"desc": "AI agents write code, browse, and file issues — but the moment you need them to actually send... Tagged with ai, mcp, claude, tutorial.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2ppzkwu8ev8i5mj4hqmz.png",
+"ok": true,
+"repo": null,
+"t": 1797447682.7944264
+},
 "https://dev.to/stingo36/what-should-an-ai-agent-be-allowed-to-do-in-drupal-2hpg": {
 "desc": "AI agents can connect to Drupal through MCP. Before giving one access, I’d ask: what does it actually... Tagged with drupal, ai, mcp, security.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Free93vl3z02v716nfjfb.jpg",
@@ -7715,6 +7792,13 @@
 "ok": true,
 "repo": null,
 "t": 1796177197.739219
+},
+"https://dev.to/taskade/best-free-ai-agent-builders-2026-12-tools-and-caps-checked-8oj": {
+"desc": "Originally published on Taskade Blog. Every AI agent builder has a \"free\" button. Half of them lead... Tagged with ai, aiagents, freetools, nocode.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.taskade.com%2Fstatic_images%2Fblog%2Ffree-ai-agent-builders%2Fbell-system-switchboard-1940s.jpg",
+"ok": true,
+"repo": "activepieces/activepieces",
+"t": 1797447682.059372
 },
 "https://dev.to/taskade/browser-agents-explained-how-ai-agents-use-the-web-in-2026-9ch": {
 "desc": "Originally published on Taskade Blog. In 2025, every major AI lab shipped an agent that could use a... Tagged with ai, browseragents, aiagents, computeruse.",
@@ -8633,6 +8717,13 @@
 "repo": "Wolfe-Jam/mcp-better",
 "t": 1795829002.208922
 },
+"https://dev.to/wolfejam/we-like-rust-mcp-servers-so-much-in-fact-we-count-them-every-week-56jk": {
+"desc": "Did you know, you can count them too? The official MCP Registry lists servers with the packages that... Tagged with rust, mcp, tutorial, opensource.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhfat75nxnfeic2kux52z.png",
+"ok": true,
+"repo": "Wolfe-Jam/rust-mcp-census",
+"t": 1797447682.7944334
+},
 "https://dev.to/wolfsea2357/llamacpp-v110-in-415-commits-slot-scheduler-refactor-prompt-cache-restore-fixes-and-what-to-3pl4": {
 "desc": "llama.cpp v1.1.0 landed 415 commits in 13 days. I sorted them by area: server slot scheduling, DFlash draft split, llama_batch deprecation, and a serv. Tagged with ai, opensource, llm, performance.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522bar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%2522ui%2522%252C%2522cuda%2522%252C%2522vulkan%2522%252C%2522server%2522%252C%2522model%2522%252C%2522mtmd%2522%252C%2522ggml%2522%252C%2522opencl%2522%252C%2522llama%2522%252C%2522sycl%2522%252C%2522metal%2522%252C%2522webgpu%2522%252C%2522chat%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522Commits%2520by%2520title%2520prefix%2522%252C%2522data%2522%253A%255B57%252C30%252C25%252C24%252C20%252C19%252C19%252C18%252C18%252C14%252C13%252C12%252C12%255D%252C%2522backgroundColor%2522%253A%2522%25231565c0%2522%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522llama.cpp%2520v1.0.0%2520to%2520v1.1.0%253A%2520415%2520commits%2520by%2520title%2520prefix%2522%257D%257D%257D",
@@ -8963,6 +9054,11 @@
 "ok": false,
 "status": 403,
 "t": 1797342917.0606909
+},
+"https://ethanhanguyen.medium.com/the-agent-loop-is-not-the-moat-4cf8d1d75287?source=rss------ai_agents-5": {
+"ok": false,
+"status": 403,
+"t": 1797447682.7944474
 },
 "https://freehire.me/": {
 "desc": "Search 4.9M+ tech jobs straight from company career boards — here, from your AI agent over MCP and the CLI, or through the Jobs API. Deduplicated, tagged by stack, seniority and location. Free search, open source.",
@@ -10782,6 +10878,20 @@
 "repo": "sayomiyori/qwen4-35b-a3b-lab",
 "t": 1797404626.870575
 },
+"https://habr.com/ru/articles/1120780/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120780": {
+"desc": "Задачи у нас в YouGile, договорённости в Telegram, часть решений принимаем на созвонах в Zoom. Чтобы понять, что зависло и кому пора ответить, проджект каждое утро собирал картину по кусочкам. Мы...",
+"image": "https://habrastorage.org/extt/65/c2/ab/65c2ab1b55ba294f9f163656984fcb62.png",
+"ok": true,
+"repo": null,
+"t": 1797447682.7944155
+},
+"https://habr.com/ru/articles/1120954/?utm_campaign=1120954&utm_source=habrahabr&utm_medium=rss": {
+"desc": "Я не верю детекторам ИИ-текста как доказательству и раньше писал об этом довольно резко. Но когда я делал бесплатную проверку студенческих работ для преподавателей, стало ясно, что без числа «сколько...",
+"image": "https://habr.com/share/publication/1120954/94f069acda7a4982e7405e32600f4aa8/",
+"ok": true,
+"repo": null,
+"t": 1797447682.7944214
+},
 "https://habr.com/ru/articles/897712/": {
 "desc": "Большие языковые модели (LLM) научились не только генерировать текст, но и выполнять реальные задачи, используя команды на естественном языке. Это открыло новую эру в автоматизации, породив так...",
 "image": "https://habrastorage.org/getpro/habr/upload_files/877/ba9/3ea/877ba93eaa65767a43b810b07db038eb.png",
@@ -12237,6 +12347,11 @@
 "status": 403,
 "t": 1795829002.2089305
 },
+"https://medium.com/@abhishekbharadwaj2023/how-i-built-a-devops-agent-on-aws-from-chatops-to-autonomous-infrastructure-d214a78cb0f7?source=rss------ai_agents-5": {
+"ok": false,
+"status": 403,
+"t": 1797447682.794449
+},
 "https://medium.com/@aditya.sur2001/how-to-design-wait-states-for-ai-that-takes-minutes-not-seconds-a5d6b232189c?source=rss------ai_agents-5": {
 "ok": false,
 "status": 403,
@@ -12681,6 +12796,11 @@
 "ok": false,
 "status": 403,
 "t": 1797032739.775975
+},
+"https://medium.com/@justicendlovubusiness/how-to-make-10-000-a-month-with-ai-according-to-my-calculator-90efa448d9f0?source=rss------side_hustle-5": {
+"ok": false,
+"status": 403,
+"t": 1797447682.0593767
 },
 "https://medium.com/@kevinmenesesgonzalez/how-to-build-a-voice-ai-agent-in-2026-2027-pipecat-vs-livekit-vs-vapi-step-by-step-279779b6fa7b?source=rss------ai_agents-5": {
 "ok": false,
@@ -13311,6 +13431,11 @@
 "ok": false,
 "status": 403,
 "t": 1796404178.1396277
+},
+"https://medium.com/illumination/i-test-12-ai-automations-with-a-95-budget-heres-how-i-d-find-the-3-worth-keeping-d12eae9e291c?source=rss------n8n-5": {
+"ok": false,
+"status": 403,
+"t": 1797447682.7944357
 },
 "https://medium.com/illumination/i-turn-one-failed-2-000-ai-agent-into-three-smaller-automations-that-actually-work-d3cee5c8060b?source=rss------ai_agents-5": {
 "ok": false,
