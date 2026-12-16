@@ -118,24 +118,24 @@
 "go tool mygo build          # bowel.app and a .dmg, signed but not notarized",
 "go tool mygo build -platform linux/amd64 .",
 "go tool mygo build -platform android/arm64 .",
-"go generate ./...               # the app's translations and skins, from the desktop's"
+"go tool mygo build -platform ios/simulator .   # the app, for the simulator"
 ],
 "description": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753157.626673,
+"fetched": 1797404639.2670782,
 "full": "21stware/bowel",
 "homepage": "https://bowel.dev",
 "language": "Go",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-06T16:50:24Z",
+"pushed": "2026-12-14T13:52:28Z",
 "stack": [
 "Docker",
 "Go"
 ],
-"stars": 1388,
+"stars": 1478,
 "topics": [
 "android",
 "clash",
@@ -503,7 +503,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753160.299907,
+"fetched": 1797404636.4416118,
 "full": "AbuZar-Ansarii/Jarvis",
 "homepage": "",
 "language": "Dart",
@@ -513,7 +513,7 @@
 "stack": [
 "Dart"
 ],
-"stars": 166,
+"stars": 176,
 "topics": [
 "ai-agents",
 "android",
@@ -592,7 +592,7 @@
 "url": "https://github.com/adobe/skills"
 },
 "advisories/ghsa-r32g-3hfv-h4jj": {
-"fetched": 1796792065.3798265,
+"fetched": 1797404630.1967168,
 "ok": false
 },
 "aevonix/flashalign": {
@@ -681,19 +681,19 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753157.679891,
+"fetched": 1797404632.3993938,
 "full": "agentes-chat/agentes-chat",
 "homepage": "https://agentes.chat",
 "language": "TypeScript",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-08T18:02:09Z",
+"pushed": "2026-12-16T05:50:54Z",
 "stack": [
 "Node.js",
 "Docker",
 "Docker Compose"
 ],
-"stars": 2255,
+"stars": 2340,
 "topics": [
 "agentic-ai",
 "ai-agents",
@@ -1085,7 +1085,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792066.6146393,
+"fetched": 1797404633.163822,
 "full": "akshaypatel-ai/ai-automations",
 "homepage": "https://www.akshaypatel.in",
 "language": "Shell",
@@ -1255,17 +1255,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753155.1607828,
+"fetched": 1797404637.5165315,
 "full": "alexgaoth/awesome-reverse-engineered",
 "homepage": "https://awesome.alexgaoth.com",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T03:42:08Z",
+"pushed": "2026-12-16T02:37:06Z",
 "stack": [
 "Python"
 ],
-"stars": 1802,
+"stars": 1887,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -1366,7 +1366,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753157.8612185,
+"fetched": 1797404630.6601706,
 "full": "alextnetto/res",
 "homepage": "https://alextnetto.github.io/res/examples/pipedrive/REPORT.html",
 "language": "JavaScript",
@@ -1376,7 +1376,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 332,
+"stars": 338,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -1406,7 +1406,7 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753155.9448996,
+"fetched": 1797404631.1961887,
 "full": "alibaba/qz-browser-agent",
 "homepage": "https://alibaba.github.io/qz-browser-agent/",
 "language": "HTML",
@@ -1416,7 +1416,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 239,
+"stars": 242,
 "topics": [
 "ai-agent",
 "browser-agent",
@@ -1917,17 +1917,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792065.689424,
+"fetched": 1797404637.3164382,
 "full": "apache/httpcomponents-core",
 "homepage": "",
 "language": "Java",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-06T14:23:33Z",
+"pushed": "2026-12-13T18:31:38Z",
 "stack": [
 "Java"
 ],
-"stars": 367,
+"stars": 368,
 "topics": [
 "httpcomponents"
 ],
@@ -2081,17 +2081,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753158.9281788,
+"fetched": 1797404628.6950903,
 "full": "Arekejoker/qwen21-nsfw-pose-skill",
 "homepage": "https://ai-pose-gallery.anhao.app/",
 "language": "JavaScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-08T05:11:38Z",
+"pushed": "2026-12-15T05:27:49Z",
 "stack": [
 "Node.js"
 ],
-"stars": 5402,
+"stars": 5825,
 "topics": [
 "agent-skill",
 "character-reference",
@@ -2397,13 +2397,13 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753159.616423,
+"fetched": 1797404640.0846617,
 "full": "avtomaster24bot-lab/trend-hunter",
 "homepage": "",
 "language": "Python",
 "license": null,
 "ok": true,
-"pushed": "2026-12-08T18:05:23Z",
+"pushed": "2026-12-15T13:55:45Z",
 "stack": [
 "Python",
 "Docker"
@@ -2721,7 +2721,7 @@
 "url": "https://github.com/better-vault/better-vault"
 },
 "bhukyabalu12/repdix-telegram-bot": {
-"fetched": 1796753153.0718439,
+"fetched": 1797404627.2959743,
 "ok": false
 },
 "bitwarden/clients": {
@@ -2757,6 +2757,45 @@
 "firefox"
 ],
 "url": "https://github.com/bitwarden/clients"
+},
+"bmad-code-org/bmad-method": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx bmad-method",
+"npx bmad-method install -m method -t claude-code -y",
+"claude plugin install bmad-core-tools --marketplace bmad-code-org/bmad-plugins",
+"claude plugin install bmad-method --marketplace bmad-code-org/bmad-plugins",
+"git clone --depth 1 https://github.com/bmad-code-org/bmad-plugins.git",
+"npx skills add bmad-code-org/BMAD-METHOD/skills/core-tools --skill '*'",
+"npx skills add bmad-code-org/BMAD-METHOD/skills/method --skill '*'",
+"npx skills add bmad-code-org/BMAD-METHOD/skills/toolsmith --skill '*'",
+"npx skills add bmad-code-org/BMAD-METHOD/skills/founder --skill '*'",
+"npx skills add bmad-code-org/BMAD-METHOD/skills/creative --skill '*'"
+],
+"description": "Breakthrough Method for Agile Ai Driven Development",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797404637.0937257,
+"full": "bmad-code-org/BMAD-METHOD",
+"homepage": "",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-16T00:37:17Z",
+"stack": [
+"Python"
+],
+"stars": 56803,
+"topics": [
+"agile",
+"ai",
+"context-engineering",
+"sdlc",
+"spec-driven-development"
+],
+"url": "https://github.com/bmad-code-org/BMAD-METHOD"
 },
 "bogdanvelesca/bridgebell-relay": {
 "archived": false,
@@ -3031,7 +3070,7 @@
 "cp -r heizi-shuohua/skills/heizi-shuohua ~/.codex/skills/        # Codex CLI",
 "cp -r heizi-shuohua/skills/heizi-shuohua ~/.gemini/config/skills/ # Antigravity",
 "cd worker && npm install",
-"npx wrangler d1 create heizi-shuohua-db             # 将 database_id 填入 worker/wrangler.jsonc",
+"npx wrangler d1 create heizi-shuohua-db             # put database_id into worker/wrangler.jsonc",
 "npx wrangler r2 bucket create heizi-shuohua-screenshots",
 "npx wrangler d1 migrations apply DB --remote -y",
 "npx wrangler pages project create <your-project-name> --production-branch main"
@@ -3040,17 +3079,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753152.723539,
+"fetched": 1797404632.4213307,
 "full": "buttercannfly/heizi-shuohua",
 "homepage": "https://heizi-shuohua.pages.dev",
-"language": "JavaScript",
+"language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T17:59:48Z",
+"pushed": "2026-12-09T11:58:07Z",
 "stack": [
 "Node.js"
 ],
-"stars": 0,
+"stars": 6,
 "topics": [
 "agent-skills",
 "ai-agent",
@@ -3449,7 +3488,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753150.4060926,
+"fetched": 1797404633.133811,
 "full": "Cattmonkey/ChaosIntelligence",
 "homepage": "",
 "language": "Python",
@@ -3459,7 +3498,7 @@
 "stack": [
 "Python"
 ],
-"stars": 427,
+"stars": 472,
 "topics": [
 "agentic-ai",
 "ai-agents",
@@ -3471,6 +3510,40 @@
 "multi-agent"
 ],
 "url": "https://github.com/Cattmonkey/ChaosIntelligence"
+},
+"chaitin/safeline": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy to protect your web apps from attacks and exploits.",
+"env": [],
+"envfile": "",
+"fallback": [
+"docker compose up -d"
+],
+"fetched": 1797404641.2032616,
+"full": "chaitin/SafeLine",
+"homepage": "https://ly.cyberserval.tech/d4HFBvC",
+"language": "Go",
+"license": "GPL-3.0",
+"ok": true,
+"pushed": "2026-11-23T02:06:28Z",
+"stack": [
+"Docker Compose",
+"Go"
+],
+"stars": 23632,
+"topics": [
+"api-gateway",
+"application-security",
+"appsec",
+"blueteam",
+"bruteforce",
+"captcha",
+"cve",
+"cybersecurity"
+],
+"url": "https://github.com/chaitin/SafeLine"
 },
 "chanlyccc/automedia-agent": {
 "archived": false,
@@ -3489,7 +3562,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796792066.4549494,
+"fetched": 1797404636.6890814,
 "full": "chanlyccc/AutoMedia-Agent",
 "homepage": "",
 "language": "Python",
@@ -3499,7 +3572,7 @@
 "stack": [
 "Python"
 ],
-"stars": 84,
+"stars": 122,
 "topics": [
 "ai-agent",
 "browser-automation",
@@ -3836,18 +3909,18 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796753157.4522927,
+"fetched": 1797404631.0604818,
 "full": "cloveric/tarobird",
 "homepage": "https://cloveric.github.io/tarobird-site/",
 "language": "TypeScript",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-08T14:35:43Z",
+"pushed": "2026-12-16T06:54:14Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
-"stars": 509,
+"stars": 703,
 "topics": [
 "ade",
 "agent-orchestration",
@@ -3921,17 +3994,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753151.9602864,
+"fetched": 1797404634.5500472,
 "full": "Comfy-Org/ComfyUI",
 "homepage": "https://www.comfy.org/",
 "language": "Python",
 "license": "GPL-3.0",
 "ok": true,
-"pushed": "2026-12-08T17:53:09Z",
+"pushed": "2026-12-16T04:36:31Z",
 "stack": [
 "Python"
 ],
-"stars": 150503,
+"stars": 151526,
 "topics": [
 "ai",
 "comfy",
@@ -4290,7 +4363,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753154.875864,
+"fetched": 1797404628.5541832,
 "full": "cutetailbud/ff-ruyijs",
 "homepage": "https://cutetailbud.github.io/ff-ruyijs/",
 "language": "C++",
@@ -4301,7 +4374,7 @@
 "Python",
 "C++"
 ],
-"stars": 1368,
+"stars": 1495,
 "topics": [
 "anti-bot",
 "automation",
@@ -4423,13 +4496,13 @@
 "npx reverse-engineer-marketing demo",
 "npx reverse-engineer-marketing linear.app",
 "export SCRAPECREATORS_API_KEY=...   # ad libraries, social stats, founders, Reddit (~25–50 credits per run)",
-"export ANTHROPIC_API_KEY=...        # the written strategy report (Claude)",
+"export ANTHROPIC_API_KEY=...        # the written strategy report from the CLI",
 "npx reverse-engineer-marketing calai.app",
+"npx reverse-engineer-marketing calai.app --engine claude-code",
+"npx reverse-engineer-marketing <url>",
 "npx reverse-engineer-marketing web",
 "npx reverse-engineer-marketing setup        # detects Claude Code / Codex, shows the plan, asks",
-"npx reverse-engineer-marketing setup --dry-run",
-"claude mcp add reverse-engineer-marketing -e SCRAPECREATORS_API_KEY=... -- npx -y reverse-engineer-marketing mcp",
-"Claude / your agent + the harness ──► report.md"
+"npx reverse-engineer-marketing setup --dry-run"
 ],
 "description": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.",
 "env": [
@@ -4439,17 +4512,17 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753149.0470967,
+"fetched": 1797404629.3028924,
 "full": "dansugc/reverse-engineer-marketing",
 "homepage": "https://dansugc.com",
-"language": "TypeScript",
+"language": "HTML",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-10-18T19:26:54Z",
+"pushed": "2026-12-14T05:40:57Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1510,
+"stars": 1609,
 "topics": [
 "ad-library",
 "ai-agents",
@@ -4582,7 +4655,7 @@
 "fallback": [
 "docker compose up -d"
 ],
-"fetched": 1796753156.684056,
+"fetched": 1797404631.7686987,
 "full": "davemessew/AgentFlux",
 "homepage": "https://agentflux.cloud",
 "language": "TypeScript",
@@ -4594,7 +4667,7 @@
 "Docker",
 "Docker Compose"
 ],
-"stars": 297,
+"stars": 298,
 "topics": [
 "ai-agents",
 "docker",
@@ -4694,17 +4767,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753155.2651472,
+"fetched": 1797404639.799104,
 "full": "dbx0/executioner",
 "homepage": "https://github.com/dbx0/executioner/releases/latest",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-02T01:10:54Z",
+"pushed": "2026-12-16T06:04:16Z",
 "stack": [
 "Node.js"
 ],
-"stars": 156,
+"stars": 162,
 "topics": [
 "ai-agents",
 "bug-bounty",
@@ -5096,18 +5169,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753159.9905422,
+"fetched": 1797404637.9836128,
 "full": "DIYgod/pinky",
 "homepage": "",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-08T13:53:08Z",
+"pushed": "2026-12-16T05:11:39Z",
 "stack": [
 "Go",
 "Make"
 ],
-"stars": 3270,
+"stars": 3480,
 "topics": [
 "ai-agent",
 "android",
@@ -5200,7 +5273,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792067.5973365,
+"fetched": 1797404635.9544806,
 "full": "docker/mcp-gateway",
 "homepage": "",
 "language": "Go",
@@ -5212,7 +5285,7 @@
 "Go",
 "Make"
 ],
-"stars": 1668,
+"stars": 1671,
 "topics": [],
 "url": "https://github.com/docker/mcp-gateway"
 },
@@ -5594,29 +5667,33 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx @el4cteo/blender-skills                      # Claude Code + ~/.agents/skills",
-"npx @el4cteo/blender-skills --agent all          # every agent below",
-"npx @el4cteo/blender-skills --project . --skills blender-core,blender-asset-qa",
-"npx @el4cteo/blender-skills uninstall",
-"python tools/validate_skills.py   # spec + token budget checks",
-"python tools/run_tests.py         # headless Blender tests (BLENDER_EXE to override)"
+"npx @el4cteo/blender-skills --project . --agent cursor --skills blender-core,blender-asset-qa",
+"python skills/blender-core/scripts/run_in_blender.py --list",
+"python skills/blender-core/scripts/run_in_blender.py --which",
+"python skills/blender-core/scripts/run_in_blender.py --tool env_report -- --limit 5",
+"python skills/blender-core/scripts/run_in_blender.py --tool qa_check -- --help",
+"python skills/blender-core/scripts/run_in_blender.py --tool qa_check --require-pass -- --objects Cube",
+"python tools/sync_shared.py --check",
+"python tools/validate_skills.py --strict",
+"python tools/trigger_check.py",
+"python -m unittest discover -s tests/unit"
 ],
 "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753154.1409585,
+"fetched": 1797404634.2121794,
 "full": "EL4CTEO/blender-skills",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-07T19:00:09Z",
+"pushed": "2026-12-15T21:54:39Z",
 "stack": [
 "Node.js",
 "Python"
 ],
-"stars": 5255,
+"stars": 6402,
 "topics": [
 "3d",
 "agent-skills",
@@ -5633,23 +5710,29 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npm i -g @el4cteo/fast-anything      # or: cargo install fast-anything"
+"npm i -g @el4cteo/fast-anything",
+"npm ci",
+"npm run build",
+"node dist/cli.js go --bundle --cwd examples/ts-invoices",
+"cp -r \"$(npm root -g)/@el4cteo/fast-anything/examples/ts-invoices\" invoices",
+"cd my-app"
 ],
-"description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+"description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753153.4932964,
+"fetched": 1797404629.3698,
 "full": "EL4CTEO/fast-anything",
 "homepage": "https://fastanything.com",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-07T15:30:09Z",
+"pushed": "2026-12-13T01:03:27Z",
 "stack": [
+"Node.js",
 "Rust"
 ],
-"stars": 7036,
+"stars": 7647,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -5752,17 +5835,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753158.5548,
+"fetched": 1797404628.612476,
 "full": "emanuele-em/kanzo",
 "homepage": "https://kanzo.space",
 "language": "Rust",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-07T08:28:51Z",
+"pushed": "2026-12-14T08:27:59Z",
 "stack": [
 "Rust"
 ],
-"stars": 1477,
+"stars": 1496,
 "topics": [
 "ai-agents",
 "claude-code",
@@ -5861,17 +5944,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753149.7146425,
+"fetched": 1797404633.2189105,
 "full": "ersinkoc/phonebox",
 "homepage": "https://ersinkoc.github.io/phonebox/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T09:20:07Z",
+"pushed": "2026-12-16T03:13:13Z",
 "stack": [
 "Node.js"
 ],
-"stars": 14109,
+"stars": 17003,
 "topics": [
 "android",
 "claude-code",
@@ -6030,33 +6113,32 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"bun scripts/exact.mjs setup",
-"bun scripts/exact.mjs new ../hello          # or `bun link` once, then `exact new ../hello`",
-"cd ../hello",
-"bun exact.mjs contract types app.contract -o app.contract.d.ts",
-"bun exact.mjs web                           # dev server at http://127.0.0.1:8765/",
-"bun exact.mjs test web                      # runs *.test.contract",
-"bun exact.mjs mac --run                     # native macOS app",
-"bun exact.mjs ios --run                     # iOS Simulator (--device --run for a connected iPhone)",
-"bun host/web/dev.mjs                    # Web at http://127.0.0.1:8765/",
-"bun host/apple/build.mjs --run          # macOS"
+"bun install --frozen-lockfile",
+"cargo install --locked --path cli",
+"cp -R apps/hello ../my-app",
+"cd ../my-app",
+"cargo install --locked --path contract/cli",
+"cargo install --locked --path host/windows",
+"cargo install --locked --path host/tui-stub",
+"cargo test --no-fail-fast",
+"cargo run -p exact-cli --bin exact -- --static-web build apps/hello --out target/site/hello"
 ],
 "description": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms. ",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753151.1131039,
+"fetched": 1797404641.5492105,
 "full": "expo/exact",
-"homepage": "",
+"homepage": "https://exact.expo.dev/docs",
 "language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T17:47:53Z",
+"pushed": "2026-12-16T07:03:57Z",
 "stack": [
 "Node.js",
 "Rust"
 ],
-"stars": 6053,
+"stars": 6246,
 "topics": [
 "ai-agents",
 "appkit",
@@ -6080,7 +6162,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796753157.8813818,
+"fetched": 1797404630.0753663,
 "full": "Fanqi89/dsh-craft-anything",
 "homepage": "https://github.com/storytold/craft-anything",
 "language": "JavaScript",
@@ -6090,7 +6172,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 542,
+"stars": 579,
 "topics": [
 "ai-tools",
 "automation",
@@ -6284,18 +6366,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792064.7015636,
+"fetched": 1797404640.9556296,
 "full": "firecrawl/firecrawl",
 "homepage": "https://firecrawl.dev",
 "language": "TypeScript",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-09T03:04:17Z",
+"pushed": "2026-12-16T06:14:17Z",
 "stack": [
 "Docker Compose",
 "Node.js"
 ],
-"stars": 218451,
+"stars": 220843,
 "topics": [
 "ai",
 "ai-agents",
@@ -6368,17 +6450,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753158.347481,
+"fetched": 1797404630.8253305,
 "full": "Fission-AI/OpenSpec",
 "homepage": "https://openspec.dev/",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T16:59:53Z",
+"pushed": "2026-12-15T17:01:29Z",
 "stack": [
 "Node.js"
 ],
-"stars": 76695,
+"stars": 77174,
 "topics": [
 "ai",
 "context-engineering",
@@ -6595,7 +6677,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753151.2856798,
+"fetched": 1797404627.8251767,
 "full": "foxitsoftware/foxit-pdf-api-mcp-server",
 "homepage": "https://www.foxit.com/api/pdf-api/",
 "language": "TypeScript",
@@ -6959,17 +7041,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753149.0492647,
+"fetched": 1797404638.5607362,
 "full": "gauge-sh/gauge-cli",
 "homepage": "https://withgauge.com",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T06:12:41Z",
+"pushed": "2026-12-15T23:53:29Z",
 "stack": [
 "Node.js"
 ],
-"stars": 156,
+"stars": 159,
 "topics": [
 "agent-skills",
 "agents",
@@ -7136,7 +7218,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753151.2678852,
+"fetched": 1797404635.6835744,
 "full": "gfirik/pas-agent",
 "homepage": "https://gfirik.github.io/pas-agent/",
 "language": "Rust",
@@ -7170,19 +7252,19 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792068.2501757,
+"fetched": 1797404627.7933655,
 "full": "ggml-org/llama.cpp",
 "homepage": "https://llama.app",
 "language": "C++",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-09T04:29:27Z",
+"pushed": "2026-12-16T06:57:48Z",
 "stack": [
 "Python",
 "Make",
 "C++"
 ],
-"stars": 138344,
+"stars": 139351,
 "topics": [
 "ggml"
 ],
@@ -7225,18 +7307,18 @@
 "fallback": [
 "docker compose up -d"
 ],
-"fetched": 1796753156.665321,
+"fetched": 1797404628.568707,
 "full": "gitroomhq/postiz-app",
 "homepage": "https://postiz.com",
 "language": "TypeScript",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-08T10:42:33Z",
+"pushed": "2026-12-16T03:40:47Z",
 "stack": [
 "Node.js",
 "Docker Compose"
 ],
-"stars": 43337,
+"stars": 43862,
 "topics": [
 "agents",
 "ai-agents",
@@ -7260,17 +7342,17 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796753157.1400044,
+"fetched": 1797404638.1639361,
 "full": "glincker/awesome-selfhosted-ai",
 "homepage": "https://github.com/glincker/awesome-selfhosted-ai/blob/main/LIVE.md",
 "language": "JavaScript",
 "license": "CC0-1.0",
 "ok": true,
-"pushed": "2026-11-11T18:27:41Z",
+"pushed": "2026-12-14T05:26:09Z",
 "stack": [
 "Node.js"
 ],
-"stars": 159,
+"stars": 294,
 "topics": [
 "ai-agents",
 "awesome",
@@ -7416,8 +7498,7 @@
 "branch": "main",
 "commands": [
 "pip install google-adk",
-"curl -o constraints-3.11.txt https://raw.githubusercontent.com/google/adk-python/main/constraints-3.11.txt",
-"pip install google-adk -c constraints-3.11.txt",
+"curl -fL -o constraints-3.11.txt https://raw.githubusercontent.com/google/adk-python/main/constraints-3.11.txt &&",
 "pip install \"google-adk[extensions]\"",
 "pip install git+https://github.com/google/adk-python.git@main"
 ],
@@ -7425,17 +7506,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753158.5640197,
+"fetched": 1797404638.6565268,
 "full": "google/adk-python",
 "homepage": "https://google.github.io/adk-docs/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-08T12:15:31Z",
+"pushed": "2026-12-16T03:55:31Z",
 "stack": [
 "Python"
 ],
-"stars": 22597,
+"stars": 22680,
 "topics": [
 "agent",
 "agentic",
@@ -7645,17 +7726,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792067.2436838,
+"fetched": 1797404636.004208,
 "full": "Gumko/agentward",
 "homepage": "",
 "language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T21:08:16Z",
+"pushed": "2026-12-12T09:46:26Z",
 "stack": [
 "Rust"
 ],
-"stars": 4,
+"stars": 7,
 "topics": [],
 "url": "https://github.com/Gumko/agentward"
 },
@@ -7687,7 +7768,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753154.487479,
+"fetched": 1797404639.9116907,
 "full": "HackerNews/API",
 "homepage": "",
 "language": null,
@@ -7695,7 +7776,7 @@
 "ok": true,
 "pushed": "2025-01-01T07:55:30Z",
 "stack": [],
-"stars": 13487,
+"stars": 13499,
 "topics": [],
 "url": "https://github.com/HackerNews/API"
 },
@@ -8161,7 +8242,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753159.1283114,
+"fetched": 1797404638.216441,
 "full": "iamajmeena/neonclipping",
 "homepage": "",
 "language": "Python",
@@ -8171,7 +8252,7 @@
 "stack": [
 "Python"
 ],
-"stars": 3424,
+"stars": 3633,
 "topics": [
 "ai-video-clipper",
 "clipping",
@@ -8184,6 +8265,48 @@
 ],
 "url": "https://github.com/iamajmeena/neonclipping"
 },
+"icodehq/icode-dive": {
+"archived": false,
+"branch": "master",
+"commands": [
+"cd sidecar",
+"go test ./...",
+"cd ../desktop",
+"npm install",
+"npm run typecheck",
+"npm run build",
+"npm start",
+"cd ..",
+"node sidecar/scripts/fetch-whisper.mjs --platform <win32-x64|linux-x64|darwin-arm64|darwin-x64> --model base",
+"cd desktop"
+],
+"description": "Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797404639.08957,
+"full": "icodehq/icode-dive",
+"homepage": "https://icodehq.github.io/icode-dive/",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-16T06:04:22Z",
+"stack": [
+"Go"
+],
+"stars": 421,
+"topics": [
+"chatgpt",
+"codex",
+"computer-use",
+"desktop-agent",
+"desktop-automation",
+"electron",
+"gemini-live",
+"hyprland"
+],
+"url": "https://github.com/icodehq/icode-dive"
+},
 "iflytek/astron-agent": {
 "archived": false,
 "branch": "main",
@@ -8195,18 +8318,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792065.3418548,
+"fetched": 1797404632.8790855,
 "full": "iflytek/astron-agent",
 "homepage": "http://astron.ai/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-08T11:54:48Z",
+"pushed": "2026-12-15T09:10:49Z",
 "stack": [
 "Make",
 "Python"
 ],
-"stars": 8947,
+"stars": 8956,
 "topics": [
 "agent",
 "agentic-ai",
@@ -8341,6 +8464,49 @@
 ],
 "url": "https://github.com/iflytek/skillhub"
 },
+"iiinno/rustscrapling": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/iiinno/RustScrapling/main/scripts/install.sh | sh",
+"curl -fsSL https://raw.githubusercontent.com/iiinno/RustScrapling/main/scripts/install.sh | sh -s -- --no-browser",
+"curl -fsSL https://raw.githubusercontent.com/iiinno/RustScrapling/main/scripts/install.sh | sh -s -- --with-chrome",
+"curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal",
+"sudo apt-get update",
+"sudo apt-get install -y build-essential pkg-config libxml2-dev clang libclang-dev cmake nasm",
+"cargo build --release --locked -p rustscrapling-cli",
+"sudo install -D -m0755 target/release/rustscrapling /usr/local/bin/rustscrapling",
+"mkdir -p /tmp/install-site",
+"cp /tmp/install-check.html /tmp/install-site/index.html"
+],
+"description": "Rust reimplementation of Scrapling v0.5: tiered HTTP/browser fetching, selectors, crawler, daemon and MCP server",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797404627.8087628,
+"full": "iiinno/RustScrapling",
+"homepage": "https://iiinno.github.io/RustScrapling/",
+"language": "Rust",
+"license": "BSD-3-Clause",
+"ok": true,
+"pushed": "2026-12-16T02:18:27Z",
+"stack": [
+"Docker",
+"Rust"
+],
+"stars": 129,
+"topics": [
+"ai-agent",
+"browser-automation",
+"cli",
+"crawler",
+"html-parser",
+"mcp",
+"rust",
+"scrapling"
+],
+"url": "https://github.com/iiinno/RustScrapling"
+},
 "imbawallet/agent-mcp": {
 "archived": false,
 "branch": "main",
@@ -8427,26 +8593,26 @@
 "cargo build --release --workspace",
 "cargo build --release -p cortiq-cli --no-default-features  # CPU-only CLI",
 "cargo test --workspace",
-"cargo install cortiq-cli --features cuda",
-"hf download infosave/Qwen3.8-27B-cmf qwen38-27b-q4tp.cmf qwen38-27b-q4tp.dflash.cmf --local-dir .",
-"hf download infosave/LFM3-1.7B-cmf lfm3-1.7b-q8_2f.cmf --local-dir ."
+"hf download infosave/SmolLM2-1.7B-Instruct-Turbo-cmf SmolLM2-1.7B-Instruct-Turbo-q4tp.cmf --local-dir .",
+"curl http://127.0.0.1:8080/v1/system_one -H 'Content-Type: application/json' -d '{",
+"cargo install cortiq-cli --features cuda"
 ],
 "description": "One backbone, many specialists. CMF is a self-describing, memory-mappable single-file format and a dependency-free runtime for quantized LLMs — zero-copy execution on CPU or GPU (Vulkan · Metal · DX12) that overlays task-specialized skills onto one shared model, with no per-model duplication.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792066.2366374,
+"fetched": 1797404634.0173652,
 "full": "infosave2007/cmf",
 "homepage": "",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-08T20:20:48Z",
+"pushed": "2026-12-16T04:43:13Z",
 "stack": [
 "Rust",
 "Make"
 ],
-"stars": 86,
+"stars": 87,
 "topics": [],
 "url": "https://github.com/infosave2007/cmf"
 },
@@ -8469,18 +8635,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753157.2768834,
+"fetched": 1797404632.003946,
 "full": "INK-Q/agy-fast",
 "homepage": "",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T06:23:40Z",
+"pushed": "2026-12-15T06:14:44Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
-"stars": 4864,
+"stars": 5768,
 "topics": [
 "ai-agent",
 "ai-coding",
@@ -8689,7 +8855,7 @@
 "url": "https://github.com/Isk4R1oT/pome"
 },
 "israelbh/ticktock-automation": {
-"fetched": 1796753155.880448,
+"fetched": 1797404632.4723146,
 "ok": false
 },
 "ivan-vainberg/claude-schleuse": {
@@ -9015,18 +9181,18 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796753152.619703,
+"fetched": 1797404628.6083267,
 "full": "JosssphZhou/poki",
 "homepage": "https://poki.bot",
 "language": "Swift",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-08T07:18:08Z",
+"pushed": "2026-12-15T17:23:07Z",
 "stack": [
 "Node.js",
 "Swift"
 ],
-"stars": 2512,
+"stars": 2599,
 "topics": [
 "ai-agents",
 "ai-assistant",
@@ -9095,20 +9261,20 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753160.4740877,
+"fetched": 1797404628.068596,
 "full": "jrswab/axe",
 "homepage": "https://docs.getaxe.dev",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-05T18:50:18Z",
+"pushed": "2026-12-15T21:31:54Z",
 "stack": [
 "Docker",
 "Docker Compose",
 "Go",
 "Make"
 ],
-"stars": 915,
+"stars": 919,
 "topics": [
 "ai-agents",
 "automation",
@@ -9132,17 +9298,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753150.5651152,
+"fetched": 1797404631.3911033,
 "full": "juinwei7/Shiyin",
 "homepage": "https://shiyin.weibuilds.com",
 "language": "C#",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-08T08:13:08Z",
+"pushed": "2026-12-16T02:06:18Z",
 "stack": [
 "C#"
 ],
-"stars": 218,
+"stars": 235,
 "topics": [
 "ai-meeting-notes",
 "claude-code",
@@ -9168,19 +9334,19 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753156.4078867,
+"fetched": 1797404638.8914201,
 "full": "julianosig/easi.run",
 "homepage": "https://easi.run/",
 "language": "Rust",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-07T09:03:55Z",
+"pushed": "2026-12-15T14:25:06Z",
 "stack": [
 "Docker",
 "Docker Compose",
 "Rust"
 ],
-"stars": 196,
+"stars": 209,
 "topics": [
 "ai-agents",
 "browser",
@@ -9215,7 +9381,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753149.045663,
+"fetched": 1797404632.1482923,
 "full": "justxor/deepseek-local-guide-ru",
 "homepage": "",
 "language": "Shell",
@@ -9223,7 +9389,7 @@
 "ok": true,
 "pushed": "2026-10-17T13:25:10Z",
 "stack": [],
-"stars": 200,
+"stars": 202,
 "topics": [
 "ai-agents",
 "deepseek",
@@ -9253,13 +9419,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753153.526759,
+"fetched": 1797404637.7776635,
 "full": "juw12/lineup",
 "homepage": "https://juw12.github.io/lineup/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T12:12:52Z",
+"pushed": "2026-12-09T12:11:34Z",
 "stack": [
 "Python"
 ],
@@ -9397,17 +9563,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753159.4551122,
+"fetched": 1797404635.1260173,
 "full": "kanaworksai-hue/audio-studio-mcp",
 "homepage": "https://kanaworksai-hue.github.io/audio-studio-mcp/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-22T15:30:00Z",
+"pushed": "2026-12-11T15:14:25Z",
 "stack": [
 "Python"
 ],
-"stars": 740,
+"stars": 753,
 "topics": [
 "apple-silicon",
 "audio-generation",
@@ -9804,17 +9970,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753156.3527598,
+"fetched": 1797404637.0613303,
 "full": "KKKKhazix/agent-autoloop",
 "homepage": "",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T05:04:19Z",
+"pushed": "2026-12-16T02:31:29Z",
 "stack": [
 "Node.js"
 ],
-"stars": 7271,
+"stars": 7448,
 "topics": [
 "ai-agents",
 "automation",
@@ -10120,19 +10286,19 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753156.9046159,
+"fetched": 1797404630.0663943,
 "full": "langchain-ai/design-agent",
 "homepage": "",
 "language": "JavaScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-08T01:55:28Z",
+"pushed": "2026-12-14T17:48:30Z",
 "stack": [
 "Python",
 "Make",
 "Node.js"
 ],
-"stars": 810,
+"stars": 820,
 "topics": [
 "agent",
 "agents",
@@ -10218,7 +10384,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753150.7201738,
+"fetched": 1797404635.260521,
 "full": "lemonadesaltbagel/airlock",
 "homepage": "",
 "language": "TypeScript",
@@ -10228,7 +10394,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 541,
+"stars": 573,
 "topics": [
 "ai-agents",
 "code-privacy",
@@ -10261,7 +10427,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753159.5851722,
+"fetched": 1797404633.8256443,
 "full": "Leonxlnx/earshot",
 "homepage": "https://leonxlnx.github.io/earshot-site/",
 "language": "Python",
@@ -10271,7 +10437,7 @@
 "stack": [
 "Python"
 ],
-"stars": 6706,
+"stars": 7276,
 "topics": [
 "ai-agents",
 "audio",
@@ -10429,13 +10595,13 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796753153.3185894,
+"fetched": 1797404636.0375922,
 "full": "lockin2026ethan-pixel/druve-agents",
 "homepage": "",
 "language": "JavaScript",
 "license": null,
 "ok": true,
-"pushed": "2026-12-06T08:24:05Z",
+"pushed": "2026-12-16T05:43:40Z",
 "stack": [
 "Node.js"
 ],
@@ -10678,7 +10844,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792064.7254314,
+"fetched": 1797404639.4181125,
 "full": "m-mustufa/ai-api-cost-mcp",
 "homepage": "https://aisaaswithmustafa.com/tools/ai-api-cost-calculator.html",
 "language": "JavaScript",
@@ -10821,20 +10987,19 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"node --test test/analyzer.test.mjs",
-"node scripts/verify-catalog.mjs"
+"node bin/mcp-budget-cli.js --root . --max-tokens 25000 --max-tools 40"
 ],
 "description": "MCP Profile & Token Budget Manager for VS Code & Cursor — measure MCP context overhead and switch profiles in one click.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792067.1885004,
+"fetched": 1797404634.6033652,
 "full": "marketbrief247-pixel/mcp-budget",
 "homepage": "https://open-vsx.org/extension/marketbrief247-pixel/mcp-budget",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-09T02:05:16Z",
+"pushed": "2026-12-16T03:03:40Z",
 "stack": [
 "Node.js"
 ],
@@ -11081,17 +11246,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753154.997144,
+"fetched": 1797404630.1761253,
 "full": "mdiri-ai/SoduWork",
 "homepage": "https://www.soduwork.ai",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T13:24:50Z",
+"pushed": "2026-12-16T06:45:55Z",
 "stack": [
 "Node.js"
 ],
-"stars": 10316,
+"stars": 10466,
 "topics": [
 "agent-harness",
 "agent-orchestration",
@@ -11263,13 +11428,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792066.7576842,
+"fetched": 1797404634.555589,
 "full": "mfzeidan/localcpa",
 "homepage": "https://pypi.org/project/localcpa/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-09T03:00:37Z",
+"pushed": "2026-12-16T02:47:08Z",
 "stack": [
 "Python",
 "Docker"
@@ -11726,19 +11891,19 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753159.8711858,
+"fetched": 1797404629.339537,
 "full": "mir-ashiq/canvix",
 "homepage": "https://canvix.app",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T16:45:00Z",
+"pushed": "2026-12-15T19:05:02Z",
 "stack": [
 "Node.js",
 "Docker",
 "Docker Compose"
 ],
-"stars": 941,
+"stars": 1015,
 "topics": [
 "canva-alternative",
 "canvas",
@@ -12026,7 +12191,7 @@
 "branch": "main",
 "commands": [
 "npm install          # at the repo root; postinstall cascades into every client",
-"npm run build        # web → cli → tui → launcher",
+"npm run build        # web → cli → mcpdo → tui → launcher",
 "cd clients/web && npm run dev",
 "npm run web        # prod web launcher against clients/web/dist",
 "npm run web:dev    # web launcher in --dev mode (Vite)",
@@ -12040,18 +12205,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753151.0776627,
+"fetched": 1797404631.5810924,
 "full": "modelcontextprotocol/inspector",
 "homepage": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-08T05:56:13Z",
+"pushed": "2026-12-14T06:26:08Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
-"stars": 11451,
+"stars": 11493,
 "topics": [
 "cli",
 "debug",
@@ -12073,17 +12238,17 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796792065.9416306,
+"fetched": 1797404641.2052462,
 "full": "modelcontextprotocol/modelcontextprotocol",
 "homepage": "https://modelcontextprotocol.io",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-08T21:25:33Z",
+"pushed": "2026-12-16T05:15:41Z",
 "stack": [
 "Node.js"
 ],
-"stars": 9872,
+"stars": 9931,
 "topics": [
 "docs",
 "mcp",
@@ -12172,17 +12337,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792067.7251222,
+"fetched": 1797404639.9263127,
 "full": "modelcontextprotocol/typescript-sdk",
 "homepage": "https://ts.sdk.modelcontextprotocol.io/v2",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-08T15:44:58Z",
+"pushed": "2026-12-15T21:13:46Z",
 "stack": [
 "Node.js"
 ],
-"stars": 13892,
+"stars": 13927,
 "topics": [
 "mcp",
 "mcp-client",
@@ -12208,18 +12373,18 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753153.1603985,
+"fetched": 1797404634.877045,
 "full": "modelflare-ai/AnyModelBot",
 "homepage": "https://anymodel.bot/",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T15:12:24Z",
+"pushed": "2026-12-13T06:31:14Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
-"stars": 5383,
+"stars": 5394,
 "topics": [
 "ai-agent",
 "ai-assistant",
@@ -12548,17 +12713,17 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792068.2349615,
+"fetched": 1797404631.8350728,
 "full": "mutonby/agentring",
 "homepage": "https://agentring.io",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-05T13:27:46Z",
+"pushed": "2026-12-10T20:11:03Z",
 "stack": [
 "Python"
 ],
-"stars": 584,
+"stars": 598,
 "topics": [
 "ai-agents",
 "android",
@@ -12588,7 +12753,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753153.8571978,
+"fetched": 1797404633.5197372,
 "full": "N1nEmAn/sapper-v2",
 "homepage": "https://github.com/N1nEmAn/nvwabase",
 "language": "Python",
@@ -12598,7 +12763,7 @@
 "stack": [
 "Python"
 ],
-"stars": 2962,
+"stars": 3059,
 "topics": [
 "agentic-workflows",
 "ai-agents",
@@ -12623,17 +12788,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753156.6489234,
+"fetched": 1797404638.5170038,
 "full": "n8n-io/n8n",
 "homepage": "https://n8n.io",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-08T18:03:33Z",
+"pushed": "2026-12-16T07:02:44Z",
 "stack": [
 "Node.js"
 ],
-"stars": 213515,
+"stars": 214286,
 "topics": [
 "ai",
 "apis",
@@ -12666,17 +12831,17 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753149.7189083,
+"fetched": 1797404630.733724,
 "full": "n8n-io/n8n-nodes-starter",
 "homepage": "",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-07T16:01:55Z",
+"pushed": "2026-12-15T09:10:34Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1202,
+"stars": 1204,
 "topics": [],
 "url": "https://github.com/n8n-io/n8n-nodes-starter"
 },
@@ -12920,13 +13085,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792067.1147907,
+"fetched": 1797404635.243181,
 "full": "nhrbuilds/flashbrowse",
 "homepage": "https://nhrdev.com/flashbrowse",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-09T04:34:15Z",
+"pushed": "2026-12-16T05:45:30Z",
 "stack": [
 "Rust"
 ],
@@ -13172,20 +13337,20 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796792064.7111337,
+"fetched": 1797404640.6120205,
 "full": "NousResearch/hermes-agent",
 "homepage": "https://hermesagent.com",
 "language": "Python",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-09T04:23:52Z",
+"pushed": "2026-12-16T07:03:42Z",
 "stack": [
 "Python",
 "Node.js",
 "Docker",
 "Docker Compose"
 ],
-"stars": 269414,
+"stars": 273202,
 "topics": [
 "ai",
 "ai-agent",
@@ -13586,18 +13751,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753153.7552786,
+"fetched": 1797404636.4397001,
 "full": "ollama/ollama",
 "homepage": "https://ollama.com",
 "language": "Go",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T17:35:54Z",
+"pushed": "2026-12-16T06:12:04Z",
 "stack": [
 "Docker",
 "Go"
 ],
-"stars": 189612,
+"stars": 190332,
 "topics": [
 "deepseek",
 "gemma",
@@ -13618,7 +13783,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753149.6072953,
+"fetched": 1797404640.9261246,
 "full": "OllieWazza/LarrySkill",
 "homepage": "",
 "language": null,
@@ -13683,17 +13848,17 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753154.2527761,
+"fetched": 1797404640.3484237,
 "full": "onecli/onecli",
 "homepage": "https://onecli.sh",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-04T15:22:16Z",
+"pushed": "2026-12-14T07:24:31Z",
 "stack": [
 "Node.js"
 ],
-"stars": 3675,
+"stars": 3695,
 "topics": [
 "ai-agents",
 "cli",
@@ -13793,18 +13958,18 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1796753152.052297,
+"fetched": 1797404630.6093755,
 "full": "onlyreadai/onlyread",
 "homepage": "https://onlyread.ai",
 "language": "TypeScript",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-07T08:50:13Z",
+"pushed": "2026-12-15T19:28:43Z",
 "stack": [
 "Python",
 "Node.js"
 ],
-"stars": 103,
+"stars": 105,
 "topics": [
 "agent-security",
 "agentic-browser",
@@ -13936,13 +14101,13 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753150.488908,
+"fetched": 1797404635.8713355,
 "full": "open-net-worth-ai/open-net-worth",
 "homepage": "https://opennetworth.ai",
 "language": "Python",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-08T08:18:46Z",
+"pushed": "2026-12-16T06:05:55Z",
 "stack": [
 "Python",
 "Node.js",
@@ -13950,7 +14115,7 @@
 "Docker Compose",
 "Make"
 ],
-"stars": 990,
+"stars": 1042,
 "topics": [
 "agentic-trader",
 "agentic-trading-team",
@@ -13975,18 +14140,18 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1796792065.9197457,
+"fetched": 1797404641.5526826,
 "full": "open-telemetry/semantic-conventions-genai",
 "homepage": "https://opentelemetry.io",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-09T02:36:54Z",
+"pushed": "2026-12-16T05:06:44Z",
 "stack": [
 "Make",
 "Python"
 ],
-"stars": 600,
+"stars": 611,
 "topics": [],
 "url": "https://github.com/open-telemetry/semantic-conventions-genai"
 },
@@ -14043,13 +14208,13 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753152.7677746,
+"fetched": 1797404630.481142,
 "full": "open-webui/open-webui",
 "homepage": "https://openwebui.com",
 "language": "Svelte",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-08T14:59:01Z",
+"pushed": "2026-12-15T22:30:46Z",
 "stack": [
 "Python",
 "Node.js",
@@ -14058,7 +14223,7 @@
 "Make",
 "Svelte"
 ],
-"stars": 160539,
+"stars": 161200,
 "topics": [
 "ai",
 "llm",
@@ -14308,23 +14473,25 @@
 "curl -fsSL https://openbin.ai/install-binny.sh | sh",
 "irm https://openbin.ai/install-binny.ps1 | iex",
 "go build -o binny .",
-"go test ./..."
+"go test ./...",
+"docker build -t openbin/binny-dynamic:1 sandbox/dynamic   # QEMU, Renode, GDB (about 1.2 GB)",
+"docker build -t openbin/binny-android:1 sandbox/android   # Android Emulator + Frida (several GB)"
 ],
 "description": "BINNY: an open source agent harness for reverse engineering. Plug in any model, or a local one.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753150.3813143,
+"fetched": 1797404631.3548105,
 "full": "openbin-ai/binny",
 "homepage": "https://openbin.ai/#binny",
 "language": "Go",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-11-23T15:08:29Z",
+"pushed": "2026-12-14T07:10:43Z",
 "stack": [
 "Go"
 ],
-"stars": 263,
+"stars": 266,
 "topics": [
 "ghidra",
 "llm-agent",
@@ -14353,19 +14520,19 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753153.4769793,
+"fetched": 1797404633.881556,
 "full": "openclaw/openclaw",
 "homepage": "https://openclaw.ai",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T18:05:27Z",
+"pushed": "2026-12-16T07:03:39Z",
 "stack": [
 "Node.js",
 "Docker",
 "Docker Compose"
 ],
-"stars": 395861,
+"stars": 396274,
 "topics": [
 "ai",
 "assistant",
@@ -14432,7 +14599,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753152.0374336,
+"fetched": 1797404631.7385411,
 "full": "outcrawlai/scout",
 "homepage": "https://outcrawl.ai",
 "language": "TypeScript",
@@ -14476,13 +14643,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753152.086378,
+"fetched": 1797404639.6123435,
 "full": "pachca/openapi",
 "homepage": "https://dev.pachca.com",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T17:55:09Z",
+"pushed": "2026-12-15T15:42:52Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -14887,21 +15054,21 @@
 "bash scripts/collect.sh <run id>      # decrypts reports, writes runs/<id>/SUMMARY.md",
 "gh workflow run agent-testers.yml -f source_repo=you/app -f app_id=com.you.app \\"
 ],
-"description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+"description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792066.6134079,
+"fetched": 1797404632.287334,
 "full": "pierridotite/mobile-agent-testers",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-07T17:58:26Z",
+"pushed": "2026-12-14T09:26:31Z",
 "stack": [
 "Python"
 ],
-"stars": 4104,
+"stars": 4756,
 "topics": [
 "accessibility-testing",
 "ai-agents",
@@ -14926,7 +15093,7 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1796753149.6096926,
+"fetched": 1797404640.6073513,
 "full": "pig-dot-dev/muscle-mem",
 "homepage": "",
 "language": "Python",
@@ -15069,7 +15236,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753148.9614787,
+"fetched": 1797404628.7288692,
 "full": "plandex-ai/plandex",
 "homepage": "https://plandex.ai",
 "language": "Go",
@@ -15079,7 +15246,7 @@
 "stack": [
 "Go"
 ],
-"stars": 15934,
+"stars": 15940,
 "topics": [
 "ai",
 "ai-agents",
@@ -15158,6 +15325,43 @@
 "revops"
 ],
 "url": "https://github.com/pooonggg/signaldelta-n8n-clay-kit"
+},
+"popostai/popost": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g popost && popost install — help me install Popost and remake viral content.",
+"npm ci",
+"npm run check",
+"npm run build",
+"npm run build:skill"
+],
+"description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797404637.781286,
+"full": "PopostAI/popost",
+"homepage": "https://popost.ai",
+"language": "HTML",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-15T12:56:31Z",
+"stack": [
+"Node.js"
+],
+"stars": 1616,
+"topics": [
+"agent-skills",
+"ai-agents",
+"ai-video",
+"carousel-generator",
+"claude-code",
+"codex",
+"content-creation",
+"content-repurposing"
+],
+"url": "https://github.com/PopostAI/popost"
 },
 "pqthangv/autointernshipclaude": {
 "archived": false,
@@ -15430,13 +15634,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792065.3151116,
+"fetched": 1797404629.340613,
 "full": "psyseal/psyseal-scan",
 "homepage": "https://psyseal.com",
 "language": "JavaScript",
 "license": "MIT-0",
 "ok": true,
-"pushed": "2026-12-08T23:37:40Z",
+"pushed": "2026-12-16T05:59:39Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -15614,15 +15818,15 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792064.6266139,
+"fetched": 1797404633.70708,
 "full": "QwenLM/Qwen4",
 "homepage": "https://qwen.ai",
 "language": null,
 "license": null,
 "ok": true,
-"pushed": "2026-12-04T03:40:15Z",
+"pushed": "2026-12-10T12:43:40Z",
 "stack": [],
-"stars": 642,
+"stars": 751,
 "topics": [],
 "url": "https://github.com/QwenLM/Qwen4"
 },
@@ -15630,12 +15834,12 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx -y bla-agents@3.8.3 harden . --dry-run",
-"npx -y bla-agents@3.8.3 harden .",
-"npx -y bla-agents@3.8.3 harden . --apply",
-"npx -y bla-agents@3.8.3 harden . --restore",
-"npx -y bla-agents@3.8.3 setup",
-"npx -y bla-agents@3.8.3 doctor --verify-handshake",
+"npx -y bla-agents@3.10.11 harden . --dry-run",
+"npx -y bla-agents@3.10.11 harden .",
+"npx -y bla-agents@3.10.11 harden . --apply",
+"npx -y bla-agents@3.10.11 harden . --restore",
+"npx -y bla-agents@3.10.11 setup",
+"npx -y bla-agents@3.10.11 doctor --verify-handshake",
 "git clone https://github.com/morluto/rea.git ../rea",
 "git -C ../rea checkout 66d1bb13dcb0722134e698d91c3a9da8d5a21ec4",
 "export REA_ROOT=\"$(cd ../rea && pwd)\"",
@@ -15645,17 +15849,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753149.713254,
+"fetched": 1797404636.8006222,
 "full": "qybaihe/bla",
 "homepage": "https://bla.tools",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T13:17:41Z",
+"pushed": "2026-12-15T15:09:01Z",
 "stack": [
 "Node.js"
 ],
-"stars": 8511,
+"stars": 8899,
 "topics": [
 "adversarial-ai",
 "ai-security",
@@ -15931,7 +16135,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753155.6194687,
+"fetched": 1797404635.2756042,
 "full": "replit/amuse",
 "homepage": "",
 "language": "TypeScript",
@@ -15943,7 +16147,7 @@
 "Docker",
 "Docker Compose"
 ],
-"stars": 199,
+"stars": 209,
 "topics": [
 "ai-agent",
 "browser-automation",
@@ -16243,9 +16447,9 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753151.4440172,
+"fetched": 1797404637.8186522,
 "full": "rodri-oliveira-dev/agentic-engineering-skills",
-"homepage": "https://rodri-oliveira-dev.github.io/",
+"homepage": "https://rodrioliveira.com/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
@@ -16403,7 +16607,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796792068.3221521,
+"fetched": 1797404629.316587,
 "full": "s17anushka/tripwire",
 "homepage": "",
 "language": "Python",
@@ -16471,13 +16675,13 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1796753152.7771275,
+"fetched": 1797404633.2679667,
 "full": "salespeak-ai/inbox-envoy",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-05T00:37:29Z",
+"pushed": "2026-12-11T06:48:51Z",
 "stack": [
 "Python"
 ],
@@ -16610,7 +16814,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792067.2878458,
+"fetched": 1797404632.8602588,
 "full": "Sanmen87/cce-verified-continuity",
 "homepage": "",
 "language": "TypeScript",
@@ -16659,6 +16863,41 @@
 "mcp"
 ],
 "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
+},
+"sayomiyori/qwen4-35b-a3b-lab": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Qwen4-35B-A3B on 1x-3x RTX 3090 (no NVLink, BAR1 P2P): 691 tok/s 1-GPU & 735 tok/s TP3 single-stream decode, 4,038 tok/s @48 streams (262K, 4,441 w/ mem OC), 93.3% HumanEval, 1M seal2 KV. Benchmarked across seppia, QEngine (A-KF & B), Strata, llama.cpp, Maya & vLLM.",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1797404631.3177552,
+"full": "sayomiyori/qwen4-35b-a3b-lab",
+"homepage": "",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-15T11:36:28Z",
+"stack": [
+"Python"
+],
+"stars": 7,
+"topics": [
+"benchmarks",
+"dflash2",
+"inference-benchmark",
+"llama-cpp",
+"llm-inference",
+"local-ai",
+"local-llm",
+"long-context"
+],
+"url": "https://github.com/sayomiyori/qwen4-35b-a3b-lab"
 },
 "scrossen/agent-crystals": {
 "archived": false,
@@ -16801,7 +17040,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753154.8590436,
+"fetched": 1797404640.3145585,
 "full": "shawn1905/zero-proxy-mcp-suite",
 "homepage": "https://apify.com/shawn1905",
 "language": "TypeScript",
@@ -16819,9 +17058,9 @@
 "cursor",
 "espn",
 "google-news",
+"infra",
 "mcp",
-"mcp-server",
-"model-context-protocol"
+"mcp-server"
 ],
 "url": "https://github.com/shawn1905/zero-proxy-mcp-suite"
 },
@@ -17018,19 +17257,19 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753157.9458866,
+"fetched": 1797404640.8567066,
 "full": "simplexai-labs/linger",
 "homepage": "https://heylinger.com",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-08T18:01:21Z",
+"pushed": "2026-12-16T07:03:51Z",
 "stack": [
 "Node.js",
 "Docker Compose",
 "Make"
 ],
-"stars": 6407,
+"stars": 7065,
 "topics": [
 "agent-teams",
 "ai-agent",
@@ -17283,7 +17522,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792065.468917,
+"fetched": 1797404638.5317883,
 "full": "SonawaneMayur/agentscan",
 "homepage": "",
 "language": "Jupyter Notebook",
@@ -17366,7 +17605,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796753159.3414493,
+"fetched": 1797404636.5736103,
 "full": "SouravBeraAkaSpeed/xiryn",
 "homepage": "https://xiryn.com",
 "language": "TypeScript",
@@ -17378,7 +17617,7 @@
 "Docker",
 "Docker Compose"
 ],
-"stars": 448,
+"stars": 449,
 "topics": [
 "ai-agents",
 "ai-sdk",
@@ -17402,7 +17641,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753155.5808623,
+"fetched": 1797404629.3862193,
 "full": "Speedrunlab/reverse-engineer-anything-self-learning-loop",
 "homepage": "https://www.speedrunlab.ai/#reverse-engineer-anything-self-learning-loop",
 "language": null,
@@ -17410,7 +17649,7 @@
 "ok": true,
 "pushed": "2026-10-25T23:55:53Z",
 "stack": [],
-"stars": 160,
+"stars": 161,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -17632,7 +17871,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796792065.8247364,
+"fetched": 1797404627.944266,
 "full": "StashDock/StashDock",
 "homepage": "https://stashdock.app",
 "language": "HTML",
@@ -17642,7 +17881,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 1010,
+"stars": 1113,
 "topics": [
 "ai",
 "bookmark-manager",
@@ -17917,6 +18156,48 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/Strive-Task/n8n-nodes-kanbano"
+},
+"suberisdiash/shopintel": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm run build",
+"npm test",
+"npm run check:compliance",
+"npm run package:vsix",
+"npm run check"
+],
+"description": "Strict BYOK Amazon & e-commerce product research MCP server, CLI, and VS Code / Open VSX extension",
+"env": [
+"APIFY_TOKEN",
+"FIRECRAWL_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797404637.315759,
+"full": "SuberisDiash/shopintel",
+"homepage": "https://shopintel.dev",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-16T02:23:40Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 1,
+"topics": [
+"amazon",
+"apify",
+"brightdata",
+"byok",
+"claude",
+"cursor",
+"ecommerce",
+"firecrawl"
+],
+"url": "https://github.com/SuberisDiash/shopintel"
 },
 "superhq-ai/shuru": {
 "archived": false,
@@ -18211,7 +18492,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792066.0684495,
+"fetched": 1797404631.9689133,
 "full": "Ta0p1/ResolveLab",
 "homepage": "",
 "language": "Python",
@@ -18495,7 +18776,7 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796792067.9418135,
+"fetched": 1797404630.0709708,
 "full": "The-DevOps-Daily/do-sandbox-coding-agent",
 "homepage": "https://devops-daily.com/posts/run-claude-code-digitalocean-sandbox-typescript-sdk",
 "language": "TypeScript",
@@ -19024,13 +19305,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753152.0063684,
+"fetched": 1797404630.811586,
 "full": "tsahospital-beep/wa-mcp",
 "homepage": "https://tsahospital-beep.github.io/wa-mcp/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-07T09:45:53Z",
+"pushed": "2026-12-14T09:45:27Z",
 "stack": [
 "Python"
 ],
@@ -19160,23 +19441,26 @@
 "commands": [
 "npx skills add TubeLabHQ/youtube-research-skills",
 "claude plugin marketplace add TubeLabHQ/youtube-research-skills",
-"claude plugin install youtube-research@tubelab"
+"claude plugin install youtube-research@tubelab",
+"npx skills update --discover",
+"claude plugin marketplace update tubelab",
+"claude plugin update youtube-research@tubelab"
 ],
 "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753158.365504,
+"fetched": 1797404634.9670627,
 "full": "TubeLabHQ/youtube-research-skills",
 "homepage": "https://tubelab.net/youtube-mcp",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-21T03:52:37Z",
+"pushed": "2026-12-16T01:34:40Z",
 "stack": [
 "Node.js"
 ],
-"stars": 483,
+"stars": 1465,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -19416,17 +19700,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753157.1445692,
+"fetched": 1797404629.9726272,
 "full": "UnderleveledBuilder/awesome-social-media-skills",
 "homepage": "",
 "language": "Python",
 "license": "CC0-1.0",
 "ok": true,
-"pushed": "2026-12-07T02:02:39Z",
+"pushed": "2026-12-14T01:46:06Z",
 "stack": [
 "Python"
 ],
-"stars": 381,
+"stars": 420,
 "topics": [
 "agent-skills",
 "awesome",
@@ -20038,17 +20322,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792066.0718343,
+"fetched": 1797404639.2363834,
 "full": "voyager-so/vork",
 "homepage": "https://vork.world/",
 "language": "Rust",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-08T07:10:56Z",
+"pushed": "2026-12-10T07:08:48Z",
 "stack": [
 "Rust"
 ],
-"stars": 2539,
+"stars": 2674,
 "topics": [
 "3d",
 "3d-graphics",
@@ -20113,17 +20397,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753149.9225879,
+"fetched": 1797404627.8315918,
 "full": "w01fb0ss/PiBot",
 "homepage": "https://pibot.space",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-08T03:34:48Z",
+"pushed": "2026-12-13T00:43:54Z",
 "stack": [
 "Node.js"
 ],
-"stars": 901,
+"stars": 990,
 "topics": [
 "acp",
 "agent-client-protocol",
@@ -20591,29 +20875,29 @@
 "irm https://raw.githubusercontent.com/WiseYaroslav28/antigravity-features-v2/main/install.ps1 | iex",
 "curl -fsSL https://raw.githubusercontent.com/WiseYaroslav28/antigravity-features-v2/main/install.sh | bash"
 ],
-"description": "AntiGravity Features (Toolkit) — 12-Language UI Localization (OS Auto-Detect: EN, RU Русификатор, 简体/繁體中文, ES, PT, JA, KO, DE, FR, UK, TR), Local Context Monitor, Chat Width & Compact Mode, Markdown Export & Zero-CDP Auto-Updater for Google AntiGravity 2.0 (Win & macOS)",
+"description": "AntiGravity Features (Toolkit) for Google AntiGravity 2.0 (Win/macOS/Linux) — 12-Language UI (10,000+ strings), built-in CrossMem cross-IDE memory, 5h/1w Quotas, Hot Backend Handoff & Multi-IDE Wrapped.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792068.2598991,
+"fetched": 1797404634.2998955,
 "full": "WiseYaroslav28/antigravity-features-v2",
 "homepage": "https://github.com/WiseYaroslav28/antigravity-features-v2#readme",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-09T03:01:59Z",
+"pushed": "2026-12-16T02:55:20Z",
 "stack": [
 "Node.js"
 ],
-"stars": 87,
+"stars": 102,
 "topics": [
 "ai-ide",
 "antigravity-2",
 "antigravity-ide",
 "antigravity-localization",
-"antigravity-toolkit",
 "chrome-devtools-protocol",
 "context-monitor",
+"crossmem",
 "electron"
 ],
 "url": "https://github.com/WiseYaroslav28/antigravity-features-v2"
@@ -20670,18 +20954,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753152.3318067,
+"fetched": 1797404631.2381973,
 "full": "withcoral/coral",
 "homepage": "https://withcoral.com",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-08T17:55:52Z",
+"pushed": "2026-12-16T04:08:16Z",
 "stack": [
 "Rust",
 "Make"
 ],
-"stars": 5046,
+"stars": 5049,
 "topics": [
 "agent-security",
 "ai-agents",
@@ -20807,13 +21091,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792067.2996328,
+"fetched": 1797404641.3789728,
 "full": "wonderpick/apify-b2b-ecom-automation-kit",
 "homepage": "https://wonderpick.github.io/apify-b2b-ecom-automation-kit/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-03T07:59:44Z",
+"pushed": "2026-12-11T06:37:19Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -20872,13 +21156,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792066.7283957,
+"fetched": 1797404635.7051096,
 "full": "worklore/worklore-mcp",
 "homepage": "",
 "language": "TypeScript",
 "license": null,
 "ok": true,
-"pushed": "2026-12-04T16:43:50Z",
+"pushed": "2026-12-12T02:12:42Z",
 "stack": [
 "Node.js"
 ],
@@ -21104,17 +21388,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753159.0864763,
+"fetched": 1797404639.5381677,
 "full": "XinaTian/MROffice",
 "homepage": "https://mr-note.com",
 "language": "TypeScript",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-07T23:04:21Z",
+"pushed": "2026-12-12T22:50:01Z",
 "stack": [
 "Node.js"
 ],
-"stars": 5109,
+"stars": 4470,
 "topics": [
 "ai",
 "ai-agent",
@@ -21301,19 +21585,19 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753156.2636206,
+"fetched": 1797404636.8548083,
 "full": "yjid/kensaku",
 "homepage": "",
 "language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-07T03:58:36Z",
+"pushed": "2026-12-15T16:26:12Z",
 "stack": [
 "Node.js",
 "Make",
 "Rust"
 ],
-"stars": 2044,
+"stars": 2145,
 "topics": [
 "ai-agents",
 "desktop",
@@ -21421,20 +21705,31 @@
 "archived": false,
 "branch": "main",
 "commands": [],
-"description": "15 Production-Ready Japan & Global Data APIs + MCP Servers on Apify Store (Yahoo! Shopping, Kakaku, @cosme, PR TIMES, Kabutan, Minkabu, SEC EDGAR, ClinicalTrials, openFDA, Hugging Face)",
-"env": [],
+"description": "14 fast browserless JSON data APIs for AI Agents & MCP (SEC EDGAR, ClinicalTrials, openFDA, Hugging Face, Remote Jobs & 9 Japan Market Intel APIs) — from $0.80/1K",
+"env": [
+"APIFY_TOKEN"
+],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792065.2280707,
+"fetched": 1797404633.5408769,
 "full": "yuminagaoten925-arch/japan-global-mcp-data-apis",
-"homepage": "",
+"homepage": "https://apify.com/jp-data",
 "language": null,
 "license": null,
 "ok": true,
-"pushed": "2026-12-08T15:52:28Z",
+"pushed": "2026-12-14T18:08:30Z",
 "stack": [],
 "stars": 0,
-"topics": [],
+"topics": [
+"ai-agents",
+"apify",
+"clinicaltrials",
+"japan-data",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"openfda"
+],
 "url": "https://github.com/yuminagaoten925-arch/japan-global-mcp-data-apis"
 },
 "yun87457-web/google-ads-transparency-mcp": {
@@ -21533,6 +21828,26 @@
 "topics": [],
 "url": "https://github.com/yushman/phasm"
 },
+"yzh317179958/enterprise-sop-ai-automation-blueprint": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Open-source reference architecture, financial hard-lock state machine, and 10 enterprise SOP AI automation playbooks (self-hosted, zero vendor lock-in) by DingboAI",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797404640.5493896,
+"full": "yzh317179958/enterprise-sop-ai-automation-blueprint",
+"homepage": "https://ai.dingboai.com",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-16T06:31:42Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/yzh317179958/enterprise-sop-ai-automation-blueprint"
+},
 "yzx00123/llm-api-monitor": {
 "archived": false,
 "branch": "main",
@@ -21550,7 +21865,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792067.7638645,
+"fetched": 1797404630.279279,
 "full": "yzx00123/llm-api-monitor",
 "homepage": "https://github.com/yzx00123/llm-api-monitor/releases/latest",
 "language": "TypeScript",
