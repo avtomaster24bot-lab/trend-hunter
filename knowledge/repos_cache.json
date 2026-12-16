@@ -3928,6 +3928,38 @@
 ],
 "url": "https://github.com/CHSZLab/AgenticAlgorithmEngineering"
 },
+"cklose2000/act": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add cklose2000/act --skill act --agent codex --copy",
+"python act.py install claude"
+],
+"description": "A skill for Codex and Claude Code to check accounts, use connected tools and verify results.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797454897.6032257,
+"full": "cklose2000/act",
+"homepage": "https://www.ckrockai.com/projects/act/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-16T18:57:10Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"accessibility",
+"agent-skills",
+"claude-code",
+"codex",
+"developer-tools",
+"python"
+],
+"url": "https://github.com/cklose2000/act"
+},
 "cli/cli": {
 "archived": false,
 "branch": "trunk",
@@ -5020,6 +5052,35 @@
 "formal-verification"
 ],
 "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+},
+"deepg16/klamingo-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797454897.6061788,
+"full": "deepg16/klamingo-mcp",
+"homepage": "",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-16T17:45:11Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"algotrading",
+"federal-reserve",
+"financial-api",
+"macroeconomics",
+"mcp",
+"mcp-server",
+"quantitative-finance",
+"remote-mcp"
+],
+"url": "https://github.com/deepg16/klamingo-mcp"
 },
 "deepseek-ai/deepseek-v3": {
 "archived": false,
@@ -11535,6 +11596,51 @@
 "topics": [],
 "url": "https://github.com/megdevsols/mcp-tool-lint"
 },
+"mem0ai/mem0": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g @mem0/cli      # or: pip install mem0-cli",
+"pip install mem0ai",
+"pip install mem0ai[nlp]",
+"python -m spacy download en_core_web_sm",
+"npm install mem0ai",
+"cd server && make bootstrap",
+"cd server && docker compose up -d    # http://localhost:3000",
+"npm install -g @mem0/cli   # or: pip install mem0-cli",
+"npx skills add https://github.com/mem0ai/mem0 --skill mem0",
+"npx skills add https://github.com/mem0ai/mem0 --skill mem0-cli"
+],
+"description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+"env": [
+"ADMIN_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797454897.6246614,
+"full": "mem0ai/mem0",
+"homepage": "https://mem0.ai",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-16T11:30:24Z",
+"stack": [
+"Python",
+"Make"
+],
+"stars": 70590,
+"topics": [
+"agentic-memory",
+"agentic-memory-system",
+"agents",
+"ai",
+"ai-agents",
+"chatgpt",
+"genai",
+"llm"
+],
+"url": "https://github.com/mem0ai/mem0"
+},
 "mesher589/paydlux": {
 "archived": false,
 "branch": "main",
@@ -15090,6 +15196,33 @@
 "vfx"
 ],
 "url": "https://github.com/patch-gg/pixelfx"
+},
+"paulogabriel/pantunes.dev": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm run build",
+"php -S localhost:3456 router.php"
+],
+"description": "Source of pantunes.dev — accessible portfolio with a public design system and an MCP server",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797454897.9696581,
+"full": "paulogabriel/pantunes.dev",
+"homepage": "https://pantunes.dev",
+"language": "PHP",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-16T19:23:34Z",
+"stack": [
+"Node.js",
+"PHP"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/paulogabriel/pantunes.dev"
 },
 "pavel-logachev/ai-tender-radar": {
 "archived": false,
