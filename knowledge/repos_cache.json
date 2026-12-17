@@ -6808,6 +6808,48 @@
 ],
 "url": "https://github.com/Flintcode12-gif/windows-game-modlist-installer"
 },
+"flux-systems-dev/flux": {
+"archived": false,
+"branch": "main",
+"commands": [
+"brew install flux-systems-dev/tap/fluxd",
+"docker run --rm \\",
+"cargo build --release -p fluxd",
+"claude mcp add flux -- npx -y flux-mcp",
+"pip install flux-temporal",
+"npm install @flux-systems/temporal @temporalio/client openai",
+"cargo build --release --workspace",
+"cargo test --release --workspace"
+],
+"description": "A durable execution engine in a single Rust binary. Run existing Temporal workflows with seven official SDKs, built-in storage and no external database.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797485893.131703,
+"full": "flux-systems-dev/flux",
+"homepage": "https://tryflux.dev",
+"language": "Rust",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-17T05:27:25Z",
+"stack": [
+"Docker",
+"Docker Compose",
+"Rust"
+],
+"stars": 12,
+"topics": [
+"ai-agents",
+"distributed-systems",
+"durable-execution",
+"grpc",
+"orchestration",
+"rust",
+"temporal",
+"workflow-engine"
+],
+"url": "https://github.com/flux-systems-dev/flux"
+},
 "flymilkbearman/ai-delta-agents-starter": {
 "archived": false,
 "branch": "main",
@@ -9158,6 +9200,44 @@
 "fetched": 1797404632.4723146,
 "ok": false
 },
+"iuhh-sull/relay-workers": {
+"archived": false,
+"branch": "main",
+"commands": [
+".\\Open-Workbench.ps1 -Local",
+".\\manage.ps1 -Action SetupSandbox -Groups base",
+".\\manage.ps1 -Action Configure",
+".\\Open-Workbench.ps1",
+".\\manage.ps1 -Action Install",
+".\\manage.ps1 -Action Check"
+],
+"description": "Sandboxed Windows + WSL2 coding-agent workbench & MCP server for untrusted LLM APIs — copy vetting, per-command approval, and local gateways (Magpie / LiteLLM / Ollama). | 面向第三方 API 的 Windows + WSL2 隔离沙箱工作台与 MCP 服务",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797485893.135591,
+"full": "iuhh-sull/Relay-Workers",
+"homepage": "",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-17T03:58:15Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [
+"ai-agents",
+"codex",
+"local-workbench",
+"magpie",
+"mcp",
+"sandbox",
+"typescript",
+"wsl2"
+],
+"url": "https://github.com/iuhh-sull/Relay-Workers"
+},
 "ivan-vainberg/claude-schleuse": {
 "archived": false,
 "branch": "main",
@@ -10694,6 +10774,33 @@
 "topics": [],
 "url": "https://github.com/laserdata/laser-sdk-plugin"
 },
+"lee-xeo/claude-cage": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797485893.1300945,
+"full": "Lee-xeo/Claude-Cage",
+"homepage": "https://lee-xeo.github.io/Claude-Cage/",
+"language": "Go",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T05:29:29Z",
+"stack": [
+"Node.js",
+"Go",
+"Make"
+],
+"stars": 11857,
+"topics": [],
+"url": "https://github.com/Lee-xeo/Claude-Cage"
+},
 "lemonadesaltbagel/airlock": {
 "archived": false,
 "branch": "main",
@@ -11137,13 +11244,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796871205.6935585,
+"fetched": 1797485893.0044277,
 "full": "lukeckprobierts/hemmingway-bench",
 "homepage": "https://cloud.hemmingway.io",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-09T16:52:10Z",
+"pushed": "2026-12-13T06:55:13Z",
 "stack": [
 "Node.js"
 ],
@@ -13728,48 +13835,8 @@
 "url": "https://github.com/nisarg1212/StackX"
 },
 "nohosa001-pixel/security-gate-x402": {
-"archived": false,
-"branch": "main",
-"commands": [
-"python scripts/demo_universal_escrow_lifecycle.py",
-"uvx agent-security-gate-x402",
-"pip install agent-security-gate-x402",
-"python test_interactive.py",
-"bun add @elizaos/plugin-security-gate",
-"pip install -e .",
-"uvicorn app.main:app --port 8000 --reload",
-".\\x_promo_bot.bat",
-"python x_promo_bot.py"
-],
-"description": "The Zero-Trust Safety & Settlement Rail for Autonomous AI Agents. Sub-10ms deterministic guardrails, key leak defense, and cryptographic Proof-of-Safety attestations via x402 on Base ($0.002).",
-"env": [],
-"envfile": ".env.example",
-"fallback": [],
-"fetched": 1796871205.8939874,
-"full": "nohosa001-pixel/security-gate-x402",
-"homepage": "https://www.npmjs.com/package/elizaos-plugin-security-gate",
-"language": "Python",
-"license": "MIT",
-"ok": true,
-"pushed": "2026-12-09T02:37:48Z",
-"stack": [
-"Python",
-"Node.js",
-"Docker",
-"Docker Compose"
-],
-"stars": 3,
-"topics": [
-"ai-agents",
-"eliza-plugin",
-"elizaos",
-"elizaos-plugin",
-"escrow",
-"guardrails",
-"mcp",
-"mcp-server"
-],
-"url": "https://github.com/nohosa001-pixel/security-gate-x402"
+"fetched": 1797485892.73057,
+"ok": false
 },
 "nohosa001-pixel/x402-cleanweb-agent": {
 "archived": false,
