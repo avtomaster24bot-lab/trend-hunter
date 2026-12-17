@@ -449,6 +449,41 @@
 ],
 "url": "https://github.com/aaryanrwt/athena"
 },
+"ab069/agent-escape-bench": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 bench.py agentfw            # one sandbox",
+"python3 bench.py agentfw bwrap      # side by side",
+"python3 bench.py agentfw --json"
+],
+"description": "Neutral, reproducible 15-scenario sandbox escape benchmark for AI coding agents (SSH/env leaks, symlinks, hardlinks, UDP/proxy bypass, persistence).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797511888.1374304,
+"full": "ab069/agent-escape-bench",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T05:33:28Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"benchmark",
+"bubblewrap",
+"ebpf",
+"landlock",
+"python",
+"sandbox",
+"security"
+],
+"url": "https://github.com/ab069/agent-escape-bench"
+},
 "abdalrahmanalqaroot/mcp-inventory": {
 "archived": false,
 "branch": "main",
@@ -964,13 +999,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898734.860711,
+"fetched": 1797511891.4253597,
 "full": "Ahmed-Manai/docs-rag-mcp",
 "homepage": "",
 "language": "C#",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T12:52:11Z",
+"pushed": "2026-12-17T12:50:30Z",
 "stack": [
 "C#"
 ],
@@ -1029,6 +1064,49 @@
 "kepler"
 ],
 "url": "https://github.com/ahtx/kindi"
+},
+"ahujasid/mcp-for-blender": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -LsSf https://www.mcp-for-blender.com/install.sh | sh",
+"irm https://www.mcp-for-blender.com/install.ps1 | iex",
+"winget install --id=astral-sh.uv -e",
+"uvx mcp-for-blender setup",
+"brew install uv",
+"curl -LsSf https://astral.sh/uv/install.sh | sh",
+"claude mcp add blender uvx mcp-for-blender",
+"uvx mcp-for-blender install-addon",
+"pipx install mcp-for-blender",
+"pipx ensurepath          # then restart your shell / client"
+],
+"description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797511888.9134982,
+"full": "ahujasid/mcp-for-blender",
+"homepage": "https://www.mcp-for-blender.com/",
+"language": "Python",
+"license": "GPL-3.0",
+"ok": true,
+"pushed": "2026-12-16T09:56:15Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 39605,
+"topics": [
+"3d-modeling",
+"ai",
+"blender",
+"blender-addon",
+"blender-mcp",
+"claude",
+"generative-ai",
+"llm"
+],
+"url": "https://github.com/ahujasid/mcp-for-blender"
 },
 "ai-timon/timon": {
 "archived": false,
@@ -1959,17 +2037,17 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1796898735.371191,
+"fetched": 1797511889.2222424,
 "full": "anthropics/claude-plugins-official",
 "homepage": "https://code.claude.com/docs/en/plugins",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-10T00:22:02Z",
+"pushed": "2026-12-16T17:35:16Z",
 "stack": [
 "Python"
 ],
-"stars": 49554,
+"stars": 50072,
 "topics": [
 "claude-code",
 "mcp",
@@ -4205,7 +4283,7 @@
 "url": "https://github.com/clyv/gemma4-agent"
 },
 "codepeel/mcp-server": {
-"fetched": 1796898734.170166,
+"fetched": 1797511891.6637845,
 "ok": false
 },
 "codewithnitish01/openultron": {
@@ -4434,18 +4512,18 @@
 "fallback": [
 "go build ./..."
 ],
-"fetched": 1796898733.2731116,
+"fetched": 1797511891.4402795,
 "full": "cozystack/cozystack",
 "homepage": "https://cozystack.io",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-10T10:03:03Z",
+"pushed": "2026-12-17T11:29:29Z",
 "stack": [
 "Go",
 "Make"
 ],
-"stars": 2427,
+"stars": 2451,
 "topics": [
 "cloud",
 "clusterapi",
@@ -4529,6 +4607,41 @@
 "creditferry/examples": {
 "fetched": 1797496665.725969,
 "ok": false
+},
+"crispmade/pdf-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add crispmade-pdf \\",
+"npm test"
+],
+"description": "Official zero-dependency MCP server for CrispMade PDF — print-ready PDFs from built-in templates, Markdown, and HTML/CSS via one REST endpoint.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797511890.545339,
+"full": "crispmade/pdf-mcp",
+"homepage": "https://pdf.crispmade.com",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-15T01:55:17Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"html-to-pdf",
+"markdown-to-pdf",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"nodejs",
+"pdf",
+"pdf-api"
+],
+"url": "https://github.com/crispmade/pdf-mcp"
 },
 "ctasca/spechatch": {
 "archived": false,
@@ -4971,18 +5084,18 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1796898735.9476829,
+"fetched": 1797511890.7185616,
 "full": "davila7/claude-code-templates",
 "homepage": "https://www.aitmpl.com",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-10T06:45:08Z",
+"pushed": "2026-12-17T06:45:50Z",
 "stack": [
 "Node.js",
 "Python"
 ],
-"stars": 34940,
+"stars": 35083,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -5632,7 +5745,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898734.543608,
+"fetched": 1797511889.6210613,
 "full": "Doctorgth/live-context-ai-chat",
 "homepage": "https://github.com/Doctorgth/live-context-ai-chat/releases",
 "language": "Vue",
@@ -5810,13 +5923,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898733.873612,
+"fetched": 1797511891.9166083,
 "full": "DSHCorrectover/mcp-registry-census",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-09T15:49:53Z",
+"pushed": "2026-12-16T06:53:47Z",
 "stack": [
 "Python"
 ],
@@ -7492,7 +7605,7 @@
 "archived": false,
 "branch": "main",
 "commands": [],
-"description": "GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and automated testing.",
+"description": "GeeFox — An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and automated testing. / AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。",
 "env": [],
 "envfile": "",
 "fallback": [
@@ -7500,17 +7613,17 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1796898733.7498763,
+"fetched": 1797511892.2034552,
 "full": "gee-fox/geefox",
 "homepage": "https://geefox.org",
 "language": "Python",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-09T02:09:57Z",
+"pushed": "2026-12-10T11:04:46Z",
 "stack": [
 "Python"
 ],
-"stars": 279,
+"stars": 343,
 "topics": [
 "ai-agent",
 "browser-automation",
@@ -7828,6 +7941,30 @@
 ],
 "url": "https://github.com/gogoymh/auto-ontology-mcp"
 },
+"gooddaytoday/loginom-ai-agent": {
+"archived": false,
+"branch": "loginom",
+"commands": [
+"sudo apt install ./loginom-ai-agent-linux-amd64.deb"
+],
+"description": "The open source Loginom AI analytics agent.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797511888.8499038,
+"full": "gooddaytoday/loginom-ai-agent",
+"homepage": "https://loginom.ai",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T12:45:00Z",
+"stack": [
+"Node.js"
+],
+"stars": 3,
+"topics": [],
+"url": "https://github.com/gooddaytoday/loginom-ai-agent"
+},
 "google-gemini/gemini-cli": {
 "archived": false,
 "branch": "main",
@@ -8130,7 +8267,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898733.2083948,
+"fetched": 1797511888.1721895,
 "full": "GYYGUGUY/b2b-lead-datasets-and-n8n-workflows",
 "homepage": "",
 "language": "HTML",
@@ -8741,18 +8878,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898734.4366772,
+"fetched": 1797511890.0506926,
 "full": "iflytek/astron-rpa",
 "homepage": "http://www.iflyrpa.com",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-27T09:18:28Z",
+"pushed": "2026-12-16T09:22:07Z",
 "stack": [
 "Make",
 "Python"
 ],
-"stars": 5251,
+"stars": 5254,
 "topics": [
 "agent",
 "ai",
@@ -9154,6 +9291,38 @@
 "stars": 55,
 "topics": [],
 "url": "https://github.com/Ipiano/gdb-mcp"
+},
+"ironpebble-labs/venture-council-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 council_kit.py verify-pack \\",
+"python3 council_kit.py score-verdict --scores examples/sample_scores.json"
+],
+"description": "Zero-dependency Exact-Quote Evidence Verifier, Citation Guard, and 3-Judge Adversarial Venture Council Scorer (MIT)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797511888.1145744,
+"full": "ironpebble-labs/venture-council-kit",
+"homepage": "https://ironpebblelabs.com/p/ave-engine-kit",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T12:03:32Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"evidence-verification",
+"indie-hacker",
+"llm-evaluation",
+"mcp",
+"python"
+],
+"url": "https://github.com/ironpebble-labs/venture-council-kit"
 },
 "ishankdev/slugify": {
 "archived": false,
@@ -9900,7 +10069,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898734.545308,
+"fetched": 1797511888.998453,
 "full": "juw12/state-of-mcp-servers",
 "homepage": "",
 "language": "JavaScript",
@@ -10510,34 +10679,8 @@
 "url": "https://github.com/klad-app/klad"
 },
 "klavinws-star/arkhangel": {
-"archived": false,
-"branch": "main",
-"commands": [],
-"description": "Arkhangel — Windows Desktop, ChatGPT MCP plugin and website | development preview",
-"env": [],
-"envfile": "",
-"fallback": [],
-"fetched": 1796898733.933168,
-"full": "klavinws-star/arkhangel",
-"homepage": "",
-"language": "C#",
-"license": null,
-"ok": true,
-"pushed": "2026-12-10T08:59:14Z",
-"stack": [
-"C#"
-],
-"stars": 1,
-"topics": [
-"chatgpt",
-"csharp",
-"desktop-application",
-"development-preview",
-"mcp",
-"oauth",
-"windows"
-],
-"url": "https://github.com/klavinws-star/arkhangel"
+"fetched": 1797511888.4076493,
+"ok": false
 },
 "kocherovms/neurolab": {
 "archived": false,
@@ -11261,6 +11404,42 @@
 "javascript"
 ],
 "url": "https://github.com/loop474/league-of-legends-client-toolkit"
+},
+"lowdevco/system-operator": {
+"archived": false,
+"branch": "main",
+"commands": [
+"winget install --id=astral-sh.uv -e",
+"python .\\scripts\\doctor.py",
+"uv sync --directory .\\server --extra dev",
+"uv run --directory .\\server pytest -v"
+],
+"description": "System Operator - hybrid task routing with a local Windows UI Automation MCP server using CLI/files and browser tools first, and stepping in with background first desktop control",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797511889.7351906,
+"full": "lowdevco/System-Operator",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-16T12:20:12Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"ai-agents-automation",
+"antigravity",
+"antigravity-plugin",
+"automation",
+"control-systems",
+"mcp",
+"mcp-tools"
+],
+"url": "https://github.com/lowdevco/System-Operator"
 },
 "ltvspot/library-of-alexandria-mcp": {
 "archived": false,
@@ -12516,21 +12695,21 @@
 "npm run build",
 "npm run deploy"
 ],
-"description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+"description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898734.940154,
+"fetched": 1797511888.0988524,
 "full": "Misakago/langcore-live2d-studio",
 "homepage": "https://langcore-live2d-studio.togetherconsider.workers.dev",
 "language": "TypeScript",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-10T09:59:27Z",
+"pushed": "2026-12-17T11:24:14Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1010,
+"stars": 3585,
 "topics": [
 "2d-animation",
 "agent-skills",
@@ -12551,7 +12730,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898733.2099044,
+"fetched": 1797511892.283528,
 "full": "mobbin/mobbin-mcp-server",
 "homepage": "",
 "language": null,
@@ -12559,7 +12738,7 @@
 "ok": true,
 "pushed": "2026-10-27T17:01:32Z",
 "stack": [],
-"stars": 78,
+"stars": 81,
 "topics": [
 "mcp-server"
 ],
@@ -13062,6 +13241,38 @@
 "cursor"
 ],
 "url": "https://github.com/morganlinton/BeautifulRust"
+},
+"mouhradbendjillali/trip-planner": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cp -r trip-planner/skills/* ~/.claude/skills/   # Claude Code",
+"cp -r trip-planner/skills/* ~/.agents/skills/   # Codex"
+],
+"description": "Agent skills to plan a trip end to end: intake, accommodation (Airbnb + Booking.com), flights with routing suggestions and price tracking, payment calendar. Plugin for Claude Code and Codex.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797511891.3281639,
+"full": "mouhradBendjillali/trip-planner",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-15T11:36:42Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [
+"agent-skills",
+"claude-code",
+"codex",
+"flights",
+"travel",
+"trip-planning"
+],
+"url": "https://github.com/mouhradBendjillali/trip-planner"
 },
 "mr-wolf-dev/ats-jobs-mcp-server": {
 "archived": false,
@@ -14210,7 +14421,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898733.5095637,
+"fetched": 1797511888.8852065,
 "full": "Oathbreaker-AI/glm-5.3-abliterated",
 "homepage": "https://oathbreaker.ai/models/glm-5-3-abliterated",
 "language": "JavaScript",
@@ -14549,6 +14760,40 @@
 ],
 "url": "https://github.com/kernel/kernel-images"
 },
+"onlsol/media-transcript.remotify.run": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y media-transcript-mcp@latest",
+"claude mcp add -s user media-transcript -- npx -y media-transcript-mcp@latest"
+],
+"description": "MCP tools to fetch, search and cite YouTube captions and podcast transcripts from any MCP client, agent or script.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797511888.038274,
+"full": "onlsol/media-transcript.remotify.run",
+"homepage": "https://media-transcript.remotify.run",
+"language": "JavaScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-12T17:59:48Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [
+"captions",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"npm",
+"podcast",
+"podcasts",
+"remotify"
+],
+"url": "https://github.com/onlsol/media-transcript.remotify.run"
+},
 "onlyreadai/onlyread": {
 "archived": false,
 "branch": "main",
@@ -14848,22 +15093,22 @@
 "npm install -g @openai/codex",
 "brew install --cask codex"
 ],
-"description": "Lightweight coding agent that runs in your terminal",
+"description": "Coding agent that runs in your terminal",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898733.0884025,
+"fetched": 1797511890.5909681,
 "full": "openai/codex",
 "homepage": "",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-10T10:23:45Z",
+"pushed": "2026-12-17T12:11:22Z",
 "stack": [
 "Node.js",
 "Rust"
 ],
-"stars": 137837,
+"stars": 138899,
 "topics": [],
 "url": "https://github.com/openai/codex"
 },
@@ -15104,6 +15349,41 @@
 "security-research"
 ],
 "url": "https://github.com/openbin-ai/binny"
+},
+"openbmb/pilotdeck": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/OpenBMB/PilotDeck/main/install.sh | bash",
+"curl -fsSL https://raw.githubusercontent.com/OpenBMB/PilotDeck/main/install.sh | \\",
+"docker compose up -d --build",
+"node --version          # must be v22.13.0 or newer, and below v23",
+"ollama serve",
+"ollama pull qwen3:0.6b",
+"cd ui && npm run dev     # dev mode (HMR), visit http://localhost:5173",
+"cd ui && npm run start   # production mode, visit http://localhost:3001"
+],
+"description": "Task-oriented AI Agent productivity platform",
+"env": [
+"GEMINI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797511890.8931541,
+"full": "OpenBMB/PilotDeck",
+"homepage": "https://pilotdeck.openbmb.cn",
+"language": "TypeScript",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-17T00:55:19Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 5028,
+"topics": [],
+"url": "https://github.com/OpenBMB/PilotDeck"
 },
 "openclaw/openclaw": {
 "archived": false,
@@ -16181,7 +16461,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898735.7421112,
+"fetched": 1797511891.549233,
 "full": "princejain756/ctxvitals",
 "homepage": "https://www.npmjs.com/package/agentvitals",
 "language": "JavaScript",
@@ -17433,24 +17713,28 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx init-mcp-server",
-"npx init-mcp-server my-server",
-"cd my-server",
-"npm run dev          # Start with auto-reload",
-"npm run build        # Compile TypeScript",
-"npm start            # Run compiled server"
+"npm ci",
+"npm run build",
+"node dist/index.js my-server",
+"node dist/index.js demo-server        # from your clone, as above",
+"cd demo-server",
+"npm run build                         # compile to dist/",
+"npm run dev                           # or: run with auto-reload",
+"npx @modelcontextprotocol/inspector --cli node dist/index.js --method tools/list",
+"npx @modelcontextprotocol/inspector --cli node dist/index.js \\",
+"npm test             # builds, then runs 7 tests with node:test against dist/"
 ],
 "description": "",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898734.894418,
+"fetched": 1797511891.3492248,
 "full": "Sammii-HK/create-mcp-server",
 "homepage": "",
 "language": "TypeScript",
-"license": null,
+"license": "MIT",
 "ok": true,
-"pushed": "2026-11-22T22:34:00Z",
+"pushed": "2026-12-15T10:18:13Z",
 "stack": [
 "Node.js"
 ],
@@ -18410,7 +18694,7 @@
 "url": "https://github.com/sproshchaev/agent-worktree-isolation-demo"
 },
 "sproshchaev/ollama": {
-"fetched": 1796898733.4010715,
+"fetched": 1797511887.5801122,
 "ok": false
 },
 "squonkstack/ui": {
@@ -18969,6 +19253,33 @@
 ],
 "url": "https://github.com/superplanehq/superplane"
 },
+"suzhe-ai/ai-pricing-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm test",
+"docker build -t suzhe-ai-pricing-mcp .",
+"docker run -i --rm suzhe-ai-pricing-mcp"
+],
+"description": "Zero-dependency read-only MCP server for 2026 AI subscription vs API cost comparison, 15-min live OpenAI/Anthropic/Cursor/Gemini/Grok/Stripe status radar, and live catalog pricing.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797511890.5178275,
+"full": "suzhe-ai/ai-pricing-mcp",
+"homepage": "https://suzhe.ai/en/ai-cost-calculator",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T11:46:22Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/suzhe-ai/ai-pricing-mcp"
+},
 "svime85-code/safari-hands": {
 "archived": false,
 "branch": "main",
@@ -19100,6 +19411,46 @@
 "stars": 95,
 "topics": [],
 "url": "https://github.com/SWE-rebench/SWE-rebench-V2"
+},
+"swsgbl/hmharness": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g @hmharness/cli     # Node >= 22",
+"npm install",
+"npm run build",
+"npm link -w @hmharness/cli   # 之后任意目录直接 hmh ...",
+"node scripts/install-kaihongos.cjs   # Node >= 22（路径任意，脚本自己找）"
+],
+"description": "为鸿蒙 (HarmonyOS/OpenHarmony) 开发全流程而生的自进化智能体框架——零依赖内核、自进化一等公民、MCP 生态借力、模拟器与工具链无头全控。Self-evolving agent framework for the full HarmonyOS lifecycle.",
+"env": [
+"HMH_API_KEY",
+"HMH_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797511889.8116398,
+"full": "swsgbl/hmharness",
+"homepage": "https://swsgbl.github.io/hmharness/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T11:40:25Z",
+"stack": [
+"Node.js"
+],
+"stars": 5,
+"topics": [
+"agent-framework",
+"ai-agent",
+"arkts",
+"arkui",
+"automation",
+"build-automation",
+"cangjie",
+"coding-agent"
+],
+"url": "https://github.com/swsgbl/hmharness"
 },
 "sybil-solutions/inference-optimisation-skill": {
 "archived": false,
@@ -19354,13 +19705,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898733.3291738,
+"fetched": 1797511888.985685,
 "full": "tecnomanu/pasala",
 "homepage": "",
 "language": "Kotlin",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-28T21:30:46Z",
+"pushed": "2026-12-14T01:55:22Z",
 "stack": [
 "Kotlin"
 ],
@@ -21195,6 +21546,39 @@
 ],
 "url": "https://github.com/w01fb0ss/PiBot"
 },
+"waddah0-0/gemini-pc-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"go build -ldflags=\"-s -w\" -o bin\\gemini-pc-mcp.exe .\\cmd\\gemini-pc-mcp"
+],
+"description": "Single-binary Go MCP server giving the Gemini app (and any MCP client) full control over your Windows PC: shell, files, screen capture, mouse/keyboard, UI Automation, and window management.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797511889.7729719,
+"full": "Waddah0-0/gemini-pc-mcp",
+"homepage": "",
+"language": "Go",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T00:46:55Z",
+"stack": [
+"Go"
+],
+"stars": 20,
+"topics": [
+"ai-agents",
+"automation",
+"computer-use",
+"gemini",
+"golang",
+"mcp",
+"model-context-protocol",
+"windows"
+],
+"url": "https://github.com/Waddah0-0/gemini-pc-mcp"
+},
 "walidboulanouar/freefall": {
 "archived": false,
 "branch": "main",
@@ -21359,18 +21743,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898734.2297812,
+"fetched": 1797511890.4454072,
 "full": "wasabihu/claimcite",
 "homepage": "https://wasabihu.github.io/claimcite/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-05T04:00:58Z",
+"pushed": "2026-12-16T07:42:00Z",
 "stack": [
 "Python",
 "Docker"
 ],
-"stars": 7,
+"stars": 9,
 "topics": [
 "arxiv",
 "citation",
@@ -21984,25 +22368,27 @@
 "cargo build --release",
 "npm install sculta-3d          # JS/TS ESM + WASM library + CLI + MCP server",
 "npx -y sculta-3d eval --strict --out part.glb script.sculta",
-"npx -y -p sculta-3d sculta-mcp  # stdio MCP server"
+"npx -y -p sculta-3d sculta-mcp  # stdio MCP server",
+"curl -fsSL https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.sh | sh",
+"irm https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.ps1 | iex"
 ],
 "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898734.4953275,
+"fetched": 1797511889.9015691,
 "full": "wrong-nebula/sculta",
 "homepage": "",
 "language": "Rust",
 "license": "GPL-3.0",
 "ok": true,
-"pushed": "2026-12-09T18:40:26Z",
+"pushed": "2026-12-14T15:15:39Z",
 "stack": [
 "Node.js",
 "Docker",
 "Rust"
 ],
-"stars": 16550,
+"stars": 30795,
 "topics": [
 "3d",
 "3mf",
@@ -22330,7 +22716,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796898735.5761647,
+"fetched": 1797511892.26502,
 "full": "yandex-cloud/k8s-csi-s3",
 "homepage": "",
 "language": "Go",
@@ -22342,7 +22728,7 @@
 "Go",
 "Make"
 ],
-"stars": 895,
+"stars": 896,
 "topics": [],
 "url": "https://github.com/yandex-cloud/k8s-csi-s3"
 },
