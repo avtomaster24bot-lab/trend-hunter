@@ -1752,6 +1752,41 @@
 ],
 "url": "https://github.com/alkeke45-cpu/lens-extract-x402"
 },
+"alterfo/fincontext-mcp": {
+"archived": false,
+"branch": "fincontext-mcp-engineering-build",
+"commands": [],
+"description": "FinContext MCP — self-hosted financial context for Russian SMB (Tochka, MoySklad): cash position, payment check, statement reconciliation, cash-gap forecast. MCP server on Yandex Cloud.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797544914.135165,
+"full": "alterfo/fincontext-mcp",
+"homepage": "https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/",
+"language": "JavaScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-17T22:00:21Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-agent",
+"ecommerce",
+"finance",
+"gemini-cli-extension",
+"mcp",
+"mcp-server",
+"russia",
+"selfhosted"
+],
+"url": "https://github.com/alterfo/fincontext-mcp"
+},
 "alvinxiao2/qianyuan-guard": {
 "archived": false,
 "branch": "main",
@@ -3763,6 +3798,33 @@
 "multi-agent"
 ],
 "url": "https://github.com/Cattmonkey/ChaosIntelligence"
+},
+"cetus-lab/mcp-servers": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "High-speed Rust B2B Scrapers, Bulk Email & DMARC Verifier, Google Ads Spy, Shopify Leads & Remote Streamable-HTTP MCP Servers",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797544914.1082249,
+"full": "Cetus-Lab/mcp-servers",
+"homepage": "https://apify.com/cetus",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-16T18:35:41Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"email-verifier",
+"google-ads",
+"lead-generation",
+"mcp-server",
+"model-context-protocol",
+"shopify-scraper"
+],
+"url": "https://github.com/Cetus-Lab/mcp-servers"
 },
 "chaitin/safeline": {
 "archived": false,
@@ -13200,6 +13262,39 @@
 ],
 "url": "https://github.com/mohamedaminehamdi/agents-wrapped"
 },
+"molirforge/universal-quant-tournament-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y universal-quant-tournament-mcp init"
+],
+"description": "Institutional quantitative trading MCP server for Claude Desktop & AI agents. Features an 8-strategy out-of-sample walk-forward tournament, Higher-Timeframe regime & ForexFactory macro calendar filters, a 1,000-path Bayesian Monte Carlo risk gate, and automated multi-broker bracket order execution for MetaTrader 5, Alpaca, and Tradovate.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797544914.1435833,
+"full": "MolirForge/universal-quant-tournament-mcp",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-03T22:04:33Z",
+"stack": [
+"Node.js"
+],
+"stars": 3,
+"topics": [
+"agent-skills",
+"ai-trading-bot-execution",
+"algorithmic-trading-quantitative",
+"alpaca",
+"backtesting",
+"claude-desktop",
+"crypto-trading-toolkit",
+"forex-trading-ai"
+],
+"url": "https://github.com/MolirForge/universal-quant-tournament-mcp"
+},
 "morganlinton/beautifulrust": {
 "archived": false,
 "branch": "main",
@@ -17075,6 +17170,48 @@
 "iroh"
 ],
 "url": "https://github.com/reason-machines/reason-network"
+},
+"redbase-app/redb": {
+"archived": false,
+"branch": "main",
+"commands": [
+"dotnet add package redb.Postgres",
+"dotnet add package redb.MSSql",
+"dotnet add package redb.SQLite",
+"dotnet add package redb.Postgres.Pro   # or redb.MSSql.Pro, redb.SQLite.Pro",
+"dotnet tool install --global redb.CLI",
+"dotnet new install redb.Templates",
+"dotnet new redb -n MyProject --db postgres   # --db postgres | mssql | sqlite (default), --pro true (default) | false",
+"cd MyProject",
+"dotnet run",
+"dotnet workload install wasm-tools"
+],
+"description": "Typed object storage for .NET. Schema = C# class. Full LINQ. Zero migrations. PostgreSQL, MSSQL & SQLite.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797544914.1472476,
+"full": "redbase-app/redb",
+"homepage": "https://redbase.app",
+"language": "C#",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-09T19:07:40Z",
+"stack": [
+"C#"
+],
+"stars": 48,
+"topics": [
+"csharp",
+"database",
+"dotnet",
+"entity-framework-alternative",
+"linq",
+"mssql",
+"orm",
+"postgresql"
+],
+"url": "https://github.com/redbase-app/redb"
 },
 "refactorroom/bot-team-loop-engineering": {
 "archived": false,
