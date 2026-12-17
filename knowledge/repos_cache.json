@@ -4526,6 +4526,10 @@
 ],
 "url": "https://github.com/Crab-grass/zenith-code-examples"
 },
+"creditferry/examples": {
+"fetched": 1797496665.725969,
+"ok": false
+},
 "ctasca/spechatch": {
 "archived": false,
 "branch": "main",
@@ -6450,6 +6454,42 @@
 "macos"
 ],
 "url": "https://github.com/expo/exact"
+},
+"f158547f-coder/c-remote-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm run mcp -- setup --server https://c-remote.com",
+"npm run mcp -- doctor"
+],
+"description": "Official public docs, MCP manifest & SDK examples for c-remote — Sub-1 MB Zero-Relay P2P Remote Desktop + 1-Command MCP for AI Agents (Claude Code, Codex, Antigravity, Kimi, Sber GigaChat, YandexGPT).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797496666.0605364,
+"full": "f158547f-coder/c-remote-mcp",
+"homepage": "https://c-remote.com/ai-agent",
+"language": "JavaScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-11T09:13:03Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude-code",
+"codex",
+"gigachat",
+"linux",
+"mcp",
+"mcp-server",
+"p2p"
+],
+"url": "https://github.com/f158547f-coder/c-remote-mcp"
 },
 "fanqi89/dsh-craft-anything": {
 "archived": false,
@@ -10559,6 +10599,37 @@
 "developer-tools"
 ],
 "url": "https://github.com/komako-workshop/stringers"
+},
+"kpradar/mcp-server": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http kpradar https://mcp.kunpengllm.com/mcp \\"
+],
+"description": "Official Streamable HTTP MCP server connector for KPRadar — Real-time B2B buyer intent (<5 replies), unlocked ChatGPT/Perplexity GEO threads & zero-cookie shadowban checks.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797496666.0306928,
+"full": "kpradar/mcp-server",
+"homepage": "https://kunpengllm.com/mcp-docs.html",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T04:58:41Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"b2b-saas",
+"claude",
+"cursor",
+"geo",
+"lead-generation",
+"llm",
+"market-intelligence"
+],
+"url": "https://github.com/kpradar/mcp-server"
 },
 "kronvex/kronvex-cli": {
 "archived": false,
@@ -20546,6 +20617,47 @@
 ],
 "url": "https://github.com/VBDUnit/intergentum"
 },
+"vectorize-io/hindsight": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export OPENAI_API_KEY=sk-xxx",
+"docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 \\",
+"export HINDSIGHT_DB_PASSWORD=choose-a-password",
+"cd docker/docker-compose",
+"docker compose up",
+"npx skills add https://github.com/hindsightai/hindsight --skill hindsight-docs",
+"pip install hindsight-api",
+"export HINDSIGHT_API_LLM_API_KEY=sk-xxx",
+"helm install hindsight oci://images.hindsight.ai/charts/hindsight \\",
+"pip install hindsight-client -U                                  # Python"
+],
+"description": "Hindsight: Agent Memory That Learns",
+"env": [
+"OPENAI_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797496666.2228205,
+"full": "hindsightai/hindsight",
+"homepage": "https://hindsight.ai/oss",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-16T18:01:54Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 74234,
+"topics": [
+"agentic-ai",
+"agents",
+"ai-memory",
+"memory"
+],
+"url": "https://github.com/hindsightai/hindsight"
+},
 "vercel-labs/agent-desktop": {
 "archived": false,
 "branch": "main",
@@ -22647,6 +22759,44 @@
 "text-to-speech"
 ],
 "url": "https://github.com/zeekk0/OpenAmika"
+},
+"zen-studio-labs/aliexpress-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http aliexpress \"https://mcp.apify.com/?tools=fetch-actor-details,get-actor-run,get-dataset-items,zen-studio/aliexpress-scraper\"",
+"pip install apify-client",
+"npm install apify-client",
+"curl -X POST \"https://api.apify.com/v2/acts/zen-studio~aliexpress-scraper/run-sync-get-dataset-items\" \\"
+],
+"description": "AliExpress MCP server (速卖通 MCP): search products, compare prices, exact orders, ratings, shipping per country and buyer reviews from Claude, ChatGPT, Cursor and VS Code. Hosted, read-only, no AliExpress login or app keys. Also usable as an AliExpress API.",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797496666.0294812,
+"full": "zen-studio-labs/aliexpress-mcp",
+"homepage": "https://apify.com/zen-studio/aliexpress-scraper",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-03T10:39:16Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [
+"ai-agents",
+"ali-express",
+"aliexpress",
+"aliexpress-api",
+"aliexpress-mcp",
+"apify",
+"chatgpt",
+"claude"
+],
+"url": "https://github.com/zen-studio-labs/aliexpress-mcp"
 },
 "zhongweiv/ai-subscription-guide": {
 "archived": false,
