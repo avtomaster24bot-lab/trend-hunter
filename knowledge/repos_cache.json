@@ -658,6 +658,31 @@
 ],
 "url": "https://github.com/activepieces/activepieces"
 },
+"adamgraymon/baitmesh": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx baitmesh vitrina",
+"pip install baitmesh"
+],
+"description": "Zero-dependency thin Python CLI & SDK for BaitMesh — polymorphic decoy .env/camouflage lures, real-time intrusion alerts & Ed25519 forensics (MIT)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797545772.3728433,
+"full": "adamgraymon/baitmesh",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T22:15:26Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/adamgraymon/baitmesh"
+},
 "adarshverma21/ai-rag-chatbot": {
 "archived": false,
 "branch": "main",
@@ -9353,6 +9378,43 @@
 "stars": 55,
 "topics": [],
 "url": "https://github.com/Ipiano/gdb-mcp"
+},
+"ironpebble-labs/demand-radar-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 demand_radar.py --db demand_radar.db import examples/sample_signals.json",
+"python3 demand_radar.py --db demand_radar.db list --min-score 60 --format markdown",
+"python3 demand_radar.py --db demand_radar.db fetch-github \"terraform exclude\" --min-reactions 50",
+"python3 demand_radar.py --db demand_radar.db brief 1",
+"python3 mcp_server.py --db demand_radar.db",
+"uv pip install https://github.com/ironpebble-labs/demand-radar-mcp/releases/download/v1.0.0/demand_radar_mcp-1.0.0-py3-none-any.whl",
+"python -c \"import demand_radar, mcp_server; print('OK')\""
+],
+"description": "Zero-dependency local SQLite micro-app demand pipeline, deterministic scorer, and STDIO MCP server for AI coding agents",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797545772.3721204,
+"full": "ironpebble-labs/demand-radar-mcp",
+"homepage": "https://ironpebblelabs.com/p/demand-radar-mcp",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T22:07:47Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"indie-hacker",
+"mcp",
+"mcp-server",
+"python",
+"sqlite"
+],
+"url": "https://github.com/ironpebble-labs/demand-radar-mcp"
 },
 "ironpebble-labs/venture-council-kit": {
 "archived": false,
