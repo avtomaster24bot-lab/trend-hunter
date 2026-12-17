@@ -15737,6 +15737,46 @@
 "topics": [],
 "url": "https://github.com/paulogabriel/pantunes.dev"
 },
+"pavel-danilin/takt-speaker": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd agent",
+"go build -o ai-speaker-agent .",
+"python server/server.py",
+"cd server",
+"python -m venv .venv",
+"pip install -r requirements.txt"
+],
+"description": "Open-source firmware & full-duplex Gemini 4 Live AI assistant for Xiaomi Mi Smart Speaker (AS09A / L09G) with WebRTC AEC3, offline 0-cost Vosk commands, Yandex Music & radio",
+"env": [
+"GEMINI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797525816.0710227,
+"full": "Pavel-Danilin/takt-speaker",
+"homepage": "https://taktlab.ru",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-16T19:31:19Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"as09a",
+"gemini-live",
+"golang",
+"iot",
+"l09g",
+"python",
+"smart-speaker",
+"webrtc-aec3"
+],
+"url": "https://github.com/Pavel-Danilin/takt-speaker"
+},
 "pavel-logachev/ai-tender-radar": {
 "archived": false,
 "branch": "main",
@@ -17062,33 +17102,40 @@
 "commands": [
 "uv tool install win-dev-doctor",
 "uvx --from win-dev-doctor wdd check",
-"pip install win-dev-doctor"
+"pip install win-dev-doctor",
+"uv sync --extra dev",
+"uv run pytest -q",
+"irm https://astral.sh/uv/install.ps1 | iex",
+"uvx --version",
+"uvx --no-cache --from win-dev-doctor wdd check",
+"mkdir -p ~/.config/wdd",
+"source ~/.config/wdd/completion.bash"
 ],
 "description": "Fast, modular CLI & MCP doctor for Windows developers — audit PATH, kill stuck ports, check dev config, and connect to Claude Code / Cursor.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796502056.7963114,
+"fetched": 1797525816.2998555,
 "full": "reillywalter/win-dev-doctor",
 "homepage": "https://pypi.org/project/win-dev-doctor/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-05T19:48:24Z",
+"pushed": "2026-12-17T16:21:18Z",
 "stack": [
 "Python",
 "Docker"
 ],
-"stars": 1,
+"stars": 4,
 "topics": [
 "ai-agents",
 "cache-cleaner",
 "claude",
 "claude-code",
 "cli",
+"cursor",
 "developer-tools",
-"diagnostics",
-"good-first-issues"
+"devtools"
 ],
 "url": "https://github.com/reillywalter/win-dev-doctor"
 },
