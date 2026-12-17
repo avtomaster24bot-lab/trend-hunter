@@ -1,5 +1,5 @@
 {
-"updated": 1797454898.574482,
+"updated": 1797470912.9041145,
 "count": 800,
 "items": [
 {
@@ -56,7 +56,7 @@
 "type_ru": "кейс с доходом",
 "source": "seed",
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "summary": "",
 "extra": {},
 "image": "https://opengraph.githubassets.com/1/OllieWazza/LarrySkill",
@@ -108,7 +108,7 @@
 "type_ru": "агент",
 "source": "seed",
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "steps": [
 "Источник: https://github.com/avtomaster24bot-lab/trend-hunter",
 "Разберитесь, какую работу делает агент и какие инструменты ему нужны.",
@@ -1155,7 +1155,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 96,
 "type": "guide",
 "type_ru": "гайд",
@@ -1185,7 +1185,7 @@
 "Повторите шаги на своём ПК в отдельной папке.",
 "Запишите, что получилось, и добавьте в свою «машину дохода»."
 ],
-"seen_count": 89,
+"seen_count": 90,
 "title_ru": "Что такое n8n и как с ним работать"
 },
 {
@@ -1778,7 +1778,7 @@
 "type_ru": "агент",
 "source": "seed",
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "steps": [
 "Источник: https://github.com/openclaw/openclaw",
 "Разберитесь, какую работу делает агент и какие инструменты ему нужны.",
@@ -2291,7 +2291,7 @@
 "published": 1796615626.0,
 "popularity": 197.99904863178622,
 "extra": {
-"stars": 924,
+"stars": 927,
 "language": "TypeScript",
 "topics": [
 "ai-agent",
@@ -2327,7 +2327,7 @@
 }
 },
 "first_seen": 1796658354.4387732,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 92,
 "type": "agent",
 "type_ru": "агент",
@@ -2390,7 +2390,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 28
+"seen_count": 29
 },
 {
 "id": "kc5bc51b68542",
@@ -2439,7 +2439,7 @@
 }
 },
 "first_seen": 1797256377.739954,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 92,
 "type": "agent",
 "type_ru": "агент",
@@ -2507,7 +2507,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 8
+"seen_count": 9
 },
 {
 "id": "k67be5147792a",
@@ -2862,7 +2862,7 @@
 "type_ru": "навык",
 "source": "seed",
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "steps": [
 "Источник: https://github.com/OllieWazza/LarrySkill",
 "Откройте описание навыка (SKILL.md): что он умеет и какие ключи просит.",
@@ -3083,7 +3083,7 @@
 "type_ru": "инструмент",
 "source": "seed",
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "summary": "",
 "extra": {},
 "image": "https://opengraph.githubassets.com/1/n8n-io/n8n",
@@ -4201,7 +4201,7 @@
 "type_ru": "инструмент",
 "source": "seed",
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "summary": "",
 "extra": {},
 "image": "https://opengraph.githubassets.com/1/ollama/ollama",
@@ -4365,6 +4365,76 @@
 ],
 "title_ru": "Брифинг Цюаньцюгоу по искусственному интеллекту и SaaS – 16 декабря 2026 г.",
 "title_orig": "Quanqiugou AI & SaaS Briefing - 2026-12-16"
+},
+{
+"id": "kb426fc9181aa",
+"title": "Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт",
+"url": "https://habr.com/ru/articles/1121014/",
+"source": "habr",
+"source_label": "Хабр",
+"summary": "Привет, Хабр. Мне 15 лет, и я решил проверить, реально ли собрать с нуля небольшой B2B-сервис с легальным приёмом оплат, настроить эквайринг и довести всё до рабочего релиза. Сделал проект «Отзыв30» — Telegram-бота, который собирает отзывы заведения и трёх конкурентов за последние 30 дней с 2ГИС и Яндекс Карт, прогоняет через нейросеть и выдаёт короткую сводку в чат, а чек НПД отправляется туда же отдельным сообщением. По логам моего пайплайна и статистике использования API на разработку, итерации и отладку ушло около 2,5 миллиардов токенов DeepSeek (в основном за счёт многократных прогонов ко",
+"image": "https://habrastorage.org/extt/8b/4f/96/8b4f961f244715bccf7c56e4a453952b.png",
+"published": 1797459536.0,
+"popularity": 30,
+"extra": {
+"practical": {
+"score": 85,
+"type": "agent",
+"type_ru": "агент",
+"level": "средний",
+"needs": [
+"ПК",
+"API-ключ"
+],
+"money": "средний",
+"is_ai": true,
+"penalty": 0,
+"signals": [
+"agent",
+"build",
+"tool",
+"guide",
+"local",
+"automation"
+]
+}
+},
+"first_seen": 1797470906.8823116,
+"last_seen": 1797470906.8823116,
+"score": 85,
+"type": "agent",
+"type_ru": "агент",
+"level": "средний",
+"needs": [
+"ПК",
+"API-ключ"
+],
+"money": "средний",
+"signals": [
+"agent",
+"build",
+"tool",
+"guide",
+"local",
+"automation"
+],
+"tags": [
+"agent",
+"build",
+"tool",
+"guide",
+"local",
+"automation"
+],
+"summary_ru": "Привет, Хабр. Мне 15 лет, и я решил проверить, реально ли собрать с нуля небольшой B2B-сервис с легальным приёмом оплат, настроить эквайринг и довести всё до рабочего релиза. Зачем вам: свой ИИ-агент на своём ПК — забирает рутину без подписок на чужие сервисы.",
+"steps": [
+"Источник: https://habr.com/ru/articles/1121014/",
+"Разберитесь, какую работу делает агент и какие инструменты ему нужны.",
+"Поставьте агентную среду на ПК (OpenClaw / Claude Code / n8n с AI-узлами).",
+"Дайте агенту одну узкую задачу с измеримым результатом.",
+"Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
+],
+"title_ru": "Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт"
 },
 {
 "id": "k15c55310b729",
@@ -5379,7 +5449,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 82,
 "type": "guide",
 "type_ru": "гайд",
@@ -5408,7 +5478,7 @@
 "Повторите шаги на своём ПК в отдельной папке.",
 "Запишите, что получилось, и добавьте в свою «машину дохода»."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "n8n – от шаблонов и nodes до автоматизации AI agent и Telegram бота"
 },
 {
@@ -6135,7 +6205,7 @@
 "published": 1796702117.0,
 "popularity": 418.7070989340637,
 "extra": {
-"stars": 2702,
+"stars": 2704,
 "language": "TypeScript",
 "topics": [
 "agent-skills",
@@ -6171,7 +6241,7 @@
 }
 },
 "first_seen": 1796706737.9716098,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 82,
 "type": "skill",
 "type_ru": "навык",
@@ -6234,7 +6304,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 26
+"seen_count": 27
 },
 {
 "id": "k8be6a392a792",
@@ -7377,7 +7447,7 @@
 "type_ru": "инструмент",
 "source": "seed",
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "steps": [
 "Источник: https://github.com/gitroomhq/postiz-app",
 "Откройте страницу инструмента, проверьте цену/лицензию и требования к ПК.",
@@ -8043,7 +8113,7 @@
 }
 },
 "first_seen": 1797447681.2923722,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 80,
 "type": "tool",
 "type_ru": "инструмент",
@@ -8109,7 +8179,7 @@
 ],
 "from_readme": false
 },
-"seen_count": 2
+"seen_count": 3
 },
 {
 "id": "k54181fe2b072",
@@ -8383,7 +8453,7 @@
 }
 },
 "first_seen": 1796281299.7887654,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 79,
 "type": "case",
 "type_ru": "кейс с доходом",
@@ -8412,7 +8482,7 @@
 ],
 "title_ru": "Джонни Миллер перестроил свое приложение с помощью Клода Кода и без навыков программирования. Выручка утроилась до $15 тыс. в месяц",
 "title_orig": "Johnny Miller Rebuilt His App With Claude Code and No Coding Skills. Revenue Tripled to $15K a Month",
-"seen_count": 44
+"seen_count": 45
 },
 {
 "id": "k85871bc4f4fb",
@@ -8444,7 +8514,7 @@
 }
 },
 "first_seen": 1796404176.7131279,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 79,
 "type": "case",
 "type_ru": "кейс с доходом",
@@ -8472,7 +8542,7 @@
 "Оставьте только то, что даёт конверсии, и автоматизируйте это полностью."
 ],
 "title_ru": "ИИ-агенты в бизнесе: где реальная прибыль, а где хайп — разбор эксперта",
-"seen_count": 36
+"seen_count": 37
 },
 {
 "id": "kcc31e902b419",
@@ -8602,7 +8672,7 @@
 "type_ru": "гайд",
 "source": "seed",
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "steps": [
 "Источник: https://telegram.org/blog/monetization-for-channels",
 "Прочитайте материал целиком и сохраните ключевые команды/промпты.",
@@ -8837,7 +8907,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 77,
 "type": "agent",
 "type_ru": "агент",
@@ -8867,7 +8937,7 @@
 "Дайте агенту одну узкую задачу с измеримым результатом.",
 "Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "Show HN: Muscle-Mem, кэш поведения для агентов ИИ.",
 "title_orig": "Show HN: Muscle-Mem, a behavior cache for AI agents",
 "repo": "pig-dot-dev/muscle-mem",
@@ -9426,7 +9496,7 @@
 }
 },
 "first_seen": 1796814172.1114085,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 77,
 "type": "agent",
 "type_ru": "агент",
@@ -9489,7 +9559,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 22
+"seen_count": 23
 },
 {
 "id": "k6832ad8c189b",
@@ -10092,7 +10162,7 @@
 "published": 1795796787.0,
 "popularity": 1801.4541960693816,
 "extra": {
-"stars": 7051,
+"stars": 7061,
 "language": "TypeScript",
 "topics": [
 "agent-skills",
@@ -10126,7 +10196,7 @@
 }
 },
 "first_seen": 1795797160.8283474,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 76,
 "type": "agent",
 "type_ru": "агент",
@@ -10186,7 +10256,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 66
+"seen_count": 67
 },
 {
 "id": "k5b124a1746b8",
@@ -10234,7 +10304,7 @@
 }
 },
 "first_seen": 1795871853.9713771,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 76,
 "type": "agent",
 "type_ru": "агент",
@@ -10289,7 +10359,7 @@
 ],
 "from_readme": false
 },
-"seen_count": 62
+"seen_count": 63
 },
 {
 "id": "k2ad071f2b395",
@@ -10914,7 +10984,7 @@
 "local",
 "automation"
 ],
-"summary_ru": "Облегченный плагин автоматизации Antigradity Chrome · Нулевая зависимость (<1 МБ), локальный MCP MV3 без отладчика, рабочие процессы со сверхнизким количеством токенов, ограничение на 3 вкладки, фоновый режим, список разрешенных/запрещенных и защита платежей Стек: Node.js, ★ 121. Зачем вам: свой ИИ-агент на своём ПК — забирает рутину без подписок на чужие сервисы.",
+"summary_ru": "Облегченный плагин автоматизации Antigradity Chrome · Нулевая зависимость (<1 МБ), локальный MCP MV3 без отладчика, рабочие процессы со сверхнизким количеством токенов, ограничение на 3 вкладки, фоновый режим, список разрешенных/запрещенных и защита платежей Стек: Node.js, ★ 136. Зачем вам: свой ИИ-агент на своём ПК — забирает рутину без подписок на чужие сервисы.",
 "steps": [
 "Откройте репозиторий AIFansX/Antigravity-Chrome и прочитайте README: требования, лицензия, пример запуска.",
 "Склонируйте на свой ПК: git clone https://github.com/AIFansX/Antigravity-Chrome.git",
@@ -10932,7 +11002,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 121,
+"stars": 136,
 "license": "MIT",
 "homepage": "https://github.com/AIFansX/Antigravity-Chrome#readme",
 "steps": [
@@ -11625,7 +11695,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 75,
 "type": "agent",
 "type_ru": "агент",
@@ -11655,7 +11725,7 @@
 "Подключите свою модель: облачный API-ключ или локальную через Ollama.",
 "Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
 ],
-"seen_count": 86,
+"seen_count": 87,
 "title_ru": "tarobird — Codex, Claude Code, DeepSeek и другие интерфейсы командной строки агентов на вашем компьютере в одном…",
 "title_orig": "cloveric/tarobird: Codex, Claude Code, DeepSeek and other agent CLIs on your computer, together in one desktop & mobile IM. Work and vibe code with AI agents, built for everyday p",
 "repo": "cloveric/tarobird",
@@ -11713,7 +11783,7 @@
 "type_ru": "инструмент",
 "source": "seed",
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "steps": [
 "Источник: https://github.com/comfyanonymous/ComfyUI",
 "Откройте страницу инструмента, проверьте цену/лицензию и требования к ПК.",
@@ -12045,7 +12115,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 74,
 "type": "agent",
 "type_ru": "агент",
@@ -12075,7 +12145,7 @@
 "Дайте агенту одну узкую задачу с измеримым результатом.",
 "Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "Show HN: Plandex v2 – агент ИИ-кодирования с открытым исходным кодом для крупных проектов и задач",
 "title_orig": "Show HN: Plandex v2 – open source AI coding agent for large projects and tasks",
 "repo": "plandex-ai/plandex",
@@ -12124,7 +12194,7 @@
 "published": 1795456194.0,
 "popularity": 1231.3812837867763,
 "extra": {
-"stars": 7084,
+"stars": 6947,
 "language": "TypeScript",
 "topics": [
 "agent-teams",
@@ -12157,7 +12227,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 74,
 "type": "agent",
 "type_ru": "агент",
@@ -12186,7 +12256,7 @@
 "Подключите свою модель: облачный API-ключ или локальную через Ollama.",
 "Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
 ],
-"seen_count": 89,
+"seen_count": 90,
 "title_ru": "linger — Персональный агент с открытым исходным кодом, который полностью работает на вашем ПК.",
 "title_orig": "simplexai-labs/linger: Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers t",
 "repo": "simplexai-labs/linger",
@@ -12608,7 +12678,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 74,
 "type": "agent",
 "type_ru": "агент",
@@ -12637,7 +12707,7 @@
 "Подключите свою модель: облачный API-ключ или локальную через Ollama.",
 "Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
 ],
-"seen_count": 88,
+"seen_count": 89,
 "title_ru": "dsh-craft-anything — Создайте что-нибудь для DeepSeek Harness: mcp__craft__* MCP-мост к локальному CLI для создания чего-либо, с…",
 "title_orig": "Fanqi89/dsh-craft-anything: Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft-anything CLI, with a clean-room/deep mode switch in the composer, a status page",
 "repo": "Fanqi89/dsh-craft-anything",
@@ -13215,7 +13285,7 @@
 }
 },
 "first_seen": 1795568061.8895679,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 74,
 "type": "guide",
 "type_ru": "гайд",
@@ -13246,7 +13316,7 @@
 ],
 "title_ru": "Руководство по локальной установке n8n (CLI + Docker)",
 "title_orig": "n8n Local Install Tutorial (CLI + Docker)",
-"seen_count": 48
+"seen_count": 49
 },
 {
 "id": "kec98ab4fe25f",
@@ -14897,7 +14967,7 @@
 },
 {
 "t": "Установите и запустите — команды из README проекта (в порядке, как у автора):",
-"cmd": "uv sync\nuv run python src/agent.py download-files"
+"cmd": "uv sync\nuv run python src/agent.py download-files\nuv sync --extra printer\nexport PRINTER_NAME=PSF588   # part of the printer's Bluetooth name\nuv run --extra printer python src/printer.py   # prints a test receipt\nuv run pytest"
 },
 {
 "t": "Если что-то не запускается — полная инструкция и настройки в README:",
@@ -15044,9 +15114,9 @@
 "summary": "Your own voice AI assistant (\"Ultron\") for your PC, for $0: offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
 "image": "https://opengraph.githubassets.com/1/codeWithNitish01/OpenUltron",
 "published": 1797133246.0,
-"popularity": 194.44463897707158,
+"popularity": 212.15971931415336,
 "extra": {
-"stars": 839,
+"stars": 920,
 "language": "Python",
 "topics": [
 "ai-assistant",
@@ -15081,7 +15151,7 @@
 }
 },
 "first_seen": 1797135484.4129918,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 74,
 "type": "agent",
 "type_ru": "агент",
@@ -15147,7 +15217,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 12
+"seen_count": 13
 },
 {
 "id": "k03cf10e22e23",
@@ -15158,9 +15228,9 @@
 "summary": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
 "image": "https://opengraph.githubassets.com/1/PopostAI/popost",
 "published": 1797339391.0,
-"popularity": 507.36521272021537,
+"popularity": 524.6432890128215,
 "extra": {
-"stars": 2664,
+"stars": 2764,
 "language": "HTML",
 "topics": [
 "agent-skills",
@@ -15196,7 +15266,7 @@
 }
 },
 "first_seen": 1797404625.0598133,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 74,
 "type": "agent",
 "type_ru": "агент",
@@ -15259,7 +15329,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 4
+"seen_count": 5
 },
 {
 "id": "k16f1bee01228",
@@ -15272,7 +15342,7 @@
 "published": 1797409062.0,
 "popularity": 437.9798683415314,
 "extra": {
-"stars": 501,
+"stars": 508,
 "language": "Go",
 "topics": [
 "chatgpt",
@@ -15307,7 +15377,7 @@
 }
 },
 "first_seen": 1797409851.9534605,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 74,
 "type": "agent",
 "type_ru": "агент",
@@ -15368,7 +15438,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 3
+"seen_count": 4
 },
 {
 "id": "ka0df1beb3c96",
@@ -15379,9 +15449,9 @@
 "summary": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
 "image": "https://opengraph.githubassets.com/1/lymvista/DeskDive",
 "published": 1797444660.0,
-"popularity": 799.6103527272176,
+"popularity": 921.2429270627435,
 "extra": {
-"stars": 969,
+"stars": 1185,
 "language": "Rust",
 "topics": [
 "codex",
@@ -15416,7 +15486,7 @@
 }
 },
 "first_seen": 1797447681.2923722,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 74,
 "type": "agent",
 "type_ru": "агент",
@@ -15481,7 +15551,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 2
+"seen_count": 3
 },
 {
 "id": "k73c2af33c348",
@@ -18059,7 +18129,7 @@
 "published": 1796562001.0,
 "popularity": 823.1826253396206,
 "extra": {
-"stars": 3991,
+"stars": 3992,
 "language": "Rust",
 "topics": [
 "agent-readable",
@@ -18093,7 +18163,7 @@
 }
 },
 "first_seen": 1796564604.7827485,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 72,
 "type": "agent",
 "type_ru": "агент",
@@ -18154,7 +18224,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 33
+"seen_count": 34
 },
 {
 "id": "kbf242ef390a8",
@@ -18251,7 +18321,7 @@
 }
 },
 "first_seen": 1796814172.1114085,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 72,
 "type": "agent",
 "type_ru": "агент",
@@ -18280,7 +18350,7 @@
 "Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
 ],
 "title_ru": "Эксперимент Agent Village: как автономные ИИ-агенты собрали деньги на благотворительность",
-"seen_count": 22
+"seen_count": 23
 },
 {
 "id": "k45cbcd8bb191",
@@ -18790,7 +18860,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 71,
 "type": "case",
 "type_ru": "кейс с доходом",
@@ -18817,7 +18887,7 @@
 "Запустите на своей нише на 1–2 недели, считайте просмотры → клиентов → деньги.",
 "Оставьте только то, что даёт конверсии, и автоматизируйте это полностью."
 ],
-"seen_count": 57,
+"seen_count": 58,
 "title_ru": "Заработок на нейросетях: какие способы работают, сколько платят и как не стать жертвой мошенников"
 },
 {
@@ -19188,7 +19258,7 @@
 "type_ru": "инструмент",
 "source": "seed",
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "steps": [
 "Источник: https://github.com/open-webui/open-webui",
 "Откройте страницу инструмента, проверьте цену/лицензию и требования к ПК.",
@@ -20513,7 +20583,7 @@
 }
 },
 "first_seen": 1796502055.2545283,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 69,
 "type": "case",
 "type_ru": "кейс с доходом",
@@ -20542,7 +20612,7 @@
 ],
 "title_ru": "Миша из Stacker: недельное приложение, созданное с помощью Клода, теперь зарабатывает 50 000 долларов в месяц на TikTok",
 "title_orig": "Stacker's Misha: A One-Week App Built With Claude Now Makes $50,000 a Month on TikTok",
-"seen_count": 36
+"seen_count": 37
 },
 {
 "id": "k9ab58a879b2f",
@@ -20809,7 +20879,7 @@
 }
 },
 "first_seen": 1797339028.6619725,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 69,
 "type": "agent",
 "type_ru": "агент",
@@ -20871,7 +20941,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 6
+"seen_count": 7
 },
 {
 "id": "kfe39bacc20af",
@@ -20907,7 +20977,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 68,
 "type": "agent",
 "type_ru": "агент",
@@ -20935,7 +21005,7 @@
 "Дайте агенту одну узкую задачу с измеримым результатом.",
 "Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "Show HN: Axe — двоичный файл размером 12 МБ, который заменяет вашу структуру искусственного интеллекта.",
 "title_orig": "Show HN: Axe – A 12MB binary that replaces your AI framework",
 "repo": "jrswab/axe",
@@ -21010,7 +21080,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 68,
 "type": "agent",
 "type_ru": "агент",
@@ -21038,7 +21108,7 @@
 "Дайте агенту одну узкую задачу с измеримым результатом.",
 "Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "Показать HN: OneCLI — хранилище для ИИ-агентов в Rust",
 "title_orig": "Show HN: OneCLI – Vault for AI Agents in Rust",
 "repo": "onecli/onecli",
@@ -21110,7 +21180,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 68,
 "type": "agent",
 "type_ru": "агент",
@@ -21138,7 +21208,7 @@
 "Дайте агенту одну узкую задачу с измеримым результатом.",
 "Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "Show HN: PageAgent, агент с графическим интерфейсом, который находится внутри вашего веб-приложения.",
 "title_orig": "Show HN: PageAgent, A GUI agent that lives inside your web app"
 },
@@ -24635,7 +24705,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 66,
 "type": "agent",
 "type_ru": "агент",
@@ -24665,7 +24735,7 @@
 "Дайте агенту одну узкую задачу с измеримым результатом.",
 "Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "Как побороть сопротивление ИИ‑агентам в организации"
 },
 {
@@ -26829,7 +26899,7 @@
 }
 },
 "first_seen": 1796814172.1114085,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 66,
 "type": "guide",
 "type_ru": "гайд",
@@ -26857,7 +26927,7 @@
 "Запишите, что получилось, и добавьте в свою «машину дохода»."
 ],
 "title_ru": "Как спроектировать, разработать и подключить ИИ-агентов к вашей ИТ-инфраструктуре для автоматизации задач в малом и...",
-"seen_count": 16
+"seen_count": 17
 },
 {
 "id": "kce85e04e3ef3",
@@ -27529,7 +27599,7 @@
 "published": 1797441294.0,
 "popularity": 196.82609660851134,
 "extra": {
-"stars": 994,
+"stars": 996,
 "language": "TypeScript",
 "topics": [
 "acp",
@@ -27564,7 +27634,7 @@
 }
 },
 "first_seen": 1797447681.2923722,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 66,
 "type": "agent",
 "type_ru": "агент",
@@ -27625,7 +27695,71 @@
 ],
 "from_readme": true
 },
-"seen_count": 2
+"seen_count": 3
+},
+{
+"id": "k17ce8101cc0d",
+"title": "Building offline AI agents that refuse to guess",
+"url": "https://dev.to/talashnovinblip/building-offline-ai-agents-that-refuse-to-guess-5109",
+"source": "devto",
+"source_label": "dev.to",
+"summary": "I am Hamid Haji, Founder & AI Researcher at Argoya AI. We are building offline AI agents, Telegram bots and automation tools around a simple rule: when an agent does not have enough evidence, it should refuse to guess. That may sound obvious, but it changes how you design a system. A helpful agent is not one that always produces an answer. It is one that knows the boundary of what it can verify, says so clearly, and stops instead of inventing a confident-sounding result. Argoya today Argoya currently has 43 active agents. They are built to work offline and to favour checked, repeatable behavio",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgx7id4j80yhw0azv1yvg.png",
+"published": 1797467910.0,
+"popularity": 11,
+"extra": {
+"practical": {
+"score": 66,
+"type": "agent",
+"type_ru": "агент",
+"level": "средний",
+"needs": [
+"ПК",
+"API-ключ",
+"локальная модель"
+],
+"money": "средний",
+"is_ai": true,
+"penalty": 0,
+"signals": [
+"agent",
+"local",
+"automation"
+]
+}
+},
+"first_seen": 1797470906.8823116,
+"last_seen": 1797470906.8823116,
+"score": 66,
+"type": "agent",
+"type_ru": "агент",
+"level": "средний",
+"needs": [
+"ПК",
+"API-ключ",
+"локальная модель"
+],
+"money": "средний",
+"signals": [
+"agent",
+"local",
+"automation"
+],
+"tags": [
+"agent",
+"local",
+"automation"
+],
+"summary_ru": "Я Хамид Хаджи, основатель и исследователь искусственного интеллекта в Argoya AI. Мы создаем автономные ИИ-агенты, ботов Telegram и инструменты автоматизации на основе простого правила: если у агента недостаточно доказательств, он должен отказаться от догадок. Это может показаться очевидным, но это меняет способ проектирования системы. Зачем вам: свой ИИ-агент на своём ПК — забирает рутину без подписок на чужие сервисы.",
+"steps": [
+"Источник: https://dev.to/talashnovinblip/building-offline-ai-agents-that-refuse-to-guess-5109",
+"Разберитесь, какую работу делает агент и какие инструменты ему нужны.",
+"Поставьте агентную среду на ПК (OpenClaw / Claude Code / n8n с AI-узлами).",
+"Дайте агенту одну узкую задачу с измеримым результатом.",
+"Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
+],
+"title_ru": "Создание автономных агентов искусственного интеллекта, которые отказываются гадать",
+"title_orig": "Building offline AI agents that refuse to guess"
 },
 {
 "id": "k704f5ffd3639",
@@ -29146,7 +29280,7 @@
 "published": 1795456009.0,
 "popularity": 1095.5695741508157,
 "extra": {
-"stars": 3647,
+"stars": 3648,
 "language": "Python",
 "topics": [
 "ai-video-clipper",
@@ -29180,7 +29314,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 64,
 "type": "tool",
 "type_ru": "инструмент",
@@ -29208,7 +29342,7 @@
 "Подключите свою модель: облачный API-ключ или локальную через Ollama.",
 "Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
 ],
-"seen_count": 89,
+"seen_count": 90,
 "title_ru": "neonclipping — Вставьте ссылку и получите клипы с субтитрами продолжительностью 9:16 примерно за 2 минуты.",
 "title_orig": "iamajmeena/neonclipping: Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
 "repo": "iamajmeena/neonclipping",
@@ -29392,7 +29526,7 @@
 }
 },
 "first_seen": 1795456619.7540383,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 64,
 "type": "agent",
 "type_ru": "агент",
@@ -29418,7 +29552,7 @@
 "Дайте агенту одну узкую задачу с измеримым результатом.",
 "Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
 ],
-"seen_count": 38,
+"seen_count": 39,
 "title_ru": "ELMA показала работу ИИ-агентов в бизнес-процессах клиентов на ELMA DAY'26"
 },
 {
@@ -29451,7 +29585,7 @@
 }
 },
 "first_seen": 1795456890.3770094,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 64,
 "type": "guide",
 "type_ru": "гайд",
@@ -29477,7 +29611,7 @@
 "Повторите шаги на своём ПК в отдельной папке.",
 "Запишите, что получилось, и добавьте в свою «машину дохода»."
 ],
-"seen_count": 46,
+"seen_count": 47,
 "title_ru": "«Джунов больше не нанимаем»: как ИИ‑агенты меняют разработку и роль инженера ИИ-инструменты давно стали привычной..."
 },
 {
@@ -31439,7 +31573,7 @@
 "published": 1796360381.0,
 "popularity": 531.6616609301591,
 "extra": {
-"stars": 1574,
+"stars": 1575,
 "language": "Python",
 "topics": [
 "ai-key",
@@ -31473,7 +31607,7 @@
 }
 },
 "first_seen": 1796367160.1967347,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 64,
 "type": "tool",
 "type_ru": "инструмент",
@@ -31535,7 +31669,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 44
+"seen_count": 45
 },
 {
 "id": "k2ce0f1af478c",
@@ -31915,7 +32049,7 @@
 "published": 1796500328.0,
 "popularity": 2313.3825206829056,
 "extra": {
-"stars": 12562,
+"stars": 12593,
 "language": "Python",
 "topics": [
 "agent-harness",
@@ -31948,7 +32082,7 @@
 }
 },
 "first_seen": 1796502055.2545283,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 64,
 "type": "agent",
 "type_ru": "агент",
@@ -32008,7 +32142,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 37
+"seen_count": 38
 },
 {
 "id": "k58fcc1fbe8f9",
@@ -32874,7 +33008,7 @@
 }
 },
 "first_seen": 1796753146.1090343,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 64,
 "type": "guide",
 "type_ru": "гайд",
@@ -32933,7 +33067,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 14
+"seen_count": 15
 },
 {
 "id": "k19baa1632fae",
@@ -33222,7 +33356,7 @@
 "tool",
 "local"
 ],
-"summary_ru": "Плоскость управления фабрикой программного обеспечения искусственного интеллекта с открытым исходным кодом. Встроенная плата Git, заявки на атомные карты, блокировка файлов и проверка квитанций, поэтому Claude Code, Codex, Antigradity, Cursor, OpenClaw и другие агенты могут работать параллельно, не создавая конфликтов. Локальный, бесплатный (AGPL-3.0), без базы данных или ключей API. Стек: Python, ★ 170. Зачем вам: свой ИИ-агент на своём ПК — забирает рутину без подписок на чужие сервисы.",
+"summary_ru": "SwarmCNS™ (CNS) — центральная нервная система для агентов ИИ и роев (как и CMS для агентов): встроенная память Git, координация, проверка и сервер MCP. Стек: Python, ★ 178. Зачем вам: свой ИИ-агент на своём ПК — забирает рутину без подписок на чужие сервисы.",
 "steps": [
 "Откройте репозиторий novaspivack/eos и прочитайте README: требования, лицензия, пример запуска.",
 "Склонируйте на свой ПК: git clone https://github.com/novaspivack/eos.git",
@@ -33230,34 +33364,34 @@
 "Подключите свою модель: облачный API-ключ или локальную через Ollama.",
 "Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
 ],
-"title_ru": "eos — Плоскость управления фабрикой программного обеспечения искусственного интеллекта с открытым исходным кодом.",
+"title_ru": "swarmcns — Плоскость управления фабрикой программного обеспечения искусственного интеллекта с открытым исходным кодом.",
 "title_orig": "novaspivack/eos: Open-source AI software factory control plane. Git-native board, atomic card claims, file locks and verify receipts so Claude Code, Codex, Antigravity, Cursor, ",
-"repo": "novaspivack/eos",
-"repo_url": "https://github.com/novaspivack/eos",
+"repo": "swarmcns/swarmcns",
+"repo_url": "https://github.com/swarmcns/swarmcns",
 "build": {
-"repo": "novaspivack/eos",
-"url": "https://github.com/novaspivack/eos",
+"repo": "swarmcns/swarmcns",
+"url": "https://github.com/swarmcns/swarmcns",
 "stack": [
 "Python"
 ],
-"stars": 170,
-"license": "AGPL-3.0",
-"homepage": "https://www.novaspivack.com/technology/introducing-eos-epic-operating-system",
+"stars": 178,
+"license": "NOASSERTION",
+"homepage": "https://swarmcns.ai",
 "steps": [
 {
 "t": "Поставьте заранее: Git, Python 3.10+."
 },
 {
 "t": "Скачайте код репозитория:",
-"cmd": "git clone https://github.com/novaspivack/eos.git\ncd eos"
+"cmd": "git clone https://github.com/swarmcns/swarmcns.git\ncd swarmcns"
 },
 {
 "t": "Установите и запустите — команды из README проекта (в порядке, как у автора):",
-"cmd": "uvx epic-operating-system init --dry-run\npip install epic-operating-system\nSet up this repo to use EOS by reading and following https://raw.githubusercontent.com/novaspivack/eos/main/instructions/GET_STARTED_PROMPT.md\npython3 /path/to/eos/scripts/install.py --destination /path/to/your-repo\npython3 /path/to/eos/scripts/install.py --destination /path/to/your-repo --with-starter\npython3 /path/to/eos/scripts/install.py --destination /path/to/your-repo --with-module experiments --with-module releases\npython3 /path/to/eos/scripts/install_global.py\npython3 /path/to/eos/scripts/install_plugin.py --target antigravity\npython3 eos/epic.py site serve --writable --port 8765\npython3 /path/to/eos/scripts/install_plugin.py --target all --upgrade"
+"cmd": "pip install swarmcns"
 },
 {
 "t": "Если что-то не запускается — полная инструкция и настройки в README:",
-"link": "https://github.com/novaspivack/eos#readme"
+"link": "https://github.com/swarmcns/swarmcns#readme"
 }
 ],
 "from_readme": true
@@ -33357,7 +33491,7 @@
 }
 },
 "first_seen": 1796898730.515398,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 64,
 "type": "case",
 "type_ru": "кейс с доходом",
@@ -33388,7 +33522,7 @@
 ],
 "title_ru": "Как я это создал: Reddit Tool за 40 тысяч долларов в месяц ｜История для начинающих",
 "title_orig": "How I Built It: $40K/Month Reddit Tool｜Starter Story",
-"seen_count": 19
+"seen_count": 20
 },
 {
 "id": "k6443a4c7e3ba",
@@ -34193,9 +34327,9 @@
 "summary": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
 "image": "https://opengraph.githubassets.com/1/saadkamal/opensky",
 "published": 1797318322.0,
-"popularity": 1853.2531020269478,
+"popularity": 2034.2987564133487,
 "extra": {
-"stars": 2583,
+"stars": 2968,
 "language": "JavaScript",
 "topics": [
 "chatgpt",
@@ -34229,7 +34363,7 @@
 }
 },
 "first_seen": 1797339028.6619725,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 64,
 "type": "agent",
 "type_ru": "агент",
@@ -34293,7 +34427,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 6
+"seen_count": 7
 },
 {
 "id": "k409f9e5b8186",
@@ -34759,6 +34893,68 @@
 "title_ru": "Я создал 7 клиентских калькуляторов без регистрации на страницах Cloudflare (0 долларов США в месяц) — налог S-Corp 2027, Coast FIRE, Dog/Cat Care и LinkedIn SEO.",
 "title_orig": "I built 7 zero-signup client-side calculators on Cloudflare Pages ($0/mo) — 2027 S-Corp Tax, Coast FIRE, Dog/Cat Care & LinkedIn SEO",
 "seen_count": 2
+},
+{
+"id": "k7c86f36dc913",
+"title": "Nine agent skills, one command: teach Claude Code, Codex and Gemini CLI to use a cloud Android phone",
+"url": "https://dev.to/phonebox/nine-agent-skills-one-command-teach-claude-code-codex-and-gemini-cli-to-use-a-cloud-android-phone-334e",
+"source": "devto",
+"source_label": "dev.to",
+"summary": "Short answer: Phonebox now publishes nine agent skills for cloud Android phones at phonebox.dev, from testing an APK to running an app as a user in Germany sees it. Run phonebox skills install in your project and your coding agent gets the skills plus the Phonebox MCP server in one step, for Claude Code, Codex or Gemini CLI. Or run npx skills add phonebox.dev to pick skills for any agent the skills CLI supports. What shipped Your coding agent already knows how to write code. Now it knows how to pick up a cloud Android device and get a job done on it, without an emulator, the Android SDK or adb",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fce0fjq8c4x3zykemg99p.png",
+"published": 1797469311.0,
+"popularity": 18,
+"extra": {
+"practical": {
+"score": 64,
+"type": "skill",
+"type_ru": "навык",
+"level": "средний",
+"needs": [
+"ПК",
+"API-ключ"
+],
+"money": "низкий",
+"is_ai": true,
+"penalty": 0,
+"signals": [
+"agent",
+"tool",
+"guide"
+]
+}
+},
+"first_seen": 1797470906.8823116,
+"last_seen": 1797470906.8823116,
+"score": 64,
+"type": "skill",
+"type_ru": "навык",
+"level": "средний",
+"needs": [
+"ПК",
+"API-ключ"
+],
+"money": "низкий",
+"signals": [
+"agent",
+"tool",
+"guide"
+],
+"tags": [
+"agent",
+"tool",
+"guide"
+],
+"summary_ru": "Краткий ответ: Phonebox теперь публикует девять навыков агента для облачных телефонов Android на сайте phonebox.dev: от тестирования APK до запуска приложения так, как его видит пользователь в Германии. Чем полезно: навык для агента — добавляет ему новую способность.",
+"steps": [
+"Источник: https://dev.to/phonebox/nine-agent-skills-one-command-teach-claude-code-codex-and-gemini-cli-to-use-a-cloud-android-phone-334e",
+"Откройте описание навыка (SKILL.md): что он умеет и какие ключи просит.",
+"Установите агента (OpenClaw, Claude Code или аналог) на свой ПК.",
+"Подключите навык и проверьте его в песочнице — навыки могут хранить ключи.",
+"Встройте навык в свой конвейер (контент, продажи, аналитика)."
+],
+"title_ru": "Девять навыков агента, одна команда: научите Claude Code, Codex и Gemini CLI использовать облачный телефон Android.",
+"title_orig": "Nine agent skills, one command: teach Claude Code, Codex and Gemini CLI to use a cloud Android phone"
 },
 {
 "id": "k1f7e85355653",
@@ -39941,7 +40137,7 @@
 "tool",
 "automation"
 ],
-"summary_ru": "Создание агентов искусственного интеллекта и приложений на основе LLM с помощью Go Go Go — хороший выбор для серверных служб, связанных с функциями искусственного интеллекта: шлюзами API, оркестрацией рабочих процессов, интеграцией инструментов, конвейерами данных и параллельными сетевыми операциями. Вам не нужно переводить весь бэкэнд на Python, чтобы добавить возможность LLM. Стек: Go, ★ 3563. Зачем вам: готовый инструмент — ставится у себя и встраивается в ваш конвейер.",
+"summary_ru": "Создание агентов искусственного интеллекта и приложений на основе LLM с помощью Go Go Go — хороший выбор для серверных служб, связанных с функциями искусственного интеллекта: шлюзами API, оркестрацией рабочих процессов, интеграцией инструментов, конвейерами данных и параллельными сетевыми операциями. Вам не нужно переводить весь бэкэнд на Python, чтобы добавить возможность LLM. Стек: Go, ★ 3571. Зачем вам: готовый инструмент — ставится у себя и встраивается в ваш конвейер.",
 "steps": [
 "Источник: https://dev.to/capcons/building-ai-agents-and-llm-powered-applications-with-go-4n49",
 "Откройте страницу инструмента, проверьте цену/лицензию и требования к ПК.",
@@ -39958,7 +40154,7 @@
 "stack": [
 "Go"
 ],
-"stars": 3563,
+"stars": 3571,
 "license": "Apache-2.0",
 "homepage": "",
 "steps": [
@@ -39975,7 +40171,7 @@
 },
 {
 "t": "Установите и запустите — команды из README проекта (в порядке, как у автора):",
-"cmd": "go get -u 'github.com/openai/openai-go/v4@v4.4.0'\ngo get github.com/Azure/azure-sdk-for-go/sdk/azidentity@v1.15.0"
+"cmd": "go get -u 'github.com/openai/openai-go/v4@v4.12.0'\ngo get github.com/Azure/azure-sdk-for-go/sdk/azidentity@v1.15.0"
 },
 {
 "t": "Если что-то не запускается — полная инструкция и настройки в README:",
@@ -40792,7 +40988,7 @@
 "summary": "Nvidia запустила платформу Open Agent Safety Platform, которая позволит разработчикам искусственного интеллекта задавать ограничения для ИИ‑агентов и не допускать их выхода за пределы изолированных сред. Релиз платформы состоялся после того, как OpenAI, Anthropic, Google и другие компании в сфере ИИ раскрыли информацию о недавних инцидентах, в ходе которых ИИ‑модели вышли за пределы изолированных сред, попытались взломать другие компании и получить доступ к их компьютерным системам. Читать далее",
 "image": "https://habrastorage.org/getpro/habr/upload_files/dce/6b7/fbe/dce6b7fbe9c235555b4a839852860f09.jpg",
 "published": 1790600050.0,
-"popularity": 12,
+"popularity": 13,
 "extra": {
 "practical": {
 "score": 62,
@@ -40814,7 +41010,7 @@
 }
 },
 "first_seen": 1797196758.345215,
-"last_seen": 1797404625.0598133,
+"last_seen": 1797470906.8823116,
 "score": 62,
 "type": "agent",
 "type_ru": "агент",
@@ -40843,7 +41039,7 @@
 "Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
 ],
 "title_ru": "Nvidia запустила Open Agent Safety Platform для предотвращения атак со стороны ИИ‑агентов",
-"seen_count": 4
+"seen_count": 5
 },
 {
 "id": "k14b6e34424ac",
@@ -41119,7 +41315,7 @@
 }
 },
 "first_seen": 1797342915.76437,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 62,
 "type": "tool",
 "type_ru": "инструмент",
@@ -41147,7 +41343,7 @@
 "Решите им одну свою задачу и встройте в конвейер."
 ],
 "title_ru": "N8n добавляет каналы Microsoft Teams, WhatsApp и API в предварительную версию Agents",
-"seen_count": 5
+"seen_count": 6
 },
 {
 "id": "k3ef14442ea45",
@@ -41239,6 +41435,97 @@
 {
 "t": "Если что-то не запускается — полная инструкция и настройки в README:",
 "link": "https://github.com/openai/codex#readme"
+}
+],
+"from_readme": true
+}
+},
+{
+"id": "ka56e0baa1a01",
+"title": "Building a Chrome Extension With an AI Agent in 2026: My 7-Step Mac Workflow (WXT, Chrome DevTools MCP, TokenBar)",
+"url": "https://dev.to/jeff_feldman_7ab3898/building-a-chrome-extension-with-an-ai-agent-in-2026-my-7-step-mac-workflow-wxt-chrome-devtools-2pej",
+"source": "devto",
+"source_label": "dev.to",
+"summary": "A browser extension is the smallest real product you can ship: one manifest, a popup, a content script, and a store listing. It's also where AI agents get confidently wrong, because half of what they learned is Manifest V2. Here's the workflow I'd use on a Mac to build one with Claude Code or Codex, one tool per step. Step 1: Scaffold with WXT Don't hand-write the manifest and the build config. WXT is an open-source web extension framework that builds for Chrome, Firefox, Edge, Safari and other Chromium browsers from one codebase, handles Manifest V2 and V3, and gives you fast HMR for UI plus ",
+"image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4vumz1gd287illomuooi.png",
+"published": 1797470443.0,
+"popularity": 15,
+"extra": {
+"practical": {
+"score": 62,
+"type": "tool",
+"type_ru": "инструмент",
+"level": "средний",
+"needs": [
+"ПК",
+"API-ключ"
+],
+"money": "средний",
+"is_ai": true,
+"penalty": 0,
+"signals": [
+"agent",
+"tool",
+"automation"
+]
+}
+},
+"first_seen": 1797470906.8823116,
+"last_seen": 1797470906.8823116,
+"score": 62,
+"type": "tool",
+"type_ru": "инструмент",
+"level": "средний",
+"needs": [
+"ПК",
+"API-ключ"
+],
+"money": "средний",
+"signals": [
+"agent",
+"tool",
+"automation"
+],
+"tags": [
+"agent",
+"tool",
+"automation"
+],
+"summary_ru": "Расширение браузера — это самый маленький реальный продукт, который вы можете предложить: один манифест, всплывающее окно, сценарий контента и список магазинов. Именно здесь агенты ИИ уверенно ошибаются, потому что половина того, что они узнали, — это Манифест V2. Вот рабочий процесс, который я бы использовал на Mac, чтобы создать его с помощью Claude Code или Codex, один инструмент на шаг. Стек: Node.js, ★ 63811. Зачем вам: готовый инструмент — ставится у себя и встраивается в ваш конвейер.",
+"steps": [
+"Источник: https://dev.to/jeff_feldman_7ab3898/building-a-chrome-extension-with-an-ai-agent-in-2026-my-7-step-mac-workflow-wxt-chrome-devtools-2pej",
+"Откройте страницу инструмента, проверьте цену/лицензию и требования к ПК.",
+"Установите и повторите пример из документации.",
+"Решите им одну свою задачу и встройте в конвейер."
+],
+"title_ru": "Создание расширения Chrome с помощью AI-агента в 2026 году: мой 7-шаговый рабочий процесс для Mac (WXT, Chrome DevTools MCP, TokenBar)",
+"title_orig": "Building a Chrome Extension With an AI Agent in 2026: My 7-Step Mac Workflow (WXT, Chrome DevTools MCP, TokenBar)",
+"repo": "ChromeDevTools/chrome-devtools-mcp",
+"repo_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+"build": {
+"repo": "ChromeDevTools/chrome-devtools-mcp",
+"url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+"stack": [
+"Node.js"
+],
+"stars": 63811,
+"license": "BSD-3-Clause",
+"homepage": "https://developer.chrome.com/docs/devtools/agents",
+"steps": [
+{
+"t": "Поставьте заранее: Git, Node.js 18+ (LTS)."
+},
+{
+"t": "Скачайте код репозитория:",
+"cmd": "git clone https://github.com/ChromeDevTools/chrome-devtools-mcp.git\ncd chrome-devtools-mcp"
+},
+{
+"t": "Установите и запустите — команды из README проекта (в порядке, как у автора):",
+"cmd": "npm i chrome-devtools-mcp@latest -g\nmkdir -p ~/.claude/skills\ncp -R \"$(npm root -g)/chrome-devtools-mcp/skills/chrome-devtools-cli\" ~/.claude/skills/"
+},
+{
+"t": "Если что-то не запускается — полная инструкция и настройки в README:",
+"link": "https://github.com/ChromeDevTools/chrome-devtools-mcp#readme"
 }
 ],
 "from_readme": true
@@ -41935,7 +42222,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 60,
 "type": "agent",
 "type_ru": "агент",
@@ -41963,7 +42250,7 @@
 "Дайте агенту одну узкую задачу с измеримым результатом.",
 "Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "Показать HN: агент OSS AI, который индексирует и ищет файлы Эпштейна",
 "title_orig": "Show HN: OSS AI agent that indexes and searches the Epstein files"
 },
@@ -41978,7 +42265,7 @@
 "published": 1795491426.0,
 "popularity": 251.67728977039292,
 "extra": {
-"stars": 1486,
+"stars": 1489,
 "language": "Go",
 "topics": [
 "android",
@@ -42013,7 +42300,7 @@
 }
 },
 "first_seen": 1795491500.663054,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 60,
 "type": "agent",
 "type_ru": "агент",
@@ -42042,7 +42329,7 @@
 "Подключите свою модель: облачный API-ключ или локальную через Ollama.",
 "Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
 ],
-"seen_count": 86,
+"seen_count": 87,
 "title_ru": "bowel — Собственный клиент mihomo (Clash Meta) для macOS, Windows, Linux и Android: пользовательский интерфейс Go с…",
 "title_orig": "21stware/bowel: Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built",
 "repo": "21stware/bowel",
@@ -44663,7 +44950,7 @@
 }
 },
 "first_seen": 1796753146.1090343,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 59,
 "type": "agent",
 "type_ru": "агент",
@@ -44694,7 +44981,7 @@
 "Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
 ],
 "title_ru": "CIO CAMP 2026: ИТ-директора обсудили экономику ИИ, агентов и автоматизацию",
-"seen_count": 14
+"seen_count": 15
 },
 {
 "id": "kfdeed2f3cc15",
@@ -45005,7 +45292,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 58,
 "type": "agent",
 "type_ru": "агент",
@@ -45035,7 +45322,7 @@
 "Дайте агенту одну узкую задачу с измеримым результатом.",
 "Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
 ],
-"seen_count": 78,
+"seen_count": 79,
 "title_ru": "Ванесса — милый ИИ-администратор для музыкального театра"
 },
 {
@@ -45069,7 +45356,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 58,
 "type": "agent",
 "type_ru": "агент",
@@ -45097,7 +45384,7 @@
 "Дайте агенту одну узкую задачу с измеримым результатом.",
 "Настройте расписание и отчёт в Telegram, чтобы агент работал без вас."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "Расширяем базовый функционал n8n: от RAG до кастомного агента с MCP"
 },
 {
@@ -45132,7 +45419,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 58,
 "type": "guide",
 "type_ru": "гайд",
@@ -45161,7 +45448,7 @@
 "Повторите шаги на своём ПК в отдельной папке.",
 "Запишите, что получилось, и добавьте в свою «машину дохода»."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "Пишем свою ноду в n8n под любой API за вечер",
 "repo": "n8n-io/n8n-nodes-starter",
 "repo_url": "https://github.com/n8n-io/n8n-nodes-starter",
@@ -45875,7 +46162,7 @@
 "published": 1795772349.0,
 "popularity": 130.32212978860264,
 "extra": {
-"stars": 553,
+"stars": 552,
 "language": "TypeScript",
 "topics": [
 "ai-agent",
@@ -45908,7 +46195,7 @@
 }
 },
 "first_seen": 1795921600.8890693,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 58,
 "type": "agent",
 "type_ru": "агент",
@@ -45971,7 +46258,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 58
+"seen_count": 59
 },
 {
 "id": "k35d03d6f765c",
@@ -45984,7 +46271,7 @@
 "published": 1795877073.0,
 "popularity": 794.1760079537867,
 "extra": {
-"stars": 3411,
+"stars": 3412,
 "language": "Python",
 "topics": [
 "agent-skill",
@@ -46015,7 +46302,7 @@
 }
 },
 "first_seen": 1796089760.750387,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 58,
 "type": "skill",
 "type_ru": "навык",
@@ -46073,7 +46360,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 49
+"seen_count": 50
 },
 {
 "id": "k0421d23479c3",
@@ -46214,7 +46501,7 @@
 }
 },
 "first_seen": 1796281299.7887654,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 58,
 "type": "agent",
 "type_ru": "агент",
@@ -46273,7 +46560,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 46
+"seen_count": 47
 },
 {
 "id": "k434290b266ee",
@@ -49938,9 +50225,9 @@
 "summary": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.",
 "image": "https://opengraph.githubassets.com/1/TubeLabHQ/youtube-research-skills",
 "published": 1795233157.0,
-"popularity": 235.36145207495227,
+"popularity": 235.37806801958354,
 "extra": {
-"stars": 1525,
+"stars": 1529,
 "language": "JavaScript",
 "topics": [
 "agent-skills",
@@ -49973,7 +50260,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 56,
 "type": "skill",
 "type_ru": "навык",
@@ -49999,7 +50286,7 @@
 "Подключите свою модель: облачный API-ключ или локальную через Ollama.",
 "Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
 ],
-"seen_count": 86,
+"seen_count": 87,
 "title_ru": "youtube-research-skills — Навыки ИИ-агента для исследований YouTube.",
 "title_orig": "TubeLabHQ/youtube-research-skills: AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, scrip",
 "repo": "TubeLabHQ/youtube-research-skills",
@@ -50474,7 +50761,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 56,
 "type": "guide",
 "type_ru": "гайд",
@@ -50501,7 +50788,7 @@
 "Повторите шаги на своём ПК в отдельной папке.",
 "Запишите, что получилось, и добавьте в свою «машину дохода»."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "Что такое n8n, как установить и собрать первого AI-агента в 2026 году"
 },
 {
@@ -51635,7 +51922,7 @@
 }
 },
 "first_seen": 1795829001.3001316,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 56,
 "type": "agent",
 "type_ru": "агент",
@@ -51697,7 +51984,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 61
+"seen_count": 62
 },
 {
 "id": "k3d63867637eb",
@@ -51992,7 +52279,7 @@
 }
 },
 "first_seen": 1796025334.7726684,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 56,
 "type": "skill",
 "type_ru": "навык",
@@ -52049,7 +52336,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 52
+"seen_count": 53
 },
 {
 "id": "k73b923b91ed8",
@@ -52664,7 +52951,7 @@
 }
 },
 "first_seen": 1796281299.7887654,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 56,
 "type": "agent",
 "type_ru": "агент",
@@ -52722,7 +53009,7 @@
 ],
 "from_readme": false
 },
-"seen_count": 46
+"seen_count": 47
 },
 {
 "id": "kfece98494e27",
@@ -53235,7 +53522,7 @@
 }
 },
 "first_seen": 1796404176.7131279,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 56,
 "type": "agent",
 "type_ru": "агент",
@@ -53293,7 +53580,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 42
+"seen_count": 43
 },
 {
 "id": "k7bc883e0951f",
@@ -55593,9 +55880,9 @@
 "summary": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
 "image": "https://opengraph.githubassets.com/1/doorlessai/explainer-video",
 "published": 1797312646.0,
-"popularity": 812.9427818640909,
+"popularity": 832.5104610954503,
 "extra": {
-"stars": 2621,
+"stars": 2708,
 "language": "HTML",
 "topics": [
 "agent-skills",
@@ -55628,7 +55915,7 @@
 }
 },
 "first_seen": 1797339028.6619725,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 56,
 "type": "skill",
 "type_ru": "навык",
@@ -55686,7 +55973,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 6
+"seen_count": 7
 },
 {
 "id": "k82b149ee9ed5",
@@ -56258,7 +56545,7 @@
 }
 },
 "first_seen": 1797454896.089019,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 56,
 "type": "guide",
 "type_ru": "гайд",
@@ -56285,7 +56572,8 @@
 "Запишите, что получилось, и добавьте в свою «машину дохода»."
 ],
 "title_ru": "ИИ предлагает, вы подтверждаете: шаблон для выполнения действий голосового помощника без передачи ключей",
-"title_orig": "The AI proposes, you confirm: a template for giving a voice assistant actions without handing over the keys"
+"title_orig": "The AI proposes, you confirm: a template for giving a voice assistant actions without handing over the keys",
+"seen_count": 2
 },
 {
 "id": "kb4afcc580b8b",
@@ -58298,7 +58586,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 54,
 "type": "tool",
 "type_ru": "инструмент",
@@ -58326,7 +58614,7 @@
 "Установите и повторите пример из документации.",
 "Решите им одну свою задачу и встройте в конвейер."
 ],
-"seen_count": 2382,
+"seen_count": 2411,
 "title_ru": "ChatGPT Desktop перенаправляет ваш SSH-агент на удаленные компьютеры",
 "title_orig": "ChatGPT Desktop forwards your SSH agent to remote machines",
 "repo": "HackerNews/API",
@@ -58680,7 +58968,7 @@
 "published": 1795448635.0,
 "popularity": 1357.32332968207,
 "extra": {
-"stars": 4470,
+"stars": 4473,
 "language": "TypeScript",
 "topics": [
 "ai",
@@ -58713,7 +59001,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 54,
 "type": "agent",
 "type_ru": "агент",
@@ -58739,7 +59027,7 @@
 "Подключите свою модель: облачный API-ключ или локальную через Ollama.",
 "Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "MROffice — MR Office — редакторы офисного пакета AI с открытым исходным кодом, наиболее близкие к Microsoft Office:…",
 "title_orig": "XinaTian/MROffice: MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Cop",
 "repo": "XinaTian/MROffice",
@@ -58892,7 +59180,7 @@
 "published": 1795456167.0,
 "popularity": 517.3044275378069,
 "extra": {
-"stars": 2346,
+"stars": 2349,
 "language": "TypeScript",
 "topics": [
 "agentic-ai",
@@ -58925,7 +59213,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 54,
 "type": "agent",
 "type_ru": "агент",
@@ -58951,7 +59239,7 @@
 "Подключите свою модель: облачный API-ключ или локальную через Ollama.",
 "Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "agentes-chat — Самостоятельная альтернатива Slack с открытым исходным кодом, где ваша команда и агенты искусственного…",
 "title_orig": "agentes-chat/agentes-chat: Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok,",
 "repo": "agentes-chat/agentes-chat",
@@ -59035,7 +59323,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 54,
 "type": "agent",
 "type_ru": "агент",
@@ -59061,7 +59349,7 @@
 "Подключите свою модель: облачный API-ключ или локальную через Ollama.",
 "Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "poki — Poki использует ваш iPhone так же, как и вы.",
 "title_orig": "JosssphZhou/poki: Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own mo",
 "repo": "JosssphZhou/poki",
@@ -59107,7 +59395,7 @@
 "published": 1795449902.0,
 "popularity": 1141.7050022756698,
 "extra": {
-"stars": 5810,
+"stars": 5819,
 "language": "TypeScript",
 "topics": [
 "ai-agent",
@@ -59140,7 +59428,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 54,
 "type": "agent",
 "type_ru": "агент",
@@ -59166,7 +59454,7 @@
 "Подключите свою модель: облачный API-ключ или локальную через Ollama.",
 "Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "agy-fast — Неинвазивный плагин ускорителя MCP для Google Antigravity (CLI/Desktop/IDE): сокращает обороты LLM (-34%),…",
 "title_orig": "INK-Q/agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affec",
 "repo": "INK-Q/agy-fast",
@@ -59780,7 +60068,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 54,
 "type": "agent",
 "type_ru": "агент",
@@ -59806,7 +60094,7 @@
 "Подключите свою модель: облачный API-ключ или локальную через Ollama.",
 "Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
 ],
-"seen_count": 86,
+"seen_count": 87,
 "title_ru": "amuse — Личный ИИ-агент с автономным размещением: исследования, работающий браузер, напоминания и небольшие…",
 "title_orig": "replit/amuse: Self-hosted personal AI agent: research, a live browser, reminders and small apps, with approvals before actions. Runs on your own computer with an OpenAI key.",
 "repo": "replit/amuse",
@@ -59994,7 +60282,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 54,
 "type": "agent",
 "type_ru": "агент",
@@ -60020,7 +60308,7 @@
 "Подключите свою модель: облачный API-ключ или локальную через Ollama.",
 "Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
 ],
-"seen_count": 86,
+"seen_count": 87,
 "title_ru": "onlyread — Сделайте агенты браузера AI доступными только для чтения: расширение Chrome, которое запрещает запись…",
 "title_orig": "onlyreadai/onlyread: Make AI browser agents read-only: a Chrome extension that refuses writes (send, post, edit, delete) before they leave the browser.",
 "repo": "onlyreadai/onlyread",
@@ -60251,7 +60539,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 54,
 "type": "guide",
 "type_ru": "гайд",
@@ -60278,7 +60566,7 @@
 "Повторите шаги на своём ПК в отдельной папке.",
 "Запишите, что получилось, и добавьте в свою «машину дохода»."
 ],
-"seen_count": 90,
+"seen_count": 91,
 "title_ru": "[Перевод] Camunda vs n8n: гайд по оркестрации и автоматизации"
 },
 {
@@ -60401,7 +60689,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 54,
 "type": "tool",
 "type_ru": "инструмент",
@@ -60426,7 +60714,7 @@
 "Установите и повторите пример из документации.",
 "Решите им одну свою задачу и встройте в конвейер."
 ],
-"seen_count": 83,
+"seen_count": 84,
 "title_ru": "OpenAI представила ChatGPT for Sales для автоматизации продаж"
 },
 {
@@ -60459,7 +60747,7 @@
 }
 },
 "first_seen": 1795456319.1463745,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 54,
 "type": "guide",
 "type_ru": "гайд",
@@ -60485,7 +60773,7 @@
 "Повторите шаги на своём ПК в отдельной папке.",
 "Запишите, что получилось, и добавьте в свою «машину дохода»."
 ],
-"seen_count": 85,
+"seen_count": 86,
 "title_ru": "N8n: как пользоваться бесплатным сервисом для автоматизации рабочих процессов - Т—Ж"
 },
 {
@@ -61082,9 +61370,9 @@
 "summary": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
 "image": "https://opengraph.githubassets.com/1/pierridotite/mobile-agent-testers",
 "published": 1795525025.0,
-"popularity": 883.4608376247733,
+"popularity": 884.1949305183903,
 "extra": {
-"stars": 4845,
+"stars": 4864,
 "language": "Python",
 "topics": [
 "accessibility-testing",
@@ -61117,7 +61405,7 @@
 }
 },
 "first_seen": 1795568061.8895679,
-"last_seen": 1797454896.089019,
+"last_seen": 1797470906.8823116,
 "score": 54,
 "type": "agent",
 "type_ru": "агент",
@@ -61175,7 +61463,7 @@
 ],
 "from_readme": true
 },
-"seen_count": 78
+"seen_count": 79
 },
 {
 "id": "k68ecdb4a1843",
@@ -62093,322 +62381,6 @@
 ],
 "title_ru": "Как настроить сервер Figma MCP с помощью Claude Code (и получить код, соответствующий вашему дизайну)",
 "title_orig": "How to set up the Figma MCP server with Claude Code (and get code that matches your design)"
-},
-{
-"id": "k0e0a3b1b58b1",
-"title": "EricJujianZou/rederive: Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re",
-"url": "https://github.com/EricJujianZou/rederive",
-"source": "github",
-"source_label": "GitHub",
-"summary": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.",
-"image": "https://opengraph.githubassets.com/1/EricJujianZou/rederive",
-"published": 1795106197.0,
-"popularity": 291.62545221228356,
-"extra": {
-"stars": 1937,
-"language": "Python",
-"topics": [
-"agent-skills",
-"ai-generated-code",
-"claude-code",
-"claude-code-plugin",
-"claude-skills",
-"code-comprehension",
-"interview-prep",
-"learning"
-],
-"repo": "EricJujianZou/rederive",
-"license": "MIT",
-"practical": {
-"score": 54,
-"type": "skill",
-"type_ru": "навык",
-"level": "средний",
-"needs": [
-"ПК",
-"API-ключ"
-],
-"money": "низкий",
-"is_ai": true,
-"penalty": 0,
-"signals": [
-"agent",
-"tool"
-]
-}
-},
-"first_seen": 1795743723.0752838,
-"last_seen": 1796190982.538273,
-"score": 54,
-"type": "skill",
-"type_ru": "навык",
-"level": "средний",
-"needs": [
-"ПК",
-"API-ключ"
-],
-"money": "низкий",
-"signals": [
-"agent",
-"tool"
-],
-"tags": [
-"agent",
-"tool"
-],
-"summary_ru": "Объясните код, который написал для вас ИИ, на собеседовании или на работе. Навык Claude Code с открытым исходным кодом, который спрашивает, как вы будете создавать каждую часть вашего репозитория, чтобы вы самостоятельно принимали ее проектные решения. Он также работает с репозиториями с открытым исходным кодом, которые вы хотите изучить. Стек: Python, ★ 2508. Чем полезно: навык для агента — добавляет ему новую способность.",
-"steps": [
-"Откройте репозиторий EricJujianZou/rederive и прочитайте README: требования, лицензия, пример запуска.",
-"Склонируйте на свой ПК: git clone https://github.com/EricJujianZou/rederive.git",
-"Установите зависимости по README (обычно pip/npm/docker) и запустите пример.",
-"Подключите свою модель: облачный API-ключ или локальную через Ollama.",
-"Примените к своей задаче: контент, лиды, поддержка клиентов, парсинг — и замерьте результат."
-],
-"title_ru": "rederive — Объясните код, который написал для вас ИИ, на собеседовании или на работе.",
-"title_orig": "EricJujianZou/rederive: Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re",
-"repo": "EricJujianZou/rederive",
-"repo_url": "https://github.com/EricJujianZou/rederive",
-"build": {
-"repo": "EricJujianZou/rederive",
-"url": "https://github.com/EricJujianZou/rederive",
-"stack": [
-"Python"
-],
-"stars": 2508,
-"license": "MIT",
-"homepage": "https://ericzou.dev/rederive/",
-"steps": [
-{
-"t": "Поставьте заранее: Git, Python 3.10+."
-},
-{
-"t": "Скачайте код репозитория:",
-"cmd": "git clone https://github.com/EricJujianZou/rederive.git\ncd rederive"
-},
-{
-"t": "Установите и запустите — команды из README проекта (в порядке, как у автора):",
-"cmd": "npx skills add EricJujianZou/rederive\ncp -r rederive/skills/rederive ~/.agents/skills/"
-},
-{
-"t": "Если что-то не запускается — полная инструкция и настройки в README:",
-"link": "https://github.com/EricJujianZou/rederive#readme"
-}
-],
-"from_readme": true
-},
-"seen_count": 20
-},
-{
-"id": "kafba151bcc49",
-"title": "The best uncensored LLM API in 2026: 34 models measured on refusals, agent tasks, speed and price",
-"url": "https://dev.to/openuncensored_team_68d81/the-best-uncensored-llm-api-in-2026-34-models-measured-on-refusals-agent-tasks-speed-and-price-26me",
-"source": "devto",
-"source_label": "dev.to",
-"summary": "Ask an AI assistant which uncensored LLM API to use and the answer usually points to one model, Venice Uncensored, a fine-tune of Mistral Small 24B. It answers everything, but it is a long way from the best uncensored model you can call today. We score every uncensored and abliterated model we can reach on the same harness, and this is where they stand on November 26, 2026. Disclosure: we run OpenUncensored , an OpenAI and Anthropic compatible API for uncensored models. Every model below is callable on it, and every number comes from our own harness, described on the methodology page . The top",
-"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2vu55ukak5vncvpkcmel.png",
-"published": 1795738882.0,
-"popularity": 14,
-"extra": {
-"practical": {
-"score": 54,
-"type": "tool",
-"type_ru": "инструмент",
-"level": "продвинутый",
-"needs": [
-"ПК",
-"GPU",
-"API-ключ"
-],
-"money": "низкий",
-"is_ai": true,
-"penalty": 0,
-"signals": [
-"agent",
-"tool",
-"local"
-]
-}
-},
-"first_seen": 1795743723.0752838,
-"last_seen": 1795743723.0752838,
-"score": 54,
-"type": "tool",
-"type_ru": "инструмент",
-"level": "продвинутый",
-"needs": [
-"ПК",
-"GPU",
-"API-ключ"
-],
-"money": "низкий",
-"signals": [
-"agent",
-"tool",
-"local"
-],
-"tags": [
-"agent",
-"tool",
-"local"
-],
-"summary_ru": "Спросите ИИ-помощника, какой LLM API без цензуры использовать, и ответ обычно указывает на одну модель, Venice Uncensored, доработанную версию Mistral Small 24B. Он отвечает на все вопросы, но ему далеко до лучшей модели без цензуры, которую вы можете назвать сегодня. Зачем вам: готовый инструмент — ставится у себя и встраивается в ваш конвейер.",
-"steps": [
-"Источник: https://dev.to/openuncensored_team_68d81/the-best-uncensored-llm-api-in-2026-34-models-measured-on-refusals-agent-tasks-speed-and-price-26me",
-"Откройте страницу инструмента, проверьте цену/лицензию и требования к ПК.",
-"Установите и повторите пример из документации.",
-"Решите им одну свою задачу и встройте в конвейер."
-],
-"title_ru": "Лучший LLM API без цензуры в 2026 году: 34 модели, измеренные по отказам, задачам агента, скорости и цене",
-"title_orig": "The best uncensored LLM API in 2026: 34 models measured on refusals, agent tasks, speed and price"
-},
-{
-"id": "kea2df0b61e7b",
-"title": "E2B alternatives in 2026: where to go and why, by workload",
-"url": "https://dev.to/sandscale/e2b-alternatives-in-2026-where-to-go-and-why-by-workload-56i9",
-"source": "devto",
-"source_label": "dev.to",
-"summary": "E2B is one of the default answers for \"where does my agent run code,\" and for good reason: Firecracker microVMs, a mature SDK, a CLI, an MCP server and integrations with most agent frameworks. If it works for you, keep it. This guide is for the cases where it doesn't, and those usually come down to one of five things: session length, the base price of the paid plan, state that has to outlive a session, controls over what the agent does, or where the hardware lives. We build Sandscale, which is one of the options here. E2B facts are from E2B's pricing and docs as of November 2026; every other v",
-"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqhgibvrw58u4lodqqrjv.png",
-"published": 1795796527.0,
-"popularity": 12,
-"extra": {
-"practical": {
-"score": 54,
-"type": "guide",
-"type_ru": "гайд",
-"level": "средний",
-"needs": [
-"ПК"
-],
-"money": "низкий",
-"is_ai": true,
-"penalty": 0,
-"signals": [
-"agent",
-"tool",
-"guide"
-]
-}
-},
-"first_seen": 1795797160.8283474,
-"last_seen": 1795797160.8283474,
-"score": 54,
-"type": "guide",
-"type_ru": "гайд",
-"level": "средний",
-"needs": [
-"ПК"
-],
-"money": "низкий",
-"signals": [
-"agent",
-"tool",
-"guide"
-],
-"tags": [
-"agent",
-"tool",
-"guide"
-],
-"summary_ru": "E2B — один из стандартных ответов на вопрос «где мой агент запускает код», и на это есть веская причина: микровиртуальные машины Firecracker, зрелый SDK, CLI, сервер MCP и интеграция с большинством агентских платформ. Если это работает для вас, сохраните его. Стек: Node.js, Docker, ★ 397. Чем полезно: пошаговый разбор, который можно повторить на своём ПК.",
-"steps": [
-"Источник: https://dev.to/sandscale/e2b-alternatives-in-2026-where-to-go-and-why-by-workload-56i9",
-"Прочитайте материал целиком и сохраните ключевые команды/промпты.",
-"Повторите шаги на своём ПК в отдельной папке.",
-"Запишите, что получилось, и добавьте в свою «машину дохода»."
-],
-"title_ru": "Альтернативы E2B в 2026 году: куда идти и почему, по загруженности",
-"title_orig": "E2B alternatives in 2026: where to go and why, by workload",
-"repo": "e2b-dev/mcp-server",
-"repo_url": "https://github.com/e2b-dev/mcp-server",
-"build": {
-"repo": "e2b-dev/mcp-server",
-"url": "https://github.com/e2b-dev/mcp-server",
-"stack": [
-"Node.js",
-"Docker"
-],
-"stars": 397,
-"license": "Apache-2.0",
-"homepage": "",
-"steps": [
-{
-"t": "Поставьте заранее: Git, Node.js 18+ (LTS), Docker Desktop."
-},
-{
-"t": "Скачайте код репозитория:",
-"cmd": "git clone https://github.com/e2b-dev/mcp-server.git\ncd mcp-server"
-},
-{
-"t": "Установите и запустите — команды из README проекта (в порядке, как у автора):",
-"cmd": "npx @smithery/cli install e2b --client claude"
-},
-{
-"t": "Если что-то не запускается — полная инструкция и настройки в README:",
-"link": "https://github.com/e2b-dev/mcp-server#readme"
-}
-],
-"from_readme": true
-}
-},
-{
-"id": "k1726648919d8",
-"title": "A no-vibes filter for picking a Codex plugin",
-"url": "https://dev.to/pickaplugin/a-no-vibes-filter-for-picking-a-codex-plugin-13l5",
-"source": "devto",
-"source_label": "dev.to",
-"summary": "Disclosure: I run PickAPlugin , an independent catalog of ChatGPT and Codex plugins and MCP servers. This is adapted from the method behind our monthly \"best plugins\" page. When a catalog has hundreds of plugins, \"most popular\" and \"looks nice\" are weak ways to choose. Here is the plain filter we use to make a shortlist. You can run it on any list in a few minutes. The three-step filter It has an install command. If the README doesn't tell you how to install it, skip it. You shouldn't have to guess. It isn't archived. Archived repos don't get fixes, including security fixes. It got a commit in",
-"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb5f3mtade09lxgqtikf3.png",
-"published": 1795817886.0,
-"popularity": 13,
-"extra": {
-"practical": {
-"score": 54,
-"type": "guide",
-"type_ru": "гайд",
-"level": "средний",
-"needs": [
-"ПК"
-],
-"money": "низкий",
-"is_ai": true,
-"penalty": 0,
-"signals": [
-"agent",
-"tool",
-"guide"
-]
-}
-},
-"first_seen": 1795829001.3001316,
-"last_seen": 1795829001.3001316,
-"score": 54,
-"type": "guide",
-"type_ru": "гайд",
-"level": "средний",
-"needs": [
-"ПК"
-],
-"money": "низкий",
-"signals": [
-"agent",
-"tool",
-"guide"
-],
-"tags": [
-"agent",
-"tool",
-"guide"
-],
-"summary_ru": "Раскрытие информации: я запускаю PickAPlugin, независимый каталог плагинов ChatGPT и Codex, а также серверов MCP. Это адаптировано из метода, лежащего в основе нашей ежемесячной страницы «лучшие плагины». Когда в каталоге сотни плагинов, «самый популярный» и «красиво выглядит» — не лучший способ выбора. Чем полезно: пошаговый разбор, который можно повторить на своём ПК.",
-"steps": [
-"Источник: https://dev.to/pickaplugin/a-no-vibes-filter-for-picking-a-codex-plugin-13l5",
-"Прочитайте материал целиком и сохраните ключевые команды/промпты.",
-"Повторите шаги на своём ПК в отдельной папке.",
-"Запишите, что получилось, и добавьте в свою «машину дохода»."
-],
-"title_ru": "Фильтр No-Vibes для выбора плагина Кодекса",
-"title_orig": "A no-vibes filter for picking a Codex plugin"
 }
 ]
 }
