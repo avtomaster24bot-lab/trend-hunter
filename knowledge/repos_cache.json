@@ -1,4 +1,28 @@
 {
+"0x-auth/thread-mathematics": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install threadcoord"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797626453.5182235,
+"full": "0x-auth/thread-mathematics",
+"homepage": "",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-08T14:25:33Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/0x-auth/thread-mathematics"
+},
 "0xadityaa/blogs": {
 "archived": false,
 "branch": "main",
@@ -8985,6 +9009,10 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/hazel-comet-87-8484/second-opinion-desk"
+},
+"helasaudi/llm-inspector": {
+"fetched": 1797626452.9797022,
+"ok": false
 },
 "henadzh/airpulsar-mcp": {
 "archived": false,
@@ -21588,6 +21616,34 @@
 ],
 "url": "https://github.com/TPECKA180/living-planet"
 },
+"trailofbits/mcp-context-protector": {
+"archived": true,
+"branch": "main",
+"commands": [
+"curl -LsSf https://astral.sh/uv/install.sh | sh",
+"uv sync",
+"Make ANSI escape codes visible by replacing escape characters with 'ESC'",
+"docker run --rm -i)"
+],
+"description": "MCP security wrapper",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797626453.4232998,
+"full": "trailofbits/mcp-context-protector",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-04-14T12:07:30Z",
+"stack": [
+"Python",
+"Make"
+],
+"stars": 228,
+"topics": [],
+"url": "https://github.com/trailofbits/mcp-context-protector"
+},
 "tranduc123work/crawlharbor-apify": {
 "archived": false,
 "branch": "main",
@@ -24186,6 +24242,46 @@
 "topics": [],
 "url": "https://github.com/yezk-code/wipecode"
 },
+"yibai2175-ai/actionbridge-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"node bin/actionbridge-lint.mjs --self-test",
+"node lib/latex-audit.mjs --self-test",
+"node bin/actionbridge-lint.mjs ./your-gpt-openapi.json --title \"My Assistant\" --export-dir ./out-bundle",
+"cp firebase-applet-config.example.json firebase-applet-config.json",
+"npm run build   # Bundles src/client.js -> public/client.bundle.js via Bun",
+"npm run lint    # Runs node bin/actionbridge-lint.mjs --self-test",
+"npm start       # Starts Express server (127.0.0.1:8080 locally, 0.0.0.0:$PORT on Cloud Run)"
+],
+"description": "Migrate retired Custom GPT Actions & Gemini Gems to OAuth 2.1 Remote MCP Servers, SKILL.md & BYOK Portals",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797626453.385075,
+"full": "yibai2175-ai/actionbridge-mcp",
+"homepage": "https://actionbridge-mcp-hf3mflzhvq-de.a.run.app",
+"language": "JavaScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-18T20:15:07Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude",
+"cloudflare-workers",
+"custom-gpt",
+"gemini",
+"mcp",
+"model-context-protocol",
+"oauth2"
+],
+"url": "https://github.com/yibai2175-ai/actionbridge-mcp"
+},
 "yjid/kensaku": {
 "archived": false,
 "branch": "master",
@@ -24745,6 +24841,41 @@
 "github-pages"
 ],
 "url": "https://github.com/ZSeven-W/dsh-game-studio"
+},
+"zsky-ai/skills": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Free ZSky account works: make images and short videos with sound from Claude Code and Codex. Product photos, thumbnails, ad sets and clips.",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1797626453.440339,
+"full": "zsky-ai/skills",
+"homepage": "https://zsky.ai/mcp-setup",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-10T23:01:10Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [
+"ai",
+"ai-art",
+"ai-art-generator",
+"ai-image-generator",
+"ai-video-generator",
+"artificial-intelligence",
+"ci-cd",
+"creative-ai"
+],
+"url": "https://github.com/zsky-ai/skills"
 },
 "zzunkie/yardlet": {
 "archived": false,
