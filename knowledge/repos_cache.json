@@ -294,7 +294,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000746.6220014,
+"fetched": 1797611002.6647942,
 "full": "nodebudget/nodebudget-vps-bench",
 "homepage": "https://nodebudget.dev/benchmarks/",
 "language": "Python",
@@ -328,7 +328,7 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797000747.6248574,
+"fetched": 1797611001.6507647,
 "full": "aairom/devcontainer-agentharness",
 "homepage": "",
 "language": "Python",
@@ -338,7 +338,7 @@
 "stack": [
 "Python"
 ],
-"stars": 0,
+"stars": 1,
 "topics": [],
 "url": "https://github.com/aairom/devcontainer-agentharness"
 },
@@ -1011,7 +1011,7 @@
 "archived": false,
 "branch": "main",
 "commands": [],
-"description": "The self-managing agent platform",
+"description": "The proactive agent platform",
 "env": [],
 "envfile": "",
 "fallback": [
@@ -1019,17 +1019,17 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1797000747.5295024,
+"fetched": 1797611000.9052794,
 "full": "agno-agi/agno",
 "homepage": "https://docs.agno.com",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-11T14:31:33Z",
+"pushed": "2026-12-18T12:42:03Z",
 "stack": [
 "Python"
 ],
-"stars": 43465,
+"stars": 43549,
 "topics": [
 "agents",
 "ai",
@@ -1278,6 +1278,10 @@
 ],
 "url": "https://github.com/aindeev/agent-chrome-relay"
 },
+"airgap-mcp/airgap-mcp": {
+"fetched": 1797611000.5083077,
+"ok": false
+},
 "aisecurityconsortium/aigoat": {
 "archived": false,
 "branch": "main",
@@ -1317,6 +1321,46 @@
 "llm-attacks"
 ],
 "url": "https://github.com/AISecurityConsortium/AIGoat"
+},
+"aivanelabs/ai-rpa": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add aivanelabs/ai-rpa -g -a codex -s record-replay computer-automation",
+"npx skills add aivanelabs/ai-rpa --skill computer-automation",
+"claude plugin marketplace add aivanelabs/ai-rpa",
+"claude plugin install aivane@aivane",
+"uv tool install aivane-agent-android",
+"npx skills add aivanelabs/ai-rpa --skill agent-android",
+"python -m pip install \"aivane-template-linter>=0.1.2\"",
+"python -m pip install pytest -e clients/python -e clients/template-linter"
+],
+"description": "Record & Replay for AI agents: record a browser or desktop task once, let Claude Code, Codex or Cursor replay it. RPA skills + MCP.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797611001.77949,
+"full": "aivanelabs/ai-rpa",
+"homepage": "https://aivane.net/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-16T08:37:19Z",
+"stack": [
+"Python"
+],
+"stars": 14,
+"topics": [
+"agent-skills",
+"ai-agent",
+"ai-rpa",
+"android-automation",
+"browser-automation",
+"claude-code",
+"claude-code-plugin",
+"codex"
+],
+"url": "https://github.com/aivanelabs/ai-rpa"
 },
 "akarpetc/agentic-sdd-flow": {
 "archived": false,
@@ -2196,18 +2240,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000748.1060314,
+"fetched": 1797611000.1083274,
 "full": "AntonioCardenas/unmistakable",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-11T04:33:18Z",
+"pushed": "2026-12-11T16:09:11Z",
 "stack": [
 "Node.js",
 "Python"
 ],
-"stars": 6,
+"stars": 8,
 "topics": [
 "agent-skills",
 "ai",
@@ -2257,18 +2301,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000745.795694,
+"fetched": 1797611001.2621377,
 "full": "apoorvdarshan/dot-bridge",
 "homepage": "",
-"language": "Swift",
+"language": "JavaScript",
 "license": null,
 "ok": true,
-"pushed": "2026-11-27T01:08:16Z",
+"pushed": "2026-12-17T07:57:36Z",
 "stack": [
-"Node.js",
-"Swift"
+"Node.js"
 ],
-"stars": 0,
+"stars": 1,
 "topics": [
 "chatgpt",
 "chatgpt-dots",
@@ -3034,19 +3077,19 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797000746.4410448,
+"fetched": 1797611003.1404212,
 "full": "basicmachines-co/basic-memory",
 "homepage": "https://basicmemory.com",
 "language": "Python",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-11T14:40:38Z",
+"pushed": "2026-12-18T05:09:44Z",
 "stack": [
 "Python",
 "Docker",
 "Docker Compose"
 ],
-"stars": 4910,
+"stars": 5010,
 "topics": [
 "ai",
 "claude",
@@ -3273,7 +3316,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000747.1527352,
+"fetched": 1797611000.0440114,
 "full": "bogdanvelesca/bridgebell-relay",
 "homepage": "https://bridgebell.app",
 "language": "JavaScript",
@@ -4842,7 +4885,7 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1797000746.420889,
+"fetched": 1797611001.2487228,
 "full": "cpldcpu/TouchSynth",
 "homepage": "",
 "language": "Python",
@@ -4852,7 +4895,7 @@
 "stack": [
 "Python"
 ],
-"stars": 7,
+"stars": 10,
 "topics": [],
 "url": "https://github.com/cpldcpu/TouchSynth"
 },
@@ -5137,6 +5180,50 @@
 "mcp"
 ],
 "url": "https://github.com/dalby-md/OKF-Todo"
+},
+"danieloza/mcp-security-gateway": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m venv .venv",
+"python -m pip install -e \".[dev]\"",
+"python -m uvicorn mcp_security_gateway.main:app --reload --host 127.0.0.1 --port 8000",
+"docker compose config --quiet",
+"docker compose up --build",
+"claude mcp add --transport http mcp-security-gateway http://127.0.0.1:8000/mcp \\",
+"python examples/poisoned_server.py        # a deliberately malicious server on :8100",
+"python -m uvicorn mcp_security_gateway.main:app --port 8000",
+"docker build -f deploy/demo/Dockerfile -t mcp-security-gateway-sandbox .",
+"docker run --rm -p 127.0.0.1:8010:8000 mcp-security-gateway-sandbox"
+],
+"description": "Security gateway for AI agents using MCP: pins tool manifests, enforces policy before execution, binds human approval to the exact payload, and records tamper-evident evidence. FastAPI, MCP 2025-11-25.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797611003.4949033,
+"full": "danieloza/mcp-security-gateway",
+"homepage": "https://mcp-security-gateway-sandbox.onrender.com",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T11:12:52Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose"
+],
+"stars": 2,
+"topics": [
+"agentic-ai",
+"ai-agents",
+"ai-governance",
+"ai-security",
+"audit-trail",
+"fastapi",
+"human-in-the-loop",
+"llm-security"
+],
+"url": "https://github.com/danieloza/mcp-security-gateway"
 },
 "danielwh2/sprite-stacking": {
 "archived": false,
@@ -5503,6 +5590,45 @@
 ],
 "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
 },
+"deadinternetstudios/unslop-godot": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node skills/unslop-godot/scripts/unslop.mjs fix examples/store-review --only K007 --tier review --dry-run",
+"node skills/unslop-godot/scripts/unslop.mjs fix examples/slop-arena --only L010 --tier review --dry-run",
+"node ../unslop-godot/skills/unslop-godot/scripts/unslop.mjs init --copy --codex --workspace .",
+"node skills/unslop-godot/scripts/unslop.mjs scan examples/slop-arena --short",
+"node skills/unslop-godot/scripts/unslop.mjs fix examples/slop-arena --only R005 --tier review --dry-run",
+"node skills/unslop-godot/scripts/unslop.mjs probe tests/fixtures/probe/lab --godot 4.8",
+"node ../unslop-godot/skills/unslop-godot/scripts/unslop.mjs upgrade --to 4.8"
+],
+"description": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797610999.2681372,
+"full": "DeadInternetStudios/unslop-godot",
+"homepage": "https://deadinternet.com/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-16T21:47:00Z",
+"stack": [
+"Node.js"
+],
+"stars": 888,
+"topics": [
+"agent-skills",
+"ai-agent-skills",
+"ai-code-review",
+"claude-code-skill",
+"code-review",
+"codex-skill",
+"cursor-ai",
+"debugging"
+],
+"url": "https://github.com/DeadInternetStudios/unslop-godot"
+},
 "deepg16/klamingo-mcp": {
 "archived": false,
 "branch": "main",
@@ -5817,7 +5943,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000745.8594744,
+"fetched": 1797611000.728116,
 "full": "Dima120596/1C_ZIP",
 "homepage": "",
 "language": null,
@@ -7183,6 +7309,44 @@
 ],
 "url": "https://github.com/firecrawl/firecrawl-mcp-server"
 },
+"first-fluke/oh-my-agent": {
+"archived": false,
+"branch": "main",
+"commands": [
+"irm https://raw.githubusercontent.com/first-fluke/oh-my-agent/main/cli/install.ps1 | iex",
+"curl -fsSL https://raw.githubusercontent.com/first-fluke/oh-my-agent/main/cli/install.sh | bash",
+"bun install --global oh-my-agent",
+"gh api --method PUT /user/starred/first-fluke/oh-my-agent"
+],
+"description": "Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. Load one skill or install domain presets, project hooks and parallel workflows with test gates.",
+"env": [
+"FREELLM_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797610999.3192413,
+"full": "first-fluke/oh-my-agent",
+"homepage": "https://firstfluke.com/oh-my-agent/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T15:30:42Z",
+"stack": [
+"Node.js"
+],
+"stars": 1518,
+"topics": [
+"agent-harness",
+"agent-orchestration",
+"agent-skills",
+"ai-agents",
+"antigravity",
+"claude-code",
+"claude-code-hooks",
+"cli"
+],
+"url": "https://github.com/first-fluke/oh-my-agent"
+},
 "fission-ai/openspec": {
 "archived": false,
 "branch": "main",
@@ -7400,7 +7564,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000746.9918776,
+"fetched": 1797611000.2768703,
 "full": "founden-bot/almighty-blender-workflow",
 "homepage": "https://almighty.you/guides/import-glb-fbx-blender",
 "language": "Python",
@@ -8047,6 +8211,31 @@
 "python"
 ],
 "url": "https://github.com/GeminiGeorge22/agent-arena-sdk"
+},
+"gerard-yun/apify_project": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797611001.6307669,
+"full": "Gerard-yun/Apify_project",
+"homepage": "",
+"language": "JavaScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-18T15:53:37Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Gerard-yun/Apify_project"
 },
 "gewumind/gewumind-boot": {
 "archived": false,
@@ -10262,7 +10451,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000745.8228366,
+"fetched": 1797610999.5694168,
 "full": "JohnWayneeee/free-seo-mcp",
 "homepage": "",
 "language": "Python",
@@ -10337,7 +10526,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797000747.1394217,
+"fetched": 1797611000.3194413,
 "full": "Joselier3/kapso-python",
 "homepage": "https://pypi.org/project/kapso-python/",
 "language": "Python",
@@ -11463,6 +11652,41 @@
 ],
 "url": "https://github.com/kukemc/bili-cli"
 },
+"lancasteragentic/universalmcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Universal MCP — Connect ChatGPT, Claude, Gemini, Copilot & any AI to 100,000+ business software tools. Free for everyday apps · 14-day free trial on ERPs & enterprise systems. Per-user permissions & zero stored records.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797611000.1789541,
+"full": "LancasterAgentic/universalmcp",
+"homepage": "https://universalmcp.app",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-13T07:34:32Z",
+"stack": [
+"Docker",
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"ai-connectors",
+"awesome-mcp",
+"chatgpt",
+"chatgpt-mcp",
+"claude",
+"claude-code-mcp",
+"claude-mcp"
+],
+"url": "https://github.com/LancasterAgentic/universalmcp"
+},
 "langchain-ai/design-agent": {
 "archived": false,
 "branch": "main",
@@ -12259,7 +12483,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000747.7055871,
+"fetched": 1797611002.9536214,
 "full": "mailtd/mailtd-cli",
 "homepage": "https://mail.td",
 "language": "Go",
@@ -12446,20 +12670,20 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000748.3748,
+"fetched": 1797611002.6353922,
 "full": "maziyarpanahi/openmed",
 "homepage": "https://openmed.life/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-07T08:15:58Z",
+"pushed": "2026-12-16T21:01:50Z",
 "stack": [
 "Python",
 "Docker",
 "Docker Compose",
 "Make"
 ],
-"stars": 6200,
+"stars": 6265,
 "topics": [
 "android",
 "clinical-nlp",
@@ -13220,7 +13444,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000746.9623866,
+"fetched": 1797610999.388136,
 "full": "minia2auk/x402-check",
 "homepage": "",
 "language": "JavaScript",
@@ -15551,7 +15775,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000748.3504446,
+"fetched": 1797610999.9591289,
 "full": "OnlyWanggg/weiyi-ai-apify-starter",
 "homepage": "https://apify.com/weiyi-ai",
 "language": null,
@@ -16319,7 +16543,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000746.4849179,
+"fetched": 1797611002.4398794,
 "full": "parallel-ai-inc/google-ads-skills",
 "homepage": "https://www.withparallel.ai/skills",
 "language": "Python",
@@ -16341,6 +16565,42 @@
 "gemini-cli-extension"
 ],
 "url": "https://github.com/parallel-ai-inc/google-ads-skills"
+},
+"paraphern/rugsnare": {
+"archived": false,
+"branch": "main",
+"commands": [
+"brew install paraphern/rugsnare/rugsnare",
+"npx --yes rugsnare@1.8.0 scan --config .mcp.json",
+"npx --yes rugsnare@1.8.0 diff --config .mcp.json",
+"npm pack rugsnare@1.8.0"
+],
+"description": "See what changed in an MCP server before you upgrade. RugSnare compares tool names, descriptions and schemas, and can fail CI on drift.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797611000.866173,
+"full": "Paraphern/rugsnare",
+"homepage": "https://rugsnare.com",
+"language": "JavaScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-18T14:42:27Z",
+"stack": [
+"Node.js"
+],
+"stars": 6,
+"topics": [
+"ai-agents",
+"audit",
+"canary",
+"ci",
+"devsecops",
+"devtools",
+"integrity",
+"mcp"
+],
+"url": "https://github.com/Paraphern/rugsnare"
 },
 "parcha-ai/agentrun": {
 "archived": false,
@@ -16366,18 +16626,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000746.4545288,
+"fetched": 1797611002.0545566,
 "full": "Parcha-ai/agentrun",
 "homepage": "https://agentrun.ai",
 "language": "JavaScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-11T14:52:14Z",
+"pushed": "2026-12-18T16:21:00Z",
 "stack": [
 "Node.js",
 "Docker Compose"
 ],
-"stars": 1390,
+"stars": 1410,
 "topics": [],
 "url": "https://github.com/Parcha-ai/agentrun"
 },
@@ -16891,13 +17151,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000748.3280418,
+"fetched": 1797611002.6975853,
 "full": "plainrouter/meta-ads-mcp-benchmarks",
 "homepage": "https://plainrouter.com/library/meta-ads-mcp-options",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-02T11:18:10Z",
+"pushed": "2026-12-14T15:40:41Z",
 "stack": [
 "Node.js"
 ],
@@ -17484,6 +17744,38 @@
 "topics": [],
 "url": "https://github.com/qq136692547-cmyk/geo-score"
 },
+"quickads-ai/quickads-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http --scope user quickads https://api.brandbooster.ai/mcp-quickads",
+"claude mcp add --transport http --scope user quickads-discover https://api.brandbooster.ai/mcp-discover"
+],
+"description": "Documentation for the QuickAds remote MCP servers (ad research + image and video ads).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797611001.5284057,
+"full": "quickads-ai/quickads-mcp",
+"homepage": "https://www.quickads.ai/mcp",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-18T15:32:19Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ad-research",
+"ad-spy",
+"claude-code-plugin",
+"codex-plugin",
+"competitor-analysis",
+"gemini-cli-extension",
+"marketing",
+"mcp"
+],
+"url": "https://github.com/quickads-ai/quickads-mcp"
+},
 "quickstackmedia/ai-agent-vps-blueprints": {
 "archived": false,
 "branch": "main",
@@ -17523,7 +17815,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000745.7893534,
+"fetched": 1797611002.2021654,
 "full": "QwenLM/Qwen3-TTS",
 "homepage": "",
 "language": "Python",
@@ -17533,7 +17825,7 @@
 "stack": [
 "Python"
 ],
-"stars": 15034,
+"stars": 15189,
 "topics": [],
 "url": "https://github.com/QwenLM/Qwen3-TTS"
 },
@@ -18847,19 +19139,19 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000747.1160312,
+"fetched": 1797611000.62297,
 "full": "seeARMS/keystone",
 "homepage": "https://keystone.armstr.ng",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-11T04:14:53Z",
+"pushed": "2026-12-17T23:12:56Z",
 "stack": [
 "Python",
 "Docker",
 "Docker Compose"
 ],
-"stars": 1462,
+"stars": 1593,
 "topics": [
 "ai-key",
 "ai-port",
@@ -21103,7 +21395,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000748.2920437,
+"fetched": 1797611003.404451,
 "full": "tidybytetools/agent-cost-saver",
 "homepage": "https://tidybytetools.com/tools/agent-cost-saver/",
 "language": "Python",
@@ -21213,13 +21505,13 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797000747.7776332,
+"fetched": 1797611001.9270113,
 "full": "todoist/todoist-mcp",
 "homepage": "",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-11T14:08:34Z",
+"pushed": "2026-12-18T15:09:31Z",
 "stack": [
 "Node.js"
 ],
@@ -21631,13 +21923,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000745.9080877,
+"fetched": 1797610999.3339875,
 "full": "tym83/claude-dashboard",
 "homepage": "",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-10T14:52:03Z",
+"pushed": "2026-12-16T22:44:45Z",
 "stack": [
 "Python"
 ],
@@ -22688,6 +22980,44 @@
 ],
 "url": "https://github.com/wangzan101/Mika"
 },
+"warifudev/nanovec-code-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y nanovec-mcp@stable setup",
+"npx -y nanovec-mcp@stable setup --client antigravity",
+"npx -y nanovec-mcp@stable --dry-run --root .",
+"npx -y nanovec-mcp@stable stats",
+"claude mcp add nanovec-code -- npx -y nanovec-mcp@stable --root .",
+"npx -y nanovec-mcp@stable init-rules"
+],
+"description": "Cut AI coding search tokens by 82% — 13 programming languages & multilingual code search / edit-impact MCP (0 npm deps, Zero-Disk, 100 free calls/mo without signup).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797611002.809804,
+"full": "warifudev/nanovec-code-mcp",
+"homepage": "https://nanovec.dev",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T13:32:46Z",
+"stack": [
+"Node.js"
+],
+"stars": 3,
+"topics": [
+"antigravity",
+"claude-code",
+"code-search",
+"codex",
+"cursor",
+"developer-tools",
+"golang",
+"mcp"
+],
+"url": "https://github.com/warifudev/nanovec-code-mcp"
+},
 "wasabihu/claimcite": {
 "archived": false,
 "branch": "main",
@@ -23561,6 +23891,31 @@
 "topics": [],
 "url": "https://github.com/x402-foundation/x402"
 },
+"xcode-nlp/kodaplugins": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Каталог плагинов для Koda Desktop",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797611000.9825482,
+"full": "XCode-NLP/KodaPlugins",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T14:48:25Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/XCode-NLP/KodaPlugins"
+},
 "xgbtxy/ap": {
 "archived": false,
 "branch": "main",
@@ -24068,22 +24423,22 @@
 "branch": "main",
 "commands": [
 "curl -sG \"https://website-contacts-socials-pricing-llm-brief-api.p.rapidapi.com/enrich\" \\",
-"npx -y github:yun87457-web/website-contacts-pricing-mcp"
+"npx -y sitebrief-website-contacts-pricing-mcp"
 ],
-"description": "Website Contact Scraper (Emails, Phones, 12+ Socials), SaaS Pricing Tiers, DNS MX/SPF & /llms.txt Markdown Brief API + MCP Server",
+"description": "Browserless Go MCP server for MX-checked emails, Cloudflare decoded emails, contact forms, socials, SaaS pricing, and /llms.txt briefs.",
 "env": [
 "APIFY_TOKEN",
 "RAPIDAPI_KEY"
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000748.2511146,
+"fetched": 1797610999.5213063,
 "full": "yun87457-web/website-contacts-pricing-mcp",
 "homepage": "https://yun87457-web.github.io/website-contacts-pricing-mcp/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-02T00:11:07Z",
+"pushed": "2026-12-14T01:35:03Z",
 "stack": [
 "Node.js"
 ],
