@@ -552,6 +552,42 @@
 ],
 "url": "https://github.com/abgitdev/LLMmini"
 },
+"abhi12337/airr-reality-check": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node bin/local-run.js test/fixtures/fail-claude-deleted-tests            # prints the PR comment",
+"node bin/local-run.js my-pr/ --json evidence.json --fail-on review       # your own saved PR",
+"npm test                 # node:test, no dependencies",
+"npm run examples         # regenerate docs/examples/*.md from the fixtures"
+],
+"description": "AI agents say 'done'. Reality Check shows what actually happened: deleted or weakened tests, false 'tests pass' claims, retired AI model IDs.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797570145.1595623,
+"full": "abhi12337/airr-reality-check",
+"homepage": "https://aireviewready.in/reality-check/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T20:42:49Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"ai-coding-agents",
+"ai-safety",
+"claude-code",
+"code-review",
+"continuous-integration",
+"cursor",
+"devin"
+],
+"url": "https://github.com/abhi12337/airr-reality-check"
+},
 "abmserrut/thinkit-saas": {
 "archived": false,
 "branch": "main",
@@ -4440,6 +4476,41 @@
 "self-hosted"
 ],
 "url": "https://github.com/cloudmail-hq/cloudmail"
+},
+"cloudsketchai/cloudsketch-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add cloudsketch-ai -e CLOUDSKETCH_API_TOKEN=csk_your_token -- npx -y cloudsketch-mcp"
+],
+"description": "Generate C4, cloud, ERD and UML diagrams from Claude, Cursor and VS Code",
+"env": [
+"CLOUDSKETCH_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797570145.1333299,
+"full": "cloudsketchai/cloudsketch-mcp",
+"homepage": "https://cloudsketchai.com/mcp",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T03:48:38Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"architecture",
+"c4-model",
+"claude",
+"cursor",
+"diagrams",
+"mcp",
+"mcp-server",
+"mermaid"
+],
+"url": "https://github.com/cloudsketchai/cloudsketch-mcp"
 },
 "cloveric/tarobird": {
 "archived": false,
@@ -10160,6 +10231,39 @@
 ],
 "url": "https://github.com/JohnWayneeee/free-seo-mcp"
 },
+"joinwell52-ai/instant-page-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g instant-page-mcp@0.8.3"
+],
+"description": "即页（IPM）· 数字员工的声明式出页 MCP。带着业务上下文出页，办完回到原任务。 Local MCP for task-specific forms, reviews, approvals, and registers.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797570145.1526332,
+"full": "joinwell52-AI/instant-page-mcp",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-09T05:58:32Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [
+"ai-agents",
+"codex",
+"declarative-ui",
+"erp",
+"form-builder",
+"human-in-the-loop",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/joinwell52-AI/instant-page-mcp"
+},
 "joselier3/kapso-python": {
 "archived": false,
 "branch": "main",
@@ -12895,6 +12999,40 @@
 "codex"
 ],
 "url": "https://github.com/microsoft/TokenEconomizer"
+},
+"microsoftdocs/mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx @microsoft/learn-cli search \"azure functions timeout\"",
+"npm install -g @microsoft/learn-cli"
+],
+"description": "Official Microsoft Learn MCP Server and CLI tool – powering LLMs and AI agents with real-time, trusted Microsoft docs & code samples.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797570145.1389532,
+"full": "MicrosoftDocs/mcp",
+"homepage": "https://learn.microsoft.com",
+"language": "TypeScript",
+"license": "CC-BY-4.0",
+"ok": true,
+"pushed": "2026-12-17T01:36:58Z",
+"stack": [
+"Node.js"
+],
+"stars": 2054,
+"topics": [
+"ai",
+"ai-agents",
+"cli",
+"copilot",
+"documentation",
+"learn-cli",
+"llm",
+"mcp"
+],
+"url": "https://github.com/MicrosoftDocs/mcp"
 },
 "mikrozar-cell/storeintel-mcp": {
 "archived": false,
@@ -18479,6 +18617,46 @@
 ],
 "url": "https://github.com/sayomiyori/qwen4-35b-a3b-lab"
 },
+"scaleapi/ai4sci-benchmark-public": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uv tool install \"harbor[modal]\"   # or: pip install \"harbor[modal]\"",
+"uv tool install huggingface_hub   # or: pip install huggingface_hub",
+"hf auth login",
+"hf download ScaleAI/AI4SCI-bench --repo-type dataset --local-dir .",
+"python3 tools/fetch_inputs.py --all          # or name tasks: python3 tools/fetch_inputs.py heat-mortality-transfer-diagnosis",
+"export ANTHROPIC_API_KEY=...",
+"export OPENAI_API_KEY=..."
+],
+"description": "Developed by Scale Labs, AI4Sci-Bench contains 100 research tasks contributed by collaborators from over 10 universities, institutions, and national labs. Each task asks an AI agent to take raw scientific data and produce a result that a domain expert accepts. The benchmark runs on Harbor; the sealed grading files are gated on Hugging Face.",
+"env": [
+"ANTHROPIC_API_KEY",
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797570145.1201122,
+"full": "scaleapi/ai4sci-benchmark-public",
+"homepage": "https://labs.scale.com/ai4science",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-18T03:23:43Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"ai4science",
+"benchmark",
+"evaluation-framework",
+"harbor",
+"llm-evaluation"
+],
+"url": "https://github.com/scaleapi/ai4sci-benchmark-public"
+},
 "scrossen/agent-crystals": {
 "archived": false,
 "branch": "main",
@@ -19778,6 +19956,47 @@
 "firecrawl"
 ],
 "url": "https://github.com/SuberisDiash/shopintel"
+},
+"sucukdeluxe/tabgecko-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y github:Sucukdeluxe/tabgecko-mcp mcp",
+"claude mcp add --transport http tabgecko http://127.0.0.1:47300/mcp \\",
+"claude mcp add tabgecko -e ADBR_API_TOKEN=YOUR_TABGECKO_TOKEN -e ADBR_MCP_URL=http://127.0.0.1:47300/mcp -- node /path/to/tabgecko.mjs mcp",
+"export ADBR_API_TOKEN=\"YOUR_TABGECKO_TOKEN\"",
+"node tabgecko.mjs status",
+"node tabgecko.mjs profiles --limit 50",
+"node tabgecko.mjs start <PROFILE_ID>",
+"node tabgecko.mjs stop <PROFILE_ID>",
+"node tabgecko.mjs request GET /api/v1/runtime"
+],
+"description": "Official MCP stdio bridge, SKILL.md, Playwright/n8n examples, and client configs for TabGecko Anti-Detect Browser (391 MCP tools)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797570145.153209,
+"full": "Sucukdeluxe/tabgecko-mcp",
+"homepage": "https://tabgecko.com",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T03:24:13Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"anti-detect-browser",
+"browser-automation",
+"chrome-devtools",
+"chromium",
+"claude",
+"codex",
+"cursor",
+"firefox"
+],
+"url": "https://github.com/Sucukdeluxe/tabgecko-mcp"
 },
 "superhq-ai/shuru": {
 "archived": false,
