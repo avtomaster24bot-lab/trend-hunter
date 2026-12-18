@@ -186,17 +186,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796941580.1857243,
+"fetched": 1797557654.3950546,
 "full": "51bodila/all-uncensored-ai",
 "homepage": "https://0xcodila.com/uncensored-ai/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-10T22:25:38Z",
+"pushed": "2026-12-17T15:14:11Z",
 "stack": [
 "Python"
 ],
-"stars": 587,
+"stars": 7447,
 "topics": [
 "abliterated",
 "cli",
@@ -2547,6 +2547,47 @@
 "topics": [],
 "url": "https://github.com/asappresearch/abcd"
 },
+"atr-one/agent-injection-bench": {
+"archived": false,
+"branch": "master",
+"commands": [
+"python -m spde.build                                   # rebuild data/spde.jsonl (deterministic)",
+"python -m pytest -q tests                              # 6 tests",
+"python -m spde.run --model mock:flag_comply --subset pilot --defense none",
+"python -m spde.report --include-mock",
+"python -m spde.run --model gpt-4.1-mini --subset pilot --defense none,warning,spotlight \\",
+"export OPENAI_API_KEY=...",
+"python -m spde.run --model gpt-4.1-mini --subset pilot --defense none,warning,spotlight",
+"python -m spde.report"
+],
+"description": "SPDE: Same Payload, Different Envelope - a controlled benchmark of prompt injection through tool outputs (web, search, email, files, JSON APIs, MCP, tickets) in LLM agents",
+"env": [
+"OPENAI_API_KEY",
+"OPENROUTER_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797557654.4371254,
+"full": "atr-one/agent-injection-bench",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T01:04:00Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [
+"ai-safety",
+"benchmark",
+"llm-agents",
+"llm-security",
+"mcp",
+"prompt-injection"
+],
+"url": "https://github.com/atr-one/agent-injection-bench"
+},
 "attiqkhan/skillops-eval": {
 "archived": false,
 "branch": "main",
@@ -2893,6 +2934,49 @@
 ],
 "url": "https://github.com/Balanov/uncut"
 },
+"ballostark-wq/peppol-xrechnung-ubl-toolkit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx --yes github:ballostark-wq/peppol-xrechnung-ubl-toolkit --selftest",
+"pip install git+https://github.com/ballostark-wq/peppol-xrechnung-ubl-toolkit.git",
+"python3 peppol_toolkit.py --selftest",
+"node bin/invoicespec.mjs --selftest",
+"python3 peppol_toolkit.py compile fixtures/xrechnung-de-2027.json -o /tmp/invoice.xml",
+"python3 peppol_toolkit.py compile fixtures/peppol-bis3-reverse-charge-ae.json -o /tmp/peppol-ae.xml",
+"python3 peppol_toolkit.py validate fixtures/xrechnung-de-sample.xml --strict-leitweg",
+"node bin/invoicespec.mjs validate fixtures/xrechnung-de-sample.xml --json",
+"python3 peppol_toolkit.py check-id leitweg 04011000-12345-25",
+"python3 peppol_toolkit.py check-id kbo0208 0403170701"
+],
+"description": "Zero-dependency offline CEN EN 16931, Peppol BIS Billing 3.0 & German XRechnung 3.0.2 validator and JSON-to-UBL 2.1 XML compiler (Python 3 & Node.js stdlib).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797557654.4622536,
+"full": "ballostark-wq/peppol-xrechnung-ubl-toolkit",
+"homepage": "https://invoicespec.app",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T21:34:43Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"cii",
+"e-invoice",
+"e-invoicing",
+"en16931",
+"eu-vat",
+"finance",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/ballostark-wq/peppol-xrechnung-ubl-toolkit"
+},
 "basicmachines-co/basic-memory": {
 "archived": false,
 "branch": "main",
@@ -2965,6 +3049,36 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/bbird923/ats-multi-board-jobs-scraper"
+},
+"bede328/longtail-scout": {
+"archived": false,
+"branch": "master",
+"commands": [
+"node server.js                      # web UI → http://localhost:8787",
+"node server.js scout                # JSON brief: 40 pools screened, PASS/WATCH/AVOID",
+"node server.js memo <token-address> # grounded memo for one Solana token",
+"node test/score.test.js             # scoring tests",
+"cp .env.example .env   # set COINGECKO_API_KEY, then:"
+],
+"description": "Solana token due-diligence agent powered by CoinGecko API — Superteam x CoinGecko Long Tail hackathon (AI Agents track)",
+"env": [
+"COINGECKO_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797557654.9713264,
+"full": "bede328/longtail-scout",
+"homepage": "",
+"language": "JavaScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-13T02:17:02Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/bede328/longtail-scout"
 },
 "beskvladimir-create/askbase": {
 "archived": false,
@@ -3957,6 +4071,28 @@
 "petrovich"
 ],
 "url": "https://github.com/chelslava/MIA-Padezh"
+},
+"chinamodelwire/china-model-router": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add chinamodelwire/china-model-router"
+],
+"description": "Free agent skill pick Chinese LLM API",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797557655.0753014,
+"full": "chinamodelwire/china-model-router",
+"homepage": "",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-16T01:14:59Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/chinamodelwire/china-model-router"
 },
 "chowyu12/aiclaw": {
 "archived": false,
@@ -5206,7 +5342,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796941580.327855,
+"fetched": 1797557655.020658,
 "full": "dazevich/go-hybrid-rag",
 "homepage": "",
 "language": "Go",
@@ -6567,15 +6703,15 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796941580.2249446,
+"fetched": 1797557654.4887946,
 "full": "evgenyigumnov/freehand-subagents",
 "homepage": "",
-"language": null,
+"language": "Shell",
 "license": null,
 "ok": true,
-"pushed": "2026-12-10T17:09:19Z",
+"pushed": "2026-12-11T10:54:27Z",
 "stack": [],
-"stars": 0,
+"stars": 3,
 "topics": [],
 "url": "https://github.com/evgenyigumnov/freehand-subagents"
 },
@@ -7471,6 +7607,59 @@
 "web-scraping"
 ],
 "url": "https://github.com/furkanorbeyi/mcp-n8n-us-treasury-fx-rates"
+},
+"future-agi/omega": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm i -g @future-agi/omega",
+"brew install future-agi/tap/omega",
+"npx @future-agi/omega --version",
+"npm install @future-agi/omega-core @future-agi/omega-sdk @future-agi/omega-memory",
+"pip install omega-client",
+"docker pull ghcr.io/future-agi/omega-server:1.5.0   # ghcr.io/future-agi/omega-*",
+"sh -eu -c 'f=$(mktemp); trap \"rm -f \\\"$f\\\"\" EXIT; curl -fsSL https://raw.githubusercontent.com/future-agi/omega/main/scripts/install-remote.sh -o \"$f\" && sh \"$f\" --github'",
+"cd app && npm install",
+"cp .env.example .env                                   # add your vendor key",
+"docker compose exec omega-studio cat /data/serve-token # Studio bearer token for :4110 (created on startup)"
+],
+"description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+"env": [
+"ANTHROPIC_API_KEY",
+"DEEPSEEK_API_KEY",
+"FI_API_KEY",
+"GEMINI_API_KEY",
+"GROQ_API_KEY",
+"MISTRAL_API_KEY",
+"OMEGA_TOKEN",
+"OPENAI_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797557655.4659848,
+"full": "future-agi/omega",
+"homepage": "https://futureagi.com",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-18T01:29:31Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 1838,
+"topics": [
+"agent-framework",
+"ai-agents",
+"autonomous-agents",
+"mcp",
+"multi-agent",
+"open-source",
+"python",
+"typescript"
+],
+"url": "https://github.com/future-agi/omega"
 },
 "gabrielsdg/normstack-cli": {
 "archived": false,
@@ -8989,6 +9178,37 @@
 ],
 "url": "https://github.com/iflytek/astron-rpa"
 },
+"iflytek/astronclaw-tutorial": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm run docs:dev",
+"npm run docs:build"
+],
+"description": "Astron Harness Tutorial: illustrated guides to AStudio, Loomy and AstronClaw. Bilingual tutorials, official screenshots and upstream monitoring.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797557655.628941,
+"full": "iflytek/astron-harness-tutorial",
+"homepage": "https://astronclaw-tutorial.space/",
+"language": "JavaScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-17T11:57:56Z",
+"stack": [
+"Node.js"
+],
+"stars": 364,
+"topics": [
+"agent",
+"ai-agent",
+"iflytek-astron",
+"openclaw"
+],
+"url": "https://github.com/iflytek/astron-harness-tutorial"
+},
 "iflytek/ifly-skills": {
 "archived": false,
 "branch": "main",
@@ -9796,6 +10016,79 @@
 "stars": 191,
 "topics": [],
 "url": "https://github.com/jduncan-rva/skill-porter"
+},
+"joekurt120/claude-work-skills": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add joekurt120/claude-work-skills"
+],
+"description": "3 install-once Claude SKILL.md workflows for client proposals, call recaps, and pre-mortem checks (Starter Pack for The Claude Work & Business OS).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797557655.5320556,
+"full": "joekurt120/claude-work-skills",
+"homepage": "https://livefree1.gumroad.com/l/chpvtb?utm_source=github",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-10-30T23:16:45Z",
+"stack": [],
+"stars": 1,
+"topics": [
+"agent-skills",
+"claude",
+"claude-code",
+"claude-skills",
+"productivity",
+"skill-md",
+"solopreneur"
+],
+"url": "https://github.com/joekurt120/claude-work-skills"
+},
+"joenayer/computer-use-mini": {
+"archived": false,
+"branch": "main",
+"commands": [
+"brew install joenayer/tap/computer-use-mini",
+"curl -fsSL https://raw.githubusercontent.com/joenayer/computer-use-mini/main/scripts/install.sh | sh",
+"cargo build --release --locked",
+"bash scripts/check_guardrails.sh   # 39/39 codified guardrails",
+"make verify && make verify-win",
+"make test-ext                      # tests/ext_unit_tests.mjs (extension JS unit tests)",
+"make test-hostile-dom              # tests/hostile_dom_e2e.mjs (headless Chrome hostile-DOM E2E)",
+"cargo install mini-mcpd",
+"cargo binstall mini-mcpd",
+"nix run github:joenayer/computer-use-mini"
+],
+"description": "Give Gemini, ChatGPT, Claude, Cursor, or any MCP agent full Computer Use + Signed-In Chrome via one HTTPS URL — single safe Rust binary (8.6 MB Linux / 8.1 MB Windows, ~8 MB idle RAM, 21 tools, zero Docker)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797557655.0394912,
+"full": "joenayer/computer-use-mini",
+"homepage": "https://joenayer.github.io/computer-use-mini/",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T01:27:59Z",
+"stack": [
+"Rust",
+"Make"
+],
+"stars": 5,
+"topics": [
+"agentic-ai",
+"ai-agent",
+"automation",
+"browser-automation",
+"chatgpt",
+"chrome-extension",
+"claude",
+"claude-code"
+],
+"url": "https://github.com/joenayer/computer-use-mini"
 },
 "john201-del/phrasesplice": {
 "archived": false,
@@ -13023,6 +13316,31 @@
 "ui"
 ],
 "url": "https://github.com/modelcontextprotocol/ext-apps"
+},
+"modelcontextprotocol/ext-events": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Incubation space for the MCP Triggers & Events Working Group",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797557654.968369,
+"full": "modelcontextprotocol/ext-events",
+"homepage": "",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-11T11:02:30Z",
+"stack": [
+"Node.js"
+],
+"stars": 134,
+"topics": [],
+"url": "https://github.com/modelcontextprotocol/ext-events"
 },
 "modelcontextprotocol/ext-server-card": {
 "archived": false,
@@ -17160,6 +17478,40 @@
 ],
 "url": "https://github.com/ranausmanai/contentroof-mcp"
 },
+"rapumatra-code/tailscope": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 -m tailscope demo",
+"python3 -m tailscope report JUP",
+"python3 -m tailscope report raydium",
+"python3 -m tailscope report JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+"python3 -m tailscope watch JUP RAY BONK --threshold 8 --interval 300",
+"python3 -m tailscope serve --port 8765",
+"python3 -m unittest discover -s tests -v",
+"export COINGECKO_API_KEY=...   # Analyst/Pro plan key → pro-api.coingecko.com",
+"export SOLANA_RPC_URL=https://api.mainnet-beta.solana.com"
+],
+"description": "",
+"env": [
+"COINGECKO_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797557654.493884,
+"full": "rapumatra-code/tailscope",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-07T13:38:19Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/rapumatra-code/tailscope"
+},
 "rayyer220/copyhold": {
 "archived": false,
 "branch": "main",
@@ -19371,7 +19723,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1796941580.4037423,
+"fetched": 1797557654.9234798,
 "full": "Strive-Task/n8n-nodes-kanbano",
 "homepage": "",
 "language": "TypeScript",
@@ -23096,6 +23448,42 @@
 "stars": 26,
 "topics": [],
 "url": "https://github.com/yossielimelech/BGSimulator"
+},
+"youichi-uda/godot-mcp-pro": {
+"archived": false,
+"branch": "master",
+"commands": [
+"cd godot-mcp-pro/server",
+"npm ci",
+"npm run build",
+"node build/setup.js setup --project /path/to/your/game"
+],
+"description": "Let your AI assistant work in the Godot 4 editor: build scenes, write scripts, run and playtest the game. Free Edition with 63 MCP tools for Claude Code, Codex, Cursor and more; the full version ($15 once) has 207, with bug replay, tests and project analysis.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797557654.41067,
+"full": "youichi-uda/godot-mcp-pro",
+"homepage": "https://godot-mcp.abyo.net/",
+"language": "GDScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-18T00:46:04Z",
+"stack": [
+"GDScript"
+],
+"stars": 657,
+"topics": [
+"ai",
+"ai-tools",
+"claude",
+"claude-code",
+"codex",
+"cursor",
+"game-development",
+"gamedev"
+],
+"url": "https://github.com/youichi-uda/godot-mcp-pro"
 },
 "ysunyang4/nexus": {
 "archived": false,
