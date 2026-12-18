@@ -6881,6 +6881,49 @@
 ],
 "url": "https://github.com/estimatorsuite/construction-calculators"
 },
+"evalvcr/evalvcr": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -D evalvcr @evalvcr/scorers",
+"cd evalvcr && pnpm install && pnpm build && pnpm demo",
+"npx evalvcr run ./evals --mode auto",
+"npx evalvcr run ./evals --mode strict --threshold 0.8 --fail-on error",
+"npx evalvcr serve --host 127.0.0.1 --port 4310",
+"pip install \"evalvcr[pytest]\"",
+"pip install evalvcr",
+"docker run --rm -v \"$(pwd):/workspace\" evalvcr/evalvcr:latest run ./evals --mode strict",
+"docker run --rm -v \"$(pwd):/workspace\" ghcr.io/evalvcr/evalvcr:latest run ./evals --mode strict",
+"python -m evalvcr run ./evals --mode strict"
+],
+"description": "Local-first AI-agent & MCP evaluation and deterministic VCR cassette testing suite (TypeScript + Python)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797630703.6495795,
+"full": "evalvcr/evalvcr",
+"homepage": "https://evalvcr.vercel.app",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T13:54:07Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 4,
+"topics": [
+"ai-agents",
+"ai-evals",
+"deterministic-testing",
+"evalite",
+"llm-evaluation",
+"llm-testing",
+"mcp",
+"model-context-protocol"
+],
+"url": "https://github.com/evalvcr/evalvcr"
+},
 "eventually-consistent-code-org/cairn2": {
 "archived": false,
 "branch": "main",
@@ -15263,6 +15306,45 @@
 "cursor"
 ],
 "url": "https://github.com/NSLSolver/NSLSolver-MCP"
+},
+"nvidia-nemo/guardrails": {
+"archived": false,
+"branch": "develop",
+"commands": [
+"pip install \"nemoguardrails[cel]\"",
+"python check_refund.py",
+"pip install nemoguardrails"
+],
+"description": "NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797630703.5740635,
+"full": "NVIDIA-NeMo/Guardrails",
+"homepage": "https://docs.nvidia.com/nemo/guardrails/latest/index.html",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-18T19:52:22Z",
+"stack": [
+"Python",
+"Node.js",
+"Docker",
+"Rust",
+"Make"
+],
+"stars": 7724,
+"topics": [
+"agents",
+"generative-ai",
+"guardrails",
+"llm-safety",
+"llm-security",
+"llms",
+"nvidia",
+"python"
+],
+"url": "https://github.com/NVIDIA-NeMo/Guardrails"
 },
 "nvidia/garak": {
 "archived": false,
@@ -24208,6 +24290,45 @@
 "stars": 896,
 "topics": [],
 "url": "https://github.com/yandex-cloud/k8s-csi-s3"
+},
+"yaogengzhu/manye-storyboard-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node bin/storyboard-kit.mjs lint examples/01-fridge-monster/storyboard.json",
+"node bin/storyboard-kit.mjs compile examples/01-fridge-monster/storyboard.json --style healing",
+"node bin/storyboard-kit.mjs compile examples/03-ancient-inn/storyboard.json --style gufeng --lang en --target midjourney",
+"node bin/storyboard-kit.mjs compile examples/01-fridge-monster/storyboard.json --style healing --lang en --target comfyui --out comfy.json",
+"node bin/storyboard-kit.mjs export examples/02-rainy-platform/storyboard.json --format md",
+"node bin/storyboard-kit.mjs export examples/02-rainy-platform/storyboard.json --format csv --out storyboard.csv",
+"node bin/storyboard-kit.mjs init ./my-chapter-01"
+],
+"description": "Open-source AI novel-to-comic 8-field storyboard spec, continuity linter CLI, prompt compiler, Agent Skill & live workbench｜漫页AI 开源漫画分镜体检与提示词编译工具包",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797630703.574469,
+"full": "yaogengzhu/manye-storyboard-kit",
+"homepage": "https://yaogengzhu.github.io/manye-storyboard-kit/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T21:47:37Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [
+"agent-skill",
+"ai-comics",
+"character-consistency",
+"comfyui",
+"comics",
+"creative-writing",
+"llm-prompts",
+"manga"
+],
+"url": "https://github.com/yaogengzhu/manye-storyboard-kit"
 },
 "yezk-code/wipecode": {
 "archived": false,
