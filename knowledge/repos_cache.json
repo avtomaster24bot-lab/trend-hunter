@@ -10074,7 +10074,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796968773.686489,
+"fetched": 1797582650.9829211,
 "full": "jduncan-rva/skill-porter",
 "homepage": "",
 "language": "JavaScript",
@@ -19717,7 +19717,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796968773.6514754,
+"fetched": 1797582650.940725,
 "full": "stimQQ/videotextremover-mcp",
 "homepage": "https://videotextremover.ai/mcp",
 "language": "TypeScript",
@@ -22683,6 +22683,43 @@
 "stars": 2,
 "topics": [],
 "url": "https://github.com/wayfarer6/RPA-SANDBOX-for-AI-Agent"
+},
+"web-casa/divemakeup": {
+"archived": false,
+"branch": "main",
+"commands": [
+"go build -o bin/ ./cmd/...",
+"make fuzz FUZZ_TIME=10s",
+"make bench",
+"make visual-offline"
+],
+"description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797582650.8379815,
+"full": "web-casa/divemakeup",
+"homepage": "https://dive.makeup",
+"language": "Go",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-18T06:23:57Z",
+"stack": [
+"Go",
+"Make"
+],
+"stars": 283,
+"topics": [
+"ai-agent",
+"byok",
+"computer-use",
+"computer-use-agent",
+"desktop-agent",
+"desktop-automation",
+"gemini-live",
+"linux"
+],
+"url": "https://github.com/web-casa/divemakeup"
 },
 "webinstudio-plugins/webin-agent-rules-guard": {
 "archived": false,
