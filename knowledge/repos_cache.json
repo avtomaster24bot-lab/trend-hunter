@@ -7732,6 +7732,40 @@
 ],
 "url": "https://github.com/future-agi/omega"
 },
+"gabrielanhaia/hexagonal-python-examples": {
+"archived": false,
+"branch": "main",
+"commands": [
+"docker compose run --rm roombook availability --room atlas --day 2026-12-01",
+"docker compose run --rm roombook hold --room atlas --member member-ada \\",
+"docker compose run --rm roombook expire-holds",
+"docker compose up roombook-api",
+"docker compose up roombook-consumer roombook-relay",
+"docker compose run --rm roombook-dev pytest                    # everything",
+"docker compose run --rm roombook-dev pytest -m \"not postgres\"  # no Docker needed",
+"docker compose run --rm roombook-dev mypy",
+"docker compose run --rm roombook-dev ruff check",
+"docker compose run --rm roombook-dev lint-imports"
+],
+"description": "Companion code for Hexagonal Architecture in Python by Gabriel Anhaia: Hexagonal, Clean, Onion, Layered and Vertical Slice on one async FastAPI + SQLAlchemy 2 codebase",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797596945.4706368,
+"full": "gabrielanhaia/hexagonal-python-examples",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-08T19:05:34Z",
+"stack": [
+"Docker Compose",
+"Python"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/gabrielanhaia/hexagonal-python-examples"
+},
 "gabrielsdg/normstack-cli": {
 "archived": false,
 "branch": "main",
@@ -8990,6 +9024,26 @@
 "n8n-community-node-package"
 ],
 "url": "https://github.com/himanshu748/n8n-nodes-gmicloud"
+},
+"histurelinker/b2b-datasets-and-mcp-samples": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Free B2B sample CSV datasets: 60 verified US commercial trucking fleets (FMCSA) + 52 Shopify apps & 205 tagged 1-2 star complaints",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797596945.5591571,
+"full": "histurelinker/b2b-datasets-and-mcp-samples",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-18T11:40:18Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/histurelinker/b2b-datasets-and-mcp-samples"
 },
 "hlintel/headron": {
 "archived": false,
@@ -13276,6 +13330,48 @@
 "face-tracking"
 ],
 "url": "https://github.com/Misakago/langcore-live2d-studio"
+},
+"mksglu/context-mode": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude plugin marketplace add mksglu/context-mode",
+"claude plugin install context-mode@context-mode",
+"claude plugin update context-mode@context-mode",
+"claude plugin list",
+"claude plugin marketplace remove context-mode",
+"npm i -g context-mode",
+"npm rm -g context-mode",
+"npm http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-s390x 79ms (cache miss)",
+"npm http fetch GET 200 https://registry.npmjs.org/@esbuild%2fopenbsd-x64 101ms (cache miss)",
+"npm http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-arm64 99ms (cache miss)"
+],
+"description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797596945.5579472,
+"full": "mksglu/context-mode",
+"homepage": "https://contextmode.ai/engine",
+"language": "JavaScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-18T07:13:01Z",
+"stack": [
+"Node.js"
+],
+"stars": 42363,
+"topics": [
+"antigravity",
+"claude",
+"claude-code",
+"claude-code-hooks",
+"claude-code-plugins",
+"claude-code-skill",
+"codex",
+"codex-cli"
+],
+"url": "https://github.com/mksglu/context-mode"
 },
 "mobbin/mobbin-mcp-server": {
 "archived": false,
@@ -18445,6 +18541,53 @@
 "topics": [],
 "url": "https://github.com/salute-developers/gigachat4"
 },
+"sam-codesai/sutradb": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cargo run --release --bin sutradb-server -- --host 0.0.0.0 --port 50051 --data-dir ./sutra_data",
+"docker compose up -d",
+"docker compose ps",
+"docker compose logs -f",
+"docker run -d \\",
+"kubectl apply -k k8s/",
+"kubectl apply -f k8s/sutradb-namespace.yaml",
+"kubectl apply -f k8s/sutradb-configmap.yaml",
+"kubectl apply -f k8s/sutradb-service.yaml",
+"kubectl apply -f k8s/sutradb-statefulset.yaml"
+],
+"description": "Embedded Rust + Python hybrid vector database (HNSW, BM25, WAND sparse, ColBERT) with AVX2/NEON SIMD, 32x BQ quantization, and sub-ms Roaring filtering.",
+"env": [
+"SUTRA_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797596945.521253,
+"full": "Sam-CodesAI/SutraDB",
+"homepage": "https://pypi.org/project/sutradb-core/",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T11:47:36Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose",
+"Rust"
+],
+"stars": 5,
+"topics": [
+"bm25",
+"colbert",
+"embedded-database",
+"embeddings",
+"hnsw",
+"hybrid-search",
+"llm",
+"nodejs"
+],
+"url": "https://github.com/Sam-CodesAI/SutraDB"
+},
 "sammii-hk/create-mcp-server": {
 "archived": false,
 "branch": "main",
@@ -22660,6 +22803,41 @@
 ],
 "url": "https://github.com/watchingyourback1/ai-video-pricing-index"
 },
+"wawy001/shotshine-agent": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http shotshine https://shotshine.app/mcp",
+"npx shotshine preview --name \"My App\" --headline \"Plan your day\" --headline \"Track habits\" shots/1.png shots/2.png",
+"npx shotshine pull <order-id>     # ZIP → fastlane/metadata/android/"
+],
+"description": "Agent skill, MCP and CLI for Shotshine: create Google Play screenshots and feature graphics with real device frames from any AI agent.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797596945.5657291,
+"full": "wawy001/shotshine-agent",
+"homepage": "https://shotshine.app/agents",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-10T04:34:31Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"android",
+"android-app",
+"android-application",
+"android-development",
+"android-studio",
+"claude",
+"cli",
+"fastlane"
+],
+"url": "https://github.com/wawy001/shotshine-agent"
+},
 "wayfarer6/rpa-sandbox-for-ai-agent": {
 "archived": false,
 "branch": "main",
@@ -23090,6 +23268,40 @@
 "rust"
 ],
 "url": "https://github.com/Wolfe-Jam/rust-mcp-census"
+},
+"wolffe/content-mcp": {
+"archived": false,
+"branch": "master",
+"commands": [
+"curl -i -X POST https://example.com/wp-json/content-mcp/v1/mcp",
+"curl -i https://example.com/.well-known/oauth-protected-resource",
+"curl -i https://example.com/.well-known/oauth-authorization-server"
+],
+"description": "Native PHP WordPress MCP server plugin for posts, pages, taxonomies, and custom fields over OAuth — no Node, Composer, or model API key required.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797596945.5440528,
+"full": "wolffe/content-mcp",
+"homepage": "https://getbutterfly.com/build-a-wordpress-mcp-plugin-from-scratch/",
+"language": "PHP",
+"license": "GPL-3.0",
+"ok": true,
+"pushed": "2026-12-18T11:02:20Z",
+"stack": [
+"PHP"
+],
+"stars": 0,
+"topics": [
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"oauth",
+"php",
+"wordpress",
+"wordpress-plugin"
+],
+"url": "https://github.com/wolffe/content-mcp"
 },
 "wolfgang186/betterdiscord-auto-installer-plugin-suite": {
 "archived": false,
