@@ -4813,6 +4813,46 @@
 ],
 "url": "https://github.com/coneshare/coneshare"
 },
+"containers/kubernetes-mcp-server": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx kubernetes-mcp-server@latest --help",
+"./kubernetes-mcp-server --help",
+"make build",
+"npx @modelcontextprotocol/inspector@latest $(pwd)/kubernetes-mcp-server",
+"npx kubernetes-mcp-server@latest --help",
+"helm install kubernetes-mcp-server oci://ghcr.io/containers/charts/kubernetes-mcp-server"
+],
+"description": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797667745.2399762,
+"full": "containers/kubernetes-mcp-server",
+"homepage": "",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-18T16:14:51Z",
+"stack": [
+"Docker",
+"Go",
+"Make"
+],
+"stars": 2342,
+"topics": [
+"containers",
+"context",
+"kubernetes",
+"kubernetes-mcp",
+"mcp",
+"model",
+"modelcontextprotocol",
+"openshift"
+],
+"url": "https://github.com/containers/kubernetes-mcp-server"
+},
 "convex/convex-backend-skill": {
 "archived": false,
 "branch": "main",
@@ -9744,6 +9784,46 @@
 "enterprise-ai"
 ],
 "url": "https://github.com/iflytek/skillhub"
+},
+"igorkasyanchuk/artifacto": {
+"archived": false,
+"branch": "main",
+"commands": [
+"mkdir -p $DIR/artifacto",
+"curl -fsS https://your-app.example.com/skill -o $DIR/artifacto/SKILL.md",
+"curl -s https://<slug>.<content-host>/ | gunzip | sha256sum",
+"curl -sS \"$BASE/api/v1/artifacts/$SLUG/comments\"",
+"curl -sS -X DELETE -H \"Authorization: Bearer $TOKEN\" \"$BASE/api/v1/artifacts/$SLUG/comments/$ID\""
+],
+"description": "Drop an HTML or Markdown file, get a public link with pinned comments your AI agent can read and fix. No account. MIT.",
+"env": [
+"REQUIRE_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797667745.2588787,
+"full": "igorkasyanchuk/artifacto",
+"homepage": "https://artifacto.igorkasyanchuk.com",
+"language": "Ruby",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-13T10:01:19Z",
+"stack": [
+"Docker",
+"Ruby"
+],
+"stars": 2,
+"topics": [
+"agent-skills",
+"ai-agents",
+"ai-tools",
+"claude-code",
+"codex",
+"comments",
+"cursor",
+"html"
+],
+"url": "https://github.com/igorkasyanchuk/artifacto"
 },
 "iiinno/rustscrapling": {
 "archived": false,
@@ -18380,6 +18460,38 @@
 ],
 "url": "https://github.com/reason-machines/reason-network"
 },
+"rebornace/dsh-agent-enhancer": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Leveling up DeepSeek Harness Desktop into a Cursor/Claude-class coding agent. 让 DSH 桌面端 Agent 体验持续逼近 Claude / ChatGPT / Cursor 。",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797667745.2566526,
+"full": "rebornace/dsh-agent-enhancer",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T07:13:01Z",
+"stack": [
+"Node.js"
+],
+"stars": 6,
+"topics": [
+"agent",
+"ai",
+"deepseek",
+"deepseek-harness",
+"dsh",
+"dsh-plugin"
+],
+"url": "https://github.com/rebornace/dsh-agent-enhancer"
+},
 "redbase-app/redb": {
 "archived": false,
 "branch": "main",
@@ -19452,6 +19564,40 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/seedawn2013/muse-earning-its-keep"
+},
+"shadcn-ui/ui": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797667745.3513658,
+"full": "shadcn-ui/ui",
+"homepage": "https://ui.shadcn.com",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T17:48:09Z",
+"stack": [
+"Node.js"
+],
+"stars": 130997,
+"topics": [
+"ai",
+"base-ui",
+"components",
+"gen-ui",
+"generative-ai",
+"generative-ui",
+"laravel",
+"nextjs"
+],
+"url": "https://github.com/shadcn-ui/ui"
 },
 "shahnazsantamariaeboc-del/mcp-x402-agent-auditor": {
 "archived": false,
