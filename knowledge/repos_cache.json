@@ -3183,6 +3183,34 @@
 "topics": [],
 "url": "https://github.com/bede328/longtail-scout"
 },
+"beingrealfrank/issue-triage-agent": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 -m venv .venv && .venv/bin/pip install -r requirements.txt",
+"export SENTRY_DSN=https://<key>@o<org>.ingest.sentry.io/<project>   # free Developer plan is enough",
+"export GITHUB_TOKEN=$(gh auth token)                                 # optional, raises the GitHub rate limit"
+],
+"description": "",
+"env": [
+"GITHUB_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797656115.0375297,
+"full": "beingRealFrank/issue-triage-agent",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T04:06:11Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/beingRealFrank/issue-triage-agent"
+},
 "beskvladimir-create/askbase": {
 "archived": false,
 "branch": "main",
@@ -3553,6 +3581,28 @@
 "nodejs"
 ],
 "url": "https://github.com/brunnojob/reporelief"
+},
+"bryanphandhy/apexfetch-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http apexfetch https://mcp.apexfetch.cv/mcp"
+],
+"description": "Remote MCP Server (https://mcp.apexfetch.cv/mcp) + n8n templates for Meta Ad Library, Google Ads Transparency, YouTube transcripts, and B2B DNS MX enrichment.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797656115.004496,
+"full": "bryanphandhy/apexfetch-mcp",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-19T04:19:50Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/bryanphandhy/apexfetch-mcp"
 },
 "business-science/ai-data-science-team": {
 "archived": false,
@@ -7654,6 +7704,26 @@
 ],
 "url": "https://github.com/founden-bot/almighty-blender-workflow"
 },
+"founden-bot/farout-2027-expedition-benchmarks": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "FarOut 2027 Bucket-List Expedition Cost, Permit & Evacuation Benchmarks (10 open CC BY 4.0 PDFs, CSVs, and JSON datasets)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797656114.992587,
+"full": "founden-bot/farout-2027-expedition-benchmarks",
+"homepage": "https://farout.now/data",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-19T04:30:26Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/founden-bot/farout-2027-expedition-benchmarks"
+},
 "founden-bot/glp1-price-index": {
 "archived": false,
 "branch": "main",
@@ -10136,6 +10206,10 @@
 },
 "israelbh/ticktock-automation": {
 "fetched": 1797404632.4723146,
+"ok": false
+},
+"iteracompute/pricing": {
+"fetched": 1797656114.5301063,
 "ok": false
 },
 "iuhh-sull/relay-workers": {
@@ -13622,6 +13696,55 @@
 "konva"
 ],
 "url": "https://github.com/mir-ashiq/canvix"
+},
+"mirabase/mirabase": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/mirabase/mirabase/main/scripts/install.sh | sh",
+"docker compose -f compose.quickstart.yml exec engine node dist/starter/main.js demo",
+"docker compose -f compose.quickstart.yml up -d --wait",
+"docker run -d --name mirabase -p 127.0.0.1:4010:4010 -v mirabase-data:/var/lib/mirabase mirabase/mirabase:0.11.3",
+"docker logs -f mirabase                                               # wait for \"Mirabase is ready\", then Ctrl-C",
+"docker exec mirabase node /app/dist/starter/main.js demo",
+"Docker Compose, run the demo, and load the API URL and key.",
+"npx @mirabase/migrate mem0 memories.json           # every memory, under its user or agent",
+"npx @mirabase/migrate zep thread.json edges.json   # conversations with their times, and the facts that still hold",
+"npx @mirabase/migrate letta agent.af               # memory blocks as files, the conversation, archival passages"
+],
+"description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
+"env": [
+"AGENT_KEY",
+"ANTHROPIC_API_KEY",
+"GEMINI_API_KEY",
+"MIRABASE_API_KEY",
+"OPENAI_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797656115.1841242,
+"full": "mirabase/mirabase",
+"homepage": "https://mirabase.io",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-19T04:44:35Z",
+"stack": [
+"Node.js",
+"Docker Compose"
+],
+"stars": 792,
+"topics": [
+"agent-memory",
+"agentic-ai",
+"ai-agents",
+"ai-memory",
+"claude-code",
+"context-engineering",
+"filesystem",
+"knowledge-base"
+],
+"url": "https://github.com/mirabase/mirabase"
 },
 "misakago/langcore-live2d-studio": {
 "archived": false,
@@ -23444,6 +23567,34 @@
 "linux"
 ],
 "url": "https://github.com/web-casa/divemakeup"
+},
+"web-dev-mehedi/ai-prd-template": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Free PRD template for AI coding agents — core PRD, PostgreSQL/Supabase schema, API contracts and Cursor/Claude Code rules. By Web Dev Mehedi.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797656115.0220504,
+"full": "web-dev-mehedi/ai-prd-template",
+"homepage": "https://webdevmehedi.com/ai-prd-generator",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-11-03T07:52:58Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-coding",
+"claude-code",
+"cursor",
+"prd",
+"product-requirements",
+"supabase",
+"template"
+],
+"url": "https://github.com/web-dev-mehedi/ai-prd-template"
 },
 "webinstudio-plugins/webin-agent-rules-guard": {
 "archived": false,
