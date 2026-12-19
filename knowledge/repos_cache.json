@@ -108,13 +108,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797067377.092195,
+"fetched": 1797681264.0358706,
 "full": "15564412316-blip/brollbase-mcp",
 "homepage": "",
 "language": "Shell",
 "license": null,
 "ok": true,
-"pushed": "2026-12-12T07:55:32Z",
+"pushed": "2026-12-13T06:59:57Z",
 "stack": [],
 "stars": 0,
 "topics": [],
@@ -417,7 +417,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797067377.758351,
+"fetched": 1797681264.6656,
 "full": "aaryanparveen/blackout",
 "homepage": "https://blackout.aaryanparveen.com/",
 "language": "JavaScript",
@@ -545,6 +545,42 @@
 ],
 "url": "https://github.com/AbdAlrahmanAlQaroot/mcp-inventory"
 },
+"abdunajh/long-tail-due-diligence": {
+"archived": false,
+"branch": "master",
+"commands": [
+"node src/cli.js analyze BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
+"node src/cli.js analyze BONK",
+"node src/cli.js scout",
+"node src/cli.js watch add BONK",
+"node src/cli.js watch scan"
+],
+"description": "Token due-diligence agent: 8-factor risk score for long-tail Solana tokens from CoinGecko data + on-chain authority checks. Every number cited, none invented.",
+"env": [
+"COINGECKO_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797681264.2053514,
+"full": "Abdunajh/long-tail-due-diligence",
+"homepage": "https://superteam.fun/earn/t/Abdunajh",
+"language": "JavaScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-05T12:14:24Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agent",
+"coingecko",
+"nodejs",
+"risk-analysis",
+"solana"
+],
+"url": "https://github.com/Abdunajh/long-tail-due-diligence"
+},
 "abgitdev/llmmini": {
 "archived": false,
 "branch": "main",
@@ -623,13 +659,13 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797067378.4398303,
+"fetched": 1797681263.5369723,
 "full": "abmserrut/thinkit-saas",
 "homepage": "https://thinkit-saas.vercel.app",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-06T01:42:06Z",
+"pushed": "2026-12-19T05:46:19Z",
 "stack": [
 "Node.js"
 ],
@@ -2387,7 +2423,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797067377.731859,
+"fetched": 1797681263.468829,
 "full": "aproli90/codelegate",
 "homepage": "",
 "language": "TypeScript",
@@ -2397,7 +2433,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 48,
+"stars": 50,
 "topics": [],
 "url": "https://github.com/aproli90/codelegate"
 },
@@ -2956,6 +2992,40 @@
 "seo"
 ],
 "url": "https://github.com/AzureSkyProject/tlproject-intel-mcp"
+},
+"backmeupplz/plaintext": {
+"archived": false,
+"branch": "main",
+"commands": [
+"docker run -d --name plaintext -v plaintext:/data -p 127.0.0.1:8080:8080 \\",
+"docker stop plaintext",
+"docker start plaintext",
+"docker exec plaintext /plaintext-server move-files-to-s3",
+"curl -fsSL https://getplaintext.org/install | sh   # macOS and Linux, or: brew install backmeupplz/tap/plaintext, yay -S plaintext-bin",
+"export PLAINTEXT_SERVER=https://vault.example.com PLAINTEXT_AGENT_KEY=ptk_…",
+"claude mcp add plaintext -e PLAINTEXT_SERVER=https://vault.example.com -e PLAINTEXT_AGENT_KEY=ptk_… -- plaintext mcp",
+"sudo curl -fsSLo /etc/apt/keyrings/plaintext.asc https://git.borodutch.com/api/packages/backmeupplz/debian/repository.key",
+"sudo apt update && sudo apt install plaintext-desktop",
+"sudo tee /etc/yum.repos.d/plaintext.repo <<'REPO'"
+],
+"description": "Mirror of git.borodutch.com/backmeupplz/plaintext — self-hosted E2E-encrypted password manager",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797681263.3917828,
+"full": "backmeupplz/plaintext",
+"homepage": "https://getplaintext.org",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T10:39:31Z",
+"stack": [
+"Docker",
+"Rust"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/backmeupplz/plaintext"
 },
 "backnotprop/pstack": {
 "archived": false,
@@ -6809,6 +6879,45 @@
 ],
 "url": "https://github.com/emanuele-em/kanzo"
 },
+"entsforge/mcp-audit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx mcp-audit-kit scan",
+"pip install mcp-audit-kit",
+"uv sync --dev",
+"uv run pytest -v",
+"uv run ruff check src tests"
+],
+"description": "Zero-dependency security auditor, config linter, and context-token budget profiler for MCP servers.",
+"env": [
+"ANTHROPIC_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797681263.9418018,
+"full": "entsforge/mcp-audit",
+"homepage": "https://pypi.org/project/mcp-audit-kit/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T06:12:57Z",
+"stack": [
+"Python"
+],
+"stars": 2,
+"topics": [
+"ai-agents",
+"cli",
+"linter",
+"mcp",
+"model-context-protocol",
+"python",
+"sarif",
+"security"
+],
+"url": "https://github.com/entsforge/mcp-audit"
+},
 "ericjujianzou/rederive": {
 "archived": false,
 "branch": "master",
@@ -7271,7 +7380,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797067378.3915148,
+"fetched": 1797681263.3005695,
 "full": "fendouai/ViralForge",
 "homepage": "https://wearai.net/ai-video-generator",
 "language": "TypeScript",
@@ -7281,7 +7390,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 582,
+"stars": 590,
 "topics": [
 "ai-agent",
 "ai-agents",
@@ -8210,29 +8319,29 @@
 "python fuck_data_brokers.py",
 "pip install fuck-data-brokers",
 "python fuck_data_brokers.py auto",
+"python fuck_data_brokers.py formproblem req-1a2b3c4d broken",
+"python fuck_data_brokers.py formproblem req-1a2b3c4d details",
 "python fuck_data_brokers.py noid req-1a2b3c4d",
 "python fuck_data_brokers.py find \"people\"",
 "python fuck_data_brokers.py letters --match \"people\"",
 "python fuck_data_brokers.py skip \"advertising\"",
-"python fuck_data_brokers.py add \"Some Broker\" privacy@somebroker.example",
-"python -m unittest",
-"python fuck_data_brokers.py persona"
+"python fuck_data_brokers.py apps off"
 ],
 "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797067377.8701751,
+"fetched": 1797681262.6300647,
 "full": "gary23w/f-ck_data_brokers",
 "homepage": "https://agent.garrettstimpson.ca/remove",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-11T17:27:17Z",
+"pushed": "2026-12-18T22:46:09Z",
 "stack": [
 "Python"
 ],
-"stars": 5444,
+"stars": 10768,
 "topics": [
 "ccpa",
 "cli",
@@ -10556,6 +10665,48 @@
 "topics": [],
 "url": "https://github.com/jduncan-rva/skill-porter"
 },
+"jeremylongshore/bobs-big-brain-compiler": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g intentional-cognition-os",
+"export ICO_PROVIDER=anthropic",
+"export ANTHROPIC_API_KEY=sk-ant-...",
+"pnpm install --frozen-lockfile",
+"pnpm build",
+"node packages/cli/dist/index.js --version"
+],
+"description": "Bob's Big Brain Compiler — reads your files, notes, and web clips and turns them into organized, searchable knowledge with citations back to the source. One of Bob's Big Brain's two engines — the one that reads and organizes (npm: intentional-cognition-os).",
+"env": [
+"ANTHROPIC_API_KEY",
+"ICO_BASE_URL",
+"MINIMAX_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797681262.8984077,
+"full": "jeremylongshore/bobs-big-brain-compiler",
+"homepage": "",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-17T18:05:58Z",
+"stack": [
+"Node.js"
+],
+"stars": 7,
+"topics": [
+"claude",
+"compile-then-govern",
+"compiler",
+"governed-second-brain",
+"intentional-cognition-os",
+"knowledge-management",
+"knowledge-os",
+"local-first"
+],
+"url": "https://github.com/jeremylongshore/bobs-big-brain-compiler"
+},
 "jmbailey-bio/openaudit-agentgate": {
 "archived": false,
 "branch": "main",
@@ -11552,7 +11703,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797067377.1138704,
+"fetched": 1797681263.4811327,
 "full": "khorshedobs/macos-php-laravel-toolkit",
 "homepage": "https://stratosapp.dev",
 "language": null,
@@ -11571,6 +11722,44 @@
 "wordpress"
 ],
 "url": "https://github.com/khorshedobs/macos-php-laravel-toolkit"
+},
+"kiryazb/apirufy-mcp-examples": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node bin/apirufy-demo.mjs egrul.company '{\"query\":\"7736207543\"}'",
+"node bin/apirufy-demo.mjs cbr.rates '{}'",
+"node bin/apirufy-demo.mjs wb.product '{\"nm_id\":146972802}'",
+"claude mcp add --transport http apirufy 'https://api.apirufy.ru/mcp' \\"
+],
+"description": "Remote Streamable HTTP MCP (~743 tokens), zero-dep CLI, SKILL.md & n8n templates for 72 Russian web services (Wildberries, Ozon, Avito, EGRUL, hh.ru, CBR, MOEX, Wordstat)",
+"env": [
+"APIRUFY_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797681262.69499,
+"full": "kiryazb/apirufy-mcp-examples",
+"homepage": "https://apirufy.ru/mcp/configurator",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T13:53:45Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"claude-code",
+"cursor",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"n8n",
+"ozon",
+"russia-api"
+],
+"url": "https://github.com/kiryazb/apirufy-mcp-examples"
 },
 "kkdai/kalamos": {
 "archived": false,
@@ -13496,6 +13685,49 @@
 "playwright"
 ],
 "url": "https://github.com/microsoft/playwright-mcp"
+},
+"microsoft/skills": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add microsoft/skills",
+"cp -r agent-skills/.github/skills/azure-cosmos-db-py your-project/.github/skills/",
+"cd tests",
+"pnpm install",
+"pnpm harness --list",
+"pnpm harness azure-ai-projects-py --mock --verbose",
+"pnpm harness azure-ai-projects-py --ralph --mock --max-iterations 5 --threshold 85",
+"pnpm test",
+"cd skills/python/foundry",
+"cd tests && pnpm harness <skill-name> --mock --verbose"
+],
+"description": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents",
+"env": [
+"COPILOT_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797681262.755054,
+"full": "microsoft/skills",
+"homepage": "https://microsoft.github.io/skills/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T11:03:18Z",
+"stack": [
+"Node.js"
+],
+"stars": 3355,
+"topics": [
+"agent-skills",
+"agents",
+"azure",
+"foundry",
+"mcp",
+"sdk",
+"skills"
+],
+"url": "https://github.com/microsoft/skills"
 },
 "microsoft/tokeneconomizer": {
 "archived": false,
@@ -15654,6 +15886,26 @@
 ],
 "url": "https://github.com/NVIDIA/Megatron-LM"
 },
+"nwaoga/gitify-downloads": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797681264.0747952,
+"full": "nwaoga/gitify-downloads",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-19T11:08:14Z",
+"stack": [],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/nwaoga/gitify-downloads"
+},
 "nzdsf2-gif/relayshield": {
 "archived": false,
 "branch": "main",
@@ -17251,19 +17503,19 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797067378.345012,
+"fetched": 1797681262.7791414,
 "full": "pgvector/pgvector",
 "homepage": "",
 "language": "C",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-11T23:06:55Z",
+"pushed": "2026-12-18T10:12:53Z",
 "stack": [
 "Docker",
 "Make",
 "C"
 ],
-"stars": 24009,
+"stars": 24062,
 "topics": [
 "approximate-nearest-neighbor-search",
 "nearest-neighbor-search"
@@ -20426,6 +20678,49 @@
 ],
 "url": "https://github.com/stakater/Reloader"
 },
+"stanislavv01/pdfctx": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install pdfctx                      # or run without installing: uvx pdfctx …",
+"claude mcp add pdfctx -- uvx pdfctx serve ~/Documents/contracts",
+"curl \"localhost:8000/v1/search?q=termination%20notice\"",
+"curl -X POST localhost:8000/v1/context -H 'content-type: application/json' \\",
+"pip install \"pdfctx[embed]\"",
+"pip install -e \".[dev]\" && pytest",
+"python -m bench.financebench --systems baseline,pdfctx-tables --scope doc   # downloads FinanceBench (~160 MB)"
+],
+"description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+"env": [
+"ANTHROPIC_API_KEY",
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797681264.085522,
+"full": "StanislavV01/pdfctx",
+"homepage": "https://stanislavv01.github.io/pdfctx/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-14T21:33:37Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 814,
+"topics": [
+"agents",
+"ai-agents",
+"claude",
+"document-retrieval",
+"fastapi",
+"financebench",
+"llm",
+"mcp"
+],
+"url": "https://github.com/StanislavV01/pdfctx"
+},
 "starlinghq/starling": {
 "archived": false,
 "branch": "main",
@@ -22795,7 +23090,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797067377.1835651,
+"fetched": 1797681263.3733654,
 "full": "vertovhq/omniframe",
 "homepage": "",
 "language": "Python",
@@ -22833,7 +23128,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797067377.7515187,
+"fetched": 1797681264.137681,
 "full": "vhnamgau/bayxa-mcp-server",
 "homepage": "",
 "language": "TypeScript",
@@ -23136,6 +23431,35 @@
 "memory"
 ],
 "url": "https://github.com/volcengine/OpenViking"
+},
+"vonisthegoat/sellerprofit-lab": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Free Etsy, Shopify, eBay & Amazon Handmade Profit & Fee Calculator + SellerProfit Lab Toolkit",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797681262.7103157,
+"full": "vonisthegoat/sellerprofit-lab",
+"homepage": "https://vonisthegoat.github.io/sellerprofit-lab/",
+"language": "HTML",
+"license": null,
+"ok": true,
+"pushed": "2026-12-19T08:57:58Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"dropshipping",
+"ebay",
+"ecommerce",
+"etsy",
+"etsy-seo",
+"profit-calculator",
+"seller-tools",
+"shopify"
+],
+"url": "https://github.com/vonisthegoat/sellerprofit-lab"
 },
 "vovala14/cael": {
 "archived": false,
