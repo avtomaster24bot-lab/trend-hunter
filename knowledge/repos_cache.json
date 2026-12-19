@@ -5488,6 +5488,40 @@
 ],
 "url": "https://github.com/dansugc/reverse-engineer-marketing"
 },
+"data-privacy-stack/presidio": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines.",
+"env": [],
+"envfile": "",
+"fallback": [
+"docker compose up -d"
+],
+"fetched": 1797690181.733511,
+"full": "data-privacy-stack/presidio",
+"homepage": "https://presidio.dataprivacystack.org",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T08:57:22Z",
+"stack": [
+"Python",
+"Docker Compose"
+],
+"stars": 12400,
+"topics": [
+"anonymization",
+"data-anonymization",
+"data-masking",
+"data-obfuscation",
+"data-privacy",
+"data-redaction",
+"de-identification",
+"guardrails"
+],
+"url": "https://github.com/data-privacy-stack/presidio"
+},
 "datadrivenconstruction/cad2data-revit-ifc-dwg-dgn-pipeline-with-conversion-validation-qto": {
 "archived": false,
 "branch": "main",
@@ -7483,6 +7517,26 @@
 ],
 "url": "https://github.com/fidemcheck/mvf-spec"
 },
+"finnvy-ai/finnvy-mcp-agent-skills": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Production Clay HTTP API recipes, Remote MCP suites & n8n agent skills for Apify finnvy Actors",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797690181.9851942,
+"full": "finnvy-ai/finnvy-mcp-agent-skills",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-18T13:25:59Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/finnvy-ai/finnvy-mcp-agent-skills"
+},
 "firecrawl/firecrawl": {
 "archived": false,
 "branch": "main",
@@ -8522,6 +8576,81 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/Gerard-yun/Apify_project"
+},
+"get-bb/bb": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx bb-app@latest",
+"npx bb-app@nightly",
+"npx --allow-scripts=better-sqlite3,node-pty,@parcel/watcher bb-app@latest",
+"npm config set allow-scripts=better-sqlite3,node-pty,@parcel/watcher --location=user",
+"pnpm install",
+"pnpm dev",
+"pnpm start:worktree",
+"pnpm exec turbo run dev --filter=@bb/desktop",
+"pnpm dev:remote",
+"pnpm start:worktree-remote"
+],
+"description": "The agent IDE that builds itself",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797690181.6813493,
+"full": "get-bb/bb",
+"homepage": "https://getbb.app",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T14:13:06Z",
+"stack": [
+"Node.js"
+],
+"stars": 6890,
+"topics": [
+"ade",
+"agent-ide",
+"claude-code",
+"codex",
+"devtools",
+"ide"
+],
+"url": "https://github.com/get-bb/bb"
+},
+"getsentry/mobilebuildmcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"brew tap getsentry/xcodebuildmcp",
+"brew install mobilebuildmcp",
+"npm install -g mobilebuildmcp@latest",
+"npx -y mobilebuildmcp@latest init"
+],
+"description": "A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797690181.7441008,
+"full": "getsentry/MobileBuildMCP",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T02:18:23Z",
+"stack": [
+"Node.js"
+],
+"stars": 6670,
+"topics": [
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"model-context-protocol-servers",
+"tag-non-production",
+"xcode",
+"xcodebuild"
+],
+"url": "https://github.com/getsentry/MobileBuildMCP"
 },
 "gewumind/gewumind-boot": {
 "archived": false,
@@ -24727,6 +24856,34 @@
 "stars": 6876,
 "topics": [],
 "url": "https://github.com/x402-foundation/x402"
+},
+"xbill9/gemma4-dev": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd tpu-jax-v5e1-2b",
+"make install     # pip install -r requirements.txt",
+"make test        # unittest, not pytest",
+"make lint        # ruff"
+],
+"description": "Gemma 4 on Google Cloud TPU: a monorepo of accelerator rigs (vLLM, JAX, PyTorch/torch_xla) each shipping a tpu-devops MCP server.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797690181.7985854,
+"full": "xbill9/gemma4-dev",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-19T14:20:04Z",
+"stack": [
+"Make",
+"Python"
+],
+"stars": 5,
+"topics": [],
+"url": "https://github.com/xbill9/gemma4-dev"
 },
 "xcode-nlp/kodaplugins": {
 "archived": false,
