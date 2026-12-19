@@ -5042,6 +5042,50 @@
 "topics": [],
 "url": "https://github.com/convex/convex-backend-skill"
 },
+"corpdock-ai/corpdock": {
+"archived": false,
+"branch": "main",
+"commands": [
+"make backup                   # 1. 升级前一键备份数据库与 SHA-256 校验清单",
+"git pull origin main          # 2. 拉取最新版本",
+"make rebuild                  # 3. 重建 server 与 web 容器（数据库自动平滑迁移）",
+"make doctor                   # 4. 核验健康状态",
+"python3 benchmarks/runner.py --list",
+"python3 benchmarks/runner.py --suite complex_pdf_financebench_10k,enterprise_haystack_500_xl --mode e2e --label my-baseline",
+"cp .env.example .env          # 生产环境请修改 CORPDOCK_MASTER_KEY 并开启登录鉴权",
+"docker build -t corpdock/sandbox:latest ./sandbox",
+"make up",
+"curl http://localhost:3000/v1/chat/completions \\"
+],
+"description": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797714657.7611887,
+"full": "corpdock-ai/corpdock",
+"homepage": "",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-18T08:01:25Z",
+"stack": [
+"Docker Compose",
+"Make",
+"Node.js"
+],
+"stars": 266,
+"topics": [
+"agent-workbench",
+"ai-agent",
+"deepseek",
+"dingtalk",
+"docker-compose",
+"enterprise-ai",
+"feishu",
+"golang"
+],
+"url": "https://github.com/corpdock-ai/corpdock"
+},
 "cosmicrouter/eyedom": {
 "archived": false,
 "branch": "main",
@@ -8179,6 +8223,39 @@
 ],
 "url": "https://github.com/FrigadeHQ/yogurt"
 },
+"furkanorbeyi/mcp-n8n-b2b-contact-tech-enricher": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST \"https://api.apify.com/v2/acts/furkan_orbeyi~b2b-contact-tech-enricher/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN\" \\"
+],
+"description": "B2B Website Email, Phone, Social & Tech Stack Enricher — Fast Zero-Browser Apify Actor, MCP Server & n8n Template",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797714657.8271215,
+"full": "furkanorbeyi/mcp-n8n-b2b-contact-tech-enricher",
+"homepage": "https://apify.com/furkan_orbeyi/b2b-contact-tech-enricher",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-06T12:28:53Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"automation",
+"claude-mcp",
+"json-api",
+"mcp-server",
+"n8n",
+"web-scraping"
+],
+"url": "https://github.com/furkanorbeyi/mcp-n8n-b2b-contact-tech-enricher"
+},
 "furkanorbeyi/mcp-n8n-huggingface-trending-models": {
 "archived": false,
 "branch": "main",
@@ -10963,6 +11040,42 @@
 "local-first"
 ],
 "url": "https://github.com/jeremylongshore/bobs-big-brain-compiler"
+},
+"jettsba/void": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm ci",
+"npm start          # http://localhost:3000"
+],
+"description": "an ephemeral, peer-to-peer voice chat with no accounts and no history.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797714657.8166318,
+"full": "jettsba/void",
+"homepage": "https://void-room.space/en",
+"language": "JavaScript",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-17T02:07:59Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 17,
+"topics": [
+"desktop-app",
+"discord-alternative",
+"end-to-end-encryption",
+"ephemeral",
+"no-signup",
+"p2p",
+"privacy",
+"screen-sharing"
+],
+"url": "https://github.com/jettsba/void"
 },
 "jmbailey-bio/openaudit-agentgate": {
 "archived": false,
@@ -16569,6 +16682,50 @@
 ],
 "url": "https://github.com/omnara-ai/omnara"
 },
+"omnilertlab/mcp-doctor": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx @omnilertlab/mcp-doctor",
+"node dist/index.js                       # auto-discover all client configs",
+"node dist/index.js ~/.cursor/mcp.json    # scan one file",
+"node dist/index.js --json                # CI-friendly output",
+"node dist/index.js --check-network       # probe remote servers too",
+"node dist/index.js lock                  # write mcp-lock.json baseline",
+"node dist/index.js --lock mcp-lock.json  # fail on schema drift",
+"node dist/index.js fix ~/.cursor/mcp.json          # safe autofix, dry-run",
+"node dist/index.js fix ~/.cursor/mcp.json --write  # apply (keeps .bak)",
+"node dist/index.js diff before.json after.json     # score delta ▲/▼"
+],
+"description": "🩺 Security scanner for MCP configurations — finds leaked secrets, dangerous permissions, tool poisoning & schema drift in Claude, Cursor, VS Code and Windsurf. 0–100 score in 10 seconds.",
+"env": [
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797714657.839509,
+"full": "omnilertlab/mcp-doctor",
+"homepage": "https://mcp-doctor.omnilert.tech",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T21:10:33Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude",
+"cli",
+"cursor",
+"developer-tools",
+"mcp",
+"mcp-security",
+"model-context-protocol"
+],
+"url": "https://github.com/omnilertlab/mcp-doctor"
+},
 "onecli/onecli": {
 "archived": false,
 "branch": "main",
@@ -18668,6 +18825,31 @@
 "diagram"
 ],
 "url": "https://github.com/QingYunA/answer-me-with-html"
+},
+"qipoalter/aida-lens": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": ".env.example",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797714657.805537,
+"full": "qipoalter/aida-lens",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-11T06:27:52Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/qipoalter/aida-lens"
 },
 "qiqll/dsh-task-suite": {
 "archived": false,
@@ -22515,6 +22697,42 @@
 "llm-security"
 ],
 "url": "https://github.com/ThreatDefence/agentic-attack-detections"
+},
+"tiallagames/agentos-local": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node bin/agentos-local.js scan --workspace /path/to/your/project",
+"node bin/agentos-local.js ui --workspace /path/to/your/project",
+"npm test",
+"claude mcp add --transport http agentos-cloud https://tialla.org/agentos/mcp",
+"node bin/agentos-local.js license activate AOS1.<your-key>"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797714657.680531,
+"full": "TiallaGames/agentos-local",
+"homepage": "https://tialla.org/agentos/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T18:41:32Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agent",
+"claude-code",
+"cursor",
+"local-first",
+"mcp",
+"model-context-protocol",
+"workspace-cleanup"
+],
+"url": "https://github.com/TiallaGames/agentos-local"
 },
 "tidybytetools/agent-cost-saver": {
 "archived": false,
