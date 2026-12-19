@@ -3425,6 +3425,42 @@
 ],
 "url": "https://github.com/bmad-code-org/BMAD-METHOD"
 },
+"bndrwe/bob": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh",
+"irm https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.ps1 | iex",
+"curl -LO https://github.com/bndrwe/bob/releases/latest/download/bob-linux-x86_64",
+"curl -LO https://github.com/bndrwe/bob/releases/latest/download/SHA256SUMS"
+],
+"description": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797699487.9185703,
+"full": "Bndrwe/bob",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T16:54:51Z",
+"stack": [
+"Python"
+],
+"stars": 719,
+"topics": [
+"3d",
+"agents",
+"ai-agents",
+"cad",
+"llm-tools",
+"mcp",
+"path-tracing",
+"rattle"
+],
+"url": "https://github.com/Bndrwe/bob"
+},
 "bogdanvelesca/bridgebell-relay": {
 "archived": false,
 "branch": "main",
@@ -6017,18 +6053,18 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797087360.434969,
+"fetched": 1797699487.977432,
 "full": "dhruvil-codes/airgap",
 "homepage": "https://www.useairgap.dev",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-12T12:43:44Z",
+"pushed": "2026-12-18T15:48:29Z",
 "stack": [
 "Docker",
 "Rust"
 ],
-"stars": 33,
+"stars": 34,
 "topics": [
 "agentbox",
 "agentic-coding",
@@ -6548,6 +6584,40 @@
 "data-visualization"
 ],
 "url": "https://github.com/doorlessai/explainer-video"
+},
+"dshcorrectover/ecr-verdict-baseline": {
+"archived": false,
+"branch": "master",
+"commands": [
+"pip install -r repro/requirements.txt",
+"python repro/eval_l1.py     # L1 on gold_public.jsonl -> macro-F1 0.5894",
+"python repro/eval_l4.py     # L4 grouped split, mined from gold_public.jsonl -> 0.2587"
+],
+"description": "Four-arm ablation on 2,158 MCP tool schemas: parameter-name rules reach macro-F1 0.5894; description bag-of-words reaches 0.2587; only semantic judgment works. L1 and L4 ship runnable.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797699488.4844232,
+"full": "DSHCorrectover/ecr-verdict-baseline",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-19T16:24:47Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agent-security",
+"ai-security",
+"benchmark",
+"llm-security",
+"mcp",
+"reproducible-research",
+"risk-classification"
+],
+"url": "https://github.com/DSHCorrectover/ecr-verdict-baseline"
 },
 "dshcorrectover/mcp-registry-census": {
 "archived": false,
@@ -7091,7 +7161,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797087360.3544035,
+"fetched": 1797699487.979327,
 "full": "estimatorsuite/construction-calculators",
 "homepage": "https://estimatorsuite.github.io/construction-calculators/",
 "language": "TypeScript",
@@ -7362,20 +7432,19 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"node ~/.claude/skills/tabcrew/src/chrome-agent/install/install.mjs",
-"bash src/tools/e2e.sh"
+"node ~/.claude/skills/tabcrew/src/chrome-agent/install/install.mjs"
 ],
 "description": "Claude Code, working in your Chrome. A skill with its own open-source Chrome agent: your AI chats (DeepSeek, ChatGPT, Gemini) as one crew, any site, your own logins. No API keys.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797087360.3772967,
+"fetched": 1797699488.012417,
 "full": "fatih-inci/tabcrew",
 "homepage": "https://tabcrew.fatihinci.com",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-12T12:36:58Z",
+"pushed": "2026-12-15T13:20:52Z",
 "stack": [
 "Node.js"
 ],
@@ -15550,18 +15619,21 @@
 "nightjarkit-rgb/nightjar-lite": {
 "archived": false,
 "branch": "main",
-"commands": [],
+"commands": [
+"claude plugin marketplace add nightjarkit-rgb/nightjar-lite",
+"claude plugin install nightjar-lite@nightjarkit"
+],
 "description": "Run Claude Code headless on a schedule against your own notes folder on Windows: a minimal runner, a morning-brief job and a Markdown memory template. MIT.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797087360.3723614,
+"fetched": 1797699488.0213192,
 "full": "nightjarkit-rgb/nightjar-lite",
 "homepage": "https://nightjarkit.gumroad.com/l/nightjar-kit",
 "language": "Shell",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-11T07:28:56Z",
+"pushed": "2026-12-14T07:18:44Z",
 "stack": [],
 "stars": 0,
 "topics": [
@@ -15745,6 +15817,44 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/nohosa001-pixel/x402-cleanweb-agent"
+},
+"northlinesystems/mcp-security-check-lite": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 mcp-security-check-lite/scan_lite.py ~/.cursor/mcp.json",
+"python3 mcp-security-check-lite/scan_lite.py \"$HOME/Library/Application Support/Claude/claude_desktop_config.json\"",
+"python3 mcp-security-check-lite/scan_lite.py path/to/downloaded-skill/",
+"python3 -m unittest discover -s tests -v"
+],
+"description": "Free offline MCP security scanner for MCP server configs and agent skills used with Claude Code, Claude Desktop and Cursor. Flags plaintext secrets, unpinned npx/uvx, plain HTTP, curl | sh and hidden Unicode before you install. Not a substitute for a security audit.",
+"env": [
+"NOTES_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797699487.9220624,
+"full": "NorthlineSystems/mcp-security-check-lite",
+"homepage": "https://northlinesystems.pages.dev/security-check",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-17T16:46:57Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agent-skills",
+"ai-agents",
+"ai-coding",
+"ai-security",
+"claude-code",
+"claude-desktop",
+"cursor",
+"mcp"
+],
+"url": "https://github.com/NorthlineSystems/mcp-security-check-lite"
 },
 "nousresearch/hermes-agent": {
 "archived": false,
@@ -18626,7 +18736,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797087360.373614,
+"fetched": 1797699488.5608878,
 "full": "Rabbithole-llc/postkey-claude-plugin",
 "homepage": "https://postkey.pro",
 "language": null,
