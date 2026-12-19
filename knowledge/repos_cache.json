@@ -4231,6 +4231,31 @@
 ],
 "url": "https://github.com/Cattmonkey/ChaosIntelligence"
 },
+"cesarschiavoni/calib-mcp-server": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Agent-Native Streamable HTTP MCP v2 server for verified ANAB ISO/IEC 17025 US calibration laboratories (CalibMCP)",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797721972.7671313,
+"full": "cesarschiavoni/calib-mcp-server",
+"homepage": "https://calibmcp.com/mcp/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T22:58:40Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/cesarschiavoni/calib-mcp-server"
+},
 "cetus-lab/mcp-servers": {
 "archived": false,
 "branch": "main",
@@ -5085,6 +5110,50 @@
 "golang"
 ],
 "url": "https://github.com/corpdock-ai/corpdock"
+},
+"corvinlabs/corvinos": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://corvin-labs.com/install.sh | sh",
+"irm https://corvin-labs.com/install.ps1 | iex",
+"./install.sh --editable /path/to/CorvinOS   # install another clone",
+"./install.sh --lan                          # allow pairing over LAN",
+"./install.sh --with-claude-code             # also install the Claude Code CLI (not installed by default)",
+"./install.sh --preset minimal               # console only",
+"./install.sh --autostart                    # accepted, nothing to do: the console is ALWAYS registered to start by itself (boot on Linux, login on macOS)",
+"./install.sh --always-on                    # additionally run as a SYSTEM service (needs sudo; survives a reboot with nobody logged in)",
+"./install.sh --check                        # read-only health check: one line per check, exit 0 healthy / 1 problems / 2 cannot decide",
+"./install.sh --repair                       # rebuild whatever is unhealthy (configs are backed up first); your data is never touched"
+],
+"description": "Self-hosted agentic OS — a Vibe-Engineering platform for Builders. Connect Claude Code Agent to Discord, Telegram, WhatsApp, Slack & Email. EU AI Act 2026 & GDPR compliance by architecture.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797721972.8425434,
+"full": "CorvinLabs/CorvinOS",
+"homepage": "https://corvin-labs.com",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-19T12:53:50Z",
+"stack": [
+"Python",
+"Node.js",
+"Docker Compose"
+],
+"stars": 27,
+"topics": [
+"agentic",
+"agentic-ai",
+"agentic-os",
+"ai-assistant",
+"ai-compliance",
+"ai-governance",
+"claude",
+"claude-code"
+],
+"url": "https://github.com/CorvinLabs/CorvinOS"
 },
 "cosmicrouter/eyedom": {
 "archived": false,
@@ -13670,6 +13739,44 @@
 ],
 "url": "https://github.com/mdiri-ai/SoduWork"
 },
+"medlines/keepall": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pnpm install",
+"pnpm dev",
+"pnpm build",
+"pnpm start",
+"pnpm exec playwright install chromium",
+"pnpm test:e2e"
+],
+"description": "A free, local-first library for links, images, videos, PDFs and notes, with an MCP connector so your AI agent can find, save and organize too.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797721972.7055583,
+"full": "MedLines/keepall",
+"homepage": "https://www.keepall.app",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T21:35:22Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"bookmark-manager",
+"bookmarks",
+"chrome-extension",
+"indexeddb",
+"local-first",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/MedLines/keepall"
+},
 "megdevsols/mcp-tool-lint": {
 "archived": false,
 "branch": "main",
@@ -17344,6 +17451,46 @@
 "python"
 ],
 "url": "https://github.com/openai/openai-python"
+},
+"openapihub-dev/openapihub-examples": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 examples/prediction-arb-watcher/watch.py --once",
+"python3 examples/perp-funding-radar/radar.py --once",
+"claude mcp add --transport http openapihub https://openapihub.dev/mcp",
+"claude mcp add --transport http openapihub https://openapihub.dev/mcp \\",
+"npx skills add openapihub-dev/openapihub-examples",
+"curl -sS \"https://openapihub.dev/unified/markets/venues\"",
+"export API_HUB_KEY=\"your-key-from-openapihub\"",
+"bash examples/curl/discover_and_call.sh \"wallet portfolio\"",
+"python3 examples/python/quickstart.py --query \"perpetual funding rates\"",
+"node examples/typescript/quickstart.ts \"prediction markets\""
+],
+"description": "Python, TypeScript, cURL, and remote MCP quickstart examples for OpenAPI Hub (openapihub.dev)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797721972.7872665,
+"full": "openapihub-dev/openapihub-examples",
+"homepage": "https://openapihub.dev",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-13T02:19:23Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"crypto-api",
+"defi",
+"json-rpc",
+"mcp",
+"model-context-protocol",
+"openapi",
+"prediction-markets"
+],
+"url": "https://github.com/openapihub-dev/openapihub-examples"
 },
 "openartifactsai/open-artifacts": {
 "archived": false,
@@ -21326,6 +21473,32 @@
 "mcp"
 ],
 "url": "https://github.com/StanislavV01/pdfctx"
+},
+"stanwaw052010-coder/facechanger": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1797721972.6208458,
+"full": "stanwaw052010-coder/facechanger",
+"homepage": "https://facechanger.vercel.app",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T12:00:35Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/stanwaw052010-coder/facechanger"
 },
 "starlinghq/starling": {
 "archived": false,
