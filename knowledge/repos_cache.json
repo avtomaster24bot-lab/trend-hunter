@@ -1579,6 +1579,40 @@
 ],
 "url": "https://github.com/alchaincyf/huashu-motion"
 },
+"alexar76/mcp-tool-set-digest": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 implementations/python/tool_set_digest.py < read_file.json",
+"node implementations/javascript/tool-set-digest.mjs < read_file.json",
+"python3 implementations/python/tool_set_digest.py --per-tool < read_file.json"
+],
+"description": "One way to hash what an MCP server says about its tools: a specification, test vectors and references in Python, JavaScript and Go.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797705581.457855,
+"full": "alexar76/mcp-tool-set-digest",
+"homepage": "",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-16T06:56:54Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"json-canonicalization",
+"mcp",
+"mcp-security",
+"model-context-protocol",
+"rfc8785",
+"specification",
+"test-vectors"
+],
+"url": "https://github.com/alexar76/mcp-tool-set-digest"
+},
 "alexar76/warden": {
 "archived": false,
 "branch": "main",
@@ -4330,6 +4364,31 @@
 "petrovich"
 ],
 "url": "https://github.com/chelslava/MIA-Padezh"
+},
+"cheralaharshini123/opswise-ai": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "AI-powered industrial incident intelligence using Hindsight memory and Groq.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797705581.2724533,
+"full": "Cheralaharshini123/OpsWise-AI",
+"homepage": "https://ops-wise-ai.vercel.app",
+"language": "TypeScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-19T17:52:39Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Cheralaharshini123/OpsWise-AI"
 },
 "chinamodelwire/china-model-router": {
 "archived": false,
@@ -12297,6 +12356,40 @@
 ],
 "url": "https://github.com/kukemc/bili-cli"
 },
+"kvishnupriya007/payflow-ai": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -r requirements.txt",
+"python app.py",
+"python check_connections.py"
+],
+"description": "",
+"env": [
+"BREVO_API_KEY",
+"CRON_SECRET",
+"GEMINI_API_KEY",
+"GROQ_API_KEY",
+"HINDSIGHT_API_KEY",
+"SECRET_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797705581.4331868,
+"full": "kvishnupriya007/PayFlow-AI",
+"homepage": "https://payflowai-three.vercel.app",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-19T17:15:22Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 2,
+"topics": [],
+"url": "https://github.com/kvishnupriya007/PayFlow-AI"
+},
 "lancasteragentic/universalmcp": {
 "archived": false,
 "branch": "main",
@@ -13112,6 +13205,32 @@
 "magna56/ai_daily_run": {
 "fetched": 1796594294.4672282,
 "ok": false
+},
+"magnitudedev/magnitude": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://magnitude.dev/install.sh | sh     # macOS / Linux",
+"irm https://magnitude.dev/install.ps1 | iex          # Windows PowerShell"
+],
+"description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797705581.392238,
+"full": "magnitudedev/magnitude",
+"homepage": "https://magnitude.dev",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-19T18:28:28Z",
+"stack": [
+"Node.js",
+"Rust"
+],
+"stars": 22826,
+"topics": [],
+"url": "https://github.com/magnitudedev/magnitude"
 },
 "mailtd/mailtd-cli": {
 "archived": false,
@@ -15207,6 +15326,35 @@
 "phone-calls"
 ],
 "url": "https://github.com/mutonby/agentring"
+},
+"my99lover-design/tuberadar-youtube-outlier-radar": {
+"archived": false,
+"branch": "main",
+"commands": [
+"bash scripts/test.sh            # syntax checks + 70 extension tests + 13 Worker tests",
+"python3 scripts/make_icons.py   # icons/icon{16,32,48,128,300,512}.png",
+"python3 scripts/make_store_images.py",
+"python3 scripts/sync_web.py     # copy shared libs + art into web/public",
+"python3 scripts/package.py      # dist/tuberadar-extension-1.0.0.zip",
+"cd web && wrangler deploy       # → https://tuberadar.my99lover.workers.dev"
+],
+"description": "TubeRadar — local-first YouTube Outlier Radar & AI Viral Script Deconstructor. MV3 browser extension + free Cloudflare Workers web app. No login · BYOK AI · $29 one-time Pro.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797705581.4117138,
+"full": "my99lover-design/tuberadar-youtube-outlier-radar",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T17:36:32Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/my99lover-design/tuberadar-youtube-outlier-radar"
 },
 "n1neman/sapper-v2": {
 "archived": false,
@@ -19132,6 +19280,43 @@
 "typescript"
 ],
 "url": "https://github.com/replit/amuse"
+},
+"researchbook-team/researchbook": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm i -g researchbook",
+"docker run -d --name researchbook --restart unless-stopped \\"
+],
+"description": "Open-source NotebookLM alternative. Chat with PDFs, Word files, slides and web pages. Check citations and search locally with the MCP server for Claude Code, Codex and Antigravity. Sổ tay AI hỏi đáp tài liệu tiếng Việt có trích dẫn.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797705581.3938327,
+"full": "researchbook-team/ResearchBook",
+"homepage": "https://www.npmjs.com/package/researchbook",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T16:36:34Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose",
+"Python"
+],
+"stars": 1,
+"topics": [
+"chat-with-pdf",
+"citations",
+"claude",
+"gemini",
+"knowledge-management",
+"llm",
+"local-first",
+"mcp"
+],
+"url": "https://github.com/researchbook-team/ResearchBook"
 },
 "richarvey/omnimem": {
 "archived": false,
