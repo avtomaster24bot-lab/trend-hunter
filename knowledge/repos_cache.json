@@ -242,6 +242,46 @@
 ],
 "url": "https://github.com/21stware/bowel"
 },
+"2scraper/flippa-scraper": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -r requirements.txt                    # core: bs4 + requests",
+"pip install -r requirements-playwright.txt         # then ONE engine",
+"playwright install chromium",
+"python3 playwright_scraper.py \\",
+"cp .env.example .env",
+"python3 env_config.py     # says what was picked up, without printing it",
+"python3 smoke_test.py      # no network, ~2s; prints passed/failed/skipped"
+],
+"description": "Open-source Flippa scraper in Python. Export asking price, monthly profit and revenue, multiple and industry to JSON or CSV.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797802016.3623233,
+"full": "2scraper/flippa-scraper",
+"homepage": "https://2scraper.com/scrapers/flippa-scraper/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-01T19:29:36Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 7,
+"topics": [
+"business-for-sale",
+"captcha-solver",
+"fingerprints",
+"flippa",
+"marketplace",
+"playwright",
+"price-monitoring",
+"proxy"
+],
+"url": "https://github.com/2scraper/flippa-scraper"
+},
 "51bodila/all-uncensored-ai": {
 "archived": false,
 "branch": "main",
@@ -887,6 +927,39 @@
 "skills"
 ],
 "url": "https://github.com/adobe/skills"
+},
+"adramelech/myxterm": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cargo run --release -p myxterm-desktop"
+],
+"description": "Free, open-source SSH client and connection manager for macOS, Windows and Linux: tabbed SSH, Telnet and serial, SFTP panel and commander, tunnels, X11, RDP and VNC in a tab. Rust + GPUI.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797802018.2824996,
+"full": "adramelech/MyXterm",
+"homepage": "https://myxterm.org",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-20T20:27:16Z",
+"stack": [
+"Rust"
+],
+"stars": 331,
+"topics": [
+"cross-platform",
+"devops",
+"gpui",
+"mobaxterm-alternative",
+"network-engineering",
+"open-source",
+"putty-alternative",
+"rdp-client"
+],
+"url": "https://github.com/adramelech/MyXterm"
 },
 "advisories/ghsa-r32g-3hfv-h4jj": {
 "fetched": 1797404630.1967168,
@@ -1578,7 +1651,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196762.0950174,
+"fetched": 1797802017.006395,
 "full": "Alan-333333/n8n-b2b-lead-enrichment-template",
 "homepage": "",
 "language": null,
@@ -2188,7 +2261,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196760.3950496,
+"fetched": 1797802016.8813818,
 "full": "AndreyKholomeev/apify-jobs-and-willhaben-scrapers",
 "homepage": "https://apify.com/ak_scrapers",
 "language": "Python",
@@ -2656,6 +2729,39 @@
 "qwen-image"
 ],
 "url": "https://github.com/Arekejoker/qwen21-nsfw-pose-skill"
+},
+"arrivamail/arrivamail": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST https://api.arrivamail.com/v1/sandbox/provision"
+],
+"description": "ArrivaMail: Unlimited email addresses. Send unlimited emails. No daily limit. No monthly ceiling. Free sign-up. Email API + MCP server for businesses and AI agents.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797802017.4859576,
+"full": "ArrivaMail/arrivamail",
+"homepage": "https://arrivamail.com",
+"language": "Go",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T20:31:50Z",
+"stack": [
+"Go"
+],
+"stars": 0,
+"topics": [
+"agentmail-alternative",
+"ai-agents",
+"email",
+"email-api",
+"inbound-email",
+"mcp",
+"mcp-server",
+"resend-alternative"
+],
+"url": "https://github.com/ArrivaMail/arrivamail"
 },
 "arshadk07/oops-agent": {
 "archived": false,
@@ -3168,7 +3274,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196760.9979146,
+"fetched": 1797802017.4264772,
 "full": "AzureSkyProject/tlproject-intel-mcp",
 "homepage": "https://tlprojectlab.xyz/tools/",
 "language": "JavaScript",
@@ -3506,6 +3612,53 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/beingRealFrank/issue-triage-agent"
+},
+"berriai/litellm": {
+"archived": false,
+"branch": "main",
+"commands": [
+"make install-dev    # Install development dependencies",
+"make format         # Format your code",
+"make lint           # Run all linting checks",
+"make test-unit      # Run unit tests",
+"make format-check   # Check formatting only",
+"uv add litellm",
+"python litellm/scripts/build_core_distribution.py --out-dir dist/core",
+"python -m pip install dist/core/litellm_core-*.whl",
+"uv tool install 'litellm[proxy]'",
+"curl http://localhost:4000/v1/chat/completions \\"
+],
+"description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+"env": [
+"ANTHROPIC_API_KEY",
+"LITELLM_API_KEY",
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797802018.195845,
+"full": "BerriAI/litellm",
+"homepage": "https://docs.litellm.ai/docs/",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-20T21:24:06Z",
+"stack": [
+"Python",
+"Make"
+],
+"stars": 65393,
+"topics": [
+"ai-gateway",
+"anthropic",
+"azure-openai",
+"bedrock",
+"gateway",
+"langchain",
+"litellm",
+"llm"
+],
+"url": "https://github.com/BerriAI/litellm"
 },
 "beskvladimir-create/askbase": {
 "archived": false,
@@ -6942,7 +7095,7 @@
 "url": "https://github.com/docker/mcp-gateway"
 },
 "docker/mcp-registry": {
-"archived": false,
+"archived": true,
 "branch": "main",
 "commands": [],
 "description": "Official Docker MCP registry ",
@@ -6951,17 +7104,17 @@
 "fallback": [
 "go build ./..."
 ],
-"fetched": 1797196761.536755,
+"fetched": 1797802017.6362677,
 "full": "docker/mcp-registry",
 "homepage": "",
 "language": "Go",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T05:11:23Z",
+"pushed": "2026-12-16T05:08:58Z",
 "stack": [
 "Go"
 ],
-"stars": 600,
+"stars": 603,
 "topics": [],
 "url": "https://github.com/docker/mcp-registry"
 },
@@ -8792,7 +8945,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196761.5943062,
+"fetched": 1797802017.03104,
 "full": "furkanorbeyi/mcp-n8n-remoteok-dev-jobs-feed",
 "homepage": "https://apify.com/furkan_orbeyi/remoteok-dev-jobs-feed",
 "language": null,
@@ -12472,7 +12625,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196760.4100757,
+"fetched": 1797802016.1702945,
 "full": "keptlive/vin-mcp",
 "homepage": "https://mcp.vin",
 "language": "JavaScript",
@@ -12483,7 +12636,15 @@
 "Node.js"
 ],
 "stars": 0,
-"topics": [],
+"topics": [
+"mcp",
+"mcp-server",
+"nhtsa",
+"offline-first",
+"sqlite",
+"vehicle-data",
+"vin-decoder"
+],
 "url": "https://github.com/keptlive/vin-mcp"
 },
 "kestrelmoss/eu-vat-validator": {
@@ -13055,7 +13216,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196760.9395874,
+"fetched": 1797802017.653155,
 "full": "KRONVEX/kronvex-cli",
 "homepage": "https://kronvex.org/cli",
 "language": "JavaScript",
@@ -15799,7 +15960,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196761.5482492,
+"fetched": 1797802016.900158,
 "full": "mohamedaminehamdi/agents-wrapped",
 "homepage": "",
 "language": "HTML",
@@ -20360,7 +20521,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196761.5097482,
+"fetched": 1797802016.2927258,
 "full": "refactorroom/bot-team-loop-engineering",
 "homepage": "",
 "language": null,
@@ -20459,6 +20620,35 @@
 "typescript"
 ],
 "url": "https://github.com/replit/amuse"
+},
+"resatkvc/scouttest.ai": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Discover what your tests miss. Finds the test cases your team hasn't written yet by comparing test cases, automation and a live exploration of your app. Open source soon.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797802018.1160524,
+"full": "resatkvc/scouttest.ai",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-20T20:43:54Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"appium",
+"cypress",
+"exploratory-testing",
+"mcp",
+"playwright",
+"qa",
+"quality-assurance",
+"selenium"
+],
+"url": "https://github.com/resatkvc/scouttest.ai"
 },
 "researchbook-team/researchbook": {
 "archived": false,
@@ -20748,7 +20938,7 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1797196760.3942132,
+"fetched": 1797802016.178839,
 "full": "rodman682262/b2b-web-intel-mcp-n8n-templates",
 "homepage": "",
 "language": "Python",
@@ -21615,13 +21805,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196761.5693653,
+"fetched": 1797802017.59685,
 "full": "shimpeiws/yuurei",
 "homepage": "",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-10T16:04:31Z",
+"pushed": "2026-12-17T16:07:30Z",
 "stack": [
 "Node.js"
 ],
@@ -23048,17 +23238,17 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196760.3581953,
+"fetched": 1797802016.2001984,
 "full": "swayam5342/plugit",
 "homepage": "https://plugit.swayam.li/",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-13T20:44:01Z",
+"pushed": "2026-12-17T02:24:27Z",
 "stack": [
 "Go"
 ],
-"stars": 5,
+"stars": 6,
 "topics": [
 "claude",
 "cli",
@@ -23259,6 +23449,39 @@
 "tanramisu/tanramisu-platform": {
 "fetched": 1796614692.960396,
 "ok": false
+},
+"tariffgrid/usitc-hts-tariff-calculator-api": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST \"https://api.apify.com/v2/acts/tariffgrid~usitc-hs-code-lookup-tariff-duty-calculator-trade-feed/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN\" \\"
+],
+"description": "Live USITC 10-digit HS code lookup, import duty & MPF estimator, and Federal Register tariff notices API & MCP tool.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797802017.4302487,
+"full": "tariffgrid/usitc-hts-tariff-calculator-api",
+"homepage": "https://apify.com/tariffgrid/usitc-hs-code-lookup-tariff-duty-calculator-trade-feed",
+"language": "JavaScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-20T20:37:59Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"apify",
+"customs",
+"ecommerce",
+"hs-code",
+"hts-code",
+"mcp",
+"tariff",
+"tariffs"
+],
+"url": "https://github.com/tariffgrid/usitc-hts-tariff-calculator-api"
 },
 "tariqosmani/smai-leadgen": {
 "archived": false,
@@ -24228,7 +24451,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196760.9649658,
+"fetched": 1797802016.7830174,
 "full": "Tthanh2k6/mcp-diet",
 "homepage": "https://lightwren.com/projects/mcp-diet/",
 "language": "JavaScript",
@@ -24435,8 +24658,8 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"gh release download v0.4.0 --repo tym83/agent-proof --pattern 'agent-proof_0.4.0_darwin_arm64'",
-"gh attestation verify agent-proof_0.4.0_darwin_arm64 --repo tym83/agent-proof",
+"gh release download v0.5.0 --repo tym83/agent-proof --pattern 'agent-proof_0.5.0_darwin_arm64'",
+"gh attestation verify agent-proof_0.5.0_darwin_arm64 --repo tym83/agent-proof",
 "claude plugin marketplace add tym83/agent-proof",
 "claude plugin install agent-proof@agent-proof"
 ],
@@ -24444,13 +24667,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196760.954353,
+"fetched": 1797802018.0657806,
 "full": "tym83/agent-proof",
 "homepage": "",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-05T09:29:22Z",
+"pushed": "2026-12-17T21:09:01Z",
 "stack": [
 "Go",
 "Make"
@@ -24949,13 +25172,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196761.0176444,
+"fetched": 1797802016.9383218,
 "full": "vijay-ps/OfficePilot-MCP",
-"homepage": "https://github.com/vijay-ps/OfficePilot-MCP#readme",
+"homepage": "https://office-pilot-mcp-site.vercel.app",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T19:17:09Z",
+"pushed": "2026-12-14T04:27:20Z",
 "stack": [
 "Python"
 ],
@@ -25458,28 +25681,28 @@
 "archived": false,
 "branch": "main",
 "commands": [
+"python3 examples/topic-pairs.py > topics.jsonl",
 "node examples/mcp-demo.mjs",
 "python3 examples/mcp-python.py",
+"python3 examples/mcp-smoke.py --call-latest --call-daily --probe-unknown-tool",
 "python3 examples/toolsdk-registry-check.py",
 "python3 examples/agent-markdown.py hot --lang en --limit 3 --cache-state /tmp/finhot-agent-markdown.json",
+"python3 examples/daily-briefing.py --lang en --kind daily --max-items 5",
+"python3 examples/report-links.py",
 "python3 examples/rest-demo.py",
-"python3 examples/selected-mirror.py --state /tmp/finhot-selected-mirror.json",
-"python3 examples/watchlist-alerts.py --q Nvidia --state /tmp/finhot-nvidia-watchlist.json",
-"python3 examples/hot-topics-minimal.py --lang en --limit 5",
-"python3 examples/story-lifecycle.py --state /tmp/finhot-story-lifecycle.json",
-"python3 examples/agent-discovery-audit.py"
+"python3 examples/search-items.py Nvidia --region global --limit 5"
 ],
 "description": "Free remote MCP server, REST API v1, llms.txt & bilingual RSS feeds for FinHot — China & global financial market intelligence",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196761.600811,
+"fetched": 1797802018.0548503,
 "full": "wangdada8208/finhot-mcp",
 "homepage": "https://finhot.wangdada8208.xyz/en",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-12T15:03:35Z",
+"pushed": "2026-12-20T14:49:33Z",
 "stack": [
 "Node.js"
 ],
@@ -27075,13 +27298,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797196762.1993098,
+"fetched": 1797802016.3367577,
 "full": "yun87457-web/google-ads-transparency-mcp",
 "homepage": "https://yun87457-web.github.io/google-ads-transparency-mcp/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T19:12:34Z",
+"pushed": "2026-12-20T15:04:40Z",
 "stack": [
 "Node.js"
 ],
