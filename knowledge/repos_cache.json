@@ -4005,6 +4005,41 @@
 ],
 "url": "https://github.com/byjameson/stream-finetune"
 },
+"bykite/datatoll-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Zero-key Streamable HTTP and stdio MCP server with Base USDC x402 bridge for web intelligence extractors (Google Ads, ATS jobs, Shopify, YouTube, patents)",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797786820.8304229,
+"full": "ByKite/datatoll-mcp",
+"homepage": "https://datatoll.app/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-05T23:47:05Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"apify",
+"claude-desktop",
+"cline",
+"cursor",
+"google-ads",
+"job-board",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/ByKite/datatoll-mcp"
+},
 "bytechef/bytechef": {
 "fetched": 1796851506.4273267,
 "ok": false
@@ -10150,6 +10185,47 @@
 ],
 "url": "https://github.com/hermoso-ai/hermoso"
 },
+"heyvaldemar/aws-eks-reference-platform": {
+"archived": false,
+"branch": "main",
+"commands": [
+"make up      # kind cluster, Argo CD, then the platform from Git: 6 to 10 minutes",
+"make test    # every e2e check against it",
+"make tunnel  # https://demo.platform.test:8443, trusting ./platform-ca.crt",
+"make ui      # Argo CD at https://localhost:8080",
+"make down",
+"make eks-plan DOMAIN=platform.example.com                    # a plan, no spend",
+"make eks-up   DOMAIN=platform.example.com CONFIRM_SPEND=yes",
+"make eks-down CONFIRM_SPEND=yes"
+],
+"description": "A reference EKS platform: Terraform, Karpenter, Pod Identity, Gateway API, Argo CD, Kyverno, OpenTelemetry, Velero. Tested daily on kind.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797786820.7553267,
+"full": "heyvaldemar/aws-eks-reference-platform",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T16:21:24Z",
+"stack": [
+"Make",
+"Python"
+],
+"stars": 0,
+"topics": [
+"argo-cd",
+"aws",
+"devsecops",
+"eks",
+"envoy-gateway",
+"gateway-api",
+"gitops",
+"karpenter"
+],
+"url": "https://github.com/heyvaldemar/aws-eks-reference-platform"
+},
 "himanshu748/llama-index-llms-gmicloud": {
 "archived": false,
 "branch": "main",
@@ -11743,6 +11819,40 @@
 "mcp-server"
 ],
 "url": "https://github.com/joinwell52-AI/instant-page-mcp"
+},
+"joinwell52-ai/weixin-bridge": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g --ignore-scripts weixin-bridge-mcp",
+"npm install --ignore-scripts 'weixin-bridge-mcp@0.2.21'"
+],
+"description": "微信桥 · 在微信里继续电脑上的 AI 对话、收发文件、让多个助手协作。Resume Codex and Cursor chats in WeChat, exchange files and coordinate AI assistants via MCP.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797786820.7624278,
+"full": "joinwell52-AI/weixin-bridge",
+"homepage": "https://joinwell52-ai.github.io/weixin-bridge/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T15:43:31Z",
+"stack": [
+"Node.js"
+],
+"stars": 3,
+"topics": [
+"ai-agents",
+"codeflowmu",
+"codex",
+"cursor",
+"mcp",
+"mcp-server",
+"multi-agent",
+"wechat"
+],
+"url": "https://github.com/joinwell52-AI/weixin-bridge"
 },
 "joselier3/kapso-python": {
 "archived": false,
@@ -18796,6 +18906,32 @@
 "nearest-neighbor-search"
 ],
 "url": "https://github.com/pgvector/pgvector"
+},
+"phenox-ai-alliance/toai-elegant-lang": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install toai-elegant-lang",
+"python3 -m pytest -q",
+"python3 benchmarks/run_scap_deep_bench.py --dry-run"
+],
+"description": "Language of the AI by the AI for the AI",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797786820.920209,
+"full": "PhenoX-AI-Alliance/TOAI-elegant-lang",
+"homepage": "https://phenox-ai-alliance.github.io/TOAI_System/",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-20T16:28:06Z",
+"stack": [
+"Python"
+],
+"stars": 2,
+"topics": [],
+"url": "https://github.com/PhenoX-AI-Alliance/TOAI-elegant-lang"
 },
 "phone-harness/mcp": {
 "archived": false,
@@ -26774,6 +26910,39 @@
 "gamedev"
 ],
 "url": "https://github.com/youichi-uda/godot-mcp-pro"
+},
+"youuma1/cleanup-studio": {
+"archived": false,
+"branch": "main",
+"commands": [
+"gh attestation verify .\\Standalone-x64.zip -R youuma1/cleanup-studio --signer-workflow youuma1/cleanup-studio/.github/workflows/release.yml"
+],
+"description": "Cleanup Studio — Windows Disk & AI Model Analyzer (Windows 10/11, .NET 10, Svelte 5, WebView2, portable, no admin, zero telemetry, Lite x64 ~0.99 MiB).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797786820.778661,
+"full": "youuma1/cleanup-studio",
+"homepage": "https://youuma1.github.io/cleanup-studio/",
+"language": "C#",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T13:08:20Z",
+"stack": [
+"C#"
+],
+"stars": 2,
+"topics": [
+"ai-tools",
+"arm64",
+"comfyui",
+"csharp",
+"disk-analyzer",
+"dotnet",
+"local-llm",
+"ollama"
+],
+"url": "https://github.com/youuma1/cleanup-studio"
 },
 "ysunyang4/nexus": {
 "archived": false,
