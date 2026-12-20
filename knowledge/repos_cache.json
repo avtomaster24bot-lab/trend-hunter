@@ -96,6 +96,50 @@
 ],
 "url": "https://github.com/0xsline/OpenChatCut"
 },
+"12errh/antigravity-proxy": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g @12errh/antigravity-proxy",
+".\\start.ps1",
+"./start.sh",
+"./start.sh --port 8443"
+],
+"description": " A TypeScript proxy that intercepts Antigravity's Gemini API and routes to NVIDIA or OpenRouter — chat, tools, browser automation, all working.",
+"env": [
+"ANTHROPIC_API_KEY",
+"GOOGLE_API_KEY",
+"GROQ_API_KEY",
+"NVIDIA_API_KEY",
+"OPENAI_API_KEY",
+"OPENCODE_API_KEY",
+"OPENROUTER_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797791922.7591603,
+"full": "12errh/antigravity-proxy",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-10-17T08:07:58Z",
+"stack": [
+"Node.js"
+],
+"stars": 50,
+"topics": [
+"12errh",
+"antigravity",
+"antigravity-proxy",
+"llm-proxy",
+"local-llm",
+"nvidia-nim",
+"ollama",
+"openrouter"
+],
+"url": "https://github.com/12errh/antigravity-proxy"
+},
 "15564412316-blip/brollbase-mcp": {
 "archived": false,
 "branch": "main",
