@@ -2289,6 +2289,30 @@
 ],
 "url": "https://github.com/anthropics/claude-plugins-official"
 },
+"anthropics/rattle": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [
+"cargo build --release"
+],
+"fetched": 1797744052.5149603,
+"full": "anthropics/rattle",
+"homepage": "",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-17T18:59:46Z",
+"stack": [
+"Rust"
+],
+"stars": 21838,
+"topics": [],
+"url": "https://github.com/anthropics/rattle"
+},
 "anthropics/single-agent-loop-kit": {
 "archived": false,
 "branch": "release",
@@ -2446,6 +2470,40 @@
 "topics": [],
 "url": "https://github.com/app-z/ImageGeneratorApp"
 },
+"applecore2002-sketch/saas-billing-ui-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Production SaaS billing & edge-case UI flows (checkout resilience, dunning, proration, retention, invoices) via Streamable HTTP MCP (React TSX + Tailwind HTML).",
+"env": [
+"LOCAFACT_API_KEY"
+],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797744052.599173,
+"full": "applecore2002-sketch/saas-billing-ui-mcp",
+"homepage": "https://locafact.com/ui",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T04:44:38Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"gemini-cli-extension",
+"mcp-server",
+"react",
+"saas-billing",
+"tailwind"
+],
+"url": "https://github.com/applecore2002-sketch/saas-billing-ui-mcp"
+},
 "aproli90/codelegate": {
 "archived": false,
 "branch": "main",
@@ -2551,6 +2609,40 @@
 "qwen-image"
 ],
 "url": "https://github.com/Arekejoker/qwen21-nsfw-pose-skill"
+},
+"arshadk07/oops-agent": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pipx install oops-agent        # or: uv tool install oops-agent",
+"mkdir try-oops && cd try-oops && git init",
+"pipx uninstall oops-agent       # or: uv tool uninstall oops-agent"
+],
+"description": "Ctrl+Z for AI coding agents: undo what Codex CLI or Claude Code just did, including rm -rf, without touching your own edits.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797744052.6097476,
+"full": "Arshadk07/oops-agent",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T04:09:48Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude-code",
+"cli",
+"codex",
+"developer-tools",
+"git",
+"undo"
+],
+"url": "https://github.com/Arshadk07/oops-agent"
 },
 "arvo-ai/aurora": {
 "archived": false,
@@ -10991,6 +11083,42 @@
 "game-development"
 ],
 "url": "https://github.com/Ivory-73/cyberpunk-2077-modding-framework"
+},
+"jackvvo2/handoff-leak": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 -m venv .venv && source .venv/bin/activate",
+"pip install -r requirements.txt",
+"python -m handoff_leak compare --thread T-1001          # buggy vs fixed, prints both span trees",
+"python -m handoff_leak run --mode buggy --thread T-1002",
+"python -m handoff_leak threads                          # list the fictional inbox threads",
+"python -m handoff_leak serve --port 8777                # open http://127.0.0.1:8777",
+"export SENTRY_DSN=...          # from Sentry -> Project Settings -> Client Keys (DSN); never commit it",
+"export GEMINI_API_KEY=...      # optional; without it the deterministic mock LLM is used",
+"python -m handoff_leak compare --thread T-1001 --llm live",
+"python -m handoff_leak serve --port 8777"
+],
+"description": "Multi-agent support pipeline instrumented with Sentry Agent Tracing: 61.6% fewer tokens, 53.8% lower cost, zero swallowed errors",
+"env": [
+"GEMINI_API_KEY",
+"GOOGLE_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797744052.6127226,
+"full": "jackvvo2/handoff-leak",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-20T05:05:19Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/jackvvo2/handoff-leak"
 },
 "jagadeeshnagella/sql-smuggling-bench": {
 "archived": false,
