@@ -252,13 +252,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135488.7324128,
+"fetched": 1797741866.17969,
 "full": "871922384/jikeyan-research-mcp",
 "homepage": "https://jikeyan.cn",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T03:35:11Z",
+"pushed": "2026-12-13T06:04:00Z",
 "stack": [
 "Node.js"
 ],
@@ -1017,13 +1017,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135489.8775175,
+"fetched": 1797741865.5927608,
 "full": "agentmonger/PokerPilot",
-"homepage": "",
+"homepage": "https://pokerpilot.agentmonger.com",
 "language": "Python",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-13T03:34:40Z",
+"pushed": "2026-12-16T14:37:00Z",
 "stack": [
 "Docker Compose",
 "Python"
@@ -3907,13 +3907,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135486.7361708,
+"fetched": 1797741866.5793107,
 "full": "CabreraDTM/repdix-telegram-database-bot",
 "homepage": "",
 "language": "HTML",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-12T23:51:18Z",
+"pushed": "2026-12-20T04:18:48Z",
 "stack": [],
 "stars": 162,
 "topics": [
@@ -4522,17 +4522,17 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797135489.900061,
+"fetched": 1797741867.1501563,
 "full": "chromium/chromium",
 "homepage": "https://chromium.googlesource.com/chromium/src/",
 "language": null,
 "license": "BSD-3-Clause",
 "ok": true,
-"pushed": "2026-12-13T04:01:43Z",
+"pushed": "2026-12-20T04:34:05Z",
 "stack": [
 "Node.js"
 ],
-"stars": 25556,
+"stars": 25610,
 "topics": [
 "browser",
 "chromium"
@@ -4554,7 +4554,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135488.9222417,
+"fetched": 1797741867.474132,
 "full": "chsharoze/enforced-approval",
 "homepage": "https://sharozeiftikhar.com/enforced-approval/",
 "language": "JavaScript",
@@ -4891,36 +4891,42 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"uv sync --extra desktop --extra voice --extra browser --group desktop-native",
+"uv sync --extra desktop --extra voice --extra ultron-desktop --extra browser",
 "cd frontend && npm install && cd ..",
+"uv sync --extra desktop --extra voice --extra ultron-desktop --extra browser --group desktop-native",
 "uv run ultron gui",
 "ollama pull qwen3.5:2b",
 "ollama run qwen3.5:2b \"Say hi in five words\"",
 "npm install -g omniroute",
 "uv run ultron                     # chat in the terminal",
 "uv run ultron init --preset deep-research --force",
-"uv run ultron ask \"Summarize this repo\"",
-"uv run ultron doctor              # check your setup"
+"uv run ultron ask \"Summarize this repo\""
 ],
-"description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0: offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+"description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
 "env": [
+"ANTHROPIC_API_KEY",
+"DEEPSEEK_API_KEY",
+"GEMINI_API_KEY",
 "NVIDIA_API_KEY",
-"OPENROUTER_API_KEY"
+"OPENAI_API_KEY",
+"OPENROUTER_API_KEY",
+"ULTRON_API_BASE",
+"ULTRON_API_KEY"
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135490.5510988,
+"fetched": 1797741865.1848745,
 "full": "codeWithNitish01/OpenUltron",
 "homepage": "",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-13T03:40:46Z",
+"pushed": "2026-12-19T10:56:48Z",
 "stack": [
 "Python",
 "Make"
 ],
-"stars": 149,
+"stars": 2005,
 "topics": [
 "ai-assistant",
 "jarvis",
@@ -5193,6 +5199,47 @@
 "mcp-server"
 ],
 "url": "https://github.com/cosmicrouter/eyedom"
+},
+"cosmoplat-opensource/cosmo-datamind": {
+"archived": false,
+"branch": "master",
+"commands": [
+"docker run --rm -p 127.0.0.1:8092:8092 ghcr.io/cosmoplat-opensource/cosmo-datamind:latest",
+"python3 -m venv .venv",
+"source .venv/bin/activate",
+"python -m pip install -r requirements.txt",
+"python server.py",
+"claude mcp add --scope user datamind -- uvx cosmo-datamind-mcp",
+"claude mcp add --scope user datamind-build -- uvx --from cosmo-datamind-mcp cosmo-datamind-build-mcp"
+],
+"description": "工业数据本体建模与问数工作台：口径先登记，说不清先追问，答案附 SQL 和取数依据。Ontology-grounded text-to-SQL workbench for industrial data: metric definitions are registered once, ambiguous questions get a clarifying question, every answer shows the SQL that ran. Ships an MCP server for AI agents.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797741866.5415413,
+"full": "cosmoplat-opensource/cosmo-datamind",
+"homepage": "https://cosmoplat-opensource.github.io/cosmo-datamind/",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-20T04:28:38Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose"
+],
+"stars": 6,
+"topics": [
+"ai-agents",
+"business-intelligence",
+"data-governance",
+"data-lineage",
+"data-quality",
+"industrial-data",
+"knowledge-graph",
+"llm"
+],
+"url": "https://github.com/cosmoplat-opensource/cosmo-datamind"
 },
 "covoyage/covo-agent": {
 "archived": false,
@@ -8337,7 +8384,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135487.388073,
+"fetched": 1797741867.4654956,
 "full": "furkanorbeyi/mcp-n8n-huggingface-trending-models",
 "homepage": "https://apify.com/furkan_orbeyi/huggingface-trending-models",
 "language": null,
@@ -8370,7 +8417,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135486.7938719,
+"fetched": 1797741866.5121589,
 "full": "furkanorbeyi/mcp-n8n-nvd-cve-security-feed",
 "homepage": "https://apify.com/furkan_orbeyi/nvd-cve-security-feed",
 "language": null,
@@ -9595,24 +9642,33 @@
 "branch": "main",
 "commands": [
 "claude mcp add --transport http dextrading https://dextrading.com/api/mcp",
-"npx skills add harrywalkr/dextrading-skills",
+"npx skills add DexTradingApp/dextrading-skills",
 "node examples/bnb-chain-smart-money.mjs 5"
 ],
-"description": "Official DexTrading agent skills and MCP server config: copy trading and smart-money data for AI agents on BNB Chain, Solana, Base and more.",
+"description": "Official DexTrading agent skills and free read-only MCP server for group copy trading and smart money: copy groups that buy only when several proven wallets agree, traders worth copying, wallet report cards and what smart money buys now on Solana, BNB Chain, Base and Robinhood Chain.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135489.1344705,
-"full": "harrywalkr/dextrading-skills",
-"homepage": "",
+"fetched": 1797741866.7148025,
+"full": "DexTradingApp/dextrading-skills",
+"homepage": "https://dextrading.com/mcp",
 "language": null,
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T02:48:43Z",
+"pushed": "2026-12-17T21:40:47Z",
 "stack": [],
 "stars": 0,
-"topics": [],
-"url": "https://github.com/harrywalkr/dextrading-skills"
+"topics": [
+"agent-skills",
+"ai-agents",
+"aster",
+"base",
+"bnb-chain",
+"claude-skills",
+"copy-trading",
+"crypto"
+],
+"url": "https://github.com/DexTradingApp/dextrading-skills"
 },
 "haydenschmitty/floorplan": {
 "archived": false,
@@ -9761,18 +9817,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135488.0663948,
+"fetched": 1797741867.559382,
 "full": "hermes-hq/hermes-ide",
 "homepage": "https://hermes-ide.com",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-07T12:08:59Z",
+"pushed": "2026-12-14T12:08:20Z",
 "stack": [
 "Node.js",
 "Make"
 ],
-"stars": 363,
+"stars": 366,
 "topics": [
 "ai",
 "developer-tools",
@@ -10454,6 +10510,40 @@
 "video-generation"
 ],
 "url": "https://github.com/incendies/imageat-mcp"
+},
+"infinitary-labs/infinitary-apps": {
+"archived": false,
+"branch": "main",
+"commands": [
+"brew install --cask infinitary-labs/tap/infinitary",
+"pnpm install",
+"pnpm dev"
+],
+"description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797741865.0872626,
+"full": "infinitary-labs/infinitary-apps",
+"homepage": "https://getinfinitary.com",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T04:42:44Z",
+"stack": [
+"Node.js"
+],
+"stars": 1693,
+"topics": [
+"agent-orchestration",
+"ai-agents",
+"claude",
+"codex",
+"desktop-app",
+"multi-agent",
+"open-source"
+],
+"url": "https://github.com/infinitary-labs/infinitary-apps"
 },
 "infosave2007/cmf": {
 "archived": false,
@@ -11771,6 +11861,43 @@
 "topics": [],
 "url": "https://github.com/kajaljainkj/mcp-notes"
 },
+"kamalmosadegh/pdf-slice": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx pdf-slice your-file.pdf",
+"pip install pdf-slice",
+"python -m venv .venv && .venv/bin/pip install -r requirements.txt",
+"sudo apt-get install -y tesseract-ocr tesseract-ocr-fas",
+"python tests/test_slice.py"
+],
+"description": "PDF to clean markdown that never silently returns wrong content — content-hash cache, automatic OCR fallback, per-page provenance, RAG chunks, MCP server for AI coding agents.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797741865.6567962,
+"full": "kamalmosadegh/pdf-slice",
+"homepage": "https://kamalmosadegh.github.io/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T16:35:39Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"document-processing",
+"markdown",
+"mcp",
+"mcp-server",
+"ocr",
+"pdf",
+"pdf-extraction"
+],
+"url": "https://github.com/kamalmosadegh/pdf-slice"
+},
 "kanaworksai-hue/audio-studio-mcp": {
 "archived": false,
 "branch": "main",
@@ -12393,6 +12520,42 @@
 ],
 "url": "https://github.com/komako-workshop/stringers"
 },
+"kopekijay11-hub/nemesis": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install nemesis-harness",
+"export NEMESIS_API_KEY=\"...\"   # environment only; never a CLI argument, never a URL"
+],
+"description": "Red-team harness for AI agents — deterministic leak grading, MCP rug-pull detection and obedience measurement",
+"env": [
+"NEMESIS_API_KEY",
+"SNYK_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797741866.6777625,
+"full": "kopekijay11-hub/nemesis",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T04:13:12Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agent-security",
+"ai-security",
+"llm-security",
+"mcp",
+"prompt-injection",
+"python",
+"red-team"
+],
+"url": "https://github.com/kopekijay11-hub/nemesis"
+},
 "kpradar/mcp-server": {
 "archived": false,
 "branch": "main",
@@ -12695,7 +12858,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135486.8107972,
+"fetched": 1797741866.0299408,
 "full": "laserdata/laser-sdk-plugin",
 "homepage": "",
 "language": null,
@@ -14085,17 +14248,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135487.3213553,
+"fetched": 1797741866.0838528,
 "full": "microsoft/FreeHand",
 "homepage": "https://microsoft.github.io/FreeHand/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T02:04:09Z",
+"pushed": "2026-12-20T02:04:43Z",
 "stack": [
 "Python"
 ],
-"stars": 11009,
+"stars": 13709,
 "topics": [
 "agent-harness",
 "agentopt",
@@ -15014,18 +15177,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135487.396165,
+"fetched": 1797741867.9740832,
 "full": "modelcontextprotocol/php-sdk",
 "homepage": "https://php.sdk.modelcontextprotocol.io",
 "language": "PHP",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-09T08:59:53Z",
+"pushed": "2026-12-19T02:29:43Z",
 "stack": [
 "Make",
 "PHP"
 ],
-"stars": 1699,
+"stars": 1700,
 "topics": [
 "mcp",
 "mcp-client",
@@ -15352,7 +15515,7 @@
 "url": "https://github.com/Mr-Wolf-Dev/eu-tenders-mcp-server"
 },
 "mrhlaingbwardev/agentic-hacking-skills": {
-"fetched": 1797135488.1356823,
+"fetched": 1797741864.6993454,
 "ok": false
 },
 "munendra07-tech/agent-crashtest": {
@@ -15547,6 +15710,33 @@
 ],
 "url": "https://github.com/mutonby/agentring"
 },
+"my99lover-design/adradar-meta-ad-spy": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export PATH=/path/to/node-v22-or-newer/bin:$PATH",
+"bash scripts/test.sh          # 83/83 unit tests + JS syntax checks",
+"python3 scripts/package.py    # -> dist/adradar-extension-1.1.0.zip",
+"cd web && npx wrangler deploy   # needs CLOUDFLARE_API_TOKEN or wrangler login"
+],
+"description": "AdRadar — local-first Meta Ad Library spy: 1-click image/MP4/copy download, 14d+/30d+ Winner badges, local swipe file + CSV/JSON, BYOK AI hook & script analyzer. Free core · Pro $29.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797741865.066726,
+"full": "my99lover-design/adradar-meta-ad-spy",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T03:27:12Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/my99lover-design/adradar-meta-ad-spy"
+},
 "my99lover-design/tuberadar-youtube-outlier-radar": {
 "archived": false,
 "branch": "main",
@@ -15575,6 +15765,30 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/my99lover-design/tuberadar-youtube-outlier-radar"
+},
+"n-yokomachi/podium": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node podium.mjs decks/<name>"
+],
+"description": "A platform for giving talks with HTML slides. Keeps the presenter view and the audience view in sync.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797741866.0492933,
+"full": "n-yokomachi/podium",
+"homepage": "",
+"language": "JavaScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-19T06:17:22Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/n-yokomachi/podium"
 },
 "n1neman/sapper-v2": {
 "archived": false,
@@ -15917,6 +16131,47 @@
 ],
 "url": "https://github.com/nexu-io/opengame"
 },
+"nexu-io/opentv": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd opentv && npm install",
+"cp .env.example .env.local   # add ATLASCLOUD_API_KEY (or sign in to OpenDesign Go in Settings)",
+"npm run build && npm start   # open http://127.0.0.1:41730 (`npm run dev` for hot reload)",
+"cd opentv && npm install && npm run build",
+"cd desktop && npm install && npm run dev",
+"npm run setup -- --host codex   # also: claude | agy | cursor | opencode | workbuddy | deepseek",
+"npm run mcp:check"
+],
+"description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+"env": [
+"ATLASCLOUD_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797741866.5252597,
+"full": "nexu-io/opentv",
+"homepage": "",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-20T04:42:11Z",
+"stack": [
+"Node.js"
+],
+"stars": 1643,
+"topics": [
+"agent-skills",
+"ai-agents",
+"ai-video",
+"claude-code",
+"codex",
+"deepseek",
+"deepseek-harness",
+"dramabox"
+],
+"url": "https://github.com/nexu-io/opentv"
+},
 "ngirchev/minibank-bench": {
 "archived": false,
 "branch": "master",
@@ -16172,15 +16427,16 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796281305.0029674,
+"fetched": 1797741865.5685856,
 "full": "nohosa001-pixel/x402-cleanweb-agent",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-22T23:50:13Z",
+"pushed": "2026-12-20T04:04:13Z",
 "stack": [
-"Python"
+"Python",
+"Docker"
 ],
 "stars": 0,
 "topics": [],
@@ -16625,13 +16881,13 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797135487.978092,
+"fetched": 1797741867.053661,
 "full": "oliveiratc/Grid402",
 "homepage": "https://grid402.online",
 "language": "PHP",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-13T00:44:42Z",
+"pushed": "2026-12-19T20:46:42Z",
 "stack": [
 "Node.js",
 "Docker",
@@ -17310,7 +17566,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135487.2276385,
+"fetched": 1797741866.9624176,
 "full": "openai/mcpfs",
 "homepage": "",
 "language": "Rust",
@@ -17320,7 +17576,7 @@
 "stack": [
 "Rust"
 ],
-"stars": 3869,
+"stars": 4116,
 "topics": [],
 "url": "https://github.com/openai/mcpfs"
 },
@@ -18152,7 +18408,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135488.7246356,
+"fetched": 1797741866.1179416,
 "full": "petarjs/ploink",
 "homepage": "https://ploink.dev",
 "language": "JavaScript",
@@ -18826,43 +19082,43 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx @promptaudit/mcp@0.2.1 scan notes.txt",
-"git diff --no-ext-diff | npx @promptaudit/mcp@0.2.1 scan",
-"npx @promptaudit/mcp@0.2.1 init                          # preview only, writes nothing",
-"npx @promptaudit/mcp@0.2.1 init --client cursor --write  # write after you have read the preview",
-"claude mcp add --transport stdio --scope project promptaudit -- npx -y @promptaudit/mcp@0.2.1",
-"npx @promptaudit/mcp@0.2.1 init",
-"npx @promptaudit/mcp@0.2.1 init --client cursor --write",
-"npx @promptaudit/mcp@0.2.1 mask notes.txt",
-"git diff --no-ext-diff | promptaudit-mcp scan",
-"node /absolute/path/to/local/cli.js scan ./config"
+"npx @promptaudit/mcp@0.2.2 scan notes.txt",
+"git diff --no-ext-diff | npx @promptaudit/mcp@0.2.2 scan",
+"claude mcp add --transport stdio --scope project promptaudit -- npx -y @promptaudit/mcp@0.2.2",
+"npx @promptaudit/mcp@0.2.2 init",
+"npx @promptaudit/mcp@0.2.2 init --client cursor --write",
+"npx @promptaudit/mcp@0.2.2 mask notes.txt",
+"npx @promptaudit/mcp@0.2.2 init --client cursor",
+"npx @promptaudit/mcp@0.2.2 init --client claude",
+"npx @promptaudit/mcp@0.2.2 init --client claude --write",
+"claude mcp get promptaudit"
 ],
-"description": "Local PII detection, secret scanning and reversible data masking. MIT CLI and stdio MCP server; zero runtime dependencies, no network calls.",
+"description": "PromptAudit MCP Server — Local PII and secret masking for AI agent workflows, Cursor and Claude Desktop. MIT CLI and stdio MCP server; reversible, zero runtime dependencies, no network calls.",
 "env": [
 "OPENAI_API_KEY"
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135490.1012342,
+"fetched": 1797741867.0589056,
 "full": "PromptAudit-SaaS/mcp",
 "homepage": "https://promptaudit.ch/shield",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-07T05:55:10Z",
+"pushed": "2026-12-15T02:38:18Z",
 "stack": [
 "Node.js"
 ],
 "stars": 4,
 "topics": [
+"ai-agents",
+"claude-desktop",
+"cursor",
 "data-masking",
+"guardrails",
+"llm-security",
 "local-scanning",
-"mcp-server",
-"model-context-protocol",
-"offline",
-"pii-detection",
-"pii-masking",
-"privacy"
+"mcp-server"
 ],
 "url": "https://github.com/PromptAudit-SaaS/mcp"
 },
@@ -18899,6 +19155,63 @@
 "mcp"
 ],
 "url": "https://github.com/psyseal/psyseal-scan"
+},
+"punkrock77-eth/openclaw-deadline-sentinel": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g openclaw@2026.12.16",
+"openclaw onboard --non-interactive --accept-risk --mode local \\",
+"openclaw agent --local --agent deadline-sentinel \\"
+],
+"description": "OpenClaw agent that watches hackathon deadlines and GitHub PR/issue status, diffed every run. DEV OpenClaw Challenge Round 2 (Workshop Wonders).",
+"env": [
+"GITHUB_TOKEN",
+"OPENROUTER_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797741867.2519176,
+"full": "punkrock77-eth/openclaw-deadline-sentinel",
+"homepage": "",
+"language": "JavaScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-20T04:28:57Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/punkrock77-eth/openclaw-deadline-sentinel"
+},
+"pydantic/genai-prices": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Calculate prices for calling LLM inference APIs.",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1797741867.5535133,
+"full": "pydantic/genai-prices",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T00:42:40Z",
+"stack": [
+"Python",
+"Node.js",
+"Make"
+],
+"stars": 441,
+"topics": [],
+"url": "https://github.com/pydantic/genai-prices"
 },
 "qdrant/qdrant": {
 "archived": false,
@@ -19970,7 +20283,7 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1797135490.3214257,
+"fetched": 1797741865.6458924,
 "full": "RomanBashmakov/book2lessons",
 "homepage": "",
 "language": "Python",
@@ -19980,7 +20293,7 @@
 "stack": [
 "Python"
 ],
-"stars": 0,
+"stars": 2,
 "topics": [],
 "url": "https://github.com/RomanBashmakov/book2lessons"
 },
@@ -20497,7 +20810,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135490.5461564,
+"fetched": 1797741865.0712185,
 "full": "scrossen/agent-crystals",
 "homepage": "",
 "language": "JavaScript",
@@ -20805,13 +21118,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135487.6207616,
+"fetched": 1797741865.0901186,
 "full": "signalcheckerhq/mcp-server",
 "homepage": "https://signalcheckerhq.org/mcp-server/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T23:38:41Z",
+"pushed": "2026-12-16T16:40:38Z",
 "stack": [
 "Node.js"
 ],
@@ -21004,7 +21317,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135489.9673548,
+"fetched": 1797741867.9954474,
 "full": "SkalaSkalolaz/llama-runner",
 "homepage": "",
 "language": "Go",
@@ -21766,6 +22079,43 @@
 ],
 "url": "https://github.com/storepulselabs/google-ads-transparency-n8n-monitor"
 },
+"stqnbapxao-source/pdf-table-diff": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx --from git+https://github.com/stqnbapxao-source/pdf-table-diff@v0.1.0 \\",
+"pip install git+https://github.com/stqnbapxao-source/pdf-table-diff@v0.1.0",
+"python -m venv .venv",
+"source .venv/bin/activate",
+"pip install -e \".[dev]\""
+],
+"description": "Deterministic multi-page PDF invoice & schedule table diff CLI and GitHub Action (handles borderless tables, page-break shifts, duplicate SKUs, and wrapped descriptions).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797741867.0432167,
+"full": "stqnbapxao-source/pdf-table-diff",
+"homepage": "https://stqnbapxao-source.github.io/structmint-blue-ocean-benchmarks/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T03:45:38Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"cli",
+"github-action",
+"invoice-diff",
+"mcp",
+"pdf",
+"pdfplumber",
+"python",
+"table-extraction"
+],
+"url": "https://github.com/stqnbapxao-source/pdf-table-diff"
+},
 "strelov1/freehire": {
 "archived": false,
 "branch": "main",
@@ -22249,7 +22599,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135489.378033,
+"fetched": 1797741867.7362661,
 "full": "synthuxapp/synthux",
 "homepage": "",
 "language": "JavaScript",
@@ -24049,7 +24399,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135486.7405732,
+"fetched": 1797741865.1331515,
 "full": "VIKRAM-1318/mcp-server-security-scanner",
 "homepage": "",
 "language": null,
@@ -24366,13 +24716,13 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797135489.2755477,
+"fetched": 1797741866.0239182,
 "full": "vscarpenter/gsd-task-manager",
 "homepage": "https://gsd.vinny.dev/",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-12T23:41:11Z",
+"pushed": "2026-12-20T04:39:16Z",
 "stack": [
 "Node.js"
 ],
@@ -24802,13 +25152,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135489.4842656,
+"fetched": 1797741865.5723772,
 "full": "wayfarer6/RPA-SANDBOX-for-AI-Agent",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-10T05:48:02Z",
+"pushed": "2026-12-14T05:24:20Z",
 "stack": [
 "Python"
 ],
@@ -26056,17 +26406,17 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135487.9944406,
+"fetched": 1797741865.5997965,
 "full": "ysunyang4/Nexus",
 "homepage": "https://blog.ycu.de5.net",
 "language": "TypeScript",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-11T09:36:01Z",
+"pushed": "2026-12-19T06:25:52Z",
 "stack": [
 "Node.js"
 ],
-"stars": 549,
+"stars": 561,
 "topics": [
 "ai-agent",
 "coding-agents",
