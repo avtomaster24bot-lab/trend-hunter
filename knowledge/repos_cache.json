@@ -1920,34 +1920,37 @@
 "archived": false,
 "branch": "main",
 "commands": [
+"curl -i \"https://lens-extract-x402.alkeke45.workers.dev/v1/bundle/place?name=Berlin\"",
+"curl -s https://lens-extract-x402.alkeke45.workers.dev/mcp \\",
 "curl -i \"https://lens-extract-x402.alkeke45.workers.dev/v1/weather?lat=51.5&lon=-0.12\"",
 "curl -i \"https://lens-extract-x402.alkeke45.workers.dev/v1/crypto-prices?symbols=BTC,ETH\"",
-"curl -i -X POST https://lens-extract-x402.alkeke45.workers.dev/v1/extract \\"
+"curl -i -X POST https://lens-extract-x402.alkeke45.workers.dev/v1/extract \\",
+"curl -s -X POST https://lens-extract-x402.alkeke45.workers.dev/mcp \\"
 ],
-"description": "LensExtract — 23 pay-per-call x402 APIs for AI agents (USDC on Base, $0.001-$0.10/call, no API keys): web extraction, weather, crypto prices/OHLC, gas, BTC fees, token info, domain/email checks, Morpho audit.",
+"description": "LensExtract — 63 pay-per-call x402 APIs (56 services + 7 bundles) + MCP server (63 tools) + A2A agent for AI agents (USDC on Base, $0.001-$0.10/call, no signup, no API keys): web extraction, translation, OCR, transcription, weather, crypto/DeFi, geo, FX, stocks, utilities.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797143485.009516,
+"fetched": 1797767940.5175648,
 "full": "alkeke45-cpu/lens-extract-x402",
 "homepage": "https://lens-extract-x402.alkeke45.workers.dev",
 "language": "JavaScript",
-"license": null,
+"license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T06:19:23Z",
+"pushed": "2026-12-20T09:27:40Z",
 "stack": [
 "Node.js"
 ],
 "stars": 0,
 "topics": [
+"a2a",
 "agent-economy",
 "ai-agents",
 "api",
 "base",
-"micropayments",
-"pay-per-call",
-"usdc",
-"x402"
+"llms-txt",
+"mcp",
+"micropayments"
 ],
 "url": "https://github.com/alkeke45-cpu/lens-extract-x402"
 },
@@ -2245,17 +2248,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797000745.8631556,
+"fetched": 1797767940.5742166,
 "full": "anthropics/claude-code",
 "homepage": "https://code.claude.com/docs/en/overview",
 "language": "TypeScript",
 "license": null,
 "ok": true,
-"pushed": "2026-12-11T01:45:08Z",
+"pushed": "2026-12-19T22:05:14Z",
 "stack": [
 "Node.js"
 ],
-"stars": 158978,
+"stars": 159829,
 "topics": [],
 "url": "https://github.com/anthropics/claude-code"
 },
@@ -2811,6 +2814,32 @@
 "stars": 93,
 "topics": [],
 "url": "https://github.com/asappresearch/abcd"
+},
+"asdat/rattle-agent-runtime": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -r requirements.txt",
+"npm install --prefix build/js --ignore-scripts typescript@5.9.3"
+],
+"description": "Verified admission rules for AI agents in Rattle with REST, MCP and a local simulator",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797767939.896776,
+"full": "asdat/rattle-agent-runtime",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-20T11:14:43Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/asdat/rattle-agent-runtime"
 },
 "atr-one/agent-injection-bench": {
 "archived": false,
@@ -4703,6 +4732,34 @@
 ],
 "url": "https://github.com/CHSZLab/AgenticAlgorithmEngineering"
 },
+"civyk-official/civyk-recall": {
+"archived": false,
+"branch": "main",
+"commands": [
+"mkdir civyk-recall && cd civyk-recall",
+"cp .env.example .env",
+"docker compose pull",
+"docker compose up -d",
+"curl http://127.0.0.1:7878/readyz",
+"docker compose exec -T server civyk-recall-server keys create > admin.key",
+"cd C:\\path\\to\\your\\project"
+],
+"description": "civyk-recall: one shared, governed memory and code index for every AI coding agent",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797767940.5643575,
+"full": "civyk-official/civyk-recall",
+"homepage": "",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-20T04:55:53Z",
+"stack": [],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/civyk-official/civyk-recall"
+},
 "cklose2000/act": {
 "archived": false,
 "branch": "main",
@@ -6251,6 +6308,30 @@
 "topics": [],
 "url": "https://github.com/deepseek-ai/DeepSeek-V3"
 },
+"demion-l/the_monolith": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g @latysh-development/monolith@beta"
+],
+"description": "A cognitive operating system for AI-native projects.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797767939.9610138,
+"full": "Demion-L/the_monolith",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T08:58:28Z",
+"stack": [
+"Node.js"
+],
+"stars": 7,
+"topics": [],
+"url": "https://github.com/Demion-L/the_monolith"
+},
 "den-dw/claude-gpt": {
 "archived": false,
 "branch": "main",
@@ -6808,13 +6889,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797143484.3184462,
+"fetched": 1797767940.7495167,
 "full": "dontmessdesign-hue/passgeo-mcp",
 "homepage": "https://getpassgeo.com",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T05:25:43Z",
+"pushed": "2026-12-19T05:29:01Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -11658,7 +11739,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797143484.4442315,
+"fetched": 1797767940.1243987,
 "full": "jparmar4/awesome-youtube-creator-tools",
 "homepage": "https://www.youtubetoolshub.com",
 "language": null,
@@ -13652,7 +13733,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797143484.3292518,
+"fetched": 1797767939.8952434,
 "full": "madonamero8-ship-it/learnai-gcc-executive-roi-rag",
 "homepage": "https://gcc-executive-ai-roi.madonamero8.workers.dev",
 "language": "Python",
@@ -14139,6 +14220,35 @@
 "llm"
 ],
 "url": "https://github.com/mem0ai/mem0"
+},
+"mert138/win-agent-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add win-agent -- uvx win-agent-mcp",
+"pip install win-agent-mcp",
+"claude mcp add win-agent -- win-agent-mcp",
+"git clone https://github.com",
+"uv sync",
+"claude mcp add win-agent -- uv --directory \"\\$PWD\" run win-agent-mcp"
+],
+"description": "Windows 11 desktop control MCP server with visual cursor overlay, mouse-free UI Automation clicking, and verification.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797767939.952894,
+"full": "mert138/win-agent-mcp",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T11:48:16Z",
+"stack": [
+"Python"
+],
+"stars": 2,
+"topics": [],
+"url": "https://github.com/mert138/win-agent-mcp"
 },
 "mesher589/paydlux": {
 "archived": false,
@@ -16503,31 +16613,31 @@
 "branch": "main",
 "commands": [
 "npx stackx doctor",
-"npx stackx doctor                  # Audit project + user (~/) configs",
-"npx stackx doctor --project-only   # Audit only the current repository",
-"npx stackx doctor --json           # Machine-readable JSON output",
-"npx stackx doctor --fix            # Interactive diff preview + confirmation",
-"npx stackx doctor --fix --dry-run  # Preview changes without writing",
-"npx stackx doctor --fix --yes      # Apply non-interactively",
-"npx stackx use --list                              # Show saved profiles & token overhead",
-"npx stackx use minimal                             # 0 heavy MCPs (cut 20k+ tokens/turn)",
+"npx stackx doctor                                  # Project + user (~/) configs",
+"npx stackx doctor --project-only                   # Current repo only",
+"npx stackx doctor --json                           # Machine-readable JSON",
+"npx stackx doctor --fix                            # Redacted diff preview + confirm",
+"npx stackx doctor --fix --dry-run                  # Preview only",
+"npx stackx doctor --fix --yes                      # Non-interactive",
+"npx stackx use --list                              # List profiles & token overhead",
+"npx stackx use minimal                             # Cut heavy MCPs (~20k-38k tok/turn)",
 "npx stackx use full                                # Restore all snapshotted MCPs"
 ],
-"description": "Stop burning 20%+ of your context window before your first prompt.  stackx is a fast, 100% local CLI that audits, fixes, and syncs your AI coding configs across Cursor, Claude Code, and Codex / AGENTS.md.",
+"description": "Local 35ms CLI to audit MCP token bloat, CLAUDE.md/.cursorrules drift, and leaked keys across Cursor, Claude Code, and Codex.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797143484.357811,
+"fetched": 1797767939.9031506,
 "full": "nisarg1212/StackX",
 "homepage": "https://stackxapp.com/cli",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-12T06:36:45Z",
+"pushed": "2026-12-16T09:01:15Z",
 "stack": [
 "Node.js"
 ],
-"stars": 6,
+"stars": 8,
 "topics": [
 "ai-agents",
 "claude-code",
@@ -16703,13 +16813,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797143484.339212,
+"fetched": 1797767940.6998656,
 "full": "Noveum/api-market-mcp-server",
 "homepage": "https://api.market",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-09T12:14:39Z",
+"pushed": "2026-12-20T06:14:38Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -25360,41 +25470,8 @@
 "url": "https://github.com/web-dev-mehedi/ai-prd-template"
 },
 "webinstudio-plugins/webin-agent-rules-guard": {
-"archived": false,
-"branch": "main",
-"commands": [
-"npx github:webinstudio-plugins/webin-agent-rules-guard .",
-"npx github:webinstudio-plugins/webin-agent-rules-guard . --fix",
-"npx github:webinstudio-plugins/webin-agent-rules-guard . --fail-on high --sarif agent-rules-guard.sarif",
-"npx github:webinstudio-plugins/webin-agent-rules-guard . --json",
-"npx github:webinstudio-plugins/webin-agent-rules-guard [path] [options]"
-],
-"description": "Zero-dep CLI, GitHub Action, Agent Skill & VS Code/Cursor security linter for AGENTS.md, CLAUDE.md, .cursorrules & SKILL.md — blocks BiDi backdoors, prompt injection, secret leaks & token bloat.",
-"env": [],
-"envfile": "",
-"fallback": [],
-"fetched": 1797143485.104338,
-"full": "webinstudio-plugins/webin-agent-rules-guard",
-"homepage": "https://marketplace.visualstudio.com/items?itemName=webin-studio.webin-agent-rules-guard",
-"language": "JavaScript",
-"license": "MIT",
-"ok": true,
-"pushed": "2026-12-13T05:27:28Z",
-"stack": [
-"Node.js"
-],
-"stars": 0,
-"topics": [
-"agent-skills",
-"agents-md",
-"claude-md",
-"cli",
-"cursorrules",
-"finops",
-"github-action",
-"prompt-injection"
-],
-"url": "https://github.com/webinstudio-plugins/webin-agent-rules-guard"
+"fetched": 1797767939.4433136,
+"ok": false
 },
 "webmachinelearning/webmcp": {
 "archived": false,
