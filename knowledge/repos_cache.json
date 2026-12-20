@@ -3215,6 +3215,33 @@
 ],
 "url": "https://github.com/backnotprop/pstack"
 },
+"badvision/obsidian-rag": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm run build",
+"ollama pull llama3.2",
+"ollama pull nomic-embed-text"
+],
+"description": "Local RAG search over PDFs and notes using Ollama or LM Studio",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797770391.7331843,
+"full": "badvision/obsidian-rag",
+"homepage": "",
+"language": "TypeScript",
+"license": null,
+"ok": true,
+"pushed": "2026-10-27T17:58:13Z",
+"stack": [
+"Node.js"
+],
+"stars": 5,
+"topics": [],
+"url": "https://github.com/badvision/obsidian-rag"
+},
 "balanov/uncut": {
 "archived": false,
 "branch": "main",
@@ -4437,6 +4464,37 @@
 "cybersecurity"
 ],
 "url": "https://github.com/chaitin/SafeLine"
+},
+"champzzang77/ai-pricing-network": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd /workspace/projects/ai-pricing-network",
+"python3 scripts/fetch_openrouter.py",
+"python3 scripts/build_sites.py",
+"python3 scripts/fetch_openrouter.py --raw-file data/raw/openrouter_models.json --skip-endpoints",
+"python3 -m http.server 8000",
+"python3 tests/test_mvp.py      # 30 tests: data integrity, diff logic, sponsor gating, site build, hub/deploy config, MCP tools",
+"python3 mcp/server.py --call get_model_price '{\"model\":\"openai/gpt-6.3-astra\"}'",
+"python3 mcp/server.py --call list_free_tiers '{\"limit\":3}'",
+"python3 mcp/server.py --call compare_providers '{\"model\":\"deepseek/deepseek-v4.1-flash\"}'",
+"python3 mcp/server.py"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797770391.7084541,
+"full": "champzzang77/ai-pricing-network",
+"homepage": "",
+"language": "HTML",
+"license": null,
+"ok": true,
+"pushed": "2026-12-20T12:03:12Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/champzzang77/ai-pricing-network"
 },
 "chanlyccc/automedia-agent": {
 "archived": false,
@@ -5891,6 +5949,38 @@
 "mcp"
 ],
 "url": "https://github.com/dansugc/reverse-engineer-marketing"
+},
+"dao-ailab/flash-attention": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install flash-attn --no-build-isolation",
+"python setup.py install",
+"cd hopper",
+"export PYTHONPATH=$PWD",
+"pip install flash-attn-4",
+"pip install \"flash-attn-4[cu13]\"",
+"cd third_party/aiter && git fetch origin && git checkout <commit-sha> && cd ../..",
+"docker build -t flash-attn-triton ."
+],
+"description": "Fast and memory-efficient exact attention",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797770391.762433,
+"full": "Dao-AILab/flash-attention",
+"homepage": "",
+"language": "Python",
+"license": "BSD-3-Clause",
+"ok": true,
+"pushed": "2026-12-18T01:57:05Z",
+"stack": [
+"Python",
+"Make"
+],
+"stars": 25461,
+"topics": [],
+"url": "https://github.com/Dao-AILab/flash-attention"
 },
 "data-privacy-stack/presidio": {
 "archived": false,
@@ -19133,6 +19223,35 @@
 ],
 "url": "https://github.com/pqthangv/AutoInternshipClaude"
 },
+"pradeep-od/vectorize-io": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -r requirements.txt",
+"cp .env.example .env   # add your keys",
+"python agent.py seed",
+"python agent.py ask \"Reactor R-201 high pressure alarm PAH-201 at 18 bar\" --nomem   # before",
+"python agent.py ask \"Reactor R-201 high pressure alarm PAH-201 at 18 bar\"           # after",
+"python agent.py log \"2026-01-10 R-201 PAH-201 again. Cause: TV-201 stuck. Fix: bypass cooling.\""
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797770391.8435755,
+"full": "pradeep-od/vectorize-io",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-19T13:16:13Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/pradeep-od/vectorize-io"
+},
 "prajapatisparsh/ai-factory": {
 "archived": false,
 "branch": "main",
@@ -21121,6 +21240,35 @@
 "topics": [],
 "url": "https://github.com/seedawn2013/muse-earning-its-keep"
 },
+"seusunhao/devstack-radar-site": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Auto-updated Open-Source AI Radar, Live LLM API Pricing Calculator, Budget VPS Deals & Self-Hosted SaaS Alternatives",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797770391.7094953,
+"full": "seusunhao/devstack-radar-site",
+"homepage": "https://devstack-radar-site.seuedusunhao.workers.dev/",
+"language": "HTML",
+"license": null,
+"ok": true,
+"pushed": "2026-12-20T12:04:53Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-tools",
+"awesome-list",
+"cloudflare-workers",
+"developer-tools",
+"free-for-dev",
+"indie-hackers",
+"llm-pricing",
+"open-source-alternatives"
+],
+"url": "https://github.com/seusunhao/devstack-radar-site"
+},
 "shadcn-ui/ui": {
 "archived": false,
 "branch": "main",
@@ -21227,6 +21375,41 @@
 "mcp-server"
 ],
 "url": "https://github.com/shawn1905/zero-proxy-mcp-suite"
+},
+"shimo4228/unwritten-textbook": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "A course written for you alone, every morning, in a field with no textbook. Your AI agent teaches, asks, and brings each concept back until it sticks, so studying with an LLM does not end at feeling you have learned.",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1797770391.7488391,
+"full": "shimo4228/unwritten-textbook",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T11:10:48Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agent-skills",
+"ai-agents",
+"claude-code",
+"fsrs",
+"learning",
+"llm",
+"self-study",
+"spaced-repetition"
+],
+"url": "https://github.com/shimo4228/unwritten-textbook"
 },
 "shimpeiws/yuurei": {
 "archived": false,
