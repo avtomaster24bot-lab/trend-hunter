@@ -485,6 +485,40 @@
 ],
 "url": "https://github.com/aapd-studio/omnideck-mcp"
 },
+"aartiq/servicenow-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g nowaikit"
+],
+"description": "NowAIKit: MCP server for ServiceNow with 500+ tools and 38 AI skills. Connect Claude, ChatGPT, Gemini, Cursor, Copilot or any MCP client to ITSM, CMDB, ITOM, HRSD and CSM. Read-only by default, stdio or HTTP, A2A and live schema discovery. Free and source available.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797810154.2935112,
+"full": "aartiq/servicenow-mcp",
+"homepage": "https://nowaikit.com/mcp-server-for-servicenow",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-20T23:09:51Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 348,
+"topics": [
+"ai-agents",
+"chatgpt",
+"claude",
+"cmdb",
+"copilot",
+"cursor",
+"gemini",
+"gemini-cli-extension"
+],
+"url": "https://github.com/aartiq/servicenow-mcp"
+},
 "aaryanparveen/blackout": {
 "archived": false,
 "branch": "main",
@@ -2730,6 +2764,38 @@
 ],
 "url": "https://github.com/Arekejoker/qwen21-nsfw-pose-skill"
 },
+"arminamrol/learnloop": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills@latest add arminamrol/learnloop",
+"cd ~/learning && git remote add origin git@github.com:<you>/my-learning.git && git push -u origin HEAD"
+],
+"description": "Learn anything in depth with Claude Code: level-checks, depth gates, spaced repetition, books and languages.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797810154.441697,
+"full": "arminamrol/learnloop",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T23:12:59Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agent-skills",
+"claude-code",
+"claude-code-plugin",
+"learning",
+"spaced-repetition",
+"tutor"
+],
+"url": "https://github.com/arminamrol/learnloop"
+},
 "arrivamail/arrivamail": {
 "archived": false,
 "branch": "main",
@@ -3939,6 +4005,47 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/Bolt-123/necro95-os"
+},
+"borean-dev/borea": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://borean.dev/install.sh | sh",
+"brew install borean-dev/tap/borea",
+"claude mcp add borea -- borea mcp",
+"bun run build",
+"bun test",
+"node dist/cli.js scan ."
+],
+"description": "Unified zero-dependency DevSecOps CLI, GitHub Action, 8-tool MCP server & agent hook across 27 engines (395 rules), live MCP probe & compliance evidence.",
+"env": [
+"MY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797810154.2237084,
+"full": "borean-dev/borea",
+"homepage": "https://borean.dev/devsecops/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T21:51:44Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-security",
+"claude-code",
+"cursor",
+"devsecops",
+"github-actions",
+"kubernetes",
+"mcp",
+"mitre-atlas"
+],
+"url": "https://github.com/borean-dev/borea"
 },
 "browserbase/stagehand": {
 "archived": false,
@@ -6280,6 +6387,35 @@
 "data-viewer"
 ],
 "url": "https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG"
+},
+"datamcpapp/datamcp-app": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Hosted Model Context Protocol gateway for PostgreSQL, MySQL, and OpenAPI/Swagger, plus a hosted MCP memory server for shared Agent Memory.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797810154.3007824,
+"full": "datamcpapp/datamcp-app",
+"homepage": "https://datamcp.app",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-20T23:09:39Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"agent-memory",
+"ai-agent-memory",
+"chatgpt",
+"cursor",
+"database",
+"hosted-mcp",
+"mcp",
+"mcp-gateway"
+],
+"url": "https://github.com/datamcpapp/datamcp-app"
 },
 "dataxplore19/google-news-api-node": {
 "archived": false,
@@ -18548,6 +18684,38 @@
 ],
 "url": "https://github.com/openclaw/openclaw"
 },
+"openonion/connectonion": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/openonion/connectonion/main/install.sh | sh",
+"pip install connectonion",
+"pip install --upgrade 'connectonion==1.9.8'"
+],
+"description": "CLI is all you need. The agent CLI harness.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797810154.2396739,
+"full": "openonion/connectonion",
+"homepage": "https://docs.connectonion.com",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-20T19:49:59Z",
+"stack": [
+"Python",
+"Make"
+],
+"stars": 1574,
+"topics": [
+"agent",
+"agentic-ai",
+"llm",
+"openonion"
+],
+"url": "https://github.com/openonion/connectonion"
+},
 "opfrags/tumaloop": {
 "archived": false,
 "branch": "main",
@@ -18624,6 +18792,32 @@
 "web-automation"
 ],
 "url": "https://github.com/outcrawlai/scout"
+},
+"owasp/www-project-ai-testing-guide": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "OWASP Foundation web repository",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1797810154.2908754,
+"full": "OWASP/www-project-ai-testing-guide",
+"homepage": "",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-06-01T08:45:50Z",
+"stack": [
+"Python"
+],
+"stars": 873,
+"topics": [],
+"url": "https://github.com/OWASP/www-project-ai-testing-guide"
 },
 "pachca/openapi": {
 "archived": false,
