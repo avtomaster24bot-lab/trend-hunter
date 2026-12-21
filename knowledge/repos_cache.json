@@ -1040,6 +1040,44 @@
 ],
 "url": "https://github.com/Aevonix/FlashAlign"
 },
+"ag-ui-protocol/ag-ui": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx create-ag-ui-app@latest",
+"export OPENAI_API_KEY=\"sk-...\"",
+"pip install ag-ui-protocol fastapi uvicorn",
+"uvicorn server:app --port 8000",
+"npm init -y && npm pkg set type=module",
+"npm install @ag-ui/client tsx",
+"npx tsx client.ts"
+],
+"description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+"env": [
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797832553.2900836,
+"full": "ag-ui-protocol/ag-ui",
+"homepage": "https://ag-ui.com",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T23:47:20Z",
+"stack": [
+"Node.js"
+],
+"stars": 23486,
+"topics": [
+"ag-ui-protocol",
+"agent-frontend",
+"agent-ui",
+"agentic-workflow",
+"ai-agents"
+],
+"url": "https://github.com/ag-ui-protocol/ag-ui"
+},
 "agent402-dev/agent402-toolkit": {
 "archived": false,
 "branch": "main",
