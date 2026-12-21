@@ -999,6 +999,35 @@
 "fetched": 1797404630.1967168,
 "ok": false
 },
+"aeuphoraex/jinxai-nexus-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Zero-Python Rust + 200 KB WASM AI Host & Native MCP 2.0 (2025-06-18) Gateway — mcp.dubwarz.live",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797864965.0045402,
+"full": "aeuphoraex/jinxai-nexus-mcp",
+"homepage": "https://aeuphoraex.github.io/jinxai-nexus-mcp/",
+"language": "HTML",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T07:18:54Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-host",
+"comfyui-alternative",
+"edge-ai",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"rust",
+"webassembly"
+],
+"url": "https://github.com/aeuphoraex/jinxai-nexus-mcp"
+},
 "aevonix/flashalign": {
 "archived": false,
 "branch": "main",
@@ -1768,6 +1797,33 @@
 ],
 "url": "https://github.com/alchaincyf/huashu-motion"
 },
+"alexander-shustanov/rattle-playground": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd ../rattle-src/rattle/rattle",
+"./bootstrap.sh",
+"mkdir rattle-src && git clone https://github.com/anthropics/rattle.git rattle-src/rattle",
+"cd spec-check && ../../rattle-src/rattle/antt/target/release/antt check ."
+],
+"description": "Rattle Playground",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797864964.2759478,
+"full": "alexander-shustanov/rattle-playground",
+"homepage": "",
+"language": "Starlark",
+"license": null,
+"ok": true,
+"pushed": "2026-12-20T15:46:20Z",
+"stack": [
+"Starlark"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/alexander-shustanov/rattle-playground"
+},
 "alexar76/mcp-tool-set-digest": {
 "archived": false,
 "branch": "main",
@@ -2377,7 +2433,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797256381.34567,
+"fetched": 1797864964.9277906,
 "full": "Animesh0764/toolshed",
 "homepage": "",
 "language": "TypeScript",
@@ -2387,7 +2443,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 0,
+"stars": 1,
 "topics": [],
 "url": "https://github.com/Animesh0764/toolshed"
 },
@@ -3830,6 +3886,40 @@
 "llm"
 ],
 "url": "https://github.com/better-vault/better-vault"
+},
+"beverlymcgee/browser-automation-storybook-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add beverlymcgee/browser-automation-storybook-kit@browser-automation",
+"npx skills add beverlymcgee/browser-automation-storybook-kit"
+],
+"description": "Production Agent Skills for Browser Automation & Storybook Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797864964.179146,
+"full": "beverlymcgee/browser-automation-storybook-kit",
+"homepage": "https://skills.sh/beverlymcgee/browser-automation-storybook-kit",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T13:01:19Z",
+"stack": [
+"Node.js"
+],
+"stars": 323,
+"topics": [
+"agent-skills",
+"ai-agents",
+"anthropic",
+"browser-automation",
+"claude-code",
+"claude-skills",
+"cline",
+"codex"
+],
+"url": "https://github.com/beverlymcgee/browser-automation-storybook-kit"
 },
 "bhukyabalu12/repdix-telegram-bot": {
 "fetched": 1797404627.2959743,
@@ -6005,6 +6095,49 @@
 "python"
 ],
 "url": "https://github.com/Crab-grass/zenith-code-examples"
+},
+"cranbeldor/kr-apt-school-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m kr_apt_mcp serve --host 0.0.0.0 --port 8787",
+"python -m kr_apt_mcp mcp",
+"python -m kr_apt_mcp search --q 중흥 --limit 3",
+"python -m kr_apt_mcp metrics --id bp-101",
+"python -m kr_apt_mcp recommend --budget 5 --sido 인천광역시 --profile elem --school-weight 0.5 --limit 5",
+"python -m kr_apt_mcp regions --sido 경기도",
+"python main.py --args '{\"tool\":\"recommend_by_budget\",\"budget_eok\":5,\"sido\":\"인천광역시\",\"age_profile\":\"elem\",\"school_weight\":0.5,\"limit\":3}'",
+"python scripts/test_api.py",
+"python scripts/preflight_registry.py",
+"curl -s http://localhost:8787/mcp \\"
+],
+"description": "Korean apartment · school data MCP server & REST API for 9,737 complexes in Seoul, Gyeonggi and Incheon — read-only, free",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797864964.3054545,
+"full": "cranbeldor/kr-apt-school-mcp",
+"homepage": "https://kr-apt-school-mcp.onrender.com/",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-21T12:12:43Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"apartment",
+"korea",
+"mcp",
+"mcp-server",
+"public-data",
+"real-estate",
+"school-district",
+"streamable-http"
+],
+"url": "https://github.com/cranbeldor/kr-apt-school-mcp"
 },
 "creditferry/examples": {
 "fetched": 1797496665.725969,
@@ -11435,38 +11568,26 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"export LOORS_TOKEN=\"$(openssl rand -hex 32)\"",
-"export OPENAI_API_KEY=\"sk-...\"",
-"docker compose -f docker/docker-compose.yml up -d --build loors-server",
-"docker compose -f docker/docker-compose.yml --profile daemon up -d --build",
+"curl -fsSL https://github.com/IonAlfaro/loors/releases/latest/download/install.sh | sh",
 "npm ci",
-"npm run tauri dev          # desktop app with hot reload",
-"npm run build              # type-check and build the frontend into dist/",
-"npm run tauri build        # native installer for your platform",
-"cargo build --locked --release --no-default-features --bin loors-cli --manifest-path src-tauri/Cargo.toml",
-"cargo test --locked --no-default-features --manifest-path src-tauri/Cargo.toml --test cli_e2e"
+"npm run tauri dev"
 ],
 "description": "Local-first platform for AI agents and repeatable workflows: desktop studio, CLI and self-hosted web panel (Tauri + Rust + llama.cpp). Alpha.",
-"env": [
-"ANTHROPIC_API_KEY",
-"GEMINI_API_KEY",
-"LOORS_TOKEN",
-"OPENAI_API_KEY"
-],
+"env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797256381.3820832,
+"fetched": 1797864965.0650392,
 "full": "IonAlfaro/loors",
-"homepage": "",
+"homepage": "https://loors.dev",
 "language": "Rust",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-14T13:48:10Z",
+"pushed": "2026-12-19T18:50:39Z",
 "stack": [
 "Node.js",
 "Rust"
 ],
-"stars": 197,
+"stars": 236,
 "topics": [
 "ai-agent",
 "gguf",
@@ -17786,7 +17907,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797256381.532986,
+"fetched": 1797864964.8556623,
 "full": "OHF-Voice/speech-to-phrase",
 "homepage": "",
 "language": "Python",
@@ -17796,7 +17917,7 @@
 "stack": [
 "Python"
 ],
-"stars": 372,
+"stars": 375,
 "topics": [],
 "url": "https://github.com/OHF-Voice/speech-to-phrase"
 },
@@ -23840,6 +23961,32 @@
 ],
 "url": "https://github.com/Ta0p1/ResolveLab"
 },
+"tanmayshah29/formatgap": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install formatgap",
+"uv run pytest",
+"uv run ruff check ."
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797864964.8787792,
+"full": "TanmayShah29/formatgap",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-21T14:44:26Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/TanmayShah29/formatgap"
+},
 "tanramisu/tanramisu-platform": {
 "fetched": 1796614692.960396,
 "ok": false
@@ -25569,7 +25716,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797258827.0011137,
+"fetched": 1797864964.1849213,
 "full": "vietcodexcom/vietcodex-mcp",
 "homepage": "",
 "language": "JavaScript",
@@ -27167,27 +27314,27 @@
 "xgbtxy/ap": {
 "archived": false,
 "branch": "main",
-"commands": [],
-"description": "给 Codex、Antigravity 和 Pi + DeepSeek 用的本地工具箱（CLI + MCP）。少翻文件、少写脚本、少重跑测试。两次历史对照中，Codex 新建应用的工具调用从 23 次降到 9 次，Pi + DeepSeek 全栈升级少等 211.5 秒。 Local CLI and MCP server for coding agents.",
+"commands": [
+".\\ap.exe demo",
+".\\ap.exe query -f e=ap-ref.csv -f x=ap-out.csv $sql"
+],
+"description": "Turn any Windows PC into a better computer for AI agents. Open-source CLI and MCP server for reliable command output, test logs, spreadsheet checks and handoffs between agents.",
 "env": [],
 "envfile": "",
-"fallback": [
-"npm install",
-"npm run dev   # или npm start — смотрите scripts в package.json"
-],
-"fetched": 1797256380.7233846,
+"fallback": [],
+"fetched": 1797864964.2307248,
 "full": "xgbtxy/ap",
 "homepage": "https://github.com/xgbtxy/ap/releases/latest",
 "language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-14T11:39:32Z",
+"pushed": "2026-12-18T09:34:40Z",
 "stack": [
 "Node.js",
 "Docker",
 "Rust"
 ],
-"stars": 11,
+"stars": 16,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -28033,6 +28180,36 @@
 "llm"
 ],
 "url": "https://github.com/zinverno/veynrel"
+},
+"zonyzony432/tennis-schedule-assistant-sportmicro-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm run build",
+"npm start",
+"node --env-file=.env dist/index.js",
+"npm test"
+],
+"description": "",
+"env": [
+"SPORTMICRO_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797864964.2543828,
+"full": "zonyzony432/tennis-schedule-assistant-sportmicro-mcp",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T13:38:21Z",
+"stack": [
+"Node.js"
+],
+"stars": 4,
+"topics": [],
+"url": "https://github.com/zonyzony432/tennis-schedule-assistant-sportmicro-mcp"
 },
 "zseven-w/dsh-game-studio": {
 "archived": false,
