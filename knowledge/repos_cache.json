@@ -1768,40 +1768,40 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx -y @aimarket/warden@0.43.4 scan",
+"npx -y @aimarket/warden@0.43.5 scan",
 "npx -y @aimarket/warden            # bin: warden-mcp",
 "npm run build && node dist/mcp-server.js",
-"npx -y @aimarket/warden@0.43.4 scan --project --lock warden.lock.json --update-lock   # write it, after reading the definitions",
+"npx -y @aimarket/warden@0.43.5 scan --project --lock warden.lock.json --update-lock   # write it, after reading the definitions",
 "git add warden.lock.json",
-"npx -y @aimarket/warden@0.43.4 scan --project --lock warden.lock.json                 # exit 1: a server is new, starts differently or lists other tools",
+"npx -y @aimarket/warden@0.43.5 scan --project --lock warden.lock.json                 # exit 1: a server is new, starts differently or lists other tools",
 "npm install @aimarket/warden",
 "npm install && npm run build && npm test"
 ],
-"description": "WARDEN — MCP security firewall: vets an MCP server's tool definitions against static-scan rules, a signed threat feed, origin and tool-def pinning before any tool reaches the model. Zero-dependency TypeScript library.",
+"description": "WARDEN — firewall for MCP tools: scans the servers your AI clients start, blocks poisoned tool definitions before the model sees them, and fails CI when a reviewed one changes. No account, no API key, zero dependencies.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797206117.1975274,
+"fetched": 1797830127.4159656,
 "full": "alexar76/warden",
 "homepage": "https://warden.modelmarket.dev",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T20:23:15Z",
+"pushed": "2026-12-20T18:17:53Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
 "stars": 0,
 "topics": [
+"ai-security",
+"claude-code",
 "firewall",
+"github-actions",
 "mcp",
 "mcp-security",
 "model-context-protocol",
-"prompt-injection",
-"security",
-"tool-poisoning",
-"typescript"
+"prompt-injection"
 ],
 "url": "https://github.com/alexar76/warden"
 },
@@ -4195,6 +4195,48 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/bryanphandhy/apexfetch-mcp"
+},
+"burntsushi/ripgrep": {
+"archived": false,
+"branch": "master",
+"commands": [
+"brew install ripgrep",
+"sudo port install ripgrep",
+"choco install ripgrep",
+"winget install BurntSushi.ripgrep.MSVC",
+"sudo pacman -S ripgrep",
+"sudo emerge sys-apps/ripgrep",
+"sudo dnf install ripgrep",
+"sudo zypper install ripgrep",
+"sudo dnf config-manager --set-enabled crb",
+"sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm"
+],
+"description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797830127.4302158,
+"full": "BurntSushi/ripgrep",
+"homepage": "",
+"language": "Rust",
+"license": "Unlicense",
+"ok": true,
+"pushed": "2026-11-24T14:57:01Z",
+"stack": [
+"Rust"
+],
+"stars": 71202,
+"topics": [
+"cli",
+"command-line",
+"command-line-tool",
+"gitignore",
+"grep",
+"recursively-search",
+"regex",
+"ripgrep"
+],
+"url": "https://github.com/BurntSushi/ripgrep"
 },
 "business-science/ai-data-science-team": {
 "archived": false,
@@ -7152,7 +7194,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797206117.1410909,
+"fetched": 1797830127.533694,
 "full": "Dmitry-Fedotov-Dev/kontakt",
 "homepage": "",
 "language": "Go",
@@ -7494,6 +7536,26 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/DSHCorrectover/mcp-registry-census"
+},
+"dshcorrectover/mcp-trust-failopen": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "One flaw class, three agent frameworks: server-level MCP trust fail-open. Vendor-confirmed, fix merged, CI-verified anchors.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797830127.4430423,
+"full": "DSHCorrectover/mcp-trust-failopen",
+"homepage": "",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-21T04:52:24Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/DSHCorrectover/mcp-trust-failopen"
 },
 "dubeychandan996/alertondown-sdk": {
 "archived": false,
@@ -8780,7 +8842,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797206117.0709414,
+"fetched": 1797830128.053711,
 "full": "forgekit-mcp/mcp-servers",
 "homepage": "",
 "language": null,
@@ -13731,6 +13793,40 @@
 ],
 "url": "https://github.com/Leonxlnx/earshot"
 },
+"leozhou8966-tech/llm-api-pricing-live": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Auto-updated daily LLM API pricing table, CSV & JSON for 470+ models (OpenAI, Claude, Gemini, DeepSeek, Grok, Qwen) — powered by CostOpsLab.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1797830128.09346,
+"full": "leozhou8966-tech/llm-api-pricing-live",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T04:24:46Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-cost",
+"anthropic",
+"api-pricing",
+"cost-calculator",
+"deepseek",
+"gemini",
+"llm",
+"llm-pricing"
+],
+"url": "https://github.com/leozhou8966-tech/llm-api-pricing-live"
+},
 "liguozheng-ac/lingbo-desk": {
 "archived": false,
 "branch": "main",
@@ -15437,6 +15533,30 @@
 "mininglamp-ai/octo": {
 "fetched": 1797256380.23958,
 "ok": false
+},
+"miprojt-ui/battle-training-ladder-notes": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node analyze.mjs > summary.json"
+],
+"description": "Read-only snapshot and notes on battle.training open ladder data (CC BY 4.0).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797830128.130397,
+"full": "miprojt-ui/battle-training-ladder-notes",
+"homepage": "https://battle.training/data",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T04:30:09Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/miprojt-ui/battle-training-ladder-notes"
 },
 "mir-ashiq/canvix": {
 "archived": false,
@@ -22585,7 +22705,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797206117.0653758,
+"fetched": 1797830127.437422,
 "full": "spikeyjr/agent-autopilot-kit",
 "homepage": "",
 "language": "Shell",
@@ -23256,6 +23376,48 @@
 "firefox"
 ],
 "url": "https://github.com/Sucukdeluxe/tabgecko-mcp"
+},
+"sudhendra/pretrain-index": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm run check        # validate schema + lite-graph + compile SQLite FTS5 & static artifacts",
+"npm test             # run validation, SQLite/Worker parity, HTTP API, and MCP test suite",
+"npm run verify:sources # live arXiv API title match + HTTP/DOI Handle verification across all canonical sources",
+"npm start            # serves workbench UI, REST API, Scalar docs, and /mcp at http://127.0.0.1:4174",
+"npm run build:worker   # builds corpus + Cloudflare Vite edge bundle",
+"npm run deploy:pages   # deploys UI, REST API, Scalar /docs/, and /mcp to pretrain-index.pages.dev",
+"npm run cli -- search \"logit explosion\" --scale frontier",
+"npm run cli -- search \"rectified flow\" --modality robotics-action",
+"npm run cli -- diagnose loss-spike"
+],
+"description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797830128.1132243,
+"full": "Sudhendra/pretrain-index",
+"homepage": "https://pretrain-index.pages.dev",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-21T04:45:11Z",
+"stack": [
+"Node.js"
+],
+"stars": 1145,
+"topics": [
+"ai-agents",
+"cloudflare-pages",
+"foundation-models",
+"knowledge-base",
+"llm",
+"machine-learning",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/Sudhendra/pretrain-index"
 },
 "superhq-ai/shuru": {
 "archived": false,
@@ -24310,6 +24472,39 @@
 "cursor-rules"
 ],
 "url": "https://github.com/tidybytetools/agent-cost-saver"
+},
+"tielixir/blender-anything": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -r requirements.txt"
+],
+"fetched": 1797830127.4027882,
+"full": "TiElixir/blender-anything",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T02:13:38Z",
+"stack": [
+"Python"
+],
+"stars": 1656,
+"topics": [
+"3d-reconstruction",
+"agent-skills",
+"blender",
+"camera-tracking",
+"claude-code",
+"python"
+],
+"url": "https://github.com/TiElixir/blender-anything"
 },
 "tiger-ai-lab/websitebench": {
 "archived": false,
