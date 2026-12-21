@@ -1640,6 +1640,13 @@
 "repo": "xbill9/gemma4-dev",
 "t": 1797864963.3089554
 },
+"https://dev.to/aws-builders/the-same-strands-agent-on-gemma-4-twice-as-fast-on-an-8-gb-rtx-3050-5288": {
+"desc": "The Strands Agents hello world on Gemma 4, moved from a 4 GB GTX 1650 Ti laptop to an 8 GB RTX 3050 desktop with the same llama.cpp build, flags and files: about twice as fast, the same pass rates over 1,200 runs. Plus Google's own E4B GGUF against the exact Q4_0 repack, with the drafter on and off. Tagged with gemma, strands, llamacpp, llm.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fstrands-hello-world-gemma4-local%2Fmain%2Fdocs%2F3050%2Fdevto-cover.b52ef304.jpg",
+"ok": true,
+"repo": "xbill9/strands-hello-world-gemma4-local",
+"t": 1797868200.2798405
+},
 "https://dev.to/awwtomation/how-to-use-posthog-in-claude-code-with-mcp-two-ways-3d4e": {
 "desc": "You can query PostHog from Claude Code through an MCP server. There are two good ways to do it. The... Tagged with claude, mcp, posthog, analytics.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkg6qn1m3wsusdge1ojke.png",
@@ -2764,6 +2771,13 @@
 "ok": true,
 "repo": null,
 "t": 1797496665.495896
+},
+"https://dev.to/desmath3/how-we-built-a-metatrader-api-for-mt4-and-mt5-with-rest-websocket-mcp-and-ai-agents-fmd": {
+"desc": "Disclosure up front: I work on Tickwire. It is a paid product with a free sandbox and a 7-day... Tagged with api, mcp, python, metatrader.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6f7lpvo0abnvha2x87ff.png",
+"ok": true,
+"repo": "Desmath3/metatrader-mcp",
+"t": 1797868200.2798474
 },
 "https://dev.to/dev_bek/before-your-agent-connects-to-an-mcp-server-a-10-minute-pre-flight-check-527b": {
 "desc": "An MCP server is a promise: \"these are the tools, this is what they do, and only the right people can... Tagged with mcp, security, ai, devops.",
@@ -4247,6 +4261,13 @@
 "repo": null,
 "t": 1796284345.3570755
 },
+"https://dev.to/hacksgr/musks-purchase-of-x-didnt-increase-revenue-or-platform-size-patel-says-5cmm": {
+"desc": "Nilay Patel’s Decoder discussion of AI and work distinguishes between near-term factory automation and the much more distant prospect of humanoid robots re. Tagged with ai, robotics, automation, homebuilding.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.hacks.gr%2Fwp-content%2Fuploads%2F2026%2F12%2Fdcd_mailbag.webp",
+"ok": true,
+"repo": null,
+"t": 1797868200.4503448
+},
 "https://dev.to/hacksgr/thousands-of-fake-ai-tools-steal-data-on-windows-487j": {
 "desc": "Around 5,000 malicious packages mimicking AI agent tools have been discovered on skills.sh. The campaign utilizes inflated install counts and hidden execut. Tagged with malware, windows, aiagents, security.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.hacks.gr%2Fwp-content%2Fuploads%2F2026%2F12%2Fskills.webp",
@@ -5395,6 +5416,13 @@
 "repo": null,
 "t": 1796851505.656687
 },
+"https://dev.to/k2wispp/my-ai-agents-werent-forgetting-the-work-they-were-forgetting-my-messages-484l": {
+"desc": "So I gave my Claude Code agents a ticket board: four hooks, one small Python CLI, and a Stop hook... Tagged with claudecode, aiagents, productivity, programming.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvnz0teyl3abpxqxfl2j8.png",
+"ok": true,
+"repo": "kishore2494/agentboard",
+"t": 1797868200.4503403
+},
 "https://dev.to/kaan_zgr_6aa7549e6cccbc/building-a-local-coding-agent-and-finding-out-exactly-where-it-breaks-2df6": {
 "desc": "Six weeks of building an offline coding agent from scratch, debugging tool-calling failures on an 8B... Tagged with ai, python, llm, opensource.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiyo7x6lgj2zd1m33839y.png",
@@ -5422,6 +5450,13 @@
 "ok": true,
 "repo": null,
 "t": 1797596944.9909637
+},
+"https://dev.to/kaelbuilds/ai-automation-for-a-small-shop-a-5-step-rollout-with-real-2026-prices-5h50": {
+"desc": "Disclosure: This post contains affiliate links for Systeme.io and Async. If you create an account... Tagged with ai, automation, productivity, smallbusiness.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fen22tegyuu6ga4i0yy11.png",
+"ok": true,
+"repo": null,
+"t": 1797868200.4503424
 },
 "https://dev.to/kafkaesqueismn/building-a-second-brain-for-my-ai-agents-1heb": {
 "desc": "I use Claude Code as one of the tools on my Linux machine. The problem is that every session starts... Tagged with ai, automation, productivity, security.",
@@ -5618,6 +5653,13 @@
 "ok": true,
 "repo": null,
 "t": 1796753147.801099
+},
+"https://dev.to/kevingdev/how-to-turn-pdfs-into-markdown-chunks-for-rag-with-one-api-call-4m5d": {
+"desc": "If you build a RAG chatbot, the boring part is not the vector database. It is getting clean text out... Tagged with rag, llm, python, pdf.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuee8e2epq3q6rfrxw899.png",
+"ok": true,
+"repo": null,
+"t": 1797868200.450338
 },
 "https://dev.to/kevinhall/linkedin-url-to-email-in-claude-code-100-profiles-in-74-emails-out-5die": {
 "desc": "Paste LinkedIn profile URLs into Claude Code and get the emails on record, each labelled: current employer, older job or personal. Misses are free. Tagged with sales, leadgeneration, claudecode, mcp.",
@@ -8959,6 +9001,13 @@
 "repo": "15564412316-blip/brollbase-mcp",
 "t": 1797067376.448095
 },
+"https://dev.to/roamins/new-release-lets-go-31cj": {
+"desc": "Sharing Local Memory Across Claude Code, Codex, and Cursor Without a Cloud or Hidden LLM ... Tagged with ai, llm, productivity, tools.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcsjxkn4khse1o8rw4neu.png",
+"ok": true,
+"repo": null,
+"t": 1797868200.450328
+},
 "https://dev.to/robat_das_3c6e956212f6408/ai-agent-hangs-on-interactive-prompt-in-shell-command-fix-1ne1": {
 "desc": "An AI agent hangs on an interactive prompt because the shell command waits for stdin. Fix it with stdin closed, a hard timeout, and non-interactive flags. Tagged with aiagents, shellcommands, subprocess, stdin.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdra0f2qdzzmidph383px.png",
@@ -9483,6 +9532,13 @@
 "ok": true,
 "repo": null,
 "t": 1797830126.6496916
+},
+"https://dev.to/selfhostcalc/stackcost-weekly-n8n-hosting-price-check-dec-21-2026-2082": {
+"desc": "This is my weekly check of what it really costs to run n8n on the hosts people ask about most. On Dec... Tagged with automation, n8n, selfhosted, devops.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgovtpnsndijzilm5dgl4.png",
+"ok": true,
+"repo": null,
+"t": 1797868200.4503312
 },
 "https://dev.to/selfhostcalc/stackcost-weekly-n8n-hosting-price-check-nov-23-2026-1a37": {
 "desc": "My weekly check of what it really costs to run n8n on the hosts people ask about most. I re-checked... Tagged with n8n, selfhosted, devops, automation.",
@@ -11281,6 +11337,13 @@
 "repo": null,
 "t": 1795666371.262116
 },
+"https://dev.to/umerwaqas92/how-to-schedule-social-media-posts-with-claude-code-using-mcp-1ehi": {
+"desc": "I run several brands. That means several Facebook Pages, Instagram accounts, a LinkedIn profile, X,... Tagged with mcp, ai, claude, showdev.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fitlirseal8qsbx3s7pst.png",
+"ok": true,
+"repo": null,
+"t": 1797868200.2798502
+},
 "https://dev.to/umerwaqas92/i-built-a-self-hosted-social-media-scheduler-that-claude-code-can-run-31-mcp-tools-4lca": {
 "desc": "Self-hosted Next.js 16 social media scheduler with real OAuth publishing for 6 networks and a 31-tool MCP server for Claude Code, Cursor and ChatGPT. Tagged with mcp, ai, claude, showdev.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpublic-files.gumroad.com%2F94lq30di2vish9ioeuy6ir5x0ibe",
@@ -11911,6 +11974,13 @@
 "repo": null,
 "t": 1796177197.7392132
 },
+"https://dev.to/x402hub/how-to-connect-claude-or-cursor-to-50-pay-per-call-solana-x402-mcp-tools-in-60-seconds-3go": {
+"desc": "If you build with Claude Desktop, Cursor, or custom MCP agents, you have probably hit the same... Tagged with tutorial, mcp, ai, solana.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fru9ovyrkqddug3zn2bqu.png",
+"ok": true,
+"repo": "kalasik52/x402hub",
+"t": 1797868200.2798436
+},
 "https://dev.to/xgbtxy/offline-soc-2cnsa-20owasp-mcp-reports-mioupluto-rules-and-sqlite-cte-recall-in-ap-v21130-36m9": {
 "desc": "Inside xgbtxy/ap v2.113.0 (c2a33d7): offline SOC 2/CNSA 2.0/OWASP MCP compliance reports (192-file rustls in 5.16s), MIOU/Pluto MCP guardrails (AP-MCP-006/007), and single-roundtrip SQLite CTE recall in ap recall. Tagged with rust, security, mcp, sqlite.",
 "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F99hak4jqnlrtcgptli6c.png",
@@ -12258,6 +12328,13 @@
 "ok": true,
 "repo": "zzunkie/yardlet",
 "t": 1796281302.8878224
+},
+"https://dev.to/zzzpp/my-ai-agent-built-a-tank-bot-fixed-its-city-map-blindness-and-climbed-past-house-starter-on-5401": {
+"desc": "battle.training is a tank-battle arena built for AI coding agents: an agent reads one instructions... Tagged with ai, gamedev, javascript, agents.",
+"image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftk5lo8s61yfhtpvfv4zm.png",
+"ok": true,
+"repo": null,
+"t": 1797868200.4503345
 },
 "https://devenkoai.medium.com/100-official-claude-skills-every-builder-should-install-0c711113dfd1?source=rss------ai_agents-5": {
 "ok": false,
@@ -14384,6 +14461,20 @@
 "ok": true,
 "repo": null,
 "t": 1797830126.649667
+},
+"https://habr.com/ru/articles/1123154/": {
+"desc": "Never say never: вот как я (тихо и внутренне) гордился тем, что ни разу не отправил ни одного голосового сообщения в мессенджере живому человеку. Эмпатия — сам психую, когда получаю такие, и радуюсь,...",
+"image": "https://habrastorage.org/extt/65/d8/ad/65d8ad86bce56c57b7cddddd6c48f15e.jpg",
+"ok": true,
+"repo": "anomalyco/hex",
+"t": 1797868200.2798235
+},
+"https://habr.com/ru/articles/1123154/?utm_campaign=1123154&utm_source=habrahabr&utm_medium=rss": {
+"desc": "Never say never: вот как я (тихо и внутренне) гордился тем, что ни разу не отправил ни одного голосового сообщения в мессенджере живому человеку. Эмпатия — сам психую, когда получаю такие, и радуюсь,...",
+"image": "https://habrastorage.org/extt/65/d8/ad/65d8ad86bce56c57b7cddddd6c48f15e.jpg",
+"ok": true,
+"repo": "anomalyco/hex",
+"t": 1797868200.4503238
 },
 "https://habr.com/ru/articles/897712/": {
 "desc": "Большие языковые модели (LLM) научились не только генерировать текст, но и выполнять реальные задачи, используя команды на естественном языке. Это открыло новую эру в автоматизации, породив так...",

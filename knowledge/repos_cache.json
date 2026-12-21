@@ -2479,6 +2479,39 @@
 ],
 "url": "https://github.com/ankita37105/openai-compatible-api-gateways"
 },
+"anomalyco/hex": {
+"archived": false,
+"branch": "dev",
+"commands": [],
+"description": "Local voice dictation for mac, windows and linux",
+"env": [],
+"envfile": "",
+"fallback": [
+"cargo build --release"
+],
+"fetched": 1797868201.1371098,
+"full": "anomalyco/hex",
+"homepage": "https://anoma.ly/hex",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T15:33:30Z",
+"stack": [
+"Rust"
+],
+"stars": 11361,
+"topics": [
+"dictation",
+"linux",
+"local-first",
+"macos",
+"mcp",
+"meeting-transcription",
+"offline",
+"open-source"
+],
+"url": "https://github.com/anomalyco/hex"
+},
 "anthropics/claude-code": {
 "archived": false,
 "branch": "main",
@@ -7033,6 +7066,51 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/den-dw/claude-gpt"
+},
+"desmath3/metatrader-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"docker build -t tickwire-mcp .",
+"docker run --rm -i -e TICKWIRE_AGENT_KEY tickwire-mcp",
+"claude mcp add --transport http tickwire https://api.tickwire.io/mcp",
+"export TW_AGENT_KEY_TICKWIRE='twag_your_agent_key'",
+"uvx tickwire-mcp stdio",
+"export TW=https://api.tickwire.io",
+"curl -s -X POST \"$TW/v1/sandbox/signup\" -H \"content-type: application/json\" -d '{\"platform\": \"mt5\"}'",
+"export TW_KEY=twsk_...   # apiKey from the answer, shown once",
+"export ACC=acc_...       # account.id from the answer",
+"curl -s \"$TW/users/current/accounts/$ACC/account-information\" -H \"auth-token: $TW_KEY\""
+],
+"description": "MetaTrader 4 and 5 MCP server and API: connect Claude, ChatGPT, Cursor or your trading bot to an MT4 or MT5 account. Hosted terminals, REST, WebSocket, free sandbox.",
+"env": [
+"TW_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797868201.2127762,
+"full": "Desmath3/metatrader-mcp",
+"homepage": "https://tickwire.io/metatrader-mcp-server/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T15:10:29Z",
+"stack": [
+"Docker",
+"Python"
+],
+"stars": 4,
+"topics": [
+"ai-agents",
+"algorithmic-trading",
+"api-for-metatrader",
+"forex",
+"mcp",
+"mcp-server",
+"metatrader",
+"metatrader-api"
+],
+"url": "https://github.com/Desmath3/metatrader-mcp"
 },
 "developerz-ai/db-mcp-gateway": {
 "archived": false,
@@ -12824,6 +12902,42 @@
 "topics": [],
 "url": "https://github.com/kajaljainkj/mcp-notes"
 },
+"kalasik52/x402hub": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y github:kalasik52/x402hub",
+"curl -s https://x402hub-402.netlify.app/api/catalog | head",
+"curl -s -X POST https://x402hub-402.netlify.app/api/mcp \\",
+"npx netlify-cli dev"
+],
+"description": "Unified x402 & MCP Directory Hub — 50 live Solana Mainnet pay-per-call AI agent microservices (HTTP 402 + Streamable HTTP MCP)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797868201.1584716,
+"full": "kalasik52/x402hub",
+"homepage": "https://x402hub-402.netlify.app",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T22:21:03Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"mcp",
+"micropayments",
+"model-context-protocol",
+"solana",
+"usdc",
+"x402"
+],
+"url": "https://github.com/kalasik52/x402hub"
+},
 "kamalmosadegh/pdf-slice": {
 "archived": false,
 "branch": "main",
@@ -13297,6 +13411,31 @@
 "russia-api"
 ],
 "url": "https://github.com/kiryazb/apirufy-mcp-examples"
+},
+"kishore2494/agentboard": {
+"archived": false,
+"branch": "main",
+"commands": [
+"./install.sh",
+"python3 agentboard_server.py --host 0.0.0.0 --port 8765"
+],
+"description": "A ticket board for Claude Code agents: every message becomes a ticket, agents split, close and park them, and a Stop hook won't let a session quit with work open.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797868201.2439826,
+"full": "kishore2494/agentboard",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-11T11:52:15Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/kishore2494/agentboard"
 },
 "kkdai/kalamos": {
 "archived": false,
@@ -27285,6 +27424,39 @@
 "stars": 5,
 "topics": [],
 "url": "https://github.com/xbill9/gemma4-dev"
+},
+"xbill9/strands-hello-world-gemma4-local": {
+"archived": false,
+"branch": "main",
+"commands": [
+"make install          # strands-agents[openai], system python3",
+"make serve [M=e4b]    # Gemma 4 E2B (default) or E4B on :8080 (needs the gemma4-dev 1650 Ti rigs' tpu.env)",
+"make run [M=e4b]      # chat in the terminal",
+"make test             # offline tests of the tools",
+"make eval-all [M=e4b] # 3 settings x 10 cases x 20 runs into results/",
+"make summary          # pass counts and failure kinds per results file",
+"make report           # results/RESULTS.md",
+"make compare          # results/3050oem/COMPARE.md: 1650 Ti vs RTX 3050",
+"make arms             # results/3050oem/ARMS.md: E4B repack vs Google GGUF, drafter on/off"
+],
+"description": "The ADK hello world agent on Strands Agents, against Gemma 4 E2B served by llama.cpp on a 4 GB GPU, with a code-scored eval",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797868201.1110826,
+"full": "xbill9/strands-hello-world-gemma4-local",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-21T15:49:09Z",
+"stack": [
+"Python",
+"Make"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/xbill9/strands-hello-world-gemma4-local"
 },
 "xcode-nlp/kodaplugins": {
 "archived": false,
