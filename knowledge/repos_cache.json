@@ -930,6 +930,40 @@
 ],
 "url": "https://github.com/AdarshVerma21/AI-RAG-Chatbot"
 },
+"ademolaaa/bethelmind-ai-b2b-esg-suite": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Browser Extensions, B2B Lead Verification, LLM Markdown, and EU ESG Compliance REST APIs.",
+"env": [],
+"envfile": "",
+"fallback": [
+"docker build -t app .",
+"docker run --rm -it app"
+],
+"fetched": 1797894474.3116982,
+"full": "ademolaaa/bethelmind-ai-b2b-esg-suite",
+"homepage": "https://huggingface.co/spaces/tosinoye/bethelmind-ai-b2b-suite",
+"language": "HTML",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-21T18:44:13Z",
+"stack": [
+"Docker"
+],
+"stars": 0,
+"topics": [
+"b2b-lead-generation",
+"cbam",
+"claude-mcp",
+"esg-compliance",
+"eudr",
+"fastapi",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/ademolaaa/bethelmind-ai-b2b-esg-suite"
+},
 "adobe/skills": {
 "archived": false,
 "branch": "main",
@@ -4551,6 +4585,43 @@
 "fetched": 1796851506.4273267,
 "ok": false
 },
+"byvasu/mcp-code": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install mcp-code",
+"uv add mcp-code"
+],
+"description": "Turn any MCP server into a composable, idiomatic Python coding interface for AI agents and developers.",
+"env": [
+"DATABRICKS_TOKEN",
+"GITHUB_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797894474.8935242,
+"full": "byvasu/mcp-code",
+"homepage": "https://byvasu.github.io/mcp-code/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T19:45:35Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [
+"ai-agents",
+"code-execution",
+"crewai",
+"deepagents",
+"google-adk",
+"langgraph",
+"llm-tools",
+"mcp"
+],
+"url": "https://github.com/byvasu/mcp-code"
+},
 "cabloy/cabloy": {
 "archived": false,
 "branch": "main",
@@ -5157,6 +5228,41 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/chinamodelwire/china-model-router"
+},
+"chongyangzhang92-hub/codex-go": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Codex CLI on Android (full Skydive-grade real-time virtual screens & live voice on ANY model — no ChatGPT login required, Dot cloud companion & self-compiling source), iOS & HarmonyOS. Built-in free trial credit.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [
+"cargo build --release"
+],
+"fetched": 1797894474.24381,
+"full": "chongyangzhang92-hub/codex-go",
+"homepage": "https://solnext.app/",
+"language": "Kotlin",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-21T23:01:44Z",
+"stack": [
+"Docker",
+"Rust",
+"Kotlin"
+],
+"stars": 150,
+"topics": [
+"accessibility",
+"ai-agent",
+"android",
+"android-assistant",
+"byok",
+"codex",
+"codex-cli",
+"codex-go"
+],
+"url": "https://github.com/chongyangzhang92-hub/codex-go"
 },
 "chowyu12/aiclaw": {
 "archived": false,
@@ -11040,6 +11146,48 @@
 ],
 "url": "https://github.com/hooosberg/SOP.md"
 },
+"hooosberg/tedcub": {
+"archived": false,
+"branch": "main",
+"commands": [
+"brew install --cask hooosberg/tap/tedcub",
+"npm install",
+"npm run typecheck",
+"npm run test:clis",
+"npm run build:web",
+"npm run dev",
+"npm run build:macos:app",
+"npm run package:macos:dmg",
+"npm run build:windows:app",
+"npm run desktop:windows"
+],
+"description": "Local-first, bring-your-own-AI desktop chat OS — the flagship reference app of SOP.md. Connect Claude Code, Codex, OpenCode, Antigravity, Ollama, or any API in 10 seconds.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797894474.279538,
+"full": "hooosberg/tedcub",
+"homepage": "https://tedcub.hooosberg.com/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T21:56:42Z",
+"stack": [
+"Node.js"
+],
+"stars": 17,
+"topics": [
+"ai-agents",
+"bring-your-own-ai",
+"chat-ui",
+"claude-code",
+"codex",
+"desktop-app",
+"gemini-cli",
+"local-first"
+],
+"url": "https://github.com/hooosberg/tedcub"
+},
 "hyphatech/spindle": {
 "archived": false,
 "branch": "main",
@@ -14880,18 +15028,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796753152.8265736,
+"fetched": 1797894474.8581011,
 "full": "maximhq/bifrost",
 "homepage": "https://www.getmaxim.ai/bifrost",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-08T18:01:18Z",
+"pushed": "2026-12-21T21:43:12Z",
 "stack": [
 "Make",
 "Go"
 ],
-"stars": 10302,
+"stars": 10588,
 "topics": [
 "agent-gateway",
 "ai-gateway",
@@ -21693,6 +21841,41 @@
 "topics": [],
 "url": "https://github.com/runbook-ai/websandbox"
 },
+"rustyardorg/rustyard": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://rustyard.store/install.sh | sh   # macOS and Linux",
+"wget -qO- https://rustyard.store/install.sh | sh    # without curl, as on Alpine",
+"brew install rustyardorg/tap/rustyard-cli           # Homebrew"
+],
+"description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797894474.2885976,
+"full": "rustyardorg/rustyard",
+"homepage": "https://rustyard.store/",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T22:59:11Z",
+"stack": [
+"Rust"
+],
+"stars": 1065,
+"topics": [
+"ai-agents",
+"app-store",
+"cli",
+"cross-platform",
+"desktop-app",
+"developer-tools",
+"iced",
+"linux"
+],
+"url": "https://github.com/rustyardorg/rustyard"
+},
 "ryntar/ryntar": {
 "archived": false,
 "branch": "develop",
@@ -23788,6 +23971,35 @@
 "react"
 ],
 "url": "https://github.com/superplanehq/superplane"
+},
+"surajshahofficial/blockmate": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cmake -G Ninja -S plugin-cpp -B plugin-cpp/build `",
+"cmake --build plugin-cpp/build",
+"npm install",
+"npm run dev       # Start Vite dev server",
+"npm run build     # Build production bundle to dist/"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797894474.2837,
+"full": "Surajshahofficial/BlockMate",
+"homepage": "",
+"language": "C++",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T22:39:32Z",
+"stack": [
+"Node.js",
+"C++"
+],
+"stars": 2,
+"topics": [],
+"url": "https://github.com/Surajshahofficial/BlockMate"
 },
 "suzhe-ai/ai-pricing-mcp": {
 "archived": false,
@@ -26894,6 +27106,41 @@
 "llm"
 ],
 "url": "https://github.com/relayrouter-ai/RelayRouter"
+},
+"wichurax/finfluencer-effect": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uv run finfluencer load-labels   # data/ from the public labels (seconds)",
+"uv run finfluencer prices        # daily prices from Yahoo Finance (about 4 minutes)",
+"uv run finfluencer earnings      # earnings dates, for the news-day test (about 30 minutes)",
+"uv run finfluencer analyze       # all tests, charts, results/report.md and results/index.html (about 2 minutes)",
+"uv run finfluencer agreement --compare-only   # how often Claude and GPT gave the same label",
+"uv run finfluencer robustness                 # the key tests on Claude's and on GPT's labels of the same videos",
+"uv run finfluencer videos                   # metadata and transcripts from YouTube",
+"uv run finfluencer classify --backend cli   # the AI labels each video",
+"uv run finfluencer prices",
+"uv run finfluencer earnings"
+],
+"description": "Do finance YouTubers move stock prices? Event study of 2,533 videos from the U.S. and Poland, with public labels.",
+"env": [
+"ANTHROPIC_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797894474.370582,
+"full": "wichurax/finfluencer-effect",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-04T22:14:48Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/wichurax/finfluencer-effect"
 },
 "wiseyaroslav28/antigravity-features-v2": {
 "archived": false,
