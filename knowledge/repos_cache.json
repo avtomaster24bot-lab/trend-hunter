@@ -3891,6 +3891,35 @@
 "topics": [],
 "url": "https://github.com/bbird923/ats-multi-board-jobs-scraper"
 },
+"bcode73/samsec-libraries": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://get.samsec.com.ng | sh",
+"curl -fsSL https://get.samsec.com.ng/apt/key.asc | sudo gpg --dearmor -o /usr/share/keyrings/samsec.gpg",
+"sudo apt update && sudo apt install samsec",
+"brew install https://get.samsec.com.ng/brew/samsec.rb",
+"irm https://get.samsec.com.ng/install.ps1 | iex"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975301.112913,
+"full": "bcode73/SamSec-libraries",
+"homepage": "",
+"language": "Go",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T09:27:02Z",
+"stack": [
+"Go",
+"Make"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/bcode73/SamSec-libraries"
+},
 "bede328/longtail-scout": {
 "archived": false,
 "branch": "master",
@@ -9641,6 +9670,39 @@
 ],
 "url": "https://github.com/furkanorbeyi/mcp-n8n-b2b-contact-tech-enricher"
 },
+"furkanorbeyi/mcp-n8n-defillama-top-yields-pools": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST \"https://api.apify.com/v2/acts/furkan_orbeyi~defillama-top-yields-pools/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN\" \\"
+],
+"description": "DeFiLlama Top Crypto Yield & APY Pools API — Fast Zero-Browser Apify Actor, MCP Server & n8n Template",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975300.1653779,
+"full": "furkanorbeyi/mcp-n8n-defillama-top-yields-pools",
+"homepage": "https://apify.com/furkan_orbeyi/defillama-top-yields-pools",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-02T12:54:33Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"automation",
+"claude-mcp",
+"json-api",
+"mcp-server",
+"n8n",
+"web-scraping"
+],
+"url": "https://github.com/furkanorbeyi/mcp-n8n-defillama-top-yields-pools"
+},
 "furkanorbeyi/mcp-n8n-huggingface-trending-models": {
 "archived": false,
 "branch": "main",
@@ -9673,6 +9735,39 @@
 "web-scraping"
 ],
 "url": "https://github.com/furkanorbeyi/mcp-n8n-huggingface-trending-models"
+},
+"furkanorbeyi/mcp-n8n-jobicy-remote-tech-jobs-api": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST \"https://api.apify.com/v2/acts/furkan_orbeyi~jobicy-remote-tech-jobs-api/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN\" \\"
+],
+"description": "Jobicy Remote Software & Marketing Jobs API — Fast Zero-Browser Apify Actor, MCP Server & n8n Template",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975300.3216555,
+"full": "furkanorbeyi/mcp-n8n-jobicy-remote-tech-jobs-api",
+"homepage": "https://apify.com/furkan_orbeyi/jobicy-remote-tech-jobs-api",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-02T12:43:54Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"automation",
+"claude-mcp",
+"json-api",
+"mcp-server",
+"n8n",
+"web-scraping"
+],
+"url": "https://github.com/furkanorbeyi/mcp-n8n-jobicy-remote-tech-jobs-api"
 },
 "furkanorbeyi/mcp-n8n-nvd-cve-security-feed": {
 "archived": false,
@@ -10469,6 +10564,40 @@
 ],
 "url": "https://github.com/gnawbit/tabretake"
 },
+"gobrowz/browz-agent-recipes": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add browz -- npx -y @browz/mcp      # Claude Code",
+"npx -y @modelcontextprotocol/inspector --cli npx -y @browz/mcp \\"
+],
+"description": "Working recipes that give AI agents a persistent, signed-in browser profile with its own proxy, over MCP and CDP, via Browz: Claude Code, Codex, OpenCode, Playwright MCP, LangGraph, Google ADK, OpenAI Agents SDK, Claude Agent SDK, Vercel AI SDK, Mastra, CrewAI, Pydantic AI, LlamaIndex, browser-use, Stagehand, n8n.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975300.2531738,
+"full": "GoBrowz/browz-agent-recipes",
+"homepage": "https://gobrowz.com/docs/recipes?ref=gh-recipes",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T21:08:41Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"browser-automation",
+"browser-use",
+"browz",
+"claude-code",
+"claude-code-plugin",
+"codex",
+"crewai"
+],
+"url": "https://github.com/GoBrowz/browz-agent-recipes"
+},
 "gogoymh/auto-ontology-mcp": {
 "archived": false,
 "branch": "main",
@@ -10994,6 +11123,52 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/hazel-comet-87-8484/second-opinion-desk"
+},
+"headroomlabs-ai/headroom": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install headroom-ai",
+"uv tool install --python 3.13 \"headroom-ai[all]\"",
+"uv tool install --python 3.13 \"headroom-ai[all]\"  # CLI in a self-contained env",
+"pip install \"headroom-ai[all]\"                    # Python — ships the `headroom` CLI",
+"npm install headroom-ai                           # TypeScript SDK only — no CLI",
+"uv tool install --python 3.13 \"headroom-ai[all]\"  # CLI, isolated app env",
+"pip install \"headroom-ai[all]\"                    # CLI/proxy feature set",
+"npm install headroom-ai                           # TypeScript SDK (library only)",
+"docker pull ghcr.io/headroomlabs-ai/headroom:latest",
+"brew install python@3.13  # if 3.13 is not already available"
+],
+"description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797975300.211249,
+"full": "headroomlabs-ai/headroom",
+"homepage": "https://docs.headroomlabs.ai/docs",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-22T17:01:09Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose",
+"Rust",
+"Make"
+],
+"stars": 82471,
+"topics": [
+"agent",
+"ai",
+"anthropic",
+"claude-code",
+"compression",
+"context-engineering",
+"context-window",
+"cursor"
+],
+"url": "https://github.com/headroomlabs-ai/headroom"
 },
 "helasaudi/llm-inspector": {
 "fetched": 1797626452.9797022,
@@ -11891,6 +12066,52 @@
 "video-generation"
 ],
 "url": "https://github.com/incendies/imageat-mcp"
+},
+"infiniflow/ragflow": {
+"archived": false,
+"branch": "main",
+"commands": [
+"sudo sysctl -w vm.max_map_count=262144",
+"cd ragflow/docker",
+"git checkout v1.1.0",
+"docker compose -f docker-compose.yml up -d",
+"curl -f http://localhost/api/v1/system/healthz",
+"docker logs --tail 50 ragflow-cpu",
+"uv run tools/scripts/download_dev_deps.py",
+"./build.sh --all",
+"docker compose --env-file docker/.env -f docker/docker-compose-base.yml up -d --wait es01 mysql minio nats kvrocks",
+"cd web"
+],
+"description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+"env": [
+"RAGFLOW_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975301.284106,
+"full": "infiniflow/ragflow",
+"homepage": "https://ragflow.io",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-22T13:57:36Z",
+"stack": [
+"Python",
+"Docker",
+"Go"
+],
+"stars": 95797,
+"topics": [
+"agent-harness",
+"agent-native-database",
+"agentic-ai",
+"agentic-retrieval",
+"agentic-search",
+"ai",
+"ai-agents",
+"context-engine"
+],
+"url": "https://github.com/infiniflow/ragflow"
 },
 "infinitary-labs/infinitary-apps": {
 "archived": false,
@@ -20407,6 +20628,48 @@
 ],
 "url": "https://github.com/phone-harness/mcp"
 },
+"php-programmist/piwright": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm run build          # compile to out/",
+"npm run dist           # build the NSIS installer (release/)",
+"npm run dist:linux     # AppImage + deb (from a Linux environment)",
+"npm run dev            # electron-vite dev (window + HMR)",
+"npm test               # vitest",
+"npm run typecheck      # tsc (node + web configs)",
+"npm run lint           # eslint",
+"npm i -g piwright-server",
+"npm run serve                                   # dev build required first (npm run build)"
+],
+"description": "Open-source desktop GUI for the pi coding agent — AI chat, agent-driven kanban, git branch graph, Monaco editor and terminal in one native Windows and Linux app. WSL support, MCP, Telegram notifications, remote access from a phone.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975301.6295779,
+"full": "php-programmist/PiWright",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T12:15:02Z",
+"stack": [
+"Node.js"
+],
+"stars": 14,
+"topics": [
+"ade",
+"ai-agent",
+"chatbot-ui",
+"coding-agent",
+"desktop-app",
+"developer-tools",
+"electron",
+"ide"
+],
+"url": "https://github.com/php-programmist/PiWright"
+},
 "pibotspace/pibot": {
 "archived": false,
 "branch": "main",
@@ -22827,6 +23090,40 @@
 ],
 "url": "https://github.com/scaleapi/ai4sci-benchmark-public"
 },
+"scrolltide/ai-studio-skill": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm i -D playwright && npx playwright install chromium",
+"node tools/check.mjs && node tools/pack.mjs   # checks the repo, then writes dist/scrolltide-ai-studio.zip"
+],
+"description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975301.014432,
+"full": "scrolltide/ai-studio-skill",
+"homepage": "https://www.scrolltide.co",
+"language": "JavaScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-22T18:23:03Z",
+"stack": [
+"Node.js"
+],
+"stars": 1780,
+"topics": [
+"agent-skills",
+"ai-website-builder",
+"anthropic",
+"claude-code",
+"claude-code-plugin",
+"claude-skills",
+"frame-sequence",
+"frontend"
+],
+"url": "https://github.com/scrolltide/ai-studio-skill"
+},
 "scrossen/agent-crystals": {
 "archived": false,
 "branch": "main",
@@ -22949,6 +23246,43 @@
 "stars": 13,
 "topics": [],
 "url": "https://github.com/sergey-show/barney"
+},
+"serpapi/serpapi-search-tools-javascript": {
+"archived": false,
+"branch": "master",
+"commands": [
+"npm install serpapi-search-tools",
+"export SERPAPI_API_KEY=\"your-key\"",
+"npm install @openai/agents",
+"npm install @langchain/core",
+"npm install ai",
+"npm install @tanstack/ai @tanstack/ai-openai",
+"npm install @mastra/core",
+"npm install @anthropic-ai/claude-agent-sdk",
+"npm install @google/adk",
+"npm ci"
+],
+"description": "",
+"env": [
+"OPENAI_API_KEY",
+"SERPAPI_API_KEY",
+"SERPAPI_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975302.0874717,
+"full": "serpapi/serpapi-search-tools-javascript",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-11-23T04:25:36Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/serpapi/serpapi-search-tools-javascript"
 },
 "seusunhao/devstack-radar-site": {
 "archived": false,
@@ -24403,6 +24737,42 @@
 ],
 "url": "https://github.com/Sucukdeluxe/tabgecko-mcp"
 },
+"sudeepgowda55/obelmark": {
+"archived": false,
+"branch": "main",
+"commands": [
+"./setup.sh",
+"./obelmark \"https://mullvad.net/en/pricing I want to pay with Bitcoin, and I want my money back if it does not suit me.\"",
+"mkdir -p workspace/inputs && cp examples/* workspace/inputs/",
+"./obelmark \"The page is file:contest-page.txt and the entry form is file:contest-form.txt. I am a working developer, not a student.\"",
+"node check.js               # quote matching self-check, no network",
+"node bench.js runs/mine 2   # every case twice, live",
+"node site/build.js          # rebuild the page and the table above"
+],
+"description": "OpenClaw plugin that reads a public page and its binding terms before you commit, and marks the lines that disagree",
+"env": [
+"GROQ_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975300.2091286,
+"full": "SudeepGowda55/obelmark",
+"homepage": "https://obelmark.vercel.app",
+"language": "HTML",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T21:26:24Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agent",
+"consumer-protection",
+"openclaw"
+],
+"url": "https://github.com/SudeepGowda55/obelmark"
+},
 "sudhendra/pretrain-index": {
 "archived": false,
 "branch": "main",
@@ -24781,6 +25151,41 @@
 "speculative-decoding"
 ],
 "url": "https://github.com/sybil-solutions/inference-optimisation-skill"
+},
+"sylius/adminmcpserverplugin": {
+"archived": false,
+"branch": "main",
+"commands": [
+"php bin/console doctrine:migrations:migrate -n",
+"yarn install",
+"yarn build",
+"php bin/console assets:install",
+"composer require sylius/admin-mcp-server-plugin",
+"mkdir -p config/jwt",
+"php bin/console cache:clear",
+"php bin/console cache:warmup",
+"composer require sylius/admin-mcp-server-plugin sylius/mcp-server-plugin",
+"php bin/console debug:container --tag=mcp.tool | grep \"Sylius\""
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975300.28976,
+"full": "Sylius/AdminMcpServerPlugin",
+"homepage": "",
+"language": "PHP",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-18T10:05:00Z",
+"stack": [
+"Docker Compose",
+"Make",
+"PHP"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/Sylius/AdminMcpServerPlugin"
 },
 "synthuxapp/synthux": {
 "archived": false,
@@ -25737,6 +26142,40 @@
 ],
 "url": "https://github.com/Timothymycompc/solana-pulse-ai-agent-gateway"
 },
+"titanguard132/webshare-mcp-ai-agent-starter": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http webshare https://mcp.webshare.io/",
+"claude mcp add --scope user --transport http webshare https://mcp.webshare.io/"
+],
+"description": "Zero-install MCP starter template connecting Claude Code, Cursor, Windsurf & Cline to Webshare official remote MCP server (https://mcp.webshare.io/) + 10 FREE proxies (no card)",
+"env": [
+"VENICE_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975301.0748184,
+"full": "TitanGuard132/webshare-mcp-ai-agent-starter",
+"homepage": "",
+"language": "Shell",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T20:35:54Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude-code",
+"cursor",
+"mcp",
+"model-context-protocol",
+"proxies",
+"venice-ai",
+"web-scraping"
+],
+"url": "https://github.com/TitanGuard132/webshare-mcp-ai-agent-starter"
+},
 "todoist/todoist-mcp": {
 "archived": false,
 "branch": "main",
@@ -26436,6 +26875,42 @@
 ],
 "url": "https://github.com/usoftglobal/skillflare-open-ecosystem"
 },
+"utkarsh-sinha0/noca-desktop-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install \"noca-desktop-mcp[vision]\"",
+"python -m unittest discover -s tests -v",
+"python benchmarks/run_benchmarks.py",
+"python benchmarks/head_to_head_suite.py"
+],
+"description": "Open-source (Apache-2.0), local-first, cross-OS MCP server for NVIDIA NOCA. Unifies Desktop (:8000), Browser CDP (:8001), and Terminal (:8002) with focusless semantic actions, local OCR, DLP redaction, HMAC approvals, and audit logs.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975301.8925512,
+"full": "Utkarsh-Sinha0/noca-desktop-mcp",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-22T21:08:17Z",
+"stack": [
+"Python"
+],
+"stars": 3,
+"topics": [
+"accessibility",
+"ai-agents",
+"browser-automation",
+"cdp",
+"claude-code",
+"computer-use",
+"computer-use-agent",
+"cua"
+],
+"url": "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp"
+},
 "utkarshvithal/apify-n8n-b2b-lead-pipeline": {
 "archived": false,
 "branch": "main",
@@ -26918,6 +27393,39 @@
 "model-context-protocol"
 ],
 "url": "https://github.com/Vladimir-Pirotskiy/mcp-commerce-evals"
+},
+"vllm-project/vllm": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uv pip install vllm"
+],
+"description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975301.9244351,
+"full": "vllm-project/vllm",
+"homepage": "https://vllm.ai",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-22T21:19:48Z",
+"stack": [
+"Python"
+],
+"stars": 99355,
+"topics": [
+"amd",
+"blackwell",
+"cuda",
+"deepseek",
+"deepseek-v3",
+"gpt",
+"gpt-oss",
+"inference"
+],
+"url": "https://github.com/vllm-project/vllm"
 },
 "volcengine/openviking": {
 "archived": false,
@@ -28289,6 +28797,39 @@
 "stars": 5,
 "topics": [],
 "url": "https://github.com/xbill9/gemma4-dev"
+},
+"xbill9/multi-agent-loop-agents-cli": {
+"archived": false,
+"branch": "main",
+"commands": [
+"make install        # pyyaml, google-adk, a2a-sdk, uvicorn into python3",
+"make check          # offline tests, lint, build/ matches the specs",
+"make up             # the four agents on 127.0.0.1:8001-8004, using python3 (separate terminal)",
+"make ask            # \"Create a course about the history of coffee.\" through the local orchestrator",
+"make eval TRIALS=5  # agents-cli eval run on each leaf",
+"make plan",
+"make apply          # Cloud Run, private services",
+"make ask TARGET=cloud",
+"make eval TARGET=cloud TRIALS=5",
+"make destroy"
+],
+"description": "The multi-agent-loop course creator generated from YAML specs by agents-cli 2.0, with plan/apply to Cloud Run",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797975301.0063148,
+"full": "xbill9/multi-agent-loop-agents-cli",
+"homepage": "",
+"language": "HTML",
+"license": null,
+"ok": true,
+"pushed": "2026-12-22T14:36:56Z",
+"stack": [
+"Make"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/xbill9/multi-agent-loop-agents-cli"
 },
 "xbill9/strands-hello-world-gemma4-local": {
 "archived": false,
