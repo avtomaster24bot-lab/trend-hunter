@@ -15651,6 +15651,41 @@
 ],
 "url": "https://github.com/Marouane2005/AgentTaint"
 },
+"mateidslx/mcp-ai-guardrails-server": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install git+https://github.com/Mateidslx/mcp-ai-guardrails-server.git"
+],
+"description": "Zero-dependency Python MCP server adding 7 deterministic AI Guardrails (Prompt Injection, SQL Safety, PII Redaction, JSON Repair, HMAC, EU E-Invoice, RAG Markdown) via RapidAPI.",
+"env": [
+"RAPIDAPI_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797980179.9677823,
+"full": "Mateidslx/mcp-ai-guardrails-server",
+"homepage": "https://kai-docs.kai-apis.workers.dev",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T22:24:14Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude-desktop",
+"cursor",
+"gdpr",
+"json-repair",
+"llm-security",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/Mateidslx/mcp-ai-guardrails-server"
+},
 "maulidian14/gatekeep": {
 "archived": false,
 "branch": "main",
@@ -16155,6 +16190,41 @@
 "excel"
 ],
 "url": "https://github.com/mfzeidan/localcpa"
+},
+"micro-harness/micro-harness": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -e .",
+"docker compose up --build -d",
+"curl http://127.0.0.1:8765/health",
+"docker build -t microharness:latest .",
+"docker run --rm -p 8765:8765 --env-file .env -v microharness_data:/data microharness:latest",
+"python benchmarks/resource_bench.py --save benchmarks/baseline.json --markdown",
+"python benchmarks/resource_bench.py --compare benchmarks/baseline.json",
+"python -m harness.server --model nvidia:qwen/qwen4-35b-a3b --port 8765 --coding-tools",
+"cd tui",
+"node --experimental-strip-types src/index.ts --url http://127.0.0.1:8765"
+],
+"description": "Zero-dependency Python agent harness with 225+ providers, SQLite WAL+FTS5 memory, live hot-reload, async swarm delegation, and a zero-dep TypeScript TUI.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797980179.9939532,
+"full": "micro-harness/micro-harness",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T21:34:13Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/micro-harness/micro-harness"
 },
 "microsoft/autogen": {
 "archived": true,
@@ -19940,6 +20010,44 @@
 "personal"
 ],
 "url": "https://github.com/openclaw/openclaw"
+},
+"opencloud-ai/cli": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSLo \"$OPENCLOUD_CLI_DIR/$OPENCLOUD_CLI_PACKAGE\" \\",
+"curl -fsSLo \"$OPENCLOUD_CLI_DIR/checksums.txt\" \\",
+"cd \"$OPENCLOUD_CLI_DIR\"",
+"npm install --ignore-scripts --no-audit --no-fund \\",
+"export OPENCLOUD_CLI_PRODUCT_NAME=\"Sprout\"",
+"export OPENCLOUD_CLI_COMMAND=\"sprout\"",
+"cd /absolute/path/to/app",
+"npm ci",
+"npm test",
+"npm run typecheck"
+],
+"description": "",
+"env": [
+"IDEMPOTENCY_KEY",
+"OPENCLOUD_TOKEN",
+"PAYMENT_API_KEY",
+"SESSION_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797980179.9379914,
+"full": "opencloud-ai/cli",
+"homepage": "",
+"language": "TypeScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-22T12:39:49Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/opencloud-ai/cli"
 },
 "openonion/connectonion": {
 "archived": false,
@@ -24169,6 +24277,41 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/stablevoy/stablevoy-mcp"
+},
+"stablyai/orca": {
+"archived": false,
+"branch": "main",
+"commands": [
+"brew install --cask stablyai/orca/orca",
+"brew upgrade --cask stablyai/orca/orca",
+"brew install --cask stablyai/orca/orca@rc"
+],
+"description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797980180.0883749,
+"full": "stablyai/orca",
+"homepage": "https://orca.dev",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T22:55:47Z",
+"stack": [
+"Node.js"
+],
+"stars": 204795,
+"topics": [
+"ade",
+"agent-ide",
+"ai-agents",
+"automation",
+"bot",
+"claude-code",
+"codex",
+"ghostty"
+],
+"url": "https://github.com/stablyai/orca"
 },
 "stakater/reloader": {
 "archived": false,
