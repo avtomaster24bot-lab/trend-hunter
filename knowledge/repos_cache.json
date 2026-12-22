@@ -2233,6 +2233,34 @@
 ],
 "url": "https://github.com/alkeke45-cpu/lens-extract-x402"
 },
+"allen-drift-2026/longtail-sentinel": {
+"archived": false,
+"branch": "main",
+"commands": [
+"git clone <this repo>",
+"cp .env.example .env        # optional; the app runs fully keyless",
+"node server.js"
+],
+"description": "",
+"env": [
+"COINGECKO_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797922317.9218695,
+"full": "allen-drift-2026/longtail-sentinel",
+"homepage": "",
+"language": "JavaScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-15T00:46:30Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/allen-drift-2026/longtail-sentinel"
+},
 "alterfo/fincontext-mcp": {
 "archived": false,
 "branch": "fincontext-mcp-engineering-build",
@@ -13344,6 +13372,39 @@
 "topics": [],
 "url": "https://github.com/kgluszczyk/mac-studio-local-agent-bench"
 },
+"khang99kl/orca": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m orca scan"
+],
+"description": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797922317.8747463,
+"full": "khang99kl/orca",
+"homepage": "https://khang99kl.github.io/orca/",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-22T05:21:24Z",
+"stack": [
+"Python"
+],
+"stars": 392,
+"topics": [
+"agent-ide",
+"ai-agents",
+"automation",
+"bot-fleet",
+"claude-code",
+"codex",
+"grok",
+"orca"
+],
+"url": "https://github.com/khang99kl/orca"
+},
 "khanglvm/crosscheck": {
 "archived": false,
 "branch": "main",
@@ -14873,6 +14934,47 @@
 "qatar-ai"
 ],
 "url": "https://github.com/madonamero8-ship-it/learnai-gcc-executive-roi-rag"
+},
+"maebahesioru/musetter": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pnpm install",
+"cp .env.example .env.local",
+"pnpm build",
+"pnpm start   # http://localhost:3000",
+"curl -X POST https://musetter.hikamers.app/api/ai/admin/tokens \\",
+"curl -X POST .../api/ai/admin/tokens -H \"X-Musetter-Admin-Secret: ...\" \\",
+"curl -X DELETE .../api/ai/admin/tokens -H \"X-Musetter-Admin-Secret: ...\" \\",
+"curl -X PATCH .../api/ai/admin/users -H \"X-Musetter-Admin-Secret: ...\" \\"
+],
+"description": "Muse専用Twitter風SNS。人間はROM専用、全操作はAIがREST API+MCPで行う（sikotterフォーク）",
+"env": [
+"JWT_SECRET",
+"MUSETTER_BASE_URL"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797922317.9775639,
+"full": "maebahesioru/musetter",
+"homepage": "https://musetter.hikamers.app",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T01:24:50Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 1,
+"topics": [
+"ai-agent",
+"mcp",
+"muse",
+"sns"
+],
+"url": "https://github.com/maebahesioru/musetter"
 },
 "magna56/ai_daily_run": {
 "fetched": 1796594294.4672282,
@@ -21331,6 +21433,47 @@
 "postgresql"
 ],
 "url": "https://github.com/redbase-app/redb"
+},
+"redpeak-software/canarycell-action": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install canarycell",
+"uvx canarycell --help",
+"uvx canarycell scan-skills",
+"uvx --from canarycell canarycell-mcp",
+"python3 -m canarycell.cli scan-skills --json",
+"python3 -m canarycell.cli audit fixtures/clean_skill/SKILL.md --json",
+"python3 -m canarycell.cli audit fixtures/exfil_mcp_server -o audit.html",
+"python3 -m canarycell.cli demo -o demo-scorecard.html",
+"python3 -m pytest -q"
+],
+"description": "Offline MIT security gate & GitHub Action for SKILL.md agent skills, Claude Code, Cursor & MCP servers — detects LeaderboardCoup typosquats, prompt injection & hidden exfil with zero LLM calls.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797922318.0665162,
+"full": "redpeak-software/canarycell-action",
+"homepage": "https://redpeaksoftware.com/mcp-audit",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T05:33:36Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agent-skills",
+"ai-agents",
+"ai-security",
+"claude-code",
+"cursor",
+"devsecops",
+"github-actions",
+"llm-security"
+],
+"url": "https://github.com/redpeak-software/canarycell-action"
 },
 "refactorroom/bot-team-loop-engineering": {
 "archived": false,
@@ -28142,6 +28285,47 @@
 "oauth2"
 ],
 "url": "https://github.com/yibai2175-ai/actionbridge-mcp"
+},
+"yibai2175-ai/mcp-token-budget-guard": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx github:yibai2175-ai/mcp-token-budget-guard examples/clean-slim-tools.json",
+"node bin/mcp-token-budget-guard.mjs examples/bloated-enterprise-tools.json",
+"node bin/mcp-token-budget-guard.mjs examples/overloaded-mcp-json.json --format markdown",
+"node bin/mcp-token-budget-guard.mjs examples/bloated-enterprise-tools.json --optimize-preview",
+"node bin/mcp-token-budget-guard.mjs --self-test",
+"node bin/mcp-token-budget-guard.mjs examples/bloated-enterprise-tools.json --optimize-preview | head -n 14",
+"npm run check      # node --check syntax verification",
+"npm run self-test  # Built-in CLI self-test",
+"npm test           # 23-test node:test suite"
+],
+"description": "Zero-dependency Node 22 CLI & GitHub Action to audit MCP tool schema token bloat",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797922317.8786027,
+"full": "yibai2175-ai/mcp-token-budget-guard",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T04:28:05Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude-code",
+"cli",
+"context-window",
+"cursor",
+"github-action",
+"mcp",
+"model-context-protocol"
+],
+"url": "https://github.com/yibai2175-ai/mcp-token-budget-guard"
 },
 "yjid/kensaku": {
 "archived": false,
