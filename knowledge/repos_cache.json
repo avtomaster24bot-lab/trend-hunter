@@ -14345,6 +14345,41 @@
 ],
 "url": "https://github.com/lijiumixin/unhidea-research-mcp"
 },
+"lioapply/lioapply": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://typst.community/typst-install/install.sh | sh",
+"npm i -g lioapply",
+"pnpm install",
+"pnpm run build",
+"pnpm test"
+],
+"description": "",
+"env": [
+"AUTHENTICATION_API_KEY",
+"GEMINI_API_KEY",
+"GROQ_API_KEY",
+"OPENROUTER_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797899034.0576184,
+"full": "LioApply/LioApply",
+"homepage": "",
+"language": "TypeScript",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-20T03:49:15Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 7,
+"topics": [],
+"url": "https://github.com/LioApply/LioApply"
+},
 "liufeng124lwx-ux/video2mp4-mcp": {
 "archived": false,
 "branch": "main",
@@ -18894,6 +18929,30 @@
 "stars": 138899,
 "topics": [],
 "url": "https://github.com/openai/codex"
+},
+"openai/codex-plugin-cc": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g @openai/codex"
+],
+"description": "Use Codex from Claude Code to review code or delegate tasks.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797899033.850538,
+"full": "openai/codex-plugin-cc",
+"homepage": "",
+"language": "JavaScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-07-08T00:17:31Z",
+"stack": [
+"Node.js"
+],
+"stars": 36094,
+"topics": [],
+"url": "https://github.com/openai/codex-plugin-cc"
 },
 "openai/mcpfs": {
 "archived": false,
@@ -25310,6 +25369,41 @@
 "web-scraping"
 ],
 "url": "https://github.com/tranduc123work/crawlharbor-apify"
+},
+"trina-app/trina-ax": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cp env.example .env && docker compose up -d --build",
+"docker compose exec trina-ax trina-ax-setup-link   # open the link and create the owner",
+"bun install --frozen-lockfile && bun run demo   # → http://127.0.0.1:19760 · alice / teamax-demo-1"
+],
+"description": "Set up Claude Code once. Your whole company gets it. Self-hosted Claude Code and Codex with your company files, team skills, MCP, shared AI sessions and per-person folder permissions.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797899033.8741448,
+"full": "trina-app/trina-ax",
+"homepage": "https://ax.trina.app",
+"language": "TypeScript",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-22T00:18:29Z",
+"stack": [
+"Node.js"
+],
+"stars": 525,
+"topics": [
+"agent-skills",
+"ai-workspace",
+"claude-code",
+"codex",
+"document-management",
+"hwp",
+"mcp",
+"self-hosted"
+],
+"url": "https://github.com/trina-app/trina-ax"
 },
 "truonggiang0111/google-news-url-decoder": {
 "fetched": 1797643552.5680578,
