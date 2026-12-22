@@ -7063,6 +7063,30 @@
 ],
 "url": "https://github.com/dazevich/go-hybrid-rag"
 },
+"dbottrader/asinmcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 asinbin.py encode registry.jsonl registry.cpbin",
+"python3 crypto.py verify registry.cpbin",
+"curl -s https://asin-hhc.org/verify.py | python3 -"
+],
+"description": "The fleet operating layer for ASIN-HHC/ASINMOLT: CP checkpoint system, ASNB binary format, Ed25519 crypto core, the Lattice, and Geometric Memory — prior-art disclosure 2026-10-29. MIT.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797955099.4373865,
+"full": "dbottrader/asinmcp",
+"homepage": "",
+"language": "HTML",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T03:10:29Z",
+"stack": [],
+"stars": 2,
+"topics": [],
+"url": "https://github.com/dbottrader/asinmcp"
+},
 "dbx0/executioner": {
 "archived": false,
 "branch": "main",
@@ -7872,6 +7896,26 @@
 "mcp"
 ],
 "url": "https://github.com/Dokploy/mcp"
+},
+"domainpoly/namehot-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "NameHot domain sales data via MCP/GEO — confirmed sales vs last-observed prices, always labelled separately.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797955099.2747033,
+"full": "DomainPoly/namehot-mcp",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-22T15:20:37Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/DomainPoly/namehot-mcp"
 },
 "dontmessdesign-hue/passgeo-mcp": {
 "archived": false,
@@ -11148,6 +11192,40 @@
 ],
 "url": "https://github.com/heyvaldemar/aws-eks-reference-platform"
 },
+"hiapiai/hiapi-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --scope user --transport http hiapi https://mcp.hiapi.sh/mcp",
+"claude mcp login hiapi",
+"./install.sh --dry-run",
+"./install.sh"
+],
+"description": "Official HiAPI Remote MCP server setup for Claude Code, Cursor, Codex & MCP clients — 300+ image, video, audio & LLM models with OAuth sign-in.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797955099.4824083,
+"full": "HiAPIAI/hiapi-mcp",
+"homepage": "https://hiapi.ai/en/docs/agent/mcp?utm_source=github&utm_medium=about&utm_campaign=hiapi-mcp",
+"language": "Shell",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T10:11:10Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"ai-api",
+"claude-code",
+"codex",
+"cursor",
+"hiapi",
+"image-generation",
+"mcp"
+],
+"url": "https://github.com/HiAPIAI/hiapi-mcp"
+},
 "himanshu748/llama-index-llms-gmicloud": {
 "archived": false,
 "branch": "main",
@@ -13623,6 +13701,33 @@
 "rovo"
 ],
 "url": "https://github.com/khanglvm/releasegate"
+},
+"khoangye536/earnmind-sentry-agent-tracing": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm test",
+"npm run replay",
+"npm run verify:spans",
+"npm install"
+],
+"description": "EarnMind: Cutting wasted local LLM calls from 2 (18.28s, 459 tokens) to 0 (13ms) using Sentry Agent Tracing",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797955099.3030663,
+"full": "Khoangye536/earnmind-sentry-agent-tracing",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T15:45:09Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Khoangye536/earnmind-sentry-agent-tracing"
 },
 "khoap1220-hue/a2a-registry-bridge-mcp": {
 "archived": false,
@@ -22813,6 +22918,37 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/seedawn2013/muse-earning-its-keep"
+},
+"sergey-show/barney": {
+"archived": false,
+"branch": "master",
+"commands": [
+"bun add -g @encsch/barney",
+"curl -L -o barney https://github.com/sergey-show/barney/releases/latest/download/barney-darwin-arm64",
+"bun install",
+"bun run build:web"
+],
+"description": "A self-developing agent. It learns from successes and failures — not by rewriting itself. Named in memory of my dog.",
+"env": [
+"ANTHROPIC_API_KEY",
+"GROQ_API_KEY",
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797955099.7512379,
+"full": "sergey-show/barney",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T11:36:11Z",
+"stack": [
+"Node.js"
+],
+"stars": 13,
+"topics": [],
+"url": "https://github.com/sergey-show/barney"
 },
 "seusunhao/devstack-radar-site": {
 "archived": false,
