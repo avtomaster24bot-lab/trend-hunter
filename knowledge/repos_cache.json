@@ -5708,6 +5708,42 @@
 ],
 "url": "https://github.com/cklose2000/act"
 },
+"clearfeeddata/apify-public-data-starters": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install apify-client",
+"export APIFY_TOKEN=\"your_token_here\"",
+"python3 examples/python_multi_ats.py",
+"python3 examples/python_shopify_diff.py"
+],
+"description": "Zero-proxy Python, n8n, Make & MCP starters for ClearFeed Data Apify scrapers (Workday, Greenhouse, Ashby, Lever, SmartRecruiters & Shopify).",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798004894.0032847,
+"full": "clearfeeddata/apify-public-data-starters",
+"homepage": "https://apify.com/clearfeeddata?fpr=dy207t",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T04:55:39Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"apify",
+"ashby",
+"greenhouse",
+"job-scraper",
+"lever",
+"mcp",
+"n8n",
+"price-monitor"
+],
+"url": "https://github.com/clearfeeddata/apify-public-data-starters"
+},
 "cli/cli": {
 "archived": false,
 "branch": "trunk",
@@ -11473,6 +11509,39 @@
 ],
 "url": "https://github.com/HiAPIAI/hiapi-mcp"
 },
+"higress-group/higress": {
+"archived": false,
+"branch": "main",
+"commands": [
+"mkdir higress; cd higress",
+"docker run -d --rm --name higress-ai -v ${PWD}:/data \\",
+"helm install higress -n higress-system higress.io/higress --set global.hub=higress-registry.us-west-1.cr.aliyuncs.com --create-namespace"
+],
+"description": "🤖 AI Gateway | AI Native API Gateway",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798004894.0479705,
+"full": "higress-group/higress",
+"homepage": "https://higress.ai",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-10T09:31:52Z",
+"stack": [
+"Go",
+"Make"
+],
+"stars": 10027,
+"topics": [
+"ai-gateway",
+"ai-native",
+"api-gateway",
+"cloud-native",
+"envoy"
+],
+"url": "https://github.com/higress-group/higress"
+},
 "himanshu748/llama-index-llms-gmicloud": {
 "archived": false,
 "branch": "main",
@@ -14754,6 +14823,41 @@
 "stars": 2,
 "topics": [],
 "url": "https://github.com/laserdata/laser-sdk-plugin"
+},
+"laynehl/xiaogp-ai-quickstart": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export ANTHROPIC_BASE_URL=\"https://xiaogp.cn\"",
+"export ANTHROPIC_AUTH_TOKEN=\"xgp_你的令牌\"",
+"claude"
+],
+"description": "小钢炮 AI（XiaoGP AI）API 接入指南与示例：一个 Key 调用 Seedance 2.5、Wan 3.0、Midjourney v9、Seedream 5.5、Claude、GPT、Gemini，原生兼容 Claude Code / Cursor / OpenAI 协议",
+"env": [
+"ANTHROPIC_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798004893.9960837,
+"full": "LayneHl/xiaogp-ai-quickstart",
+"homepage": "https://xiaogp.cn",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-23T04:10:17Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-api",
+"aigc",
+"anthropic-api",
+"claude-code",
+"llm-gateway",
+"midjourney-api",
+"openai-compatible",
+"seedance"
+],
+"url": "https://github.com/LayneHl/xiaogp-ai-quickstart"
 },
 "leandrocaladoapi-glitch/leandrocalado": {
 "archived": false,
@@ -25736,6 +25840,31 @@
 "stars": 378,
 "topics": [],
 "url": "https://github.com/TelegramMessenger/Dictator"
+},
+"telegrammessenger/telegram-macos": {
+"archived": false,
+"branch": "master",
+"commands": [
+"git clone --recurse-submodules https://github.com/macosswift/telegram.git",
+"sh scripts/setup_build_env.sh --build"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798004894.0771,
+"full": "TelegramMessenger/telegram-macos",
+"homepage": "",
+"language": "Swift",
+"license": "GPL-2.0",
+"ok": true,
+"pushed": "2026-12-23T05:47:55Z",
+"stack": [
+"Swift"
+],
+"stars": 259,
+"topics": [],
+"url": "https://github.com/TelegramMessenger/telegram-macos"
 },
 "temporal-community/temporal-ai-mcp-gateway": {
 "archived": false,
