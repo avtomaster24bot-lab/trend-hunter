@@ -49,6 +49,35 @@
 "topics": [],
 "url": "https://github.com/0xadityaa/blogs"
 },
+"0xfani/packettrace-ai": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 docs/compare_rounds.py",
+"python3 docs/check_delivery.py --round round1",
+"python3 docs/check_delivery.py --round round2"
+],
+"description": "Packet capture analysis with TShark, MCP and Sentry Agent Tracing. Synthetic TLS, TCP and DNS benchmarks.",
+"env": [
+"LLM_API_KEY",
+"LLM_BASE_URL"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1797993458.6537175,
+"full": "0xfani/PacketTrace-AI",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-23T02:13:41Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/0xfani/PacketTrace-AI"
+},
 "0xsline/openchatcut": {
 "archived": false,
 "branch": "main",
@@ -4125,6 +4154,49 @@
 "codex"
 ],
 "url": "https://github.com/beverlymcgee/browser-automation-storybook-kit"
+},
+"bf16-ai/openai-proxy-tester": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node cli/proxy-check.mjs --url https://api.bf16.ai/v1",
+"node cli/proxy-check.mjs --preset ollama --origin https://janitorai.com",
+"node cli/proxy-check.mjs \\",
+"node cli/proxy-check.mjs --url https://your-proxy.example.com/v1 --report",
+"node cli/proxy-check.mjs --url https://your-proxy.example.com/v1 --json",
+"npm run check",
+"npm test",
+"npm run icons",
+"npm run package"
+],
+"description": "Free open-source Chrome/Edge/Firefox extension (MV3) & CLI to test CORS, /v1/models, streaming TTFT, and RP sampling parameters on any OpenAI-compatible proxy (SillyTavern, JanitorAI, Chub, custom endpoints)",
+"env": [
+"OPENROUTER_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797993458.718422,
+"full": "BF16-AI/openai-proxy-tester",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T13:43:54Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"byok",
+"chrome-extension",
+"chub-ai",
+"cors",
+"edge-extension",
+"firefox-extension",
+"janitorai",
+"llm-testing"
+],
+"url": "https://github.com/BF16-AI/openai-proxy-tester"
 },
 "bhukyabalu12/repdix-telegram-bot": {
 "fetched": 1797404627.2959743,
@@ -8403,17 +8475,17 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797339035.0400755,
+"fetched": 1797993458.6609988,
 "full": "EL4CTEO/rust-blender-mcp",
 "homepage": "",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-14T14:24:39Z",
+"pushed": "2026-12-23T00:39:37Z",
 "stack": [
 "Rust"
 ],
-"stars": 1503,
+"stars": 1705,
 "topics": [
 "3d",
 "3d-modeling",
@@ -12754,6 +12826,30 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/jayakrishna123/ai-smart-assistant"
+},
+"jclaw-ai/ai-dev-kit": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "複数の Claude Code セッションを総指揮で束ね、要件から受け入れまで回す開発キット。Orchestrate many Claude Code sessions as one dev team. Powered by APIRouter",
+"env": [
+"ANTHROPIC_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1797993458.9021091,
+"full": "Jclaw-AI/ai-dev-kit",
+"homepage": "",
+"language": "Go Template",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-09T05:54:08Z",
+"stack": [
+"Go Template"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Jclaw-AI/ai-dev-kit"
 },
 "jduncan-rva/skill-porter": {
 "archived": false,
@@ -26138,6 +26234,37 @@
 ],
 "url": "https://github.com/tidybytetools/agent-cost-saver"
 },
+"tidybytetools/n8n-nodes-tidybytetools": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST https://api.tidybytetools.com/keys -H \"content-type: application/json\" -d '{\"label\":\"my n8n\"}'"
+],
+"description": "n8n community node for the free Tidy Byte Tools API: repair JSON, chunk Markdown for RAG, normalize dates, diff, sanitize HTML, YAML and SQL.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797993458.919858,
+"full": "tidybytetools/n8n-nodes-tidybytetools",
+"homepage": "https://tidybytetools.com/api/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T01:38:34Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"json-repair",
+"markdown",
+"n8n",
+"n8n-community-node-package",
+"n8n-nodes",
+"rag"
+],
+"url": "https://github.com/tidybytetools/n8n-nodes-tidybytetools"
+},
 "tielixir/blender-anything": {
 "archived": false,
 "branch": "main",
@@ -28009,6 +28136,42 @@
 "mcp"
 ],
 "url": "https://github.com/warifudev/nanovec-code-mcp"
+},
+"warmsum/web2cli": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -e .",
+"playwright install chromium",
+"python artifacts/huggingface/cli.py models_json --search deepseek --json",
+"python benchmarks/run_benchmark.py"
+],
+"description": "Record any website once and compile it into a local CLI and MCP server with 0 runtime LLM tokens. 录制一次网页操作，将任意网站编译为本地 CLI 与 MCP 工具。",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1797993458.6854038,
+"full": "warmsum/web2cli",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-10T14:01:24Z",
+"stack": [
+"Python"
+],
+"stars": 117,
+"topics": [
+"ai-agents",
+"browser-automation",
+"chrome-extension",
+"claude-code",
+"cli",
+"codex",
+"cursor",
+"mcp"
+],
+"url": "https://github.com/warmsum/web2cli"
 },
 "wasabihu/claimcite": {
 "archived": false,
