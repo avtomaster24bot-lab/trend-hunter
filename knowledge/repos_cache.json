@@ -876,19 +876,19 @@
 "fallback": [
 "docker compose up -d"
 ],
-"fetched": 1797447683.4786494,
+"fetched": 1798053013.7145853,
 "full": "activepieces/activepieces",
 "homepage": "https://www.activepieces.com",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-16T18:13:18Z",
+"pushed": "2026-12-23T18:34:36Z",
 "stack": [
 "Node.js",
 "Docker",
 "Docker Compose"
 ],
-"stars": 26140,
+"stars": 26267,
 "topics": [
 "ai-agent",
 "ai-agent-tools",
@@ -3254,17 +3254,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797447683.647303,
+"fetched": 1798053013.2942646,
 "full": "arxhr007/lxask",
 "homepage": "https://arxhr007.github.io/lxask/",
-"language": "Python",
+"language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-16T16:24:50Z",
+"pushed": "2026-12-23T04:03:08Z",
 "stack": [
-"Python"
+"Python",
+"Rust"
 ],
-"stars": 333,
+"stars": 397,
 "topics": [
 "ai",
 "cli",
@@ -3940,7 +3941,7 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -r requirements.txt"
 ],
-"fetched": 1797447683.551123,
+"fetched": 1798053013.7935922,
 "full": "bbird923/ats-multi-board-jobs-scraper",
 "homepage": "",
 "language": "Python",
@@ -4105,13 +4106,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797447685.299447,
+"fetched": 1798053013.7813623,
 "full": "beskvladimir-create/askbase",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-09T07:43:56Z",
+"pushed": "2026-12-20T07:53:28Z",
 "stack": [
 "Python"
 ],
@@ -8246,6 +8247,44 @@
 "topics": [],
 "url": "https://github.com/dontsovcmc/mcp-server-tochka-bank"
 },
+"doobidoo/mcp-memory-service": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install \"mcp-memory-service[sqlite]\"",
+"uv tool install \"mcp-memory-service[sqlite]\"",
+"claude mcp add memory -- memory server",
+"python3 codex/install_hooks.py",
+"python scripts/installation/install.py",
+"pip install -e .  # Editable install"
+],
+"description": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798053013.1462579,
+"full": "doobidoo/mcp-memory-service",
+"homepage": "https://mcpmemory.services",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-23T18:18:00Z",
+"stack": [
+"Python"
+],
+"stars": 2231,
+"topics": [
+"agent-memory",
+"agentic-ai",
+"ai-agents",
+"autogen",
+"claude",
+"crewai",
+"knowledge-graph",
+"langgraph"
+],
+"url": "https://github.com/doobidoo/mcp-memory-service"
+},
 "doorlessai/explainer-video": {
 "archived": false,
 "branch": "main",
@@ -8539,6 +8578,30 @@
 "x402"
 ],
 "url": "https://github.com/EasonChao0625/gatemcp"
+},
+"ecixou/gloriole": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [
+"go build ./..."
+],
+"fetched": 1798053013.7689729,
+"full": "ecixou/gloriole",
+"homepage": "",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-23T13:36:29Z",
+"stack": [
+"Go"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/ecixou/gloriole"
 },
 "el4cteo/blender-skills": {
 "archived": false,
@@ -9279,13 +9342,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797447684.4851859,
+"fetched": 1798053014.622098,
 "full": "fetchproof/skill",
 "homepage": "https://fetchproof.com",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T00:13:26Z",
+"pushed": "2026-12-18T01:43:18Z",
 "stack": [
 "Python"
 ],
@@ -9620,7 +9683,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797447684.253744,
+"fetched": 1798053013.2824104,
 "full": "flymilkbearman/ai-delta-agents-starter",
 "homepage": "https://apify.com/flymilkbear?fpr=u0e1o9",
 "language": "Python",
@@ -12701,7 +12764,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797447685.681056,
+"fetched": 1798053013.299612,
 "full": "Isk4R1oT/expertflow",
 "homepage": "",
 "language": "Python",
@@ -15716,37 +15779,33 @@
 "branch": "main",
 "commands": [
 "curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh",
-"irm https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.ps1 | iex",
 "cargo install --locked --git https://github.com/lymvista/DeskDive",
-"mkdir -p ~/.config/deskdive && chmod 700 ~/.config/deskdive"
+"irm https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.ps1 | iex"
 ],
-"description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-"env": [
-"DEEPSEEK_API_KEY",
-"GEMINI_API_KEY"
-],
+"description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+"env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797447684.2889605,
+"fetched": 1798053013.166787,
 "full": "lymvista/DeskDive",
-"homepage": "https://lymvista.github.io/DeskDive/",
+"homepage": "https://deskdive.dev/",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-16T18:11:00Z",
+"pushed": "2026-12-23T18:41:22Z",
 "stack": [
 "Rust"
 ],
-"stars": 854,
+"stars": 5785,
 "topics": [
+"claude-code",
 "codex",
 "computer-use",
 "computer-use-agent",
 "deepseek",
 "desktop-agent",
 "desktop-automation",
-"gemini-live",
-"gui-agent"
+"gemini-live"
 ],
 "url": "https://github.com/lymvista/DeskDive"
 },
@@ -16985,22 +17044,23 @@
 "archived": false,
 "branch": "main",
 "commands": [],
-"description": "MCP Server for 15 browserless Apify B2B Lead Generation, E-Commerce (Shopify, WooCommerce, Etsy), App Store, Reddit, GitHub & Technical SEO Scrapers",
+"description": "MCP Server for 15 browserless B2B Lead Generation, E-Commerce (Shopify, WooCommerce, Etsy), App Store, Reddit, GitHub & Technical SEO Scrapers",
 "env": [
-"APIFY_TOKEN"
+"APIFY_TOKEN",
+"BRIGHTDATA_API_KEY"
 ],
 "envfile": "",
 "fallback": [
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797447683.544082,
+"fetched": 1798053014.2937179,
 "full": "mikrozar-cell/storeintel-mcp",
-"homepage": "https://apify.com/storeintel",
+"homepage": "https://storeintel.cab2web.com/audit",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T18:30:56Z",
+"pushed": "2026-12-23T12:47:03Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -17010,10 +17070,11 @@
 "apify",
 "b2b-leads",
 "claude",
+"claude-desktop",
 "cursor",
 "mcp",
-"model-context-protocol",
-"web-scraping"
+"mcp-server",
+"model-context-protocol"
 ],
 "url": "https://github.com/mikrozar-cell/storeintel-mcp"
 },
@@ -19709,17 +19770,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797447684.94758,
+"fetched": 1798053013.1184387,
 "full": "onehumanbeing/esp32-iphone-agent",
 "homepage": "https://manina.ai/llm?ref=github",
 "language": "Swift",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-16T09:33:51Z",
+"pushed": "2026-12-23T16:20:59Z",
 "stack": [
 "Swift"
 ],
-"stars": 6214,
+"stars": 6399,
 "topics": [
 "ai-agent",
 "airplay",
@@ -21281,17 +21342,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797447684.354647,
+"fetched": 1798053013.83248,
 "full": "pibotspace/PiBot",
 "homepage": "https://pibot.space",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-16T17:14:54Z",
+"pushed": "2026-12-23T10:37:05Z",
 "stack": [
 "Node.js"
 ],
-"stars": 994,
+"stars": 1042,
 "topics": [
 "acp",
 "agent-client-protocol",
@@ -22972,7 +23033,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797447684.9919043,
+"fetched": 1798053013.9035363,
 "full": "riseandignite/minimail",
 "homepage": "",
 "language": "TypeScript",
@@ -22982,7 +23043,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 117,
+"stars": 125,
 "topics": [],
 "url": "https://github.com/riseandignite/minimail"
 },
