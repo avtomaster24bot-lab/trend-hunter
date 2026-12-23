@@ -5587,6 +5587,42 @@
 ],
 "url": "https://github.com/chowyu12/aiclaw"
 },
+"chroma-core/chroma-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export CHROMA_CLIENT_TYPE=\"http\"  # or \"cloud\", \"persistent\", \"ephemeral\"",
+"export CHROMA_DATA_DIR=\"/full/path/to/your/data/directory\"",
+"export CHROMA_TENANT=\"your-tenant-id\"",
+"export CHROMA_DATABASE=\"your-database-name\"",
+"export CHROMA_API_KEY=\"your-api-key\"",
+"export CHROMA_HOST=\"your-host\"",
+"export CHROMA_PORT=\"your-port\"",
+"export CHROMA_CUSTOM_AUTH_CREDENTIALS=\"your-custom-auth-credentials\"",
+"export CHROMA_SSL=\"true\"",
+"export CHROMA_DOTENV_PATH=\"/path/to/your/.env\""
+],
+"description": "A Model Context Protocol (MCP) server implementation that provides database capabilities for Chroma",
+"env": [
+"CHROMA_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798066232.3764129,
+"full": "chroma-core/chroma-mcp",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2025-09-17T20:20:13Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 606,
+"topics": [],
+"url": "https://github.com/chroma-core/chroma-mcp"
+},
 "chromedevtools/chrome-devtools-mcp": {
 "archived": false,
 "branch": "main",
@@ -16195,6 +16231,30 @@
 "topics": [],
 "url": "https://github.com/Maulidian14/gatekeep"
 },
+"maverickfraser39/ai-agent-user-agents": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 detect.py"
+],
+"description": "Machine-readable catalog of AI crawlers, AI search bots and AI assistant fetchers, with TypeScript and Python detectors and a robots.txt template.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798066232.3643448,
+"full": "MaverickFraser39/ai-agent-user-agents",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T17:32:08Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/MaverickFraser39/ai-agent-user-agents"
+},
 "maximhq/bifrost": {
 "archived": false,
 "branch": "dev",
@@ -22100,6 +22160,42 @@
 "stars": 441,
 "topics": [],
 "url": "https://github.com/pydantic/genai-prices"
+},
+"qa-army/mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm ci",
+"npm run validate",
+"node dist/src/index.js",
+"claude mcp add --transport http qa-army https://mcp.qa.army/mcp"
+],
+"description": "MIT-licensed MCP server (stdio + hosted OAuth at https://mcp.qa.army/mcp) connecting Claude Code, Cursor, Codex, and Windsurf to QA-army/qa.army Workspaces, Projects, Tests, PR checks, and verifiable Run receipts.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798066232.900525,
+"full": "QA-army/mcp",
+"homepage": "https://docs.qa.army",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T22:21:26Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"agentic-qa",
+"claude-code",
+"codex",
+"coding-agents",
+"cursor",
+"e2e-testing",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/QA-army/mcp"
 },
 "qdrant/qdrant": {
 "archived": false,
