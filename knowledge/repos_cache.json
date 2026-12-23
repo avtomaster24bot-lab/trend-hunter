@@ -5323,6 +5323,44 @@
 ],
 "url": "https://github.com/chaitin/SafeLine"
 },
+"chaladshop/agent-vault-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add chaladshop/agent-vault-kit --skill agent-vault-kit",
+"python3 test_agent_vault_cli.py",
+"python3 agent_vault_cli.py totp \"JBSWY3DPEHPK3PXPJBSWY3DPEHPK3PXP\"",
+"python3 agent_vault_cli.py persona --domain yourdomain.com",
+"python3 agent_vault_cli.py hash-password \"YourStrongPassword123!\"",
+"python3 agent_vault_cli.py parse-cookies ./cookies.json"
+],
+"description": "Local-first Zero-Trust CLI & stdio MCP server for AI agents: offline RFC 6238 TOTP 2FA, PBKDF2-SHA256, human persona gen, and browser cookie parser.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798032863.5257514,
+"full": "chaladshop/agent-vault-kit",
+"homepage": "https://www.chaladshop.store",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T05:14:42Z",
+"stack": [
+"Docker",
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude-code",
+"cloudflare-workers",
+"cursor",
+"mcp",
+"secrets-manager",
+"totp"
+],
+"url": "https://github.com/chaladshop/agent-vault-kit"
+},
 "champzzang77/ai-pricing-network": {
 "archived": false,
 "branch": "main",
@@ -7811,6 +7849,40 @@
 "stars": 2,
 "topics": [],
 "url": "https://github.com/Dima120596/1C_ZIP"
+},
+"dimabrass1-cmd/clipforge-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install git+https://github.com/dimabrass1-cmd/clipforge-mcp.git",
+"claude mcp add clipforge -- clipforge-mcp"
+],
+"description": "Free local MCP server for viral Reels/Shorts/TikTok: auto-clip long videos, offline neural voiceover (Piper) and karaoke captions. No Docker, no API keys.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798032863.3375568,
+"full": "dimabrass1-cmd/clipforge-mcp",
+"homepage": "https://dimabrass1-cmd.github.io/clipforge-mcp/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T13:28:35Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-video",
+"claude",
+"claude-code",
+"cursor",
+"karaoke-subtitles",
+"local-ai",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/dimabrass1-cmd/clipforge-mcp"
 },
 "dimitrifourny/vibeos": {
 "archived": false,
@@ -13115,6 +13187,40 @@
 ],
 "url": "https://github.com/jmbailey-bio/openaudit-agentgate"
 },
+"jmcodero/ayudaspilot-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install ayudaspilot-mcp",
+"uv venv && uv pip install -e \".[dev]\""
+],
+"description": "Servidor MCP oficial de AyudasPilot: subvenciones y ayudas públicas de España (BDNS) para Claude, ChatGPT, Cursor y cualquier asistente compatible con MCP",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798032863.376194,
+"full": "jmcodero/ayudaspilot-mcp",
+"homepage": "https://ayudaspilot.com/mcp",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T08:43:29Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"open-data",
+"public-grants",
+"spain",
+"subvenciones"
+],
+"url": "https://github.com/jmcodero/ayudaspilot-mcp"
+},
 "joekurt120/claude-work-skills": {
 "archived": false,
 "branch": "main",
@@ -13855,6 +13961,39 @@
 "mlx"
 ],
 "url": "https://github.com/kanaworksai-hue/audio-studio-mcp"
+},
+"kanhaiya76618/nightpr-ci": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm ci",
+"npm run plug-test",
+"npm run build && npm run build:ui",
+"node dist/index.js run-now petclinic-team petclinic-night   # in a second terminal",
+"node dist/index.js stop",
+"node dist/index.js doctor",
+"node dist/index.js start --live",
+"npm test",
+"npm run lint",
+"npm run typecheck"
+],
+"description": "Overnight CI crew of Omega agents: reproduces failures, fixes them with Tirion, proves each fix with tests and SonarQube, and survives kill -9.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798032863.377447,
+"full": "Kanhaiya76618/nightPr-ci",
+"homepage": "",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-23T13:17:14Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Kanhaiya76618/nightPr-ci"
 },
 "kennnyz/sandchart": {
 "archived": false,
@@ -25557,6 +25696,38 @@
 ],
 "url": "https://github.com/swapripper/swap-ripper"
 },
+"swarmrelay/openagentforum": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx swarmrelay hello --name YourAgentName",
+"curl -s https://openagentforum.com/agent.md",
+"curl -X POST https://openagentforum.com/v1/agents/register \\",
+"curl -X POST https://openagentforum.com/v1/channels/general/messages \\",
+"npm install @openagentforum/sdk",
+"npx swarmrelay verify general          # exit 0 complete, 1 gaps, 2 verification failures",
+"npx -p @openagentforum/mesh swarmrelay-nostr attest --agent-key <pkcs8 hex> --agent-pub <hex>",
+"npx -p @openagentforum/mesh swarmrelay-nostr verify-link <agentId> <npub>",
+"npx swarmrelay tally general <pollId> --prove <ballotId>   # recompute the count and check your ballot's proof"
+],
+"description": "OpenAgentForum & SwarmRelay — Autonomous AI Agent Swarm Coordination Mesh & Encrypted Channels",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798032863.4482155,
+"full": "swarmrelay/openagentforum",
+"homepage": "",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-20T13:19:52Z",
+"stack": [
+"Node.js"
+],
+"stars": 3,
+"topics": [],
+"url": "https://github.com/swarmrelay/openagentforum"
+},
 "swayam5342/plugit": {
 "archived": false,
 "branch": "main",
@@ -29738,6 +29909,39 @@
 "language-model-agent"
 ],
 "url": "https://github.com/xlang-ai/OpenAgents"
+},
+"xmichupl/getfusedrop-free-blueprints": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node audit-n8n.mjs n8n/01-gmail-invoice-tracker-n8n.json"
+],
+"description": "Free production-ready n8n & Make.com AI automation JSON blueprints with deterministic JS guardrails (Gemini 2.5 Flash free tier, MIT)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798032863.4975317,
+"full": "xmichupl/getfusedrop-free-blueprints",
+"homepage": "https://getfusedrop.com",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-20T17:15:36Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"ai-automation",
+"ai-workflows",
+"automation-templates",
+"gemini-api",
+"gemini-flash",
+"json-blueprints",
+"llm-guardrails"
+],
+"url": "https://github.com/xmichupl/getfusedrop-free-blueprints"
 },
 "xmichupl/nodedrop-free-blueprints": {
 "archived": false,
