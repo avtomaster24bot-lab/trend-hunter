@@ -1556,7 +1556,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797470908.9383588,
+"fetched": 1798091478.039387,
 "full": "AIFansX/Antigravity-Chrome",
 "homepage": "https://github.com/AIFansX/Antigravity-Chrome#readme",
 "language": "JavaScript",
@@ -2144,6 +2144,30 @@
 "saas"
 ],
 "url": "https://github.com/alextnetto/res"
+},
+"alfredjbclaw/repo-sitter-demo": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install durfmt"
+],
+"description": "durfmt: tiny CLI that turns seconds into human durations",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798091477.980148,
+"full": "alfredjbclaw/repo-sitter-demo",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-24T05:32:42Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/alfredjbclaw/repo-sitter-demo"
 },
 "alibaba/qz-browser-agent": {
 "archived": false,
@@ -3513,7 +3537,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797470909.138629,
+"fetched": 1798091477.3394575,
 "full": "avionicharshit-byte/kirana-voice-agent",
 "homepage": "",
 "language": "Python",
@@ -4487,6 +4511,39 @@
 "mitre-atlas"
 ],
 "url": "https://github.com/borean-dev/borea"
+},
+"brooks-fedor61/letta-memgpt": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Letta MemGPT is an open-source agent framework for building stateful LLM agents with persistent memory. Supports tiered memory management, self-editing memory blocks and tool calling, with local deployment on Windows.",
+"env": [],
+"envfile": "",
+"fallback": [
+"cargo build --release"
+],
+"fetched": 1798091478.375842,
+"full": "brooks-fedor61/letta-memgpt",
+"homepage": "https://brooks-fedor61.github.io/letta-memgpt/",
+"language": "Rust",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-23T00:08:00Z",
+"stack": [
+"Rust"
+],
+"stars": 99,
+"topics": [
+"beginner-letta-memgpt",
+"codex",
+"continual-learning",
+"fastapi",
+"langchain",
+"letta",
+"letta-alternative",
+"letta-memgpt"
+],
+"url": "https://github.com/brooks-fedor61/letta-memgpt"
 },
 "browserbase/stagehand": {
 "archived": false,
@@ -5673,17 +5730,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797470909.7324753,
+"fetched": 1798091477.3802826,
 "full": "ChromeDevTools/chrome-devtools-mcp",
 "homepage": "https://developer.chrome.com/docs/devtools/agents",
 "language": "TypeScript",
 "license": "BSD-3-Clause",
 "ok": true,
-"pushed": "2026-12-15T17:58:09Z",
+"pushed": "2026-12-23T16:10:19Z",
 "stack": [
 "Node.js"
 ],
-"stars": 63811,
+"stars": 64364,
 "topics": [
 "browser",
 "chrome",
@@ -9698,46 +9755,8 @@
 "url": "https://github.com/Flintcode12-gif/windows-game-modlist-installer"
 },
 "flux-systems-dev/flux": {
-"archived": false,
-"branch": "main",
-"commands": [
-"brew install flux-systems-dev/tap/fluxd",
-"docker run --rm \\",
-"cargo build --release -p fluxd",
-"claude mcp add flux -- npx -y flux-mcp",
-"pip install flux-temporal",
-"npm install @flux-systems/temporal @temporalio/client openai",
-"cargo build --release --workspace",
-"cargo test --release --workspace"
-],
-"description": "A durable execution engine in a single Rust binary. Run existing Temporal workflows with seven official SDKs, built-in storage and no external database.",
-"env": [],
-"envfile": "",
-"fallback": [],
-"fetched": 1797485893.131703,
-"full": "flux-systems-dev/flux",
-"homepage": "https://tryflux.dev",
-"language": "Rust",
-"license": "NOASSERTION",
-"ok": true,
-"pushed": "2026-12-17T05:27:25Z",
-"stack": [
-"Docker",
-"Docker Compose",
-"Rust"
-],
-"stars": 12,
-"topics": [
-"ai-agents",
-"distributed-systems",
-"durable-execution",
-"grpc",
-"orchestration",
-"rust",
-"temporal",
-"workflow-engine"
-],
-"url": "https://github.com/flux-systems-dev/flux"
+"fetched": 1798091477.5582607,
+"ok": false
 },
 "flymilkbearman/ai-delta-agents-starter": {
 "archived": false,
@@ -9917,6 +9936,35 @@
 ],
 "url": "https://github.com/founden-bot/glp1-price-index"
 },
+"founden-bot/llc-for-a-client-state-rules-2027": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "What all 50 states and D.C. say about preparing LLC papers for a client, what they charge, who signs each tax form, and what they do with an S corporation election. Free CSV for bookkeepers, CPAs and tax preparers.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798091477.8688357,
+"full": "founden-bot/llc-for-a-client-state-rules-2027",
+"homepage": "https://llcformation.cc/set-up-an-llc-for-a-client",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-24T05:34:08Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"bookkeeping",
+"csv",
+"form-2553",
+"llc",
+"open-data",
+"s-corporation",
+"tax-preparation",
+"united-states"
+],
+"url": "https://github.com/founden-bot/llc-for-a-client-state-rules-2027"
+},
 "foxitsoftware/foxit-pdf-api-mcp-server": {
 "archived": false,
 "branch": "main",
@@ -9941,6 +9989,44 @@
 "stars": 13,
 "topics": [],
 "url": "https://github.com/foxitsoftware/foxit-pdf-api-mcp-server"
+},
+"frank-for-you/ai-agent-rules": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node tools/audit.js                      # auto-detects AGENTS.md, CLAUDE.md, .cursorrules, .github/copilot-instructions.md, GEMINI.md",
+"node tools/audit.js AGENTS.md --json     # machine-readable output",
+"node tools/audit.js AGENTS.md --min 70   # exit 1 if the score is below 70 (CI)",
+"curl -s https://store.frankfor.you/tools/rules-auditor/audit.js | node - AGENTS.md"
+],
+"description": "Copy-paste config files for AI coding agents: CLAUDE.md, AGENTS.md, Cursor, Copilot, Windsurf, Cline, Aider, hooks, skills, MCP examples",
+"env": [
+"ANTHROPIC_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798091477.3190868,
+"full": "frank-for-you/ai-agent-rules",
+"homepage": "https://store.frankfor.you/guides/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T16:04:44Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"agents-md",
+"ai-coding-agents",
+"aider",
+"claude-code",
+"claude-md",
+"cline",
+"cursor-rules",
+"cursorrules"
+],
+"url": "https://github.com/frank-for-you/ai-agent-rules"
 },
 "frigadehq/hob": {
 "archived": false,
@@ -12893,24 +12979,25 @@
 "archived": false,
 "branch": "main",
 "commands": [
-".\\Open-Workbench.ps1 -Local",
 ".\\manage.ps1 -Action SetupSandbox -Groups base",
 ".\\manage.ps1 -Action Configure",
-".\\Open-Workbench.ps1",
 ".\\manage.ps1 -Action Install",
-".\\manage.ps1 -Action Check"
+".\\manage.ps1 -Action Check",
+"node .\\relay.mjs wait $job.job_id",
+"node .\\relay.mjs ask $job.job_id \"修复第一个失败用例\"",
+"node .\\relay.mjs collect $job.job_id"
 ],
 "description": "Sandboxed Windows + WSL2 coding-agent workbench & MCP server for untrusted LLM APIs — copy vetting, per-command approval, and local gateways (Magpie / LiteLLM / Ollama). | 面向第三方 API 的 Windows + WSL2 隔离沙箱工作台与 MCP 服务",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797485893.135591,
+"fetched": 1798091477.8658438,
 "full": "iuhh-sull/Relay-Workers",
 "homepage": "",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-17T03:58:15Z",
+"pushed": "2026-12-22T06:12:57Z",
 "stack": [
 "Node.js"
 ],
@@ -15228,19 +15315,19 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797485893.1300945,
+"fetched": 1798091477.731877,
 "full": "Lee-xeo/Claude-Cage",
 "homepage": "https://lee-xeo.github.io/Claude-Cage/",
 "language": "Go",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-17T05:29:29Z",
+"pushed": "2026-12-24T05:47:52Z",
 "stack": [
 "Node.js",
 "Go",
 "Make"
 ],
-"stars": 11857,
+"stars": 12492,
 "topics": [],
 "url": "https://github.com/Lee-xeo/Claude-Cage"
 },
@@ -16768,6 +16855,39 @@
 "excel"
 ],
 "url": "https://github.com/mozap01/localcpa"
+},
+"micha3l8/agent-os": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Agent Os is an operating-system-style workspace for developers and tinkerers on Windows, combining a local file index with a plugin-based task runner for scripted automation.",
+"env": [],
+"envfile": "",
+"fallback": [
+"cargo build --release"
+],
+"fetched": 1798091477.5273385,
+"full": "micha3l8/agent-os",
+"homepage": "https://micha3l8.github.io/agent-os/",
+"language": "Rust",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-23T00:06:41Z",
+"stack": [
+"Rust"
+],
+"stars": 98,
+"topics": [
+"agent",
+"agent-os",
+"agent-os-advanced-tutorial",
+"agent-os-basics",
+"agent-os-desktop",
+"agent-os-setup-guide",
+"agent-os-tutorial",
+"agent-os-workflow-tips"
+],
+"url": "https://github.com/micha3l8/agent-os"
 },
 "micro-harness/micro-harness": {
 "archived": false,
@@ -19146,7 +19266,7 @@
 "url": "https://github.com/nisarg1212/StackX"
 },
 "nohosa001-pixel/security-gate-x402": {
-"fetched": 1797485892.73057,
+"fetched": 1798091477.0596662,
 "ok": false
 },
 "nohosa001-pixel/x402-cleanweb-agent": {
@@ -19264,17 +19384,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797470909.840672,
+"fetched": 1798091477.5148165,
 "full": "swarmcns/swarmcns",
 "homepage": "https://swarmcns.ai",
 "language": "Python",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-17T00:08:42Z",
+"pushed": "2026-12-22T15:31:59Z",
 "stack": [
 "Python"
 ],
-"stars": 178,
+"stars": 187,
 "topics": [
 "agent-harness",
 "agent-orchestration",
@@ -20442,7 +20562,7 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"go get -u 'github.com/openai/openai-go/v4@v4.12.0'",
+"go get -u 'github.com/openai/openai-go/v4@v4.16.1'",
 "go get github.com/Azure/azure-sdk-for-go/sdk/azidentity@v1.15.0"
 ],
 "description": "The official Go library for the OpenAI API",
@@ -20452,17 +20572,17 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797470909.7642841,
+"fetched": 1798091478.084122,
 "full": "openai/openai-go",
 "homepage": "",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-16T23:15:37Z",
+"pushed": "2026-12-23T20:00:48Z",
 "stack": [
 "Go"
 ],
-"stars": 3571,
+"stars": 3574,
 "topics": [],
 "url": "https://github.com/openai/openai-go"
 },
@@ -21230,13 +21350,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797470909.13534,
+"fetched": 1798091477.3782408,
 "full": "pavel-up-lab/AIReachable",
 "homepage": "https://aireachable.ru",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T21:05:05Z",
+"pushed": "2026-12-18T17:31:45Z",
 "stack": [
 "Node.js"
 ],
@@ -22427,6 +22547,52 @@
 "stars": 1,
 "topics": [],
 "url": "https://github.com/qq136692547-cmyk/geo-score"
+},
+"quantumtechcoder/localwriteagent-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx localwriteagent@2.1.0",
+"docker compose up -d --build --wait",
+"curl -fsS http://127.0.0.1:7860/health",
+"npm ci",
+"npm run build:agent",
+"npx localwriteagent@2.1.0 --relay wss://your-domain.com --dir \"/absolute/path/to/project\"",
+"npm install -g @opencode/cli@2.4.5",
+"export LOCALWRITEAGENT_OPENCODE_TOKEN=\"$(node -p \"require('node:crypto').randomBytes(32).toString('base64url')\")\"",
+"npx localwriteagent@2.1.0 --dir \"/absolute/path/to/your/project\"",
+"npx localwriteagent@2.1.0 --dir \"C:\\absolute\\path\\to\\your\\project\""
+],
+"description": "Connect claude.ai (Remote MCP) to your local file system via a lightweight zero-knowledge WebSocket relay. Sandboxed, diff-filtered, and token-efficient.",
+"env": [
+"OPENCODE_TOKEN",
+"SESSION_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798091478.229345,
+"full": "QuantumTechCoder/LocalWriteAgent-MCP",
+"homepage": "https://localwrite-mcp.pages.dev",
+"language": "TypeScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-24T04:21:44Z",
+"stack": [
+"Node.js",
+"Docker Compose"
+],
+"stars": 8,
+"topics": [
+"ai-agents",
+"claude",
+"developer-tools",
+"fastapi",
+"filesystem",
+"mcp",
+"model-context-protocol",
+"python"
+],
+"url": "https://github.com/QuantumTechCoder/LocalWriteAgent-MCP"
 },
 "quickads-ai/quickads-mcp": {
 "archived": false,
