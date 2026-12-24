@@ -912,7 +912,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797545772.3728433,
+"fetched": 1798152530.9398036,
 "full": "adamgraymon/baitmesh",
 "homepage": "",
 "language": "Python",
@@ -922,7 +922,7 @@
 "stack": [
 "Python"
 ],
-"stars": 0,
+"stars": 1,
 "topics": [],
 "url": "https://github.com/adamgraymon/baitmesh"
 },
@@ -5328,13 +5328,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797544914.1082249,
+"fetched": 1798152530.9115307,
 "full": "Cetus-Lab/mcp-servers",
 "homepage": "https://apify.com/cetus",
 "language": null,
 "license": null,
 "ok": true,
-"pushed": "2026-12-16T18:35:41Z",
+"pushed": "2026-12-21T00:28:50Z",
 "stack": [],
 "stars": 0,
 "topics": [
@@ -11461,6 +11461,48 @@
 "cursor"
 ],
 "url": "https://github.com/Graphify-Labs/graphify"
+},
+"grayslawson/exile-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y exile-mcp@latest init --all",
+"npx -y exile-mcp@latest doctor",
+"npx -y exile-mcp@latest regex compile --domain waystone --preset es_ci --max-chars 50",
+"npx -y exile-mcp@latest filter generate --strictness strict --theme obsidian_gold",
+"npx -y exile-mcp@latest filter restyle --filter @filter.filter --heal-deprecated",
+"npx -y exile-mcp@latest econ price --item @item.txt",
+"npx -y exile-mcp@latest craft next --item @item.txt --targets \"T1 maximum Life,T1 Fire Resistance\"",
+"node benchmarks/run-player-bench.mjs --mode fixture --out benchmarks/results/2026-12-23-player-bench.json",
+"npx -y exile-mcp@latest eval --pricing"
+],
+"description": "MIT Path of Exile 2 (1.0.1) MCP server & CLI: crafting calculator, live Trade2 price checker, 0-FP waystone regex, loot filter healer & PoB2 LuaJIT math",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798152530.8578124,
+"full": "grayslawson/exile-mcp",
+"homepage": "https://grayslawson.github.io/exile-mcp/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T22:38:19Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 13,
+"topics": [
+"ai-agent",
+"arpg",
+"claude-code",
+"claude-desktop",
+"crafting-calculator",
+"cursor",
+"docker",
+"llm-tools"
+],
+"url": "https://github.com/grayslawson/exile-mcp"
 },
 "gregale-dev/mcp-server-typescript-oauth": {
 "archived": false,
@@ -18618,6 +18660,39 @@
 ],
 "url": "https://github.com/morganlinton/BeautifulRust"
 },
+"morluto/rea": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx rea-agents setup"
+],
+"description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798152530.8511412,
+"full": "morluto/rea",
+"homepage": "https://rea.tools",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T22:45:45Z",
+"stack": [
+"Node.js"
+],
+"stars": 509883,
+"topics": [
+"agent-skills",
+"ai",
+"android",
+"claude-code",
+"cli",
+"cpp",
+"dsh-plugin",
+"html"
+],
+"url": "https://github.com/morluto/rea"
+},
 "mouhradbendjillali/trip-planner": {
 "archived": false,
 "branch": "main",
@@ -25379,6 +25454,40 @@
 "n8n"
 ],
 "url": "https://github.com/signalforge-mcp/signalforge-mcp"
+},
+"significant-gravitas/autogpt": {
+"archived": false,
+"branch": "master",
+"commands": [
+"docker run -d \\",
+"docker exec autogpt autogpt-admin promote you@example.com"
+],
+"description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798152530.8938673,
+"full": "Significant-Gravitas/AutoGPT",
+"homepage": "https://agpt.co",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-24T22:46:37Z",
+"stack": [
+"Python"
+],
+"stars": 188714,
+"topics": [
+"agentic-ai",
+"agentic-workflow",
+"agents",
+"ai",
+"ai-agent-builder",
+"ai-agents",
+"artificial-intelligence",
+"automation"
+],
+"url": "https://github.com/Significant-Gravitas/AutoGPT"
 },
 "simplexai-labs/linger": {
 "archived": false,
