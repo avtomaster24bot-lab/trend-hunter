@@ -1062,6 +1062,32 @@
 "fetched": 1798025988.5266883,
 "ok": false
 },
+"adyshinyo/warung-agent-sentry": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1798153561.050727,
+"full": "adyshinyo/warung-agent-sentry",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-24T22:06:20Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/adyshinyo/warung-agent-sentry"
+},
 "aeuphoraex/jinxai-nexus-mcp": {
 "archived": false,
 "branch": "main",
@@ -11569,6 +11595,38 @@
 "topics": [],
 "url": "https://github.com/Gumko/agentward"
 },
+"gunnargrosch/remote-mcp-oauth-aws": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm ci",
+"npm test",
+"npm run deploy",
+"npm run add-user -- you@example.com",
+"npm test           # 67 tests: the MCP client SDK runs the whole flow against the app in memory, plus checks on the synthesized stack",
+"npm run test:live  # the deployed stack, with a real browser through Cognito and the consent page",
+"npx cdk bootstrap aws://$(aws sts get-caller-identity --query Account --output text)/us-east-1",
+"npm run deploy -- -c waf=true                        # add -c wafLimit=50 to change the limit",
+"npx cdk destroy RemoteMcpOauthWaf -c waf=true --exclusively"
+],
+"description": "A remote MCP server on AWS that agents sign in to through the browser with OAuth 2.1. No API keys.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798153561.0244734,
+"full": "gunnargrosch/remote-mcp-oauth-aws",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T22:31:15Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/gunnargrosch/remote-mcp-oauth-aws"
+},
 "gyyguguy/b2b-lead-datasets-and-n8n-workflows": {
 "archived": false,
 "branch": "main",
@@ -16251,6 +16309,37 @@
 ],
 "url": "https://github.com/loperdev/wingsuit"
 },
+"lovechef/ribbit": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Ribbit: open-source Skydive alternative for Claude. A floating desktop assistant with computer use for macOS and Windows",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798153561.0858967,
+"full": "LoveChef/ribbit",
+"homepage": "https://lovechef.github.io/ribbit/",
+"language": "C#",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T22:51:07Z",
+"stack": [
+"C#"
+],
+"stars": 0,
+"topics": [
+"ai-agent",
+"ai-assistant",
+"anthropic",
+"claude",
+"claude-ai",
+"claude-computer-use",
+"computer-use",
+"desktop-assistant"
+],
+"url": "https://github.com/LoveChef/ribbit"
+},
 "lowdevco/system-operator": {
 "archived": false,
 "branch": "main",
@@ -19313,6 +19402,42 @@
 "vector-database"
 ],
 "url": "https://github.com/nacre-work/nacre"
+},
+"nadinev6/us-funding-tracker": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uv venv && uv pip install -r requirements.txt",
+"pip install -r requirements.txt",
+"python app.py",
+"export HF_TOKEN=hf_your_write_token",
+"python deploy_hf_space.py --repo nadinev6/us-funding-tracker",
+"openclaw gateway --port 18789",
+"cp .env.example .env",
+"python -m agent.cli search --query \"women microgrant\" --state NY --scope all --limit 4",
+"python -m agent.cli score --target top3",
+"python -m agent.cli verify-queue"
+],
+"description": "",
+"env": [
+"HF_TOKEN",
+"OPENROUTER_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798153561.097356,
+"full": "nadinev6/US-funding-tracker",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-24T22:09:10Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/nadinev6/US-funding-tracker"
 },
 "nanafy/memhole": {
 "archived": false,
@@ -24520,6 +24645,39 @@
 "saffron-tundra/n8n-ai-workflow-local": {
 "fetched": 1796658359.2873313,
 "ok": false
+},
+"sagasa/ai-agent-harness-lab": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd article01-safe-cli",
+"python3 safecli.py init",
+"python3 safecli.py schema edit --field override_reason",
+"python3 safecli.py edit --json '{\"target\":\"baseline/clearance_mm\",\"value\":1.8}'  # expected: rejected (exit 2)",
+"python3 safecli.py rule policy:protected-region",
+"python3 safecli.py verify  # expected: passed (exit 0) with 3% margin warning",
+"cd article02-adversarial-review",
+"python3 review_gate.py --db /tmp/demo_ledger.json prompt --review-id rev-1 --commit abc123 --author-provider Claude",
+"python3 review_gate.py --db /tmp/demo_ledger.json record --review-id rev-1 --reviewer-provider \" claude \" --verdict Approved  # expected: rejected (exit 2)",
+"python3 review_gate.py --db /tmp/demo_ledger.json record --review-id rev-1 --reviewer-provider codex --verdict Approved --unverified check-1"
+],
+"description": "Runnable CLI demos and clean-room benchmark datasets for AI coding agent harness design",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798153561.0427635,
+"full": "sagasa/ai-agent-harness-lab",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T17:47:29Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/sagasa/ai-agent-harness-lab"
 },
 "salespeak-ai/inbox-envoy": {
 "archived": false,
