@@ -12638,6 +12638,40 @@
 ],
 "url": "https://github.com/iiinno/RustScrapling"
 },
+"imagine-art/creativeworkshop-for-agents": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add imagine-art/CreativeWorkshop-for-Agents",
+"Set up https://github.com/imagine-art/CreativeWorkshop-for-Agents"
+],
+"description": "Creative tools for Claude and AI agents: a free, offline MCP server for image and video editing, background removal, audio, PDF, SVG, 3D and fonts.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798132892.6434703,
+"full": "imagine-art/CreativeWorkshop-for-Agents",
+"homepage": "https://imagine-art.github.io/CreativeWorkshop-for-Agents/",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-24T13:06:17Z",
+"stack": [
+"Python"
+],
+"stars": 85,
+"topics": [
+"agent-tools",
+"audio-processing",
+"background-removal",
+"claude-code",
+"claude-code-skills",
+"creative-tools",
+"design-tools",
+"fonts"
+],
+"url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents"
+},
 "imbawallet/agent-mcp": {
 "archived": false,
 "branch": "main",
@@ -14459,6 +14493,40 @@
 "mcp-server"
 ],
 "url": "https://github.com/kennnyz/sandchart"
+},
+"kentsmallt/mcp-guard-lite": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 -m mcp_guard_lite examples/sample_mcp_config.json",
+"python3 -m mcp_guard_lite ~/.cursor/mcp.json"
+],
+"description": "Free offline Python security quick-checker for Model Context Protocol (MCP) configs & tool manifests — catches tool poisoning, bidi stealth, unpinned npx/uvx & secret leaks.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798132893.192485,
+"full": "kentsmallt/mcp-guard-lite",
+"homepage": "https://kentsmallt.github.io/devsecops-kits/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T18:55:20Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-security",
+"claude-desktop",
+"cursor",
+"devsecops",
+"llm-security",
+"mcp",
+"mcp-server",
+"model-context-protocol"
+],
+"url": "https://github.com/kentsmallt/mcp-guard-lite"
 },
 "kentsmallt/rulesguard-lite": {
 "archived": false,
@@ -21336,6 +21404,42 @@
 ],
 "url": "https://github.com/opfrags/tumaloop"
 },
+"oskerine/mcp-doctor": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Audit local MCP servers for context-token cost, suspicious tool descriptions and latency",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1798132892.5856721,
+"full": "oskerine/mcp-doctor",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T16:39:14Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"audit",
+"claude-code",
+"cli",
+"codex",
+"cursor",
+"mcp",
+"model-context-protocol",
+"security"
+],
+"url": "https://github.com/oskerine/mcp-doctor"
+},
 "outcrawlai/scout": {
 "archived": false,
 "branch": "main",
@@ -23184,6 +23288,41 @@
 ],
 "url": "https://github.com/Rabbithole-llc/postkey-claude-plugin"
 },
+"rabbithole-llc/postkey-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx add-mcp 'https://postkey.pro/mcp'",
+"claude mcp add --transport http postkey https://postkey.pro/mcp",
+"openclaw mcp add postkey --url https://postkey.pro/mcp --transport streamable-http",
+"openclaw mcp login postkey",
+"npx skills add Rabbithole-llc/postkey-cursor-plugin"
+],
+"description": "Postkey MCP server: Instagram DM automation (comment-to-DM, auto DM links, follow-to-unlock) and post scheduling for AI agents. ManyChat alternative.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798132892.7296603,
+"full": "Rabbithole-llc/postkey-mcp",
+"homepage": "https://postkey.pro",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T12:14:15Z",
+"stack": [],
+"stars": 1,
+"topics": [
+"ai-agents",
+"comment-to-dm",
+"dm-automation",
+"gemini-cli-extension",
+"instagram",
+"instagram-automation",
+"manychat-alternative",
+"mcp"
+],
+"url": "https://github.com/Rabbithole-llc/postkey-mcp"
+},
 "ragleap/ragleap-core": {
 "archived": false,
 "branch": "main",
@@ -23339,6 +23478,35 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/RaYYeR220/copyhold"
+},
+"rdudov/kinmem": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m pip install .                # the library, no dependencies",
+"python examples/sqlite_chat.py         # offline demo: no API key, no cost"
+],
+"description": "Long-term conversational memory for chat assistants, with its benchmark",
+"env": [
+"DEEPSEEK_API_KEY",
+"GEMINI_API_KEY",
+"OPENROUTER_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798132892.564872,
+"full": "rdudov/kinmem",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T22:40:10Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/rdudov/kinmem"
 },
 "reason-machines/reason-network": {
 "archived": false,
@@ -23900,6 +24068,41 @@
 "typescript"
 ],
 "url": "https://github.com/rociiu/talorys"
+},
+"rockcarver/frodo-cli": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "A CLI to manage ForgeRock platform deployments supporting Identity Cloud tenants, ForgeOps deployments, and classic deployments. ",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798132892.798404,
+"full": "rockcarver/frodo-cli",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T15:35:14Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 55,
+"topics": [
+"am",
+"cicd",
+"cli",
+"devops",
+"export",
+"forgeops",
+"forgerock",
+"identity-cloud"
+],
+"url": "https://github.com/rockcarver/frodo-cli"
 },
 "rocketride-org/rocketride-server": {
 "archived": false,
@@ -26003,6 +26206,45 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/stemirkhan/gigachat-4-benchmarks"
+},
+"stickerdaniel/linkedin-mcp-server": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx mcp-server-linkedin@latest --import-from-browser",
+"uvx mcp-server-linkedin@latest --import-from-browser brave",
+"uvx mcp-server-linkedin@latest --transport streamable-http --host 127.0.0.1 --port 8080 --path /mcp",
+"uvx mcp-server-linkedin@latest --log-level DEBUG",
+"Bash / macOS / Linux:"
+],
+"description": "Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to profiles, companies, jobs, and messages.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798132892.597034,
+"full": "stickerdaniel/linkedin-mcp-server",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-23T22:40:53Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose"
+],
+"stars": 4600,
+"topics": [
+"ai-agents",
+"anthropic",
+"chatgpt",
+"chatgpt-desktop",
+"claude",
+"claude-ai",
+"claude-code",
+"claude-desktop"
+],
+"url": "https://github.com/stickerdaniel/linkedin-mcp-server"
 },
 "stimqq/videotextremover-mcp": {
 "archived": false,
