@@ -1486,18 +1486,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511888.9134982,
+"fetched": 1798119854.0172749,
 "full": "ahujasid/mcp-for-blender",
 "homepage": "https://www.mcp-for-blender.com/",
 "language": "Python",
 "license": "GPL-3.0",
 "ok": true,
-"pushed": "2026-12-16T09:56:15Z",
+"pushed": "2026-12-21T11:01:24Z",
 "stack": [
 "Python",
 "Docker"
 ],
-"stars": 39605,
+"stars": 41094,
 "topics": [
 "3d-modeling",
 "ai",
@@ -2741,17 +2741,17 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1797511889.2222424,
+"fetched": 1798119855.718427,
 "full": "anthropics/claude-plugins-official",
 "homepage": "https://code.claude.com/docs/en/plugins",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-16T17:35:16Z",
+"pushed": "2026-12-21T21:20:22Z",
 "stack": [
 "Python"
 ],
-"stars": 50072,
+"stars": 50536,
 "topics": [
 "claude-code",
 "mcp",
@@ -6190,7 +6190,7 @@
 "url": "https://github.com/clyv/gemma4-agent"
 },
 "codepeel/mcp-server": {
-"fetched": 1797511891.6637845,
+"fetched": 1798119854.1981966,
 "ok": false
 },
 "codewithnitish01/openultron": {
@@ -6244,6 +6244,62 @@
 "openrouter"
 ],
 "url": "https://github.com/codeWithNitish01/OpenUltron"
+},
+"codex-tweaks/codex-tweaks": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "面向 Codex 桌面客户端的本地界面定制工具",
+"env": [],
+"envfile": "",
+"fallback": [
+"go build ./..."
+],
+"fetched": 1798119855.991785,
+"full": "codex-tweaks/codex-tweaks",
+"homepage": "",
+"language": "Go",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-12T07:18:09Z",
+"stack": [
+"Go"
+],
+"stars": 77,
+"topics": [],
+"url": "https://github.com/codex-tweaks/codex-tweaks"
+},
+"comfy-org/comfyui": {
+"archived": false,
+"branch": "master",
+"commands": [
+"pip install -r requirements.txt",
+"python main.py"
+],
+"description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798119854.0060208,
+"full": "Comfy-Org/ComfyUI",
+"homepage": "https://www.comfy.org/",
+"language": "Python",
+"license": "GPL-3.0",
+"ok": true,
+"pushed": "2026-12-24T11:32:46Z",
+"stack": [
+"Python"
+],
+"stars": 152824,
+"topics": [
+"ai",
+"comfy",
+"comfyui",
+"python",
+"pytorch",
+"stable-diffusion"
+],
+"url": "https://github.com/Comfy-Org/ComfyUI"
 },
 "comfyanonymous/comfyui": {
 "archived": false,
@@ -6594,18 +6650,18 @@
 "fallback": [
 "go build ./..."
 ],
-"fetched": 1797511891.4402795,
+"fetched": 1798119856.751241,
 "full": "cozystack/cozystack",
 "homepage": "https://cozystack.io",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-17T11:29:29Z",
+"pushed": "2026-12-24T13:34:24Z",
 "stack": [
 "Go",
 "Make"
 ],
-"stars": 2451,
+"stars": 2463,
 "topics": [
 "cloud",
 "clusterapi",
@@ -8247,7 +8303,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511889.6210613,
+"fetched": 1798119854.5375962,
 "full": "Doctorgth/live-context-ai-chat",
 "homepage": "https://github.com/Doctorgth/live-context-ai-chat/releases",
 "language": "Vue",
@@ -8517,13 +8573,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511891.9166083,
+"fetched": 1798119856.5580451,
 "full": "DSHCorrectover/mcp-registry-census",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-16T06:53:47Z",
+"pushed": "2026-12-21T02:26:46Z",
 "stack": [
 "Python"
 ],
@@ -11479,17 +11535,24 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511888.1721895,
-"full": "GYYGUGUY/b2b-lead-datasets-and-n8n-workflows",
-"homepage": "",
+"fetched": 1798119856.2493885,
+"full": "Spotless-Studios/b2b-lead-datasets-and-n8n-workflows",
+"homepage": "https://spotless-studios.github.io/b2b-lead-datasets-and-n8n-workflows/",
 "language": "HTML",
 "license": null,
 "ok": true,
-"pushed": "2026-12-07T12:37:35Z",
+"pushed": "2026-12-23T10:53:04Z",
 "stack": [],
 "stars": 0,
-"topics": [],
-"url": "https://github.com/GYYGUGUY/b2b-lead-datasets-and-n8n-workflows"
+"topics": [
+"apify",
+"b2b-leads",
+"csv",
+"datasets",
+"lead-generation",
+"n8n-workflows"
+],
+"url": "https://github.com/Spotless-Studios/b2b-lead-datasets-and-n8n-workflows"
 },
 "hackernews/api": {
 "archived": false,
@@ -12023,6 +12086,43 @@
 ],
 "url": "https://github.com/himanshu748/n8n-nodes-gmicloud"
 },
+"hippo0913/agy-multi-session-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"./install.sh --dry-run",
+"./install.sh",
+"python3 -m unittest discover -s tests -v",
+"./install.sh --uninstall",
+"source \"$HOME/.gemini/shell/agyr.zsh\""
+],
+"description": "Zero-dependency multi-session engineering toolkit for Google Antigravity (agy CLI): directory-scoped launcher, Chrome MCP tab-ownership guardrail proxy, desktop input mutex, and 6-color terminal status.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798119856.1312907,
+"full": "hippo0913/agy-multi-session-kit",
+"homepage": "https://hippo0913.com/en/2026/11/28/antigravity/antigravity-advanced-series-index/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-16T11:45:05Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agent",
+"antigravity",
+"chrome-devtools",
+"cli",
+"developer-tools",
+"google-antigravity",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/hippo0913/agy-multi-session-kit"
+},
 "histurelinker/b2b-datasets-and-mcp-samples": {
 "archived": false,
 "branch": "main",
@@ -12319,18 +12419,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511890.0506926,
+"fetched": 1798119854.621297,
 "full": "iflytek/astron-rpa",
 "homepage": "http://www.iflyrpa.com",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-16T09:22:07Z",
+"pushed": "2026-12-24T03:50:29Z",
 "stack": [
 "Make",
 "Python"
 ],
-"stars": 5254,
+"stars": 5249,
 "topics": [
 "agent",
 "ai",
@@ -12920,13 +13020,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511888.1145744,
+"fetched": 1798119855.6006536,
 "full": "ironpebble-labs/venture-council-kit",
 "homepage": "https://ironpebblelabs.com/p/ave-engine-kit",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-17T12:03:32Z",
+"pushed": "2026-12-17T17:56:18Z",
 "stack": [
 "Python"
 ],
@@ -14036,9 +14136,9 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511888.998453,
+"fetched": 1798119854.7381275,
 "full": "juw12/state-of-mcp-servers",
-"homepage": "",
+"homepage": "https://juw12.github.io/state-of-mcp-servers/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
@@ -14125,6 +14225,49 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/kajaljainkj/mcp-notes"
+},
+"kajisho5/ffmpeg-skill": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx ffmpeg-skill setup",
+"sudo apt install ffmpeg",
+"npx ffmpeg-skill",
+"npx ffmpeg-skill doctor",
+"npx ffmpeg-skill contract --json | head -40",
+"npx ffmpeg-skill              # Claude Code   → ~/.claude/skills/ffmpeg-skill",
+"npx ffmpeg-skill --cursor     # Cursor        → ~/.cursor/skills/ffmpeg-skill",
+"npx ffmpeg-skill --codex      # Codex         → ~/.agents/skills/ffmpeg-skill (Cursor reads this location too)",
+"npx ffmpeg-skill --all        # all three",
+"npx ffmpeg-skill setup        # every agent found on this machine, plus FFmpeg when missing, then doctor"
+],
+"description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798119855.5761044,
+"full": "kajisho5/ffmpeg-skill",
+"homepage": "https://www.npmjs.com/package/ffmpeg-skill",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T12:49:32Z",
+"stack": [
+"Node.js",
+"Python"
+],
+"stars": 18653,
+"topics": [
+"agent-skills",
+"ai-agents",
+"audio-processing",
+"captions",
+"claude-code",
+"codex",
+"coding-agent",
+"cursor"
+],
+"url": "https://github.com/kajisho5/ffmpeg-skill"
 },
 "kalasik52/x402hub": {
 "archived": false,
@@ -14316,6 +14459,40 @@
 "mcp-server"
 ],
 "url": "https://github.com/kennnyz/sandchart"
+},
+"kentsmallt/rulesguard-lite": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 rulesguard_lite.py /path/to/your/repo",
+"python3 rulesguard_lite.py . --format json --fail-on high"
+],
+"description": "Offline zero-dependency Python linter for CLAUDE.md, AGENTS.md, Cursor .mdc, Windsurf & Copilot rules — catches token bloat, Bidi/prompt-injection poisoning, secrets & broken @imports.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798119856.3315713,
+"full": "kentsmallt/rulesguard-lite",
+"homepage": "https://kentsmallt.github.io/devsecops-kits/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T18:55:23Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agents-md",
+"ai-agents",
+"claude-code",
+"claude-md",
+"cli",
+"cursor-rules",
+"devsecops",
+"linter"
+],
+"url": "https://github.com/kentsmallt/rulesguard-lite"
 },
 "kenya-west/licenses": {
 "archived": false,
@@ -14883,7 +15060,7 @@
 "url": "https://github.com/klad-app/klad"
 },
 "klavinws-star/arkhangel": {
-"fetched": 1797511888.4076493,
+"fetched": 1798119855.807404,
 "ok": false
 },
 "kocherovms/neurolab": {
@@ -15653,6 +15830,50 @@
 "topics": [],
 "url": "https://github.com/LioApply/LioApply"
 },
+"liubinwork-ux/chinese-llm-coding-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node bin/cli.mjs list",
+"node bin/cli.mjs setup --tool claude-code --provider zichuan --out claude-code.env.sh",
+"node bin/cli.mjs setup --tool opencode --provider zichuan --out opencode.json",
+"node bin/cli.mjs setup --tool cursor --provider deepseek",
+"node bin/cli.mjs setup --tool cline --provider custom --base-url https://your-gateway.example/v1 --model glm-5.4",
+"node bin/cli.mjs bench \\",
+"npm test",
+"export ZICHUAN_API_KEY=\"zc-vk-your-key\"",
+"source templates/claude-code.env.sh",
+"claude"
+],
+"description": "Zero-dependency CLI, config templates & TTFT benchmark for using 16 top Chinese LLMs (DeepSeek V4, Kimi K3.1 Pro, Qwen4 Max, GLM-5.4, MiniMax M4) in Claude Code, OpenCode, Cursor & Cline.",
+"env": [
+"ZICHUAN_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798119855.6357906,
+"full": "liubinwork-ux/chinese-llm-coding-kit",
+"homepage": "https://www.useleadbrief.com/?lang=en&utm_source=github&utm_medium=repo_homepage&utm_campaign=oss_starter",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T13:19:34Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"claude-code",
+"cursor",
+"deepseek",
+"glm",
+"kimi",
+"llm-benchmark",
+"minimax",
+"openai-compatible"
+],
+"url": "https://github.com/liubinwork-ux/chinese-llm-coding-kit"
+},
 "liufeng124lwx-ux/video2mp4-mcp": {
 "archived": false,
 "branch": "main",
@@ -15927,23 +16148,23 @@
 "winget install --id=astral-sh.uv -e",
 "python .\\scripts\\doctor.py",
 "uv sync --directory .\\server --extra dev",
-"uv run --directory .\\server pytest -v"
+"uv run --directory .\\server --extra dev pytest -v"
 ],
 "description": "System Operator - hybrid task routing with a local Windows UI Automation MCP server using CLI/files and browser tools first, and stepping in with background first desktop control",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511889.7351906,
+"fetched": 1798119855.9164412,
 "full": "lowdevco/System-Operator",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-16T12:20:12Z",
+"pushed": "2026-12-20T07:30:09Z",
 "stack": [
 "Python"
 ],
-"stars": 0,
+"stars": 58,
 "topics": [
 "ai-agents",
 "ai-agents-automation",
@@ -17723,7 +17944,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511892.283528,
+"fetched": 1798119856.3189428,
 "full": "mobbin/mobbin-mcp-server",
 "homepage": "",
 "language": null,
@@ -17731,7 +17952,7 @@
 "ok": true,
 "pushed": "2026-10-27T17:01:32Z",
 "stack": [],
-"stars": 81,
+"stars": 82,
 "topics": [
 "mcp-server"
 ],
@@ -18463,6 +18684,41 @@
 "typescript"
 ],
 "url": "https://github.com/Mr-Wolf-Dev/eu-tenders-mcp-server"
+},
+"mr-wolf-dev/seo-audit-mcp-server": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST \"https://api.apify.com/v2/acts/mr.wolf~seo-audit-mcp-server/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN\" \\",
+"npm run typecheck && npm run lint && npm test && npm run build"
+],
+"description": "Technical SEO audit as an Apify Actor + hosted MCP server: SERP pixel widths, readability, canonical/hreflang, JSON-LD, robots.txt, sitemaps, security headers, 0-100 score.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798119854.0721118,
+"full": "Mr-Wolf-Dev/seo-audit-mcp-server",
+"homepage": "https://apify.com/mr.wolf/seo-audit-mcp-server",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T06:54:15Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"apify-actor",
+"mcp-server",
+"robots-txt",
+"seo",
+"seo-audit",
+"sitemap",
+"technical-seo",
+"typescript"
+],
+"url": "https://github.com/Mr-Wolf-Dev/seo-audit-mcp-server"
 },
 "mrhlaingbwardev/agentic-hacking-skills": {
 "fetched": 1797741864.6993454,
@@ -20557,18 +20813,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511890.5909681,
+"fetched": 1798119855.1251335,
 "full": "openai/codex",
 "homepage": "",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-17T12:11:22Z",
+"pushed": "2026-12-24T13:40:40Z",
 "stack": [
 "Node.js",
 "Rust"
 ],
-"stars": 138899,
+"stars": 139878,
 "topics": [],
 "url": "https://github.com/openai/codex"
 },
@@ -20595,6 +20851,30 @@
 "stars": 36094,
 "topics": [],
 "url": "https://github.com/openai/codex-plugin-cc"
+},
+"openai/jillclimb": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+"env": [],
+"envfile": "",
+"fallback": [
+"cargo build --release"
+],
+"fetched": 1798119855.1099188,
+"full": "openai/jillclimb",
+"homepage": "https://jillclimb.openai.chatgpt.site/",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-22T21:35:26Z",
+"stack": [
+"Rust"
+],
+"stars": 875,
+"topics": [],
+"url": "https://github.com/openai/jillclimb"
 },
 "openai/mcpfs": {
 "archived": false,
@@ -22290,7 +22570,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511891.549233,
+"fetched": 1798119856.6754825,
 "full": "princejain756/ctxvitals",
 "homepage": "https://www.npmjs.com/package/agentvitals",
 "language": "JavaScript",
@@ -23550,6 +23830,40 @@
 ],
 "url": "https://github.com/rishavm713-create/token-zombie"
 },
+"rivet-dev/agents": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "A durable process per agent, with memory that survives restarts",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798119854.7166893,
+"full": "rivet-dev/agents",
+"homepage": "https://rivet.dev/agents/docs",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-21T21:26:46Z",
+"stack": [
+"Node.js"
+],
+"stars": 1679,
+"topics": [
+"actor-model",
+"agent-sdk",
+"ai-agents",
+"coding-agents",
+"daytona",
+"durable-execution",
+"e2b",
+"llm"
+],
+"url": "https://github.com/rivet-dev/agents"
+},
 "rociiu/talorys": {
 "archived": false,
 "branch": "main",
@@ -24063,7 +24377,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511891.3492248,
+"fetched": 1798119854.1159573,
 "full": "Sammii-HK/create-mcp-server",
 "homepage": "",
 "language": "TypeScript",
@@ -25351,7 +25665,7 @@
 "url": "https://github.com/sproshchaev/agent-worktree-isolation-demo"
 },
 "sproshchaev/ollama": {
-"fetched": 1797511887.5801122,
+"fetched": 1798119856.1122062,
 "ok": false
 },
 "squonkstack/ui": {
@@ -26777,7 +27091,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511888.985685,
+"fetched": 1798119855.3015044,
 "full": "tecnomanu/pasala",
 "homepage": "",
 "language": "Kotlin",
@@ -29009,6 +29323,50 @@
 ],
 "url": "https://github.com/vscarpenter/gsd-task-manager"
 },
+"vyplocms/vyplo": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx vyplo init",
+"docker compose up -d --build",
+"npm install",
+"npx wrangler login",
+"npm run deploy:cf",
+"npx vyplo demo",
+"npx vyplo start",
+"npx vyplo connect . --url http://localhost:8787",
+"npx vyplo doctor .",
+"npx vyplo verify --url http://localhost:8787"
+],
+"description": "Zero-dependency Edge & AI-Native Headless CMS for Cloudflare Workers & Node.js 22+. Built-in Remote MCP (14 tools), 12 AI providers, 10 SEO/GEO modules, ~17 KB embed.js, 11 frontend stacks & 8-language RTL Admin.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798119854.0789409,
+"full": "vyplocms/vyplo",
+"homepage": "https://vyplo.dev/",
+"language": "JavaScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-23T21:12:32Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 26,
+"topics": [
+"ai-native",
+"cloudflare-workers",
+"cms",
+"d1",
+"edge-cms",
+"geo",
+"geo-ai",
+"headless-cms"
+],
+"url": "https://github.com/vyplocms/vyplo"
+},
 "w01fb0ss/pibot": {
 "archived": false,
 "branch": "main",
@@ -29049,30 +29407,30 @@
 "commands": [
 "go build -ldflags=\"-s -w\" -o bin\\gemini-pc-mcp.exe .\\cmd\\gemini-pc-mcp"
 ],
-"description": "Single-binary Go MCP server giving the Gemini app (and any MCP client) full control over your Windows PC: shell, files, screen capture, mouse/keyboard, UI Automation, and window management.",
+"description": "Control your Windows or Linux PC from Gemini on your phone or browser. A single-binary Go MCP server with shell access, file management, screen capture, mouse and keyboard control, UI automation, and window management. Built for Gemini, compatible with ChatGPT, Claude, and other MCP clients.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511889.7729719,
+"fetched": 1798119855.3383763,
 "full": "Waddah0-0/gemini-pc-mcp",
-"homepage": "",
+"homepage": "https://waddah0-0.github.io/gemini-pc-mcp/",
 "language": "Go",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-17T00:46:55Z",
+"pushed": "2026-12-24T11:25:11Z",
 "stack": [
 "Go"
 ],
-"stars": 20,
+"stars": 65,
 "topics": [
 "ai-agents",
 "automation",
+"chatgpt",
+"claude",
 "computer-use",
+"desktop-automation",
 "gemini",
-"golang",
-"mcp",
-"model-context-protocol",
-"windows"
+"golang"
 ],
 "url": "https://github.com/Waddah0-0/gemini-pc-mcp"
 },
@@ -29316,13 +29674,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511890.4454072,
+"fetched": 1798119854.5805209,
 "full": "wasabihu/claimcite",
 "homepage": "https://wasabihu.github.io/claimcite/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-16T07:42:00Z",
+"pushed": "2026-12-19T02:30:37Z",
 "stack": [
 "Python",
 "Docker"
@@ -30109,6 +30467,7 @@
 "commands": [
 "npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'",
 "cargo build --release",
+"cargo build --locked --release --features jpeg -p sculta-cli -p sculta-mcp",
 "npm install sculta-3d          # JS/TS ESM + WASM library + CLI + MCP server",
 "npx -y sculta-3d eval --strict --out part.glb script.sculta",
 "npx -y -p sculta-3d sculta-mcp  # stdio MCP server",
@@ -30119,19 +30478,19 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511889.9015691,
+"fetched": 1798119856.88146,
 "full": "wrong-nebula/sculta",
 "homepage": "",
 "language": "Rust",
 "license": "GPL-3.0",
 "ok": true,
-"pushed": "2026-12-14T15:15:39Z",
+"pushed": "2026-12-24T04:58:10Z",
 "stack": [
 "Node.js",
 "Docker",
 "Rust"
 ],
-"stars": 30795,
+"stars": 37287,
 "topics": [
 "3d",
 "3mf",
@@ -30396,6 +30755,32 @@
 "xiaohuoshuan928/mcp-token-audit": {
 "fetched": 1797643551.6971965,
 "ok": false
+},
+"xiayitian1212-tech/shop-agent-tracing": {
+"archived": false,
+"branch": "master",
+"commands": [
+"pip install -r requirements.txt",
+"python3 agent.py --mode buggy   # 24 spans, 11,565 input tokens, 3 tool errors",
+"python3 agent.py --mode fixed   # 5 spans, 89 input tokens, 1 tool error"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798119855.0615401,
+"full": "xiayitian1212-tech/shop-agent-tracing",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-24T13:28:32Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/xiayitian1212-tech/shop-agent-tracing"
 },
 "xinatian/mroffice": {
 "archived": false,
