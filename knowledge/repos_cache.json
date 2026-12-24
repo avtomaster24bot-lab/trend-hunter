@@ -5362,6 +5362,44 @@
 ],
 "url": "https://github.com/chaladshop/agent-vault-kit"
 },
+"chaladshop/mcp-doctor": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http chaladshop https://www.chaladshop.store/mcp",
+"npx skills add chaladshop/mcp-doctor --skill mcp-doctor",
+"python3 mcp_doctor.py probe-stdio \"python3 mcp_doctor.py mcp\"",
+"python3 mcp_doctor.py audit-repo . --min-score 80",
+"python3 mcp_doctor.py mcp"
+],
+"description": "Zero-dependency MCP server & Agent Skill health auditor, stdio latency benchmarker, and Glama readiness checker.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798072299.26158,
+"full": "chaladshop/mcp-doctor",
+"homepage": "https://www.chaladshop.store",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T00:26:50Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"agent-skills",
+"ai-agents",
+"benchmark",
+"claude-code",
+"cli",
+"cursor",
+"developer-tools",
+"mcp"
+],
+"url": "https://github.com/chaladshop/mcp-doctor"
+},
 "champzzang77/ai-pricing-network": {
 "archived": false,
 "branch": "main",
@@ -19493,6 +19531,41 @@
 ],
 "url": "https://github.com/nzdsf2-gif/relayshield"
 },
+"o2eg/prompt-and-agent-engineering": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -r requirements.txt"
+],
+"fetched": 1798072299.2698736,
+"full": "O2eg/prompt-and-agent-engineering",
+"homepage": "https://o2eg.github.io/prompt-and-agent-engineering/",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-23T20:01:13Z",
+"stack": [
+"Python"
+],
+"stars": 1396,
+"topics": [
+"agent-skills",
+"agentic-coding",
+"ai-agents",
+"code-review",
+"context-engineering",
+"large-language-models",
+"llm-evaluation",
+"prompt-engineering"
+],
+"url": "https://github.com/O2eg/prompt-and-agent-engineering"
+},
 "oathbreaker-ai/glm-5.3-abliterated": {
 "archived": false,
 "branch": "main",
@@ -23741,6 +23814,40 @@
 "sandbox"
 ],
 "url": "https://github.com/sandscale/agent-quickstart"
+},
+"sanfeng666/open-intel-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http open-intel https://rapidapi-edge-hub.rapidapi-edge-hub.workers.dev/mcp",
+"curl -s -X POST \"https://rapidapi-edge-hub.rapidapi-edge-hub.workers.dev/mcp\" \\"
+],
+"description": "Zero-install Remote MCP Server (Streamable HTTP, no auth) for Kalshi & Polymarket Prediction Markets, 125+ Direct ATS Jobs, and Pure-HTTP B2B Domain Enrichment on Cloudflare Workers.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798072299.2439024,
+"full": "sanfeng666/open-intel-mcp",
+"homepage": "https://sanfeng666.github.io/open-intel-mcp/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T00:10:05Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ats-jobs",
+"b2b-enrichment",
+"cloudflare-workers",
+"kalshi",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"polymarket"
+],
+"url": "https://github.com/sanfeng666/open-intel-mcp"
 },
 "sanmen87/cce-verified-continuity": {
 "archived": false,
