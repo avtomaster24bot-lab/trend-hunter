@@ -6730,8 +6730,29 @@
 "url": "https://github.com/cranbeldor/kr-apt-school-mcp"
 },
 "creditferry/examples": {
-"fetched": 1797496665.725969,
-"ok": false
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Runnable Next.js 16, FastAPI, and Node.js starter apps for Stripe prepaid credits, idempotent usage metering, spending caps, and webhooks with CreditFerry.        ",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798102899.4025664,
+"full": "creditferry/examples",
+"homepage": "https://creditferry.dev",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-19T08:36:38Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/creditferry/examples"
 },
 "crispmade/pdf-mcp": {
 "archived": false,
@@ -8855,6 +8876,40 @@
 ],
 "url": "https://github.com/EL4CTEO/rust-blender-mcp"
 },
+"eladser/mtop": {
+"archived": false,
+"branch": "main",
+"commands": [
+"brew install eladser/tap/mtop",
+"winget install eladser.mtop"
+],
+"description": "htop for your local AI",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798102898.7996788,
+"full": "eladser/mtop",
+"homepage": "",
+"language": "Go",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T08:43:59Z",
+"stack": [
+"Go"
+],
+"stars": 14,
+"topics": [
+"golang",
+"gpu",
+"llama-cpp",
+"llm",
+"lm-studio",
+"local-llm",
+"monitoring",
+"ollama"
+],
+"url": "https://github.com/eladser/mtop"
+},
 "elderrampart/automatic1111-local-ai": {
 "fetched": 1796658358.4203863,
 "ok": false
@@ -9316,13 +9371,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797496666.0605364,
+"fetched": 1798102898.7630959,
 "full": "f158547f-coder/c-remote-mcp",
 "homepage": "https://c-remote.com/ai-agent",
 "language": "JavaScript",
-"license": "NOASSERTION",
+"license": "MIT",
 "ok": true,
-"pushed": "2026-12-11T09:13:03Z",
+"pushed": "2026-12-23T21:37:40Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -14839,13 +14894,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796281305.3640738,
+"fetched": 1798102898.6692846,
 "full": "kocherovms/neurolab",
 "homepage": "",
 "language": "Jupyter Notebook",
 "license": null,
 "ok": true,
-"pushed": "2026-12-01T08:14:34Z",
+"pushed": "2026-12-24T07:03:03Z",
 "stack": [],
 "stars": 2,
 "topics": [],
@@ -14932,19 +14987,19 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"claude mcp add --transport http kpradar https://mcp.kunpengllm.com/mcp \\"
+"claude mcp add --transport http kpradar https://mcp.kpradar.com/mcp \\"
 ],
 "description": "Official Streamable HTTP MCP server connector for KPRadar — Real-time B2B buyer intent (<5 replies), unlocked ChatGPT/Perplexity GEO threads & zero-cookie shadowban checks.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797496666.0306928,
+"fetched": 1798102898.8128276,
 "full": "kpradar/mcp-server",
-"homepage": "https://kunpengllm.com/mcp-docs.html",
+"homepage": "https://kpradar.com",
 "language": null,
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-17T04:58:41Z",
+"pushed": "2026-12-23T14:19:12Z",
 "stack": [],
 "stars": 0,
 "topics": [
@@ -15106,6 +15161,48 @@
 "stars": 2,
 "topics": [],
 "url": "https://github.com/kvishnupriya007/PayFlow-AI"
+},
+"kylrix/kylrix": {
+"archived": false,
+"branch": "run",
+"commands": [
+"npm install -g @kylrix/cli   # install the CLI once",
+"claude mcp add --transport http kylrix https://kylrix.tech/mcp",
+"docker run -d --name kylrix -p 5003:3000 -v kylrix-data:/app/data \\",
+"./selfhost.sh",
+"./selfhost.sh --proxy --domain workspace.example.com   # automatic Caddy HTTPS",
+"cp env.example .env",
+"pnpm install",
+"pnpm dev        # http://localhost:3005"
+],
+"description": "Zero-exposure secrets and persistent memory for AI agents. MCP-native, local-first, open source.",
+"env": [],
+"envfile": "env.example",
+"fallback": [],
+"fetched": 1798102899.4871042,
+"full": "Kylrix/kylrix",
+"homepage": "https://kylrix.tech",
+"language": "TypeScript",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-24T08:58:44Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 20,
+"topics": [
+"agent-memory",
+"ai-agents",
+"claude-code",
+"codex",
+"cursor",
+"encryption",
+"local-first",
+"mcp"
+],
+"url": "https://github.com/Kylrix/kylrix"
 },
 "lancasteragentic/universalmcp": {
 "archived": false,
@@ -19024,6 +19121,43 @@
 "dramabox"
 ],
 "url": "https://github.com/nexu-io/opentv"
+},
+"ngdinhanh/unitylab": {
+"archived": false,
+"branch": "main",
+"commands": [
+"dotnet build tools/hotpatch/HotPatch.csproj -c Release -o tools/hotpatch/bin",
+"cargo build --release --bin unitylab --manifest-path tools/native/Cargo.toml",
+"node tools/unitylab.mjs install --game \"C:\\Projects\\MyUnityGame\"",
+"claude mcp add --scope user unity -- \"%LOCALAPPDATA%\\UnityLab\\tools\\unitylab.exe\" mcp"
+],
+"description": "Free, open-source MCP server and instant live Hot Reload for Unity — built for AI coding agents.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798102899.5010176,
+"full": "ngdinhanh/UnityLab",
+"homepage": "https://ngdinhanh.github.io/UnityLab/",
+"language": "C#",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-24T08:38:56Z",
+"stack": [
+"Node.js",
+"C#"
+],
+"stars": 0,
+"topics": [
+"ai-agent",
+"automation",
+"claude-code",
+"codex",
+"csharp",
+"cursor",
+"developer-tools",
+"game-development"
+],
+"url": "https://github.com/ngdinhanh/UnityLab"
 },
 "ngirchev/minibank-bench": {
 "archived": false,
@@ -24638,6 +24772,32 @@
 "claude-code"
 ],
 "url": "https://github.com/shogunakatsukiremedy/capri-ai-desktop"
+},
+"shuwey/clawmas-market": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 -m unittest discover -s tests -v",
+"python3 run_demo.py --ticks 6 --seed 42 --state-dir ./data --out ./dashboard.html",
+"openclaw --config ./openclaw.json gateway start"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798102898.805587,
+"full": "shuwey/clawmas-market",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-24T07:55:30Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/shuwey/clawmas-market"
 },
 "signalcheckerhq/mcp-server": {
 "archived": false,
@@ -31045,7 +31205,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797496666.0294812,
+"fetched": 1798102898.779716,
 "full": "zen-studio-labs/aliexpress-mcp",
 "homepage": "https://apify.com/zen-studio/aliexpress-scraper",
 "language": "Python",
