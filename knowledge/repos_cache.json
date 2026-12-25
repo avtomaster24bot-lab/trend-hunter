@@ -7835,6 +7835,43 @@
 "topics": [],
 "url": "https://github.com/den-dw/claude-gpt"
 },
+"denisdeari/op_returner": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -s https://satwire.io/api/config/limits",
+"curl -s -X POST https://satwire.io/api/message-request \\",
+"curl -s https://satwire.io/api/request-status/<requestId>"
+],
+"description": "Publish text, browser-encoded WebP images, or SHA-256 file timestamps permanently in a Bitcoin OP_RETURN output via Lightning or on-chain — no account required.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798213815.773488,
+"full": "DenisDeari/op_returner",
+"homepage": "https://satwire.io",
+"language": "JavaScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-25T10:50:51Z",
+"stack": [
+"Docker",
+"Docker Compose",
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"bitcoin",
+"blockchain",
+"lightning-network",
+"no-kyc",
+"op-return",
+"phoenixd",
+"proof-of-existence",
+"timestamping"
+],
+"url": "https://github.com/DenisDeari/op_returner"
+},
 "desmath3/metatrader-mcp": {
 "archived": false,
 "branch": "main",
@@ -10528,6 +10565,39 @@
 "web-scraping"
 ],
 "url": "https://github.com/furkanorbeyi/mcp-n8n-defillama-top-yields-pools"
+},
+"furkanorbeyi/mcp-n8n-eu-ted-procurement-notices": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST \"https://api.apify.com/v2/acts/furkan_orbeyi~eu-ted-procurement-notices/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN\" \\"
+],
+"description": "Public Tech & Cloud RFP Opportunity Monitor — Fast Zero-Browser Apify Actor, MCP Server & n8n Template",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798213815.6658797,
+"full": "furkanorbeyi/mcp-n8n-eu-ted-procurement-notices",
+"homepage": "https://apify.com/furkan_orbeyi/eu-ted-procurement-notices",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-24T10:17:52Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"automation",
+"claude-mcp",
+"json-api",
+"mcp-server",
+"n8n",
+"web-scraping"
+],
+"url": "https://github.com/furkanorbeyi/mcp-n8n-eu-ted-procurement-notices"
 },
 "furkanorbeyi/mcp-n8n-huggingface-trending-models": {
 "archived": false,
@@ -20817,6 +20887,44 @@
 "stars": 375,
 "topics": [],
 "url": "https://github.com/OHF-Voice/speech-to-phrase"
+},
+"oliveiratc/402guard": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install 402guard-sdk",
+"npm install",
+"npm run build",
+"npm test",
+"cp .env.example .env",
+"npm --workspace @402guard/api start"
+],
+"description": "Pre-payment firewall for HTTP 402 (x402 v2) AI agents: anti-SSRF, hard spend caps, prompt injection guard",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798213815.6173074,
+"full": "oliveiratc/402guard",
+"homepage": "https://x402brasil.com.br/en/validator",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-25T15:34:28Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"base",
+"http-402",
+"mcp",
+"security",
+"ssrf",
+"typescript",
+"usdc"
+],
+"url": "https://github.com/oliveiratc/402guard"
 },
 "oliveiratc/grid402": {
 "archived": false,
