@@ -2412,6 +2412,37 @@
 "topics": [],
 "url": "https://github.com/allen-drift-2026/longtail-sentinel"
 },
+"aloftwatch/public-data-workflows": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Zero-PII n8n, Clay, Make & Claude/Cursor MCP workflow templates for official U.S. public-domain data APIs (SEC EDGAR Form D/8-K/13F, USASpending, Grants.gov, Federal Register, 10-City Commercial Permits).",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798205639.055655,
+"full": "aloftwatch/public-data-workflows",
+"homepage": "https://apify.com/publicdata-labs",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-21T04:18:43Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"clay",
+"mcp",
+"n8n",
+"open-data",
+"public-data",
+"sec-edgar"
+],
+"url": "https://github.com/aloftwatch/public-data-workflows"
+},
 "alterfo/fincontext-mcp": {
 "archived": false,
 "branch": "fincontext-mcp-engineering-build",
@@ -7668,6 +7699,39 @@
 ],
 "url": "https://github.com/deepg16/klamingo-mcp"
 },
+"deepseek-ai/deepseek-harness": {
+"archived": false,
+"branch": "master",
+"commands": [
+"npx @deepseek-ai/dsh web",
+"pnpm install",
+"pnpm run build",
+"pnpm dsh web"
+],
+"description": "DeepSeek Harness: Everything is a Plugin.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798205639.6943536,
+"full": "deepseek-ai/deepseek-harness",
+"homepage": "https://deepseek.com/harness",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T13:48:56Z",
+"stack": [
+"Node.js",
+"Make"
+],
+"stars": 300162,
+"topics": [
+"ai-agents",
+"cordis",
+"dsh",
+"dsh-plugin"
+],
+"url": "https://github.com/deepseek-ai/deepseek-harness"
+},
 "deepseek-ai/deepseek-v3": {
 "archived": false,
 "branch": "main",
@@ -8553,6 +8617,40 @@
 ],
 "url": "https://github.com/doorlessai/explainer-video"
 },
+"dqj1998/autocal": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cargo build --release --locked",
+"cargo build --release --locked --target aarch64-apple-darwin",
+"cargo build --release --locked --target x86_64-apple-darwin",
+"cargo build --locked",
+"mkdir -p target/test-runtime",
+"cargo clippy --locked --all-targets -- -D warnings",
+"cargo fmt --check",
+"npm test",
+"node scripts/m0-supervised.mjs /absolute/path/to/opencode",
+"cargo test --locked"
+],
+"description": "Auto agents by Calendar",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798205639.6870325,
+"full": "dqj1998/AutoCal",
+"homepage": "",
+"language": "Rust",
+"license": null,
+"ok": true,
+"pushed": "2026-12-25T01:06:35Z",
+"stack": [
+"Node.js",
+"Rust"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/dqj1998/AutoCal"
+},
 "draconite2/sentry-agent-tracing": {
 "archived": false,
 "branch": "main",
@@ -9121,6 +9219,40 @@
 "mcp"
 ],
 "url": "https://github.com/emanuele-em/kanzo"
+},
+"emirflux/slimdom": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cargo test",
+"cargo build --release"
+],
+"description": "Ultra-fast 3.2 MB Rust CLI & MCP server that compresses bloated HTML by 90-97% into agent-ready commerce data & clickable action maps (MIT)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798205640.2654402,
+"full": "emirflux/slimdom",
+"homepage": "https://ornitorank.me",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-25T12:51:05Z",
+"stack": [
+"Rust"
+],
+"stars": 1,
+"topics": [
+"ai-agents",
+"claude-code",
+"cli",
+"cursor",
+"ecommerce",
+"html-parser",
+"llm",
+"mcp"
+],
+"url": "https://github.com/emirflux/slimdom"
 },
 "entsforge/mcp-audit": {
 "archived": false,
@@ -13707,7 +13839,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797582650.9829211,
+"fetched": 1798205639.0962794,
 "full": "jduncan-rva/skill-porter",
 "homepage": "",
 "language": "JavaScript",
@@ -14461,6 +14593,48 @@
 "security-scan"
 ],
 "url": "https://github.com/juw12/state-of-mcp-servers"
+},
+"k-dense-ai/scientific-agent-skills": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -LsSf https://astral.sh/uv/install.sh | sh",
+"pip install uv",
+"uv --version",
+"npx skills add K-Dense-AI/scientific-agent-skills",
+"gh skill install K-Dense-AI/scientific-agent-skills",
+"gh skill install K-Dense-AI/scientific-agent-skills scanpy",
+"gh skill install K-Dense-AI/scientific-agent-skills --agent cursor",
+"gh skill install K-Dense-AI/scientific-agent-skills --agent claude-code",
+"gh skill install K-Dense-AI/scientific-agent-skills --agent codex",
+"gh skill install K-Dense-AI/scientific-agent-skills --agent gemini"
+],
+"description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798205639.0848951,
+"full": "K-Dense-AI/scientific-agent-skills",
+"homepage": "https://arxiv.org/abs/2609.00065",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T09:16:34Z",
+"stack": [
+"Python"
+],
+"stars": 61707,
+"topics": [
+"agent-skills",
+"ai-scientist",
+"bioinformatics",
+"chemoinformatics",
+"claude",
+"claude-skills",
+"claudecode",
+"clinical-research"
+],
+"url": "https://github.com/K-Dense-AI/scientific-agent-skills"
 },
 "kadharmfn/forecast-fork": {
 "archived": false,
@@ -15854,6 +16028,50 @@
 "stars": 2,
 "topics": [],
 "url": "https://github.com/laserdata/laser-sdk-plugin"
+},
+"lastonoga/aqven": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm create @aqven@latest my-project -- --install",
+"cd my-project",
+"cp .env.example .env",
+"npm run smoke         # Run on 3 items before touching full datasets",
+"npm run studio        # Launch local AQVEN Studio UI + JSON API (127.0.0.1:4174)",
+"npx @aqven/create@latest my-project --install",
+"pnpm create @aqven my-project --install",
+"npm run validate      # Static schema, prompt variable, allowedField & dry-build check",
+"npm run test:probe    # Deterministic mock self-test + retry verification",
+"npm run aqven -- pipeline validate invoice.audit --batch"
+],
+"description": "TypeScript probe & AI workflow platform built on VoltAgent — local Studio UI, Golden & Partition evaluation, CLI, MCP server & coding-agent skills",
+"env": [
+"OPENROUTER_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798205640.2097986,
+"full": "lastonoga/AQVEN",
+"homepage": "https://aqvenstudio.com",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-23T20:06:32Z",
+"stack": [
+"Node.js"
+],
+"stars": 5,
+"topics": [
+"agent-skills",
+"agentic-workflows",
+"agents-md",
+"ai-agents",
+"ai-sdk",
+"ai-workflows",
+"claude-code",
+"claude-skills"
+],
+"url": "https://github.com/lastonoga/AQVEN"
 },
 "laynehl/xiaogp-ai-quickstart": {
 "archived": false,
@@ -18303,17 +18521,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797596945.5579472,
+"fetched": 1798205639.0540648,
 "full": "mksglu/context-mode",
 "homepage": "https://contextmode.ai/engine",
 "language": "JavaScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-18T07:13:01Z",
+"pushed": "2026-12-25T12:50:37Z",
 "stack": [
 "Node.js"
 ],
-"stars": 42363,
+"stars": 44433,
 "topics": [
 "antigravity",
 "claude",
@@ -26819,7 +27037,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797582650.940725,
+"fetched": 1798205639.7179804,
 "full": "stimQQ/videotextremover-mcp",
 "homepage": "https://videotextremover.ai/mcp",
 "language": "TypeScript",
@@ -27053,6 +27271,30 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/Strive-Task/n8n-nodes-kanbano"
+},
+"subeenstudio/seo-audit-markdown-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 seo-audit-markdown-mcp/server.py"
+],
+"description": "MCP server: offline 100-point SEO & readability audit for Markdown articles (score, grade, prioritized fixes). By SuBeen Studio.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798205639.115755,
+"full": "subeenstudio/seo-audit-markdown-mcp",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T22:40:31Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/subeenstudio/seo-audit-markdown-mcp"
 },
 "suberisdiash/shopintel": {
 "archived": false,
@@ -27525,13 +27767,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797511889.8116398,
+"fetched": 1798205639.8203933,
 "full": "swsgbl/hmharness",
 "homepage": "https://swsgbl.github.io/hmharness/",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-17T11:40:25Z",
+"pushed": "2026-12-19T17:12:57Z",
 "stack": [
 "Node.js"
 ],
@@ -30650,18 +30892,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797582650.8379815,
+"fetched": 1798205639.044448,
 "full": "web-casa/divemakeup",
 "homepage": "https://dive.makeup",
 "language": "Go",
-"license": "NOASSERTION",
+"license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-18T06:23:57Z",
+"pushed": "2026-12-24T17:25:40Z",
 "stack": [
 "Go",
 "Make"
 ],
-"stars": 283,
+"stars": 1461,
 "topics": [
 "ai-agent",
 "byok",
@@ -31120,7 +31362,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797596945.5440528,
+"fetched": 1798205639.6487277,
 "full": "wolffe/content-mcp",
 "homepage": "https://getbutterfly.com/build-a-wordpress-mcp-plugin-from-scratch/",
 "language": "PHP",
@@ -32416,6 +32658,31 @@
 "claude"
 ],
 "url": "https://github.com/zen-studio-labs/aliexpress-mcp"
+},
+"zerbo-bit/opencode-deepseek-cache": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 verify.py",
+"python3 inspect_pair.py previous.json current.json"
+],
+"description": "Проверка кеша DeepSeek на запросах OpenCode. 294 записи, расчёт затрат и сравнение соседних запросов без доступа к API.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798205639.6403108,
+"full": "Zerbo-bit/opencode-deepseek-cache",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-25T08:57:33Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Zerbo-bit/opencode-deepseek-cache"
 },
 "zhongweiv/ai-subscription-guide": {
 "archived": false,
