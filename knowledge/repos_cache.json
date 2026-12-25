@@ -25374,6 +25374,45 @@
 ],
 "url": "https://github.com/saadkamal/opensky"
 },
+"sabdikay/rigdiff": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g rigdiff",
+"npx rigdiff since \"last week\"",
+"npx rigdiff snapshot --name good   # on a day the agent behaves",
+"npx rigdiff compare good           # on a day it doesn't",
+"npx -y rigdiff since \"last week\" --json   # from Git, nothing saved needed",
+"npx -y rigdiff compare good --json        # fingerprints and field names, no file text",
+"npx -y rigdiff compare good               # the same, with changed lines"
+],
+"description": "Did your AI coding agent get worse, or did your setup change? git diff for AGENTS.md and other supported files in any CLI workflow. Optional Claude Code and Codex CLI hooks link reported models and settings to Git commits. Private by design. Local storage, compact JSON, zero model calls.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798238847.245756,
+"full": "Sabdikay/rigdiff",
+"homepage": "",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-25T22:21:32Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [
+"agent-skills",
+"agents-md",
+"ai-agents",
+"ai-coding",
+"ai-coding-assistant",
+"claude-code",
+"claude-md",
+"cli"
+],
+"url": "https://github.com/Sabdikay/rigdiff"
+},
 "saffron-tundra/n8n-ai-workflow-local": {
 "fetched": 1796658359.2873313,
 "ok": false
@@ -32298,17 +32337,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797630703.574469,
-"full": "yaogengzhu/manye-storyboard-kit",
-"homepage": "https://yaogengzhu.github.io/manye-storyboard-kit/",
+"fetched": 1798238847.3790047,
+"full": "zzVictorz/manye-storyboard-kit",
+"homepage": "https://zzvictorz.github.io/manye-storyboard-kit/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-18T21:47:37Z",
+"pushed": "2026-12-19T09:54:30Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1,
+"stars": 2,
 "topics": [
 "agent-skill",
 "ai-comics",
@@ -32319,7 +32358,7 @@
 "llm-prompts",
 "manga"
 ],
-"url": "https://github.com/yaogengzhu/manye-storyboard-kit"
+"url": "https://github.com/zzVictorz/manye-storyboard-kit"
 },
 "yezk-code/wipecode": {
 "archived": false,
