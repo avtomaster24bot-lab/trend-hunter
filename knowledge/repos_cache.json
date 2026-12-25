@@ -5622,13 +5622,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797557655.0753014,
+"fetched": 1798177410.8652208,
 "full": "chinamodelwire/china-model-router",
 "homepage": "",
 "language": null,
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-16T01:14:59Z",
+"pushed": "2026-12-20T01:24:22Z",
 "stack": [],
 "stars": 0,
 "topics": [],
@@ -7486,7 +7486,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797557655.020658,
+"fetched": 1798177410.2997317,
 "full": "dazevich/go-hybrid-rag",
 "homepage": "",
 "language": "Go",
@@ -8553,6 +8553,38 @@
 ],
 "url": "https://github.com/doorlessai/explainer-video"
 },
+"draconite2/sentry-agent-tracing": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 -m unittest discover -s tests -v   # 21 tests (1 needs sentry-sdk)",
+"python3 main.py --version v1 --order \"2x sate sapi, 1x es teh manis\"",
+"python3 main.py --version v2 --order \"2x sate sapi, 1x es teh manis\"",
+"python3 main.py --scenarios               # 5 orders x 3 repeats x v1/v2",
+"python3 main.py --live --version v2 --order \"2x sate sapi, 1x es teh manis\"",
+"python3 main.py --live --scenarios"
+],
+"description": "",
+"env": [
+"LLM_API_KEY",
+"LLM_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798177410.3998008,
+"full": "draconite2/sentry-agent-tracing",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-24T23:56:02Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/draconite2/sentry-agent-tracing"
+},
 "dshcorrectover/ecr-verdict-baseline": {
 "archived": false,
 "branch": "master",
@@ -9353,7 +9385,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797557654.4887946,
+"fetched": 1798177409.781571,
 "full": "evgenyigumnov/freehand-subagents",
 "homepage": "",
 "language": "Shell",
@@ -9967,6 +9999,49 @@
 ],
 "url": "https://github.com/flymilkbearman/cost-capped-apify-n8n-workflows"
 },
+"forexnewsradar/forexnewsradar-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx add-mcp 'https://forexnewsradar.com/mcp'",
+"npx skills add ForexNewsRadar/forexnewsradar-mcp",
+"claude plugin marketplace add ForexNewsRadar/forexnewsradar-mcp",
+"claude plugin install forexnewsradar@forexnewsradar-mcp",
+"claude mcp add --transport http forexnewsradar https://forexnewsradar.com/mcp",
+"claude mcp add --transport http forexnewsradar https://forexnewsradar.com/mcp \\",
+"curl \"https://forexnewsradar.com/api/v1/pairs/EURUSD?compact=1\"",
+"pip install forexnewsradar"
+],
+"description": "Live Gold (XAU/USD) & 18-pair post-news BUY/SELL macro verdicts, 4 Whipsaw VETO shields, zero-DLL MT5 SDK & audited Grade A Remote MCP.",
+"env": [
+"FNR_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798177409.8198142,
+"full": "ForexNewsRadar/forexnewsradar-mcp",
+"homepage": "https://forexnewsradar.com",
+"language": "MQL5",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-25T05:43:27Z",
+"stack": [
+"Node.js",
+"MQL5"
+],
+"stars": 0,
+"topics": [
+"claude-code",
+"forex",
+"gold",
+"mcp",
+"mcp-server",
+"metatrader5",
+"model-context-protocol",
+"mql5"
+],
+"url": "https://github.com/ForexNewsRadar/forexnewsradar-mcp"
+},
 "forgekit-mcp/mcp-servers": {
 "archived": false,
 "branch": "main",
@@ -10472,11 +10547,11 @@
 "npx @future-agi/omega --version",
 "npm install @future-agi/omega-core @future-agi/omega-sdk @future-agi/omega-memory",
 "pip install omega-client",
-"docker pull ghcr.io/future-agi/omega-server:1.5.0   # ghcr.io/future-agi/omega-*",
+"docker pull ghcr.io/future-agi/omega-server:1.10.0   # ghcr.io/future-agi/omega-*",
 "sh -eu -c 'f=$(mktemp); trap \"rm -f \\\"$f\\\"\" EXIT; curl -fsSL https://raw.githubusercontent.com/future-agi/omega/main/scripts/install-remote.sh -o \"$f\" && sh \"$f\" --github'",
 "cd app && npm install",
 "cp .env.example .env                                   # add your vendor key",
-"docker compose exec omega-studio cat /data/serve-token # Studio bearer token for :4110 (created on startup)"
+"docker compose up -d --wait                            # pulls the prebuilt release images (:4100 & Studio :4110)"
 ],
 "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
 "env": [
@@ -10491,19 +10566,19 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797557655.4659848,
+"fetched": 1798177409.769968,
 "full": "future-agi/omega",
 "homepage": "https://futureagi.com",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-18T01:29:31Z",
+"pushed": "2026-12-25T05:39:57Z",
 "stack": [
 "Node.js",
 "Docker",
 "Docker Compose"
 ],
-"stars": 1838,
+"stars": 4815,
 "topics": [
 "agent-framework",
 "ai-agents",
@@ -12359,6 +12434,39 @@
 ],
 "url": "https://github.com/hooosberg/tedcub"
 },
+"hridaya423/kelvin": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+"env": [],
+"envfile": "",
+"fallback": [
+"cargo build --release"
+],
+"fetched": 1798177409.755432,
+"full": "hridaya423/kelvin",
+"homepage": "https://trykelvin.app/",
+"language": "Rust",
+"license": "GPL-3.0",
+"ok": true,
+"pushed": "2026-12-25T05:36:12Z",
+"stack": [
+"Rust"
+],
+"stars": 1073,
+"topics": [
+"ai-agents",
+"autorouter",
+"claude-code",
+"eda",
+"electronics",
+"kicad",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/hridaya423/kelvin"
+},
 "hyphatech/spindle": {
 "archived": false,
 "branch": "main",
@@ -13630,6 +13738,45 @@
 "local-first"
 ],
 "url": "https://github.com/jeremylongshore/bobs-big-brain-compiler"
+},
+"jesdga95/basalt": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd basalt-vX.Y.Z-linux-x64",
+"uv sync                                 # .venv with the packages uv.lock pins, and a Python 3.12-3.14 if the machine has none",
+"cmake --workflow --preset release       # default models: bin/basalt, bin/basalt-bench, bin/basalt-vision, and .venv",
+"cmake --preset release -DBASALT_MODELS=qwen4exp",
+"cmake --build --preset release",
+"uv tool run --from huggingface-hub hf download jesdga/Qwen4-35B-A3B-Basalt Qwen4-35B-A3B-NVFP4.basalt --local-dir models",
+"curl -sS http://127.0.0.1:8080/v1/chat/completions -H 'Content-Type: application/json' \\"
+],
+"description": "Local inference engine optimized for NVIDIA Blackwell",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798177410.336349,
+"full": "jesdga95/basalt",
+"homepage": "https://basaltllm.com",
+"language": "C++",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-25T05:35:28Z",
+"stack": [
+"Python",
+"Docker",
+"C++"
+],
+"stars": 9846,
+"topics": [
+"blackwell",
+"cuda",
+"llm-inference",
+"local-llm",
+"moe",
+"nvidia"
+],
+"url": "https://github.com/jesdga95/basalt"
 },
 "jettsba/void": {
 "archived": false,
@@ -17933,6 +18080,26 @@
 "mininglamp-ai/octo": {
 "fetched": 1797256380.23958,
 "ok": false
+},
+"miprojt-ui/agent-ready-audits": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Free 3-point agent-readiness audits (llms.txt, OpenAPI, MCP, x402) for API teams",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798177410.4135313,
+"full": "miprojt-ui/agent-ready-audits",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-25T00:26:16Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/miprojt-ui/agent-ready-audits"
 },
 "miprojt-ui/battle-training-ladder-notes": {
 "archived": false,
@@ -23630,7 +23797,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797557654.493884,
+"fetched": 1798177409.774843,
 "full": "rapumatra-code/tailscope",
 "homepage": "",
 "language": "Python",
@@ -25165,6 +25332,40 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/seedawn2013/muse-earning-its-keep"
+},
+"seo-gravity/image-brief-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm start",
+"npm run verify"
+],
+"description": "Image Brief Kit by SEO-gravity.ru · Конструктор промптов для ChatGPT, кадрирование и экспорт PNG без загрузки фото на сервер. macOS, Windows, optional OpenAI Images API.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798177409.8093793,
+"full": "SEO-Gravity/image-brief-kit",
+"homepage": "https://seo-gravity.ru/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T22:26:55Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"canvas",
+"chatgpt",
+"codex",
+"image-cropping",
+"image-generation",
+"javascript",
+"macos",
+"offline-first"
+],
+"url": "https://github.com/SEO-Gravity/image-brief-kit"
 },
 "sergey-show/barney": {
 "archived": false,
@@ -26746,7 +26947,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797557654.9234798,
+"fetched": 1798177410.409875,
 "full": "Strive-Task/n8n-nodes-kanbano",
 "homepage": "",
 "language": "TypeScript",
@@ -26806,40 +27007,41 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx -y github:Sucukdeluxe/tabgecko-mcp mcp",
-"claude mcp add --transport http tabgecko http://127.0.0.1:47300/mcp \\",
-"claude mcp add tabgecko -e ADBR_API_TOKEN=YOUR_TABGECKO_TOKEN -e ADBR_MCP_URL=http://127.0.0.1:47300/mcp -- node /path/to/tabgecko.mjs mcp",
-"export ADBR_API_TOKEN=\"YOUR_TABGECKO_TOKEN\"",
-"node tabgecko.mjs status",
-"node tabgecko.mjs profiles --limit 50",
-"node tabgecko.mjs start <PROFILE_ID>",
-"node tabgecko.mjs stop <PROFILE_ID>",
-"node tabgecko.mjs request GET /api/v1/runtime"
+"npx -y github:Sucukdeluxe/tabgecko-mcp mcp --toolset core",
+"claude mcp add --transport http tabgecko \"http://127.0.0.1:47300/mcp?toolset=core\" \\",
+"claude mcp add tabgecko -e TABGECKO_API_TOKEN=YOUR_TABGECKO_TOKEN -e TABGECKO_MCP_URL=http://127.0.0.1:47300/mcp -- node /path/to/tabgecko.mjs mcp --toolset core",
+"export TABGECKO_API_TOKEN=\"YOUR_TABGECKO_TOKEN\"",
+"node tabgecko.mjs page navigate <PROFILE_ID> https://example.com",
+"node tabgecko.mjs page snapshot <PROFILE_ID> --out snapshot.txt",
+"node tabgecko.mjs page markdown <PROFILE_ID> --main-only --out page.md",
+"node tabgecko.mjs page text <PROFILE_ID> --format markdown --out page.txt",
+"node tabgecko.mjs page click <PROFILE_ID> @e1 --humanized",
+"node tabgecko.mjs page click-at <PROFILE_ID> 320 180 --button left --humanized"
 ],
-"description": "Official MCP stdio bridge, SKILL.md, Playwright/n8n examples, and client configs for TabGecko Anti-Detect Browser (391 MCP tools)",
+"description": "Official MCP stdio bridge, SKILL.md, Playwright/n8n examples, and client configs for TabGecko Anti-Detect Browser (452 MCP tools)",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797570145.153209,
+"fetched": 1798177410.3872666,
 "full": "Sucukdeluxe/tabgecko-mcp",
 "homepage": "https://tabgecko.com",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-18T03:24:13Z",
+"pushed": "2026-12-25T02:03:45Z",
 "stack": [
 "Node.js"
 ],
 "stars": 0,
 "topics": [
+"agent-skills",
 "anti-detect-browser",
 "browser-automation",
 "chrome-devtools",
 "chromium",
 "claude",
-"codex",
-"cursor",
-"firefox"
+"claude-code",
+"codex"
 ],
 "url": "https://github.com/Sucukdeluxe/tabgecko-mcp"
 },
