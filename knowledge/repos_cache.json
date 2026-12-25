@@ -8699,6 +8699,30 @@
 ],
 "url": "https://github.com/dubeychandan996/alertondown-sdk"
 },
+"dulandhanush/humanstyle": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g @dulandhanush/humanstyle"
+],
+"description": "A platform-independent AI writing skill designed to improve naturalness, clarity, and authenticity in AI-generated content.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798180285.300028,
+"full": "DulanDhanush/HumanStyle",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T05:49:30Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/DulanDhanush/HumanStyle"
+},
 "dunhkpcc/claude-guardian": {
 "archived": false,
 "branch": "main",
@@ -20981,6 +21005,40 @@
 ],
 "url": "https://github.com/onlyreadai/onlyread"
 },
+"onlyterp/terppilot": {
+"archived": false,
+"branch": "main",
+"commands": [
+"irm https://raw.githubusercontent.com/OnlyTerp/TerpPilot/main/get.ps1 | iex",
+"Set up TerpPilot on this PC from https://github.com/OnlyTerp/TerpPilot"
+],
+"description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798180285.1547039,
+"full": "OnlyTerp/TerpPilot",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-25T06:31:18Z",
+"stack": [
+"Python"
+],
+"stars": 334,
+"topics": [
+"ai-agent",
+"chatgpt",
+"claude",
+"computer-use",
+"desktop-automation",
+"llama-cpp",
+"lm-studio",
+"local-llm"
+],
+"url": "https://github.com/OnlyTerp/TerpPilot"
+},
 "onlywanggg/weiyi-ai-apify-starter": {
 "archived": false,
 "branch": "main",
@@ -21770,6 +21828,41 @@
 "mcp-server"
 ],
 "url": "https://github.com/opfrags/tumaloop"
+},
+"oraios/serena": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uv tool install -p 3.13 serena-agent"
+],
+"description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798180285.1426344,
+"full": "oraios/serena",
+"homepage": "https://oraios.github.io/serena",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-23T10:13:25Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose"
+],
+"stars": 32515,
+"topics": [
+"agent",
+"ai",
+"ai-coding",
+"claude",
+"claude-code",
+"codex",
+"ide",
+"jetbrains"
+],
+"url": "https://github.com/oraios/serena"
 },
 "oskerine/mcp-doctor": {
 "archived": false,
