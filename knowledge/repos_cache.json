@@ -9,7 +9,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797626453.5182235,
+"fetched": 1798233807.2594478,
 "full": "0x-auth/thread-mathematics",
 "homepage": "",
 "language": "Python",
@@ -431,7 +431,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797611002.6647942,
+"fetched": 1798233806.2203648,
 "full": "nodebudget/nodebudget-vps-bench",
 "homepage": "https://nodebudget.dev/benchmarks/",
 "language": "Python",
@@ -465,7 +465,7 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797611001.6507647,
+"fetched": 1798233808.450302,
 "full": "aairom/devcontainer-agentharness",
 "homepage": "",
 "language": "Python",
@@ -1386,17 +1386,17 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1797611000.9052794,
+"fetched": 1798233807.0874622,
 "full": "agno-agi/agno",
 "homepage": "https://docs.agno.com",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-18T12:42:03Z",
+"pushed": "2026-12-24T16:10:03Z",
 "stack": [
 "Python"
 ],
-"stars": 43549,
+"stars": 43625,
 "topics": [
 "agents",
 "ai",
@@ -2725,6 +2725,40 @@
 ],
 "url": "https://github.com/ankita37105/openai-compatible-api-gateways"
 },
+"anomalyco/blood": {
+"archived": false,
+"branch": "dev",
+"commands": [
+"curl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh &&",
+"sh install.sh",
+"export PATH=\"$HOME/.blood/bin:$PATH\"",
+"Set up Blood from https://github.com/anomalyco/blood and read its skill."
+],
+"description": "A stupidly fast language for building anything.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798233807.9689102,
+"full": "anomalyco/blood",
+"homepage": "https://blood-lang.org",
+"language": "C",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-25T21:23:18Z",
+"stack": [
+"C"
+],
+"stars": 11397,
+"topics": [
+"blood",
+"cli",
+"compiler",
+"programming-language",
+"refinement-types",
+"systems-programming"
+],
+"url": "https://github.com/anomalyco/blood"
+},
 "anomalyco/hex": {
 "archived": false,
 "branch": "dev",
@@ -2871,32 +2905,32 @@
 "branch": "main",
 "commands": [
 "npx skills add AntonioCardenas/unmistakable",
+"python3 scripts/detect_slop.py src/",
+"python3 scripts/detect_slop.py src/ --fail-on P1",
 "cd evals/fixtures && python3 ../../scripts/detect_slop.py slop-landing.html",
 "python3 ../../scripts/detect_slop.py unmistakable-landing.html",
 "python3 scripts/detect_slop.py src/                      # human-readable report with fixes",
 "python3 scripts/detect_slop.py src/ --fail-on P1         # exit 2 only for P0/P1 findings",
 "python3 scripts/detect_slop.py src/ --json               # machine-readable for agents",
 "python3 scripts/detect_slop.py src/ --sarif > out.sarif  # GitHub code scanning",
-"python3 scripts/detect_slop.py --list-rules              # all 57 rules",
-"python3 scripts/check_foundations.py .                   # 18 ship-readiness gates",
-"npm test   # unit tests, fixture checks, and skill-structure validation"
+"python3 scripts/detect_slop.py --list-rules              # all 57 rules"
 ],
 "description": "Anti-slop frontend design skill for coding agents: bans purple gradients, neon glows, glass cards, heavy shadows, and mixed icon sets, keeps micrographics in one graphic language, with a 57-rule offline scanner, living design systems",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797611000.1083274,
+"fetched": 1798233808.8908217,
 "full": "AntonioCardenas/unmistakable",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-11T16:09:11Z",
+"pushed": "2026-12-24T08:22:19Z",
 "stack": [
 "Node.js",
 "Python"
 ],
-"stars": 8,
+"stars": 9,
 "topics": [
 "agent-skills",
 "ai",
@@ -2946,7 +2980,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797611001.2621377,
+"fetched": 1798233805.9974706,
 "full": "apoorvdarshan/dot-bridge",
 "homepage": "",
 "language": "JavaScript",
@@ -3943,19 +3977,19 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797611003.1404212,
+"fetched": 1798233807.165846,
 "full": "basicmachines-co/basic-memory",
 "homepage": "https://basicmemory.com",
 "language": "Python",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-18T05:09:44Z",
+"pushed": "2026-12-25T05:54:02Z",
 "stack": [
 "Python",
 "Docker",
 "Docker Compose"
 ],
-"stars": 5010,
+"stars": 5093,
 "topics": [
 "ai",
 "claude",
@@ -4441,7 +4475,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797611000.0440114,
+"fetched": 1798233808.2916448,
 "full": "bogdanvelesca/bridgebell-relay",
 "homepage": "https://bridgebell.app",
 "language": "JavaScript",
@@ -8174,7 +8208,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797611000.728116,
+"fetched": 1798233807.429137,
 "full": "Dima120596/1C_ZIP",
 "homepage": "",
 "language": null,
@@ -10266,13 +10300,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797611000.2768703,
+"fetched": 1798233807.8394597,
 "full": "founden-bot/almighty-blender-workflow",
 "homepage": "https://almighty.you/guides/import-glb-fbx-blender",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-09T07:53:57Z",
+"pushed": "2026-12-25T21:04:03Z",
 "stack": [
 "Python"
 ],
@@ -11144,13 +11178,13 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797611001.6307669,
+"fetched": 1798233808.5956275,
 "full": "Gerard-yun/Apify_project",
 "homepage": "",
 "language": "JavaScript",
 "license": null,
 "ok": true,
-"pushed": "2026-12-18T15:53:37Z",
+"pushed": "2026-12-22T15:26:07Z",
 "stack": [
 "Node.js"
 ],
@@ -14217,6 +14251,7 @@
 "archived": false,
 "branch": "main",
 "commands": [
+"uv run free-seo-mcp-http",
 "uv sync",
 "claude mcp add free-seo -- uv run --directory /path/to/free-seo-mcp free-seo-mcp",
 "uv run ruff check && uv run ruff format --check",
@@ -14227,17 +14262,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797610999.5694168,
+"fetched": 1798233806.778917,
 "full": "JohnWayneeee/free-seo-mcp",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-10-24T16:27:14Z",
+"pushed": "2026-12-20T08:45:33Z",
 "stack": [
 "Python"
 ],
-"stars": 9,
+"stars": 12,
 "topics": [
 "ahrefs-alternative",
 "claude-code",
@@ -15975,7 +16010,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797611000.1789541,
+"fetched": 1798233806.6953125,
 "full": "LancasterAgentic/universalmcp",
 "homepage": "https://universalmcp.app",
 "language": "JavaScript",
@@ -16177,6 +16212,37 @@
 "seedance"
 ],
 "url": "https://github.com/LayneHl/xiaogp-ai-quickstart"
+},
+"leadaxe/lxbox": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "L×Box — Android VPN client for VLESS, REALITY, XHTTP, Cloudflare WARP, Tailscale and AmneziaWG, powered by a sing-box fork",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798233805.9002686,
+"full": "Leadaxe/LxBox",
+"homepage": "https://leadaxe.github.io/LxBox/",
+"language": "Dart",
+"license": "GPL-3.0",
+"ok": true,
+"pushed": "2026-12-25T21:21:01Z",
+"stack": [
+"Dart"
+],
+"stars": 891,
+"topics": [
+"amneziawg",
+"android",
+"censorship-circumvention",
+"dpi-bypass",
+"flutter",
+"hysteria2",
+"proxy",
+"reality"
+],
+"url": "https://github.com/Leadaxe/LxBox"
 },
 "leandrocaladoapi-glitch/leandrocalado": {
 "archived": false,
@@ -17130,24 +17196,28 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"brew install mailtd/tap/mailtd",
-"go install github.com/mailtd/mailtd-cli@latest",
-"curl -fsSL https://raw.githubusercontent.com/mailtd/mailtd-cli/main/install.sh | sh",
-"brew upgrade mailtd"
+"go build -o mailtd .",
+"export PATH=\"$PWD:$PATH\"",
+"export MAILTD_TOKEN",
+"set -euo pipefail",
+"claude mcp add mailtd -e MAILTD_TOKEN=\"${MAILTD_TOKEN:?Set MAILTD_TOKEN first}\" -- mailtd mcp",
+"go test -race ./...",
+"go vet ./..."
 ],
 "description": "Temporary email CLI + MCP server for AI agents — password-protected disposable inboxes, receive emails, and automate workflows.",
 "env": [
+"MAILTD_BASE_URL",
 "MAILTD_TOKEN"
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797611002.9536214,
+"fetched": 1798233807.658643,
 "full": "mailtd/mailtd-cli",
 "homepage": "https://mail.td",
 "language": "Go",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-11T13:04:01Z",
+"pushed": "2026-12-21T22:49:06Z",
 "stack": [
 "Docker",
 "Go"
@@ -17414,20 +17484,20 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797611002.6353922,
+"fetched": 1798233807.9136438,
 "full": "maziyarpanahi/openmed",
 "homepage": "https://openmed.life/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-16T21:01:50Z",
+"pushed": "2026-12-25T00:17:41Z",
 "stack": [
 "Python",
 "Docker",
 "Docker Compose",
 "Make"
 ],
-"stars": 6265,
+"stars": 6313,
 "topics": [
 "android",
 "clinical-nlp",
@@ -18368,7 +18438,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797610999.388136,
+"fetched": 1798233807.3289485,
 "full": "minia2auk/x402-check",
 "homepage": "",
 "language": "JavaScript",
@@ -19626,6 +19696,44 @@
 "phone-calls"
 ],
 "url": "https://github.com/mutonby/agentring"
+},
+"mvplab-ai/agentdream": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install agentdream               # Python >= 3.10, no dependencies",
+"claude mcp add agentdream -- agentdream serve-mcp        # or: -- python -m agentdream serve-mcp",
+"cd ~/code/myrepo"
+],
+"description": "Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong notes with transcript evidence, and surfaces insights. Any model, local-first.",
+"env": [
+"ANTHROPIC_API_KEY",
+"OPENAI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798233808.6359358,
+"full": "mvplab-ai/agentdream",
+"homepage": "https://agentdream.dev",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T03:06:06Z",
+"stack": [
+"Python"
+],
+"stars": 46,
+"topics": [
+"agents",
+"anthropic",
+"artificial-intelligence",
+"claude",
+"llm",
+"machine-learning",
+"mcp",
+"memory"
+],
+"url": "https://github.com/mvplab-ai/agentdream"
 },
 "my99lover-design/adradar-meta-ad-spy": {
 "archived": false,
@@ -21377,7 +21485,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797610999.9591289,
+"fetched": 1798233806.5989165,
 "full": "OnlyWanggg/weiyi-ai-apify-starter",
 "homepage": "https://apify.com/weiyi-ai",
 "language": null,
@@ -22120,6 +22228,44 @@
 ],
 "url": "https://github.com/openonion/connectonion"
 },
+"openrootdev/toolindex": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python scripts/catalog.py build",
+"npm ci --prefix backend",
+"npm test --prefix backend",
+"npm start --prefix backend",
+"npx toolindex login",
+"npx toolindex new --file listing.json --submit"
+],
+"description": "A free directory of useful tools, from apps and skills to MCP servers and CLIs, where every listing links straight to its source.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798233808.428855,
+"full": "OpenRootdev/toolindex",
+"homepage": "https://toolindex.org",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-25T21:07:39Z",
+"stack": [
+"Node.js"
+],
+"stars": 110,
+"topics": [
+"agent-harness",
+"agent-skills",
+"agent-tools",
+"ai-agents",
+"api",
+"cli",
+"developer-tools",
+"directory"
+],
+"url": "https://github.com/OpenRootdev/toolindex"
+},
 "opfrags/tumaloop": {
 "archived": false,
 "branch": "main",
@@ -22400,7 +22546,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797611002.4398794,
+"fetched": 1798233806.0971818,
 "full": "parallel-ai-inc/google-ads-skills",
 "homepage": "https://www.withparallel.ai/skills",
 "language": "Python",
@@ -23909,13 +24055,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797611001.5284057,
+"fetched": 1798233806.5214808,
 "full": "quickads-ai/quickads-mcp",
 "homepage": "https://www.quickads.ai/mcp",
 "language": null,
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-18T15:32:19Z",
+"pushed": "2026-12-22T14:17:51Z",
 "stack": [],
 "stars": 0,
 "topics": [
@@ -23965,11 +24111,11 @@
 "huggingface-cli download Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice --local-dir ./Qwen3-TTS-12Hz-1.7B-CustomVoice",
 "huggingface-cli download Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign --local-dir ./Qwen3-TTS-12Hz-1.7B-VoiceDesign"
 ],
-"description": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Cloud, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.",
+"description": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797611002.2021654,
+"fetched": 1798233807.833494,
 "full": "QwenLM/Qwen3-TTS",
 "homepage": "",
 "language": "Python",
@@ -23979,7 +24125,7 @@
 "stack": [
 "Python"
 ],
-"stars": 15189,
+"stars": 15485,
 "topics": [],
 "url": "https://github.com/QwenLM/Qwen3-TTS"
 },
@@ -25707,19 +25853,19 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797611000.62297,
+"fetched": 1798233806.5611913,
 "full": "seeARMS/keystone",
 "homepage": "https://keystone.armstr.ng",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-17T23:12:56Z",
+"pushed": "2026-12-24T13:02:08Z",
 "stack": [
 "Python",
 "Docker",
 "Docker Compose"
 ],
-"stars": 1593,
+"stars": 1731,
 "topics": [
 "ai-key",
 "ai-port",
@@ -28780,7 +28926,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797611003.404451,
+"fetched": 1798233808.324312,
 "full": "tidybytetools/agent-cost-saver",
 "homepage": "https://tidybytetools.com/tools/agent-cost-saver/",
 "language": "Python",
@@ -28794,12 +28940,12 @@
 "topics": [
 "agent-skills",
 "agents-md",
+"ai-agents",
 "claude-code",
 "claude-plugin",
 "claude-skills",
 "codex",
-"cursor",
-"cursor-rules"
+"cursor"
 ],
 "url": "https://github.com/tidybytetools/agent-cost-saver"
 },
@@ -29030,17 +29176,17 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797611001.9270113,
+"fetched": 1798233805.9263303,
 "full": "todoist/todoist-mcp",
 "homepage": "",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-18T15:09:31Z",
+"pushed": "2026-12-24T18:18:00Z",
 "stack": [
 "Node.js"
 ],
-"stars": 569,
+"stars": 570,
 "topics": [],
 "url": "https://github.com/todoist/todoist-mcp"
 },
@@ -29126,7 +29272,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797626453.4232998,
+"fetched": 1798233805.9518573,
 "full": "trailofbits/mcp-context-protector",
 "homepage": "",
 "language": "Python",
@@ -32563,24 +32709,23 @@
 "yun87457-web/website-contacts-pricing-mcp": {
 "archived": false,
 "branch": "main",
-"commands": [
-"curl -sG \"https://website-contacts-socials-pricing-llm-brief-api.p.rapidapi.com/enrich\" \\",
-"npx -y sitebrief-website-contacts-pricing-mcp"
-],
+"commands": [],
 "description": "Browserless Go MCP server for MX-checked emails, Cloudflare decoded emails, contact forms, socials, SaaS pricing, and /llms.txt briefs.",
 "env": [
-"APIFY_TOKEN",
-"RAPIDAPI_KEY"
+"APIFY_TOKEN"
 ],
 "envfile": "",
-"fallback": [],
-"fetched": 1797610999.5213063,
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798233806.9621,
 "full": "yun87457-web/website-contacts-pricing-mcp",
 "homepage": "https://yun87457-web.github.io/website-contacts-pricing-mcp/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-14T01:35:03Z",
+"pushed": "2026-12-24T22:51:02Z",
 "stack": [
 "Node.js"
 ],
@@ -32939,7 +33084,7 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1797626453.440339,
+"fetched": 1798233807.6984932,
 "full": "zsky-ai/skills",
 "homepage": "https://zsky.ai/mcp-setup",
 "language": "Python",
