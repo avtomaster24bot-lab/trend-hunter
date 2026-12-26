@@ -3065,6 +3065,49 @@
 ],
 "url": "https://github.com/applecore2002-sketch/saas-billing-ui-mcp"
 },
+"applejuice093/agentic-browser": {
+"archived": false,
+"branch": "main",
+"commands": [
+"Playwright · Chromium",
+"pip install agentic-browser",
+"playwright install chromium",
+"pip install \"agentic-browser[mcp]\"",
+"pip install \"agentic-browser[vision]\"",
+"git checkout main",
+"python -m venv .venv",
+"pip install -e \".[dev]\"",
+"pip install -e \".[mcp,dev]\"",
+"pip install -e \".[vision]\""
+],
+"description": "Agent-first Python browser: stable refs, compact observations, MCP server. ~98% fewer tokens than raw HTML on hard sites.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798263472.6122448,
+"full": "applejuice093/Agentic-browser",
+"homepage": "https://github.com/applejuice093/Agentic-browser",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T07:38:03Z",
+"stack": [
+"Python",
+"Make"
+],
+"stars": 1,
+"topics": [
+"accessibility",
+"agentic",
+"ai-agents",
+"browser-automation",
+"llm-agents",
+"mcp",
+"openai",
+"playwright"
+],
+"url": "https://github.com/applejuice093/Agentic-browser"
+},
 "aproli90/codelegate": {
 "archived": false,
 "branch": "main",
@@ -4773,14 +4816,16 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797656115.004496,
+"fetched": 1798263472.9858966,
 "full": "bryanphandhy/apexfetch-mcp",
 "homepage": "",
-"language": null,
+"language": "JavaScript",
 "license": null,
 "ok": true,
-"pushed": "2026-12-19T04:19:50Z",
-"stack": [],
+"pushed": "2026-12-25T10:42:24Z",
+"stack": [
+"Node.js"
+],
 "stars": 0,
 "topics": [],
 "url": "https://github.com/bryanphandhy/apexfetch-mcp"
@@ -10475,6 +10520,41 @@
 ],
 "url": "https://github.com/founden-bot/glp1-price-index"
 },
+"founden-bot/labweave-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install git+https://github.com/founden-bot/labweave-mcp.git",
+"curl -s -X POST https://labweave.co/api/plan \\"
+],
+"description": "MCP server for Labweave: find contract labs and research groups, compare published lab prices, and prepare requests for quotes.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798263472.5748951,
+"full": "founden-bot/labweave-mcp",
+"homepage": "https://labweave.co/assistants",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T05:36:43Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"bioinformatics",
+"biology",
+"contract-research",
+"core-facilities",
+"laboratory",
+"life-sciences",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/founden-bot/labweave-mcp"
+},
 "founden-bot/llc-for-a-client-state-rules-2027": {
 "archived": false,
 "branch": "main",
@@ -16099,6 +16179,39 @@
 ],
 "url": "https://github.com/Kylrix/kylrix"
 },
+"kyutai-labs/delayed-streams-modeling": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m moshi.run_inference --hf-repo kyutai/stt-2.6b-en audio/bria.mp3",
+"uv run \\",
+"uv run scripts/evaluate_on_dataset.py  \\",
+"uv run scripts/stt_from_file_pytorch_with_prompt.py \\",
+"cargo install --features cuda moshi-server",
+"uv run scripts/stt_from_mic_rust_server.py",
+"uv run scripts/stt_from_file_rust_server.py audio/bria.mp3",
+"cd stt-rs",
+"cargo run --features cuda -r -- ../audio/bria.mp3",
+"python -m moshi_mlx.run_inference --hf-repo kyutai/stt-2.6b-en-mlx audio/bria.mp3 --temp 0"
+],
+"description": "Kyutai's Speech-To-Text and Text-To-Speech models based on the Delayed Streams Modeling framework.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798263472.6287646,
+"full": "kyutai-labs/delayed-streams-modeling",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-01-26T09:28:20Z",
+"stack": [
+"Python"
+],
+"stars": 3066,
+"topics": [],
+"url": "https://github.com/kyutai-labs/delayed-streams-modeling"
+},
 "lancasteragentic/universalmcp": {
 "archived": false,
 "branch": "main",
@@ -18664,15 +18777,15 @@
 "curl -fsSL https://raw.githubusercontent.com/mirabase/mirabase/main/scripts/install.sh | sh",
 "docker compose -f compose.quickstart.yml exec engine node dist/starter/main.js demo",
 "docker compose -f compose.quickstart.yml up -d --wait",
-"docker run -d --name mirabase -p 127.0.0.1:4010:4010 -v mirabase-data:/var/lib/mirabase mirabase/mirabase:0.11.3",
+"docker run -d --name mirabase -p 127.0.0.1:4010:4010 -v mirabase-data:/var/lib/mirabase mirabase/mirabase:0.11.8",
 "docker logs -f mirabase                                               # wait for \"Mirabase is ready\", then Ctrl-C",
 "docker exec mirabase node /app/dist/starter/main.js demo",
-"Docker Compose, run the demo, and load the API URL and key.",
-"npx @mirabase/migrate mem0 memories.json           # every memory, under its user or agent",
-"npx @mirabase/migrate zep thread.json edges.json   # conversations with their times, and the facts that still hold",
-"npx @mirabase/migrate letta agent.af               # memory blocks as files, the conversation, archival passages"
+"npx @mirabase/migrate mem0 memories.json            # prints the plan; nothing is sent",
+"npx @mirabase/migrate mem0 memories.json --apply    # imports it into the account of MIRABASE_API_KEY",
+"claude mcp add --transport http --scope user mirabase \"$MIRABASE_API_URL/mcp\" \\",
+"curl -fsS -X PUT \"$MIRABASE_API_URL/v2/spaces/default/files?path=/notes/plan.md\" \\"
 ],
-"description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
+"description": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
 "env": [
 "AGENT_KEY",
 "ANTHROPIC_API_KEY",
@@ -18682,27 +18795,27 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797656115.1841242,
+"fetched": 1798263472.5391984,
 "full": "mirabase/mirabase",
 "homepage": "https://mirabase.io",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-19T04:44:35Z",
+"pushed": "2026-12-26T05:30:54Z",
 "stack": [
 "Node.js",
 "Docker Compose"
 ],
-"stars": 792,
+"stars": 1660,
 "topics": [
+"agent-context",
 "agent-memory",
-"agentic-ai",
+"agentic-rag",
 "ai-agents",
 "ai-memory",
 "claude-code",
-"context-engineering",
-"filesystem",
-"knowledge-base"
+"codex",
+"context-database"
 ],
 "url": "https://github.com/mirabase/mirabase"
 },
@@ -21949,18 +22062,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1796792068.5810034,
+"fetched": 1798263472.622372,
 "full": "openai/openai-agents-python",
 "homepage": "https://openai.github.io/openai-agents-python/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-09T04:53:58Z",
+"pushed": "2026-12-26T04:30:00Z",
 "stack": [
 "Python",
 "Make"
 ],
-"stars": 31116,
+"stars": 31574,
 "topics": [
 "agents",
 "ai",
@@ -32699,6 +32812,40 @@
 "gamedev"
 ],
 "url": "https://github.com/youichi-uda/godot-mcp-pro"
+},
+"younkyum/appcanto-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http appcanto https://api.appcanto.com/mcp \\",
+"curl -H \"Authorization: Bearer YOUR_API_KEY\" \\"
+],
+"description": "Official remote MCP server for Appcanto: query App Store Connect, Google Play, AdMob, AdSense, and GA4 revenue and ASO ranks from Claude Code or Cursor.",
+"env": [
+"YOUR_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798263472.6605887,
+"full": "Younkyum/appcanto-mcp",
+"homepage": "https://appcanto.com",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T03:25:52Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"admob",
+"adsense",
+"app-revenue",
+"app-store-connect",
+"aso",
+"chatgpt",
+"claude",
+"claude-code"
+],
+"url": "https://github.com/Younkyum/appcanto-mcp"
 },
 "youuma1/cleanup-studio": {
 "archived": false,
