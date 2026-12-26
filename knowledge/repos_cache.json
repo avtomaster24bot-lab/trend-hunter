@@ -1303,6 +1303,26 @@
 ],
 "url": "https://github.com/agentgeex/agentgeex_core"
 },
+"agentix927/agentix-skills-pack-lite": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Agentix Skills Pack Lite — versión lite. Pack completo en Gumroad: https://devcenter5.gumroad.com/l/mgdzzg",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798322782.7118948,
+"full": "agentix927/agentix-skills-pack-lite",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-26T16:56:26Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/agentix927/agentix-skills-pack-lite"
+},
 "agentmonger/pokerpilot": {
 "archived": false,
 "branch": "main",
@@ -2930,6 +2950,31 @@
 "stars": 624,
 "topics": [],
 "url": "https://github.com/anthropics/single-agent-loop-kit"
+},
+"antibluff/antibluff-engine": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cargo build --release -p antibluff-cli",
+"cargo test --workspace"
+],
+"description": "",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798322782.772283,
+"full": "AntiBluff/antibluff-engine",
+"homepage": "",
+"language": "Rust",
+"license": null,
+"ok": true,
+"pushed": "2026-12-26T20:38:06Z",
+"stack": [
+"Rust"
+],
+"stars": 8,
+"topics": [],
+"url": "https://github.com/AntiBluff/antibluff-engine"
 },
 "antoniocardenas/unmistakable": {
 "archived": false,
