@@ -3956,6 +3956,38 @@
 ],
 "url": "https://github.com/backnotprop/pstack"
 },
+"badname01/releasepulse-agent": {
+"archived": false,
+"branch": "main",
+"commands": [
+"ollama serve",
+"ollama pull qwen2.5:3b",
+"python3 -m venv .venv",
+"source .venv/bin/activate",
+"pip install -r requirements.txt",
+"cp .env.example .env",
+"python agent.py --mode buggy",
+"python agent.py --mode fixed",
+"python agent.py --mode fixed --dry-run"
+],
+"description": "",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798321184.4968815,
+"full": "badname01/releasepulse-agent",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-26T21:22:27Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/badname01/releasepulse-agent"
+},
 "badvision/obsidian-rag": {
 "archived": false,
 "branch": "main",
@@ -4549,24 +4581,26 @@
 "commands": [
 "curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh",
 "irm https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.ps1 | iex",
+"curl -fL --create-dirs -o ~/.local/bin/bob-gpu https://github.com/bndrwe/bob/releases/download/v1.3.1/bob-gpu-linux-x86_64",
+"curl -fL --create-dirs -o ~/.local/bin/bob-fbx https://github.com/bndrwe/bob/releases/download/v1.3.1/bob-fbx-linux-x86_64",
 "curl -LO https://github.com/bndrwe/bob/releases/latest/download/bob-linux-x86_64",
 "curl -LO https://github.com/bndrwe/bob/releases/latest/download/SHA256SUMS"
 ],
-"description": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+"description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797699487.9185703,
+"fetched": 1798321183.8680277,
 "full": "Bndrwe/bob",
-"homepage": "",
+"homepage": "https://github.com/bndrwe/bob/releases/latest",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-19T16:54:51Z",
+"pushed": "2026-12-26T01:22:55Z",
 "stack": [
 "Python"
 ],
-"stars": 719,
+"stars": 4266,
 "topics": [
 "3d",
 "agents",
@@ -5739,6 +5773,41 @@
 ],
 "url": "https://github.com/chaladshop/mcp-doctor"
 },
+"chaladshop/trello-claude-mcp-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx chaladshop-trello-claude-mcp-kit self-test",
+"npx skills add chaladshop/trello-claude-mcp-kit --skill trello-claude-mcp-kit"
+],
+"description": "Safe read-only-by-default Trello CLI and 5-tool stdio MCP server for Claude and Cursor — meeting-notes-to-cards, due-date digests, fail-closed archive guard, TCM001-TCM008 token auditor.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798321184.4677744,
+"full": "chaladshop/trello-claude-mcp-kit",
+"homepage": "https://www.chaladshop.store",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T06:57:54Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"agent-skills",
+"claude",
+"cursor",
+"mcp",
+"mcp-server",
+"python",
+"sarif",
+"security"
+],
+"url": "https://github.com/chaladshop/trello-claude-mcp-kit"
+},
 "champzzang77/ai-pricing-network": {
 "archived": false,
 "branch": "main",
@@ -6764,30 +6833,30 @@
 "git pull origin main          # 2. 拉取最新版本",
 "make rebuild                  # 3. 重建 server 与 web 容器（数据库自动平滑迁移）",
 "make doctor                   # 4. 核验健康状态",
-"python3 benchmarks/runner.py --list",
-"python3 benchmarks/runner.py --suite complex_pdf_financebench_10k,enterprise_haystack_500_xl --mode e2e --label my-baseline",
 "cp .env.example .env          # 生产环境请修改 CORPDOCK_MASTER_KEY 并开启登录鉴权",
 "docker build -t corpdock/sandbox:latest ./sandbox",
 "make up",
-"curl http://localhost:3000/v1/chat/completions \\"
+"curl http://localhost:3000/v1/chat/completions \\",
+"docker compose up -d postgres rustfs docreader searxng",
+"cd server && go run ./cmd/corpdock"
 ],
 "description": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent",
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797714657.7611887,
+"fetched": 1798321183.941812,
 "full": "corpdock-ai/corpdock",
 "homepage": "",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-18T08:01:25Z",
+"pushed": "2026-12-25T06:05:48Z",
 "stack": [
 "Docker Compose",
 "Make",
 "Node.js"
 ],
-"stars": 266,
+"stars": 771,
 "topics": [
 "agent-workbench",
 "ai-agent",
@@ -7564,6 +7633,48 @@
 "llm-security"
 ],
 "url": "https://github.com/danieloza/mcp-security-gateway"
+},
+"danielwh2/ply2d": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm i ply2d",
+"npx skills add danielwh2/ply2d",
+"npx ply2d convert model.glb -o out --resolution 36 --colors 32 --fill --sheet 16",
+"npx ply2d convert tank.vox -o out",
+"npx ply2d convert hero.aseprite -o out",
+"npx ply2d convert crate.obj -o out --resolution 24",
+"npx ply2d inspect out/model.stack.json",
+"npx ply2d inspect out/model_slices.png --slices 36",
+"npm run check",
+"npm run build"
+],
+"description": "ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798321183.920601,
+"full": "danielwh2/ply2d",
+"homepage": "https://sprite-stacking.dev",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T18:41:02Z",
+"stack": [
+"Node.js"
+],
+"stars": 3191,
+"topics": [
+"agent-skills",
+"aseprite",
+"canvas",
+"claude-code",
+"codex",
+"cursor",
+"fake-3d",
+"game-engine"
+],
+"url": "https://github.com/danielwh2/ply2d"
 },
 "danielwh2/sprite-stacking": {
 "archived": false,
@@ -9446,6 +9557,41 @@
 ],
 "url": "https://github.com/e2b-dev/mcp-server"
 },
+"earthtojake/text-to-cad": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://texttocad.dev/install.sh | sh",
+"irm https://www.texttocad.dev/install.ps1 | iex"
+],
+"description": "Design physical products with AI",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798321184.4785066,
+"full": "earthtojake/text-to-cad",
+"homepage": "https://www.texttocad.dev",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T07:17:13Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 29397,
+"topics": [
+"agents",
+"ai-agents",
+"cad",
+"mechanical-engineering",
+"robotics",
+"step",
+"stl",
+"stp"
+],
+"url": "https://github.com/earthtojake/text-to-cad"
+},
 "easonchao0625/gatemcp": {
 "archived": false,
 "branch": "main",
@@ -11026,7 +11172,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797714657.8271215,
+"fetched": 1798321183.9749253,
 "full": "furkanorbeyi/mcp-n8n-b2b-contact-tech-enricher",
 "homepage": "https://apify.com/furkan_orbeyi/b2b-contact-tech-enricher",
 "language": null,
@@ -16281,6 +16427,42 @@
 "fetched": 1798119855.807404,
 "ok": false
 },
+"kobatolab-lab/sheets-to-notion-starter": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Google Sheets to Notion sync without Zapier — free Google Apps Script auto-sync starter (zero AI cost). Daily Google Sheets → Notion sync, 3-step setup, MIT License.",
+"env": [
+"NOTION_TOKEN"
+],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798321185.0083609,
+"full": "kobatolab-lab/sheets-to-notion-starter",
+"homepage": "https://kobatolab.gumroad.com",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T21:19:11Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"automation",
+"google-apps-script",
+"google-sheets",
+"google-sheets-automation",
+"google-sheets-to-notion",
+"no-code",
+"notion",
+"notion-api"
+],
+"url": "https://github.com/kobatolab-lab/sheets-to-notion-starter"
+},
 "kocherovms/neurolab": {
 "archived": false,
 "branch": "main",
@@ -17844,18 +18026,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797705581.392238,
+"fetched": 1798321185.1276958,
 "full": "magnitudedev/magnitude",
 "homepage": "https://magnitude.dev",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-19T18:28:28Z",
+"pushed": "2026-12-26T19:40:23Z",
 "stack": [
 "Node.js",
 "Rust"
 ],
-"stars": 22826,
+"stars": 25456,
 "topics": [],
 "url": "https://github.com/magnitudedev/magnitude"
 },
@@ -18039,6 +18221,42 @@
 "stars": 355834,
 "topics": [],
 "url": "https://github.com/mattpocock/skills"
+},
+"matvans-tech/x402router-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Tools for AI agents: Spanish BOE grants, npm/PyPI OSV CVE checks, prompt-injection scan & domain data over Remote MCP & x402 v2",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1798321184.4684255,
+"full": "matvans-tech/x402router-mcp",
+"homepage": "https://x402router.com",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T19:55:58Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"base",
+"mcp",
+"model-context-protocol",
+"osv",
+"security",
+"usdc",
+"x402"
+],
+"url": "https://github.com/matvans-tech/x402router-mcp"
 },
 "maulidian14/gatekeep": {
 "archived": false,
@@ -18273,6 +18491,32 @@
 "codex"
 ],
 "url": "https://github.com/mdiri-ai/SoduWork"
+},
+"mebdsn78-dev/mcp-computer-use": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m venv .venv",
+"pip install -r requirements.txt",
+"python mcp_tunnel_server.py"
+],
+"description": "Let any MCP-compatible AI see and control your PC for free !",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798321183.8987737,
+"full": "mebdsn78-dev/MCP-computer-use",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T19:28:59Z",
+"stack": [
+"Python"
+],
+"stars": 2,
+"topics": [],
+"url": "https://github.com/mebdsn78-dev/MCP-computer-use"
 },
 "medlines/keepall": {
 "archived": false,
@@ -20433,24 +20677,24 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"bash scripts/test.sh            # syntax checks + 70 extension tests + 13 Worker tests",
+"bash scripts/test.sh            # syntax checks + 78 extension tests + 13 Worker tests (91 total)",
 "python3 scripts/make_icons.py   # icons/icon{16,32,48,128,300,512}.png",
 "python3 scripts/make_store_images.py",
 "python3 scripts/sync_web.py     # copy shared libs + art into web/public",
-"python3 scripts/package.py      # dist/tuberadar-extension-1.0.0.zip",
+"python3 scripts/package.py      # dist/tuberadar-extension-1.1.0.zip",
 "cd web && wrangler deploy       # → https://tuberadar.my99lover.workers.dev"
 ],
 "description": "TubeRadar — local-first YouTube Outlier Radar & AI Viral Script Deconstructor. MV3 browser extension + free Cloudflare Workers web app. No login · BYOK AI · $29 one-time Pro.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797705581.4117138,
+"fetched": 1798321185.0446548,
 "full": "my99lover-design/tuberadar-youtube-outlier-radar",
 "homepage": "",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-19T17:36:32Z",
+"pushed": "2026-12-22T07:29:40Z",
 "stack": [
 "Node.js"
 ],
@@ -21999,32 +22243,33 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx @omnilertlab/mcp-doctor",
-"node dist/index.js                       # auto-discover all client configs",
-"node dist/index.js ~/.cursor/mcp.json    # scan one file",
-"node dist/index.js --json                # CI-friendly output",
-"node dist/index.js --check-network       # probe remote servers too",
-"node dist/index.js lock                  # write mcp-lock.json baseline",
-"node dist/index.js --lock mcp-lock.json  # fail on schema drift",
-"node dist/index.js fix ~/.cursor/mcp.json          # safe autofix, dry-run",
-"node dist/index.js fix ~/.cursor/mcp.json --write  # apply (keeps .bak)",
-"node dist/index.js diff before.json after.json     # score delta ▲/▼"
+"npx @omnilertlab/mcp-doctor          # scan your real configs",
+"npx @omnilertlab/mcp-doctor demo     # 10-second demo, nothing to install",
+"npx @omnilertlab/mcp-doctor                       # auto-discover all client configs",
+"npx @omnilertlab/mcp-doctor ~/.cursor/mcp.json    # scan one file",
+"npx @omnilertlab/mcp-doctor --json                # CI-friendly output",
+"npx @omnilertlab/mcp-doctor --check-network       # probe remote servers too",
+"npx @omnilertlab/mcp-doctor lock                  # write mcp-lock.json baseline",
+"npx @omnilertlab/mcp-doctor --lock mcp-lock.json  # fail on schema drift",
+"npx @omnilertlab/mcp-doctor fix ~/.cursor/mcp.json          # safe autofix, dry-run",
+"npx @omnilertlab/mcp-doctor fix ~/.cursor/mcp.json --write  # apply (keeps .bak)"
 ],
-"description": "🩺 Security scanner for MCP configurations — finds leaked secrets, dangerous permissions, tool poisoning & schema drift in Claude, Cursor, VS Code and Windsurf. 0–100 score in 10 seconds.",
+"description": "🩺 Local MCP config security scanner: leaked secrets, dangerous permissions, tool-poisoning signals & schema drift. No upload, no token. npx @omnilertlab/mcp-doctor",
 "env": [
 "OPENAI_API_KEY"
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797714657.839509,
+"fetched": 1798321183.9136705,
 "full": "omnilertlab/mcp-doctor",
 "homepage": "https://mcp-doctor.omnilert.tech",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-19T21:10:33Z",
+"pushed": "2026-12-26T21:33:54Z",
 "stack": [
-"Node.js"
+"Node.js",
+"Docker"
 ],
 "stars": 0,
 "topics": [
@@ -22033,9 +22278,9 @@
 "cli",
 "cursor",
 "developer-tools",
+"linter",
 "mcp",
-"mcp-security",
-"model-context-protocol"
+"mcp-security"
 ],
 "url": "https://github.com/omnilertlab/mcp-doctor"
 },
@@ -29700,7 +29945,7 @@
 "branch": "main",
 "commands": [
 "node bin/agentos-local.js scan --workspace /path/to/your/project",
-"node bin/agentos-local.js ui --workspace /path/to/your/project",
+"node bin/agentos-local.js review --workspace /path/to/your/project",
 "npm test",
 "claude mcp add --transport http agentos-cloud https://tialla.org/agentos/mcp",
 "node bin/agentos-local.js license activate AOS1.<your-key>"
@@ -29709,13 +29954,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797714657.680531,
+"fetched": 1798321184.55181,
 "full": "TiallaGames/agentos-local",
 "homepage": "https://tialla.org/agentos/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-19T18:41:32Z",
+"pushed": "2026-12-20T08:14:26Z",
 "stack": [
 "Node.js"
 ],
@@ -32661,6 +32906,51 @@
 "step"
 ],
 "url": "https://github.com/wrong-nebula/sculta"
+},
+"wshobson/agents": {
+"archived": false,
+"branch": "main",
+"commands": [
+"gh repo clone wshobson/agents ~/agents",
+"cd ~/agents",
+"make install-opencode",
+"make install-antigravity",
+"make install-copilot",
+"make install-pi",
+"make generate-all",
+"make validate STRICT=1",
+"make garden",
+"uv run --project plugins/plugin-eval plugin-eval score plugins/python-development/skills/python-testing-patterns --depth quick"
+],
+"description": "Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+"env": [
+"ANTHROPIC_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798321184.5259264,
+"full": "wshobson/agents",
+"homepage": "https://sethhobson.com/projects/agents/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-25T16:04:40Z",
+"stack": [
+"Make",
+"Python"
+],
+"stars": 44136,
+"topics": [
+"agent-skills",
+"agentic-ai",
+"ai-agents",
+"ai-tools",
+"antigravity",
+"claude",
+"claude-code",
+"claude-code-plugin"
+],
+"url": "https://github.com/wshobson/agents"
 },
 "wtfwhs/tengu-decoded": {
 "archived": false,
