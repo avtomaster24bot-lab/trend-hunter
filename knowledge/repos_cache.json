@@ -6510,31 +6510,26 @@
 "containers/kubernetes-mcp-server": {
 "archived": false,
 "branch": "main",
-"commands": [
-"uvx kubernetes-mcp-server@latest --help",
-"./kubernetes-mcp-server --help",
-"make build",
-"npx @modelcontextprotocol/inspector@latest $(pwd)/kubernetes-mcp-server",
-"npx kubernetes-mcp-server@latest --help",
-"helm install kubernetes-mcp-server oci://ghcr.io/containers/charts/kubernetes-mcp-server"
-],
+"commands": [],
 "description": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
 "env": [],
 "envfile": "",
-"fallback": [],
-"fetched": 1797667745.2399762,
+"fallback": [
+"go build ./..."
+],
+"fetched": 1798283255.0089617,
 "full": "containers/kubernetes-mcp-server",
 "homepage": "",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-18T16:14:51Z",
+"pushed": "2026-12-25T01:05:46Z",
 "stack": [
 "Docker",
 "Go",
 "Make"
 ],
-"stars": 2342,
+"stars": 2358,
 "topics": [
 "containers",
 "context",
@@ -6989,6 +6984,82 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/creditferry/examples"
+},
+"crisp-studio-free/ai-chat-vault-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node ~/ai-chat-vault-mcp/server.mjs --check",
+"Claude 모의 질문: 민트초코 지표 알려줘.",
+"Claude Desktop · Claude Code · Cursor · VS Code · any MCP client",
+"claude mcp add ai-chat-vault -- node \"$HOME/ai-chat-vault-mcp/server.mjs\"",
+"claude mcp add ai-chat-vault \\",
+"node ~/ai-chat-vault-mcp/server.mjs --activate CSMV-1C285B2D-6CE6-4BC7-B8BE-ADB6A7E304DA",
+"npm install",
+"npm run typecheck        # tsc --noEmit",
+"npm test                 # build tests + 101 tests (node:test)",
+"npm run build            # src/server.ts → dist/server.mjs (single file)"
+],
+"description": "Local stdio MCP server for AI Chat Vault — search and export your saved ChatGPT, Claude and Gemini conversations from Claude Desktop, Claude Code, Cursor, VS Code and any MCP client.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798283255.2742956,
+"full": "crisp-studio-free/ai-chat-vault-mcp",
+"homepage": "https://crisp-studio-hub.pages.dev/",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-26T10:04:27Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-chat-vault",
+"chatgpt",
+"claude",
+"gemini",
+"local-first",
+"mcp",
+"mcp-server",
+"obsidian"
+],
+"url": "https://github.com/crisp-studio-free/ai-chat-vault-mcp"
+},
+"crispens/fanqiecli": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://api.fanqiecli.com/api/cli/install.sh | sh",
+"irm https://api.fanqiecli.com/api/cli/install.ps1 | iex"
+],
+"description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798283255.9146776,
+"full": "crispens/fanqiecli",
+"homepage": "https://fanqiecli.com",
+"language": "PowerShell",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-26T09:16:07Z",
+"stack": [
+"PowerShell"
+],
+"stars": 968,
+"topics": [
+"agent-skill",
+"ai-agent",
+"chinese-novel",
+"claude-code",
+"claude-code-skill",
+"cli",
+"codex",
+"cursor"
+],
+"url": "https://github.com/crispens/fanqiecli"
 },
 "crispmade/pdf-mcp": {
 "archived": false,
@@ -12517,6 +12588,40 @@
 ],
 "url": "https://github.com/hermoso-ai/hermoso"
 },
+"heygen-com/hyperframes": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798283255.737972,
+"full": "heygen-com/hyperframes",
+"homepage": "https://hyperframes.studio",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-26T11:05:33Z",
+"stack": [
+"Node.js"
+],
+"stars": 114114,
+"topics": [
+"agent-skills",
+"ai",
+"ai-agents",
+"ai-video",
+"ai-video-editor",
+"animation",
+"claude-code",
+"ffmpeg"
+],
+"url": "https://github.com/heygen-com/hyperframes"
+},
 "heyvaldemar/aws-eks-reference-platform": {
 "archived": false,
 "branch": "main",
@@ -16701,6 +16806,40 @@
 ],
 "url": "https://github.com/lijiumixin/unhidea-research-mcp"
 },
+"lin830326/gemcast": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Unleash your coding agent's quota — cast heavy research, 3-way red-teaming, docs & diagrams to Gemini Web over zero-dep Chrome CDP + A-Lang Z3 guards (MCP / CLI / AGY Plugin).",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798283254.9960835,
+"full": "Lin830326/gemcast",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T01:08:07Z",
+"stack": [
+"Node.js"
+],
+"stars": 2,
+"topics": [
+"ai-agents",
+"ai-security",
+"browser-automation",
+"cdp",
+"chrome-devtools-protocol",
+"claude-code",
+"codex",
+"cursor"
+],
+"url": "https://github.com/Lin830326/gemcast"
+},
 "lioapply/lioapply": {
 "archived": false,
 "branch": "main",
@@ -20344,6 +20483,43 @@
 ],
 "url": "https://github.com/network-user/DotLearn"
 },
+"neulume/neulume-ocr-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx --python 3.12 neulume-ocr-mcp@0.1.1 --setup",
+"python3 -m venv \"$HOME/.neulume-ocr\"",
+"npx skills add neulume/neulume-ocr-mcp"
+],
+"description": "Extract text from images and video frames, find on-screen text by timestamp, and export SRT, WebVTT or Excel with NeuLume OCR. Includes a local MCP server and seven agent skills.",
+"env": [
+"NEULUME_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798283255.9745939,
+"full": "neulume/neulume-ocr-mcp",
+"homepage": "https://ocr.neulume.ai/en/developers/",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-25T12:58:34Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agent-skills",
+"batch-ocr",
+"hardcoded-subtitles",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"ocr",
+"pypi"
+],
+"url": "https://github.com/neulume/neulume-ocr-mcp"
+},
 "neurosymbolic-ai/symbolic-ai-engines": {
 "archived": false,
 "branch": "main",
@@ -20509,6 +20685,42 @@
 "stars": 3,
 "topics": [],
 "url": "https://github.com/NGirchev/minibank-bench"
+},
+"nguyenybin2015/wardori": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Open source, self-hosted application security: scan dependencies, code, containers, IaC and secrets, ranked by real-world risk in one dashboard.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [
+"docker compose up -d"
+],
+"fetched": 1798283255.0080855,
+"full": "Nguyenybin2015/wardori",
+"homepage": "https://nguyenybin2015.github.io/wardori/",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-26T09:51:29Z",
+"stack": [
+"Docker",
+"Docker Compose",
+"Go",
+"Make"
+],
+"stars": 7,
+"topics": [
+"apache-2",
+"appsec",
+"devsecops",
+"golang",
+"mcp-server",
+"sast",
+"sbom",
+"sca"
+],
+"url": "https://github.com/Nguyenybin2015/wardori"
 },
 "nhrbuilds/flashbrowse": {
 "archived": false,
@@ -24702,7 +24914,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797667745.2566526,
+"fetched": 1798283255.1246746,
 "full": "rebornace/dsh-agent-enhancer",
 "homepage": "",
 "language": "TypeScript",
@@ -26292,17 +26504,17 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797667745.3513658,
+"fetched": 1798283255.8919573,
 "full": "shadcn-ui/ui",
 "homepage": "https://ui.shadcn.com",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-18T17:48:09Z",
+"pushed": "2026-12-26T09:14:37Z",
 "stack": [
 "Node.js"
 ],
-"stars": 130997,
+"stars": 131651,
 "topics": [
 "ai",
 "base-ui",
@@ -32303,6 +32515,40 @@
 "context-engineering"
 ],
 "url": "https://github.com/xgbtxy/ap"
+},
+"xhtoken/spark-ace-harness": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Edge models need edge-native agent harnesses — SparkACEHarness for 1.7B local models: decode guardrails, declarative skills, on-device redaction & OfficeBench.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798283255.0017614,
+"full": "XHToken/spark-ace-harness",
+"homepage": "",
+"language": "JavaScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-25T08:47:21Z",
+"stack": [
+"Node.js"
+],
+"stars": 188,
+"topics": [
+"agent-harness",
+"agent-skills",
+"edge-ai",
+"llama-cpp",
+"local-llm",
+"mcp",
+"metal",
+"office-benchmark"
+],
+"url": "https://github.com/XHToken/spark-ace-harness"
 },
 "xiaohuoshuan928/mcp-token-audit": {
 "fetched": 1798252024.0711007,
