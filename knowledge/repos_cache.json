@@ -181,7 +181,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797681264.0358706,
+"fetched": 1798289407.6350515,
 "full": "15564412316-blip/brollbase-mcp",
 "homepage": "",
 "language": "Shell",
@@ -3119,7 +3119,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797681263.468829,
+"fetched": 1798289406.9949555,
 "full": "aproli90/codelegate",
 "homepage": "",
 "language": "TypeScript",
@@ -7026,6 +7026,46 @@
 "obsidian"
 ],
 "url": "https://github.com/crisp-studio-free/ai-chat-vault-mcp"
+},
+"crisp-studio-free/crisp-shrink": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node bin/crisp-shrink.mjs compress photo.png                    # Web preset → photo.min.webp",
+"node bin/crisp-shrink.mjs compress photo.png --preset 500kb --out dist",
+"node bin/crisp-shrink.mjs compress ./public --preset web        # folder (Pro) → ./public/crisp-shrink-out",
+"node bin/crisp-shrink.mjs inspect ./public                      # sizes, dimensions, estimated savings",
+"node bin/crisp-shrink.mjs inspect photo.png --json",
+"node bin/crisp-shrink.mjs presets",
+"node bin/crisp-shrink.mjs watch ./assets --preset web --out ./assets/min   # Pro: compress new files as they appear",
+"node bin/crisp-shrink.mjs --activate CSHR-XXXX-XXXX-XXXX-XXXX",
+"node bin/crisp-shrink.mjs --status",
+"node bin/crisp-shrink.mjs --deactivate"
+],
+"description": "Crisp Shrink — zero-upload media compressor: offline web app, Node CLI and local stdio MCP server. The free web app is in this repo; Pro CLI/MCP is a $29 one-time license.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798289406.965952,
+"full": "crisp-studio-free/crisp-shrink",
+"homepage": "https://buy.polar.sh/polar_cl_g87fihRVx2rSi1ccVBp4MAlq6Vd65nrPklpsc2gMREc",
+"language": "HTML",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-26T12:29:30Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"cli",
+"image-compression",
+"local-first",
+"mcp",
+"pdf-compression",
+"privacy",
+"svg-optimizer",
+"wasm"
+],
+"url": "https://github.com/crisp-studio-free/crisp-shrink"
 },
 "crispens/fanqiecli": {
 "archived": false,
@@ -11242,26 +11282,26 @@
 "python fuck_data_brokers.py formproblem req-1a2b3c4d broken",
 "python fuck_data_brokers.py formproblem req-1a2b3c4d details",
 "python fuck_data_brokers.py noid req-1a2b3c4d",
-"python fuck_data_brokers.py find \"people\"",
-"python fuck_data_brokers.py letters --match \"people\"",
-"python fuck_data_brokers.py skip \"advertising\"",
-"python fuck_data_brokers.py apps off"
+"python fuck_data_brokers.py optout-all",
+"python fuck_data_brokers.py letters --match \"Lusha Systems, Inc\"",
+"python fuck_data_brokers.py forms --match AroundDeal",
+"python fuck_data_brokers.py optout cn --kind removal"
 ],
 "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797681262.6300647,
+"fetched": 1798289407.0123558,
 "full": "gary23w/f-ck_data_brokers",
-"homepage": "https://agent.garrettstimpson.ca/remove",
+"homepage": "https://databrokers.dev",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-18T22:46:09Z",
+"pushed": "2026-12-26T03:09:21Z",
 "stack": [
 "Python"
 ],
-"stars": 10768,
+"stars": 11955,
 "topics": [
 "ccpa",
 "cli",
@@ -11958,6 +11998,39 @@
 "stars": 25588,
 "topics": [],
 "url": "https://github.com/GoogleChrome/modern-web-guidance"
+},
+"gotchubruvv/x-ray": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pnpm install",
+"node apps/mobile/build-web.mjs                 # the phone app",
+"pnpm --filter @xray/extension build",
+"pnpm --filter @xray/desktop build              # X-RAY's own pages and engine",
+"cd opendive; cargo build --release --locked; cd ..   # only for OpenDive",
+"cd openbot                                     # the app itself, which contains all of the above",
+"bun install --frozen-lockfile",
+"bun run build",
+"bunx electron .",
+"node adapters/codex/xray-codex.mjs exec -C <project> \"<task>\""
+],
+"description": "X-RAY — see what your AI is actually doing. Local-first flight recorder and live activity graph for Claude Code, Codex, Antigravity and other AI agents.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798289407.0696146,
+"full": "GotchuBruvv/x-ray",
+"homepage": "https://x-ray-steel.vercel.app",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T11:16:14Z",
+"stack": [
+"Node.js"
+],
+"stars": 2,
+"topics": [],
+"url": "https://github.com/GotchuBruvv/x-ray"
 },
 "grafana/agento11y": {
 "archived": false,
@@ -12863,6 +12936,39 @@
 "topics": [],
 "url": "https://github.com/histurelinker/b2b-datasets-and-mcp-samples"
 },
+"hkuds/cli-anything": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install cli-anything-hub",
+"npx skills add HKUDS/CLI-Anything --skill cli-hub-meta-skill -g -y",
+"bash .pi-extension/cli-anything/install.sh --uninstall",
+"bash CLI-Anything/cursor-plugin/scripts/install.sh",
+"bash CLI-Anything/codex-skill/tests/test_install.sh",
+"bash CLI-Anything/hermes-skill/scripts/install.sh",
+"bash CLI-Anything/reasonix-skill/scripts/install.sh",
+"cd <software>/agent-harness",
+"python3 -m pytest cli_anything/<software>/tests/ -v",
+"cp -r CLI-Anything/cli-anything-plugin ~/.claude/plugins/cli-anything"
+],
+"description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798289407.6339824,
+"full": "HKUDS/CLI-Anything",
+"homepage": "https://clianything.cc/",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-20T10:05:15Z",
+"stack": [
+"Python"
+],
+"stars": 75915,
+"topics": [],
+"url": "https://github.com/HKUDS/CLI-Anything"
+},
 "hlintel/headron": {
 "archived": false,
 "branch": "main",
@@ -13011,6 +13117,26 @@
 "mcp-server"
 ],
 "url": "https://github.com/hridaya423/kelvin"
+},
+"hypersender/hypersender-mcp": {
+"archived": false,
+"branch": "master",
+"commands": [],
+"description": "Send WhatsApp and SMS messages from AI assistants using the hosted Hypersender MCP server.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798289407.7023163,
+"full": "hypersender/hypersender-mcp",
+"homepage": "https://hypersender.com/mcp",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-17T09:00:55Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/hypersender/hypersender-mcp"
 },
 "hyphatech/spindle": {
 "archived": false,
@@ -14261,13 +14387,13 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797681262.8984077,
+"fetched": 1798289407.7275512,
 "full": "jeremylongshore/bobs-big-brain-compiler",
 "homepage": "",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-17T18:05:58Z",
+"pushed": "2026-12-25T15:12:42Z",
 "stack": [
 "Node.js"
 ],
@@ -20446,6 +20572,45 @@
 "openai"
 ],
 "url": "https://github.com/Nano-Collective/nanocoder"
+},
+"nazeeh111/toolscope": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node scripts/probe-tool-baselines.mjs docs/presentation/before.json docs/presentation/after.json docs/presentation/probes.json",
+"npm --prefix clients/web ci",
+"npm --prefix clients/cli ci",
+"npm --prefix clients/tui ci",
+"npm --prefix clients/launcher ci",
+"npm run build:toolscope",
+"npm run toolscope"
+],
+"description": "An MCP Inspector adaptation for checking tool definitions and comparing schemas in a browser or terminal.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798289407.755114,
+"full": "nazeeh111/ToolScope",
+"homepage": "",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-26T08:06:27Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"cli",
+"developer-tools",
+"json-schema",
+"mcp",
+"model-context-protocol",
+"protocol-testing",
+"typescript"
+],
+"url": "https://github.com/nazeeh111/ToolScope"
 },
 "network-user/dotlearn": {
 "archived": false,
@@ -30544,7 +30709,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797681263.3733654,
+"fetched": 1798289407.6137757,
 "full": "vertovhq/omniframe",
 "homepage": "",
 "language": "Python",
@@ -30582,7 +30747,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797681264.137681,
+"fetched": 1798289407.06695,
 "full": "vhnamgau/bayxa-mcp-server",
 "homepage": "",
 "language": "TypeScript",
@@ -30954,7 +31119,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797681262.7103157,
+"fetched": 1798289407.0289216,
 "full": "vonisthegoat/sellerprofit-lab",
 "homepage": "https://vonisthegoat.github.io/sellerprofit-lab/",
 "language": "HTML",
