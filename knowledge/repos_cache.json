@@ -2792,6 +2792,37 @@
 ],
 "url": "https://github.com/anomalyco/hex"
 },
+"anomalyco/opencode": {
+"archived": false,
+"branch": "dev",
+"commands": [
+"curl -fsSL https://opencode.ai/v2/install | bash",
+"npm i -g @opencode/cli@latest      # or bun/pnpm/yarn",
+"brew install anomalyco/tap/opencode-v2 # macOS and Linux (recommended, always up to date)",
+"brew install opencode              # macOS and Linux (official brew formula, updated less)",
+"sudo pacman -S opencode            # Arch Linux (Stable)",
+"nix run github:anomalyco/opencode  # Nix",
+"brew install --cask opencode-desktop"
+],
+"description": "The open source coding agent.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798307146.741845,
+"full": "anomalyco/opencode",
+"homepage": "https://opencode.ai",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T17:04:47Z",
+"stack": [
+"Node.js",
+"Rust"
+],
+"stars": 236557,
+"topics": [],
+"url": "https://github.com/anomalyco/opencode"
+},
 "anthropics/claude-code": {
 "archived": false,
 "branch": "main",
@@ -3312,6 +3343,49 @@
 "undo"
 ],
 "url": "https://github.com/Arshadk07/oops-agent"
+},
+"artk0de/tearags-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g tea-rags",
+"ollama pull unclemusclez/jina-embeddings-v2-base-code:latest",
+"mkdir -p ~/.cursor/plugins/local",
+"cp -R <path to the clone>/harness/cursor/tea-rags-setup ~/.cursor/plugins/local/tea-rags-setup",
+"Set up TeaRAGs for the current project and MCP client."
+],
+"description": "The Codebase Intelligence layer for AI coding agents. Semantic indexing, graph navigation, and repository intelligence",
+"env": [
+"COHERE_API_KEY",
+"EMBEDDING_BASE_URL",
+"OPENAI_API_KEY",
+"VOYAGE_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798307146.163311,
+"full": "artk0de/TeaRAGs-MCP",
+"homepage": "https://artk0de.github.io/TeaRAGs-MCP/",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-22T01:55:26Z",
+"stack": [
+"Node.js",
+"Docker Compose"
+],
+"stars": 34,
+"topics": [
+"ai-first",
+"ai-first-development",
+"ast",
+"code-analytics",
+"code-index",
+"code-indexing-semantic-search-mcp-mcp-server",
+"code-intellegence",
+"code-navi"
+],
+"url": "https://github.com/artk0de/TeaRAGs-MCP"
 },
 "arvo-ai/aurora": {
 "archived": false,
@@ -4646,6 +4720,43 @@
 ],
 "url": "https://github.com/borean-dev/borea"
 },
+"bowmark-ai/mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "MCP server for web data and web scraping: your AI agent calls typed functions for websites (LinkedIn, YouTube, Amazon, Reddit, Airbnb and more) and gets live results. Free $10 to start.",
+"env": [
+"BOWMARK_API_KEY"
+],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1798307146.1299744,
+"full": "bowmark-ai/mcp",
+"homepage": "https://bowmark.ai",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-26T10:10:41Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [
+"agent-tools",
+"ai-agents",
+"airbnb-mcp-server",
+"amazon-mcp-server",
+"browserbase-alternative",
+"claude",
+"codex",
+"firecrawl-alternative"
+],
+"url": "https://github.com/bowmark-ai/mcp"
+},
 "brooks-fedor61/letta-memgpt": {
 "archived": false,
 "branch": "main",
@@ -5516,6 +5627,41 @@
 "cybersecurity"
 ],
 "url": "https://github.com/chaitin/SafeLine"
+},
+"chaladshop/agent-audit-shield": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx chaladshop-agent-audit-shield self-test",
+"npx skills add chaladshop/agent-audit-shield --skill agent-audit-shield"
+],
+"description": "Fail-closed AI secret leak scanner, MCP & agent config hardener (AAS001-AAS010), SARIF 2.1.0 + SHA-256 NDJSON audit exporter & 5-tool read-only MCP server (Python stdlib, MIT).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798307146.8334627,
+"full": "chaladshop/agent-audit-shield",
+"homepage": "https://www.chaladshop.store",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T06:59:36Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude-code",
+"cursor",
+"mcp",
+"python",
+"sarif",
+"secret-scanner",
+"security"
+],
+"url": "https://github.com/chaladshop/agent-audit-shield"
 },
 "chaladshop/agent-vault-kit": {
 "archived": false,
@@ -7298,6 +7444,44 @@
 "topics": [],
 "url": "https://github.com/cyrilleadjalala/deamonize"
 },
+"d0bby999/anyprofile": {
+"archived": false,
+"branch": "master",
+"commands": [
+"make build             # build/bin/AnyProfile.app",
+"make build-windows     # on Windows: build/bin/AnyProfile-amd64-installer.exe",
+"make dev               # live-reload development",
+"make test              # Go unit tests, TypeScript check, Vitest",
+"make lint              # SPDX headers, gofmt, vet (also for Windows), govulncheck, npm audit, clippy"
+],
+"description": "Open-source local antidetect browser, lightweight Android 12.1 VMs (~1 GiB/VM) & realtime MCP AI control for macOS and Windows.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798307146.0635452,
+"full": "D0bby999/anyprofile",
+"homepage": "https://anytools.world/en/anyprofile",
+"language": "Go",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-26T16:53:07Z",
+"stack": [
+"Go",
+"Make"
+],
+"stars": 7,
+"topics": [
+"ai-agents",
+"android-vm",
+"antidetect-browser",
+"automation",
+"browser-automation",
+"chromium",
+"claude-code",
+"fingerprint-protection"
+],
+"url": "https://github.com/D0bby999/anyprofile"
+},
 "dalby-md/okf-todo": {
 "archived": false,
 "branch": "main",
@@ -8267,35 +8451,40 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx -y airgap-mcp setup --yes",
+"npx -y airgap-mcp selftest              # watch the local detectors fire; no key, no network",
+"npx -y airgap-mcp scan .                # check this repo's agent rules, manifests and secrets",
+"npx -y airgap-mcp setup --local --yes   # register airgap with local Docker sandboxes",
+"npx -y airgap-mcp selftest   # injection, supply-chain, secret and honeytoken detectors on bundled samples",
+"npx -y airgap-mcp scan .     # agent rule files, manifests, committed secrets and configured clients",
 "curl -fsSL https://raw.githubusercontent.com/dhruvil-codes/airgap/main/scripts/install.sh | bash",
 "irm https://raw.githubusercontent.com/dhruvil-codes/airgap/main/scripts/install.ps1 | iex",
 "npx -y airgap-mcp                 # start the stdio MCP server",
 "npx -y airgap-mcp setup --yes     # or run the normal setup flow",
-"claude plugin marketplace add dhruvil-codes/airgap",
-"claude plugin install airgap@useairgap",
-"cargo install --git https://github.com/dhruvil-codes/airgap --locked",
-"cargo fmt --check",
-"cargo check --locked"
+"claude plugin marketplace add dhruvil-codes/airgap"
 ],
 "description": "Open-source Rust MCP server for Claude Code & Cursor: prompt-injection scanning, manifest audits, disposable cloud microVMs, and secret scrubbing.",
 "env": [
-"E2B_API_KEY"
+"BL_API_KEY",
+"DAYTONA_API_KEY",
+"E2B_API_KEY",
+"INSTABOX_API_KEY",
+"RUNLOOP_API_KEY",
+"VERCEL_TOKEN"
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797699487.977432,
+"fetched": 1798307146.7724667,
 "full": "dhruvil-codes/airgap",
 "homepage": "https://www.useairgap.dev",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-18T15:48:29Z",
+"pushed": "2026-12-26T14:15:58Z",
 "stack": [
 "Docker",
 "Rust"
 ],
-"stars": 34,
+"stars": 47,
 "topics": [
 "agentbox",
 "agentic-coding",
@@ -9759,7 +9948,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797699487.979327,
+"fetched": 1798307146.1729393,
 "full": "estimatorsuite/construction-calculators",
 "homepage": "https://estimatorsuite.github.io/construction-calculators/",
 "language": "TypeScript",
@@ -9769,7 +9958,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 6,
+"stars": 8,
 "topics": [
 "calculator",
 "concrete",
@@ -10036,7 +10225,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797699488.012417,
+"fetched": 1798307146.097884,
 "full": "fatih-inci/tabcrew",
 "homepage": "https://tabcrew.fatihinci.com",
 "language": "JavaScript",
@@ -24789,13 +24978,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797699488.5608878,
+"fetched": 1798307146.1242952,
 "full": "Rabbithole-llc/postkey-claude-plugin",
 "homepage": "https://postkey.pro",
 "language": null,
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-12T12:38:39Z",
+"pushed": "2026-12-22T00:06:59Z",
 "stack": [],
 "stars": 0,
 "topics": [
