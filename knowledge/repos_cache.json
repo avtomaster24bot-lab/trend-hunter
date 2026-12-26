@@ -323,17 +323,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797557654.3950546,
+"fetched": 1798252024.5488627,
 "full": "51bodila/all-uncensored-ai",
 "homepage": "https://0xcodila.com/uncensored-ai/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-17T15:14:11Z",
+"pushed": "2026-12-26T01:09:52Z",
 "stack": [
 "Python"
 ],
-"stars": 7447,
+"stars": 8696,
 "topics": [
 "abliterated",
 "cli",
@@ -4840,7 +4840,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643553.4443126,
+"fetched": 1798252025.603496,
 "full": "business-science/ai-data-science-team",
 "homepage": "",
 "language": "Python",
@@ -4850,7 +4850,7 @@
 "stack": [
 "Python"
 ],
-"stars": 5538,
+"stars": 5541,
 "topics": [
 "agents",
 "ai",
@@ -5739,10 +5739,10 @@
 "branch": "master",
 "commands": [
 "curl -fsSL https://raw.githubusercontent.com/chowyu12/aiclaw/master/scripts/install-mac.sh | bash",
-"make dev       # build and launch the app",
-"make check     # full pre-merge check: format, vet, tests, types, both smoke suites",
-"make scenarios # pre-release scenarios against a real model: chat / files / commands / approvals / vision / images / TTS / STT / search / concurrency",
-"make help      # everything else"
+"make dev       # launch the Tauri app with Vue hot reload",
+"make build     # build the desktop app and installers for this platform",
+"make check     # check TypeScript and test the Rust kernel and desktop host",
+"make smoke     # exercise desktop and embedded mobile Code Mode with a local model fixture"
 ],
 "description": "A local-first Agent control plane for tools, skills, plans, and multi-channel automation.",
 "env": [
@@ -5750,19 +5750,19 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795568064.8538299,
+"fetched": 1798252024.3996565,
 "full": "chowyu12/aiclaw",
 "homepage": "",
-"language": "Go",
+"language": "Rust",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-11-24T10:58:50Z",
+"pushed": "2026-12-25T09:06:33Z",
 "stack": [
 "Node.js",
-"Go",
-"Make"
+"Make",
+"Rust"
 ],
-"stars": 4,
+"stars": 3,
 "topics": [
 "agent",
 "ai",
@@ -6501,6 +6501,50 @@
 "openshift"
 ],
 "url": "https://github.com/containers/kubernetes-mcp-server"
+},
+"context-dot-dev/blood-browser": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh",
+"npx -y @context-dot-dev/blood-browser html example.com",
+"docker run --rm ghcr.io/context-dot-dev/blood-browser html example.com",
+"docker run --rm -p 127.0.0.1:9222:9222 -e BLOOD_BROWSER_TOKEN=secret ghcr.io/context-dot-dev/blood-browser",
+"sudo apt-get install clang-18 lld-18 curl git ca-certificates fonts-liberation",
+"gh repo clone context-dot-dev/blood-browser && cd blood-browser",
+"./install.sh doctor",
+"./install.sh build",
+"claude mcp add blood-browser -- \"$(command -v blood-browser)\" mcp",
+"curl http://127.0.0.1:9222/v1/html -H 'Content-Type: application/json' -d '{\"url\":\"https://example.com\"}'"
+],
+"description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798252025.6307662,
+"full": "context-dot-dev/blood-browser",
+"homepage": "https://bloodbrowser.context.dev",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T02:26:42Z",
+"stack": [
+"Docker",
+"Docker Compose",
+"Node.js"
+],
+"stars": 334,
+"topics": [
+"automation",
+"blood",
+"browser",
+"cdp",
+"headless-browser",
+"mcp",
+"playwright",
+"puppeteer"
+],
+"url": "https://github.com/context-dot-dev/blood-browser"
 },
 "convex/convex-backend-skill": {
 "archived": false,
@@ -7906,6 +7950,26 @@
 ],
 "url": "https://github.com/DenisDeari/op_returner"
 },
+"deshugoyel/autopilot-hub": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798252025.6454206,
+"full": "DeshuGoyel/autopilot-hub",
+"homepage": "",
+"language": "HTML",
+"license": null,
+"ok": true,
+"pushed": "2026-12-26T00:34:12Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/DeshuGoyel/autopilot-hub"
+},
 "desmath3/metatrader-mcp": {
 "archived": false,
 "branch": "main",
@@ -8550,6 +8614,42 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/DomainPoly/namehot-mcp"
+},
+"donnbl/n8n-workflow-templates-dataset-apify": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export APIFY_TOKEN=\"your_apify_token\"",
+"node index.js --search \"ai agent\" --max 25",
+"node index.js --dry-run --search \"rag\" --max 10"
+],
+"description": "Zero-dependency Node.js client & MCP config for extracting n8n workflow templates, nodes, categories & metadata as clean JSON via Apify.",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798252025.5598717,
+"full": "donnbl/n8n-workflow-templates-dataset-apify",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T00:31:40Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"automation",
+"dataset",
+"mcp",
+"n8n",
+"n8n-workflows"
+],
+"url": "https://github.com/donnbl/n8n-workflow-templates-dataset-apify"
 },
 "dontmessdesign-hue/passgeo-mcp": {
 "archived": false,
@@ -9236,7 +9336,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797643553.0203853,
+"fetched": 1798252026.0731726,
 "full": "elevenlabs/elevenlabs-mcp",
 "homepage": "https://elevenlabs.io/blog/introducing-elevenlabs-mcp",
 "language": "Python",
@@ -10016,18 +10116,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643554.034181,
+"fetched": 1798252026.1480653,
 "full": "firecrawl/firecrawl-mcp-server",
 "homepage": "https://firecrawl.dev",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-19T01:21:08Z",
+"pushed": "2026-12-25T05:44:48Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
-"stars": 8095,
+"stars": 8139,
 "topics": [
 "batch-processing",
 "claude",
@@ -10777,7 +10877,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643552.0434268,
+"fetched": 1798252026.1137016,
 "full": "furkanorbeyi/mcp-n8n-us-treasury-fx-rates",
 "homepage": "https://apify.com/furkan_orbeyi/us-treasury-fx-rates",
 "language": null,
@@ -12502,7 +12602,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797643552.7261994,
+"fetched": 1798252025.0054529,
 "full": "himanshu748/n8n-nodes-gmicloud",
 "homepage": "",
 "language": "JavaScript",
@@ -12998,19 +13098,19 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643551.396204,
+"fetched": 1798252024.3610206,
 "full": "iflytek/skillhub",
 "homepage": "https://skill.xfyun.cn",
 "language": "Java",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-18T16:56:55Z",
+"pushed": "2026-12-25T08:20:26Z",
 "stack": [
 "Docker Compose",
 "Make",
 "Java"
 ],
-"stars": 5581,
+"stars": 5614,
 "topics": [
 "agent-framework",
 "ai-agent",
@@ -14086,7 +14186,7 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1797643552.76974,
+"fetched": 1798252024.3334768,
 "full": "jmbailey-bio/openaudit-agentgate",
 "homepage": "https://dev.to/jakeybakeypants/before-you-connect-an-mcp-server-try-a-static-review-of-its-configuration-18i9",
 "language": "Python",
@@ -15625,7 +15725,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643551.4275413,
+"fetched": 1798252026.204428,
 "full": "kkvlabs/ga4-gsc-mcp",
 "homepage": "https://www.npmjs.com/package/ga4-gsc-mcp",
 "language": "TypeScript",
@@ -17841,7 +17941,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643551.4688218,
+"fetched": 1798252024.9136875,
 "full": "metaxxoo/filzra-compliance-mcp",
 "homepage": "https://www.filzra.com/tools/",
 "language": "JavaScript",
@@ -20169,17 +20269,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643553.598082,
+"fetched": 1798252025.3895893,
 "full": "nexu-io/opengame",
-"homepage": "",
+"homepage": "https://open-design.ai/studio/game",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-19T01:05:09Z",
+"pushed": "2026-12-25T22:50:58Z",
 "stack": [
 "Node.js"
 ],
-"stars": 7205,
+"stars": 7745,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -20712,7 +20812,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643552.3847094,
+"fetched": 1798252024.4012692,
 "full": "NSLSolver/NSLSolver-MCP",
 "homepage": "https://nslsolver.com/mcp",
 "language": "TypeScript",
@@ -20723,7 +20823,7 @@
 "Node.js",
 "Docker"
 ],
-"stars": 0,
+"stars": 1,
 "topics": [
 "ai-agents",
 "akamai",
@@ -24318,7 +24418,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643552.1952853,
+"fetched": 1798252024.4207437,
 "full": "ranausmanai/contentroof-mcp",
 "homepage": "https://contentroof.com/mcp",
 "language": "JavaScript",
@@ -25713,7 +25813,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643553.4992983,
+"fetched": 1798252025.9179454,
 "full": "sarvarbekabdupattoyev/dictator-win",
 "homepage": "https://diktator.uz/",
 "language": "Python",
@@ -25723,7 +25823,7 @@
 "stack": [
 "Python"
 ],
-"stars": 1297,
+"stars": 1293,
 "topics": [
 "agent-memory",
 "ai-agent",
@@ -26397,7 +26497,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643551.4222448,
+"fetched": 1798252025.3799934,
 "full": "signalforge-mcp/signalforge-mcp",
 "homepage": "https://apify.com/signalforge_mcp",
 "language": "Shell",
@@ -29391,11 +29491,11 @@
 "url": "https://github.com/trina-app/trina-ax"
 },
 "truonggiang0111/google-news-url-decoder": {
-"fetched": 1797643552.5680578,
+"fetched": 1798252024.536819,
 "ok": false
 },
 "truonggiang0111/n8n-nodes-b2b-market-intel": {
-"fetched": 1797643553.7401628,
+"fetched": 1798252025.1435995,
 "ok": false
 },
 "tsahospital-beep/wa-mcp": {
@@ -31894,7 +31994,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797643552.0696805,
+"fetched": 1798252025.045942,
 "full": "wtfwhs/tengu-decoded",
 "homepage": "",
 "language": "JavaScript",
@@ -31904,7 +32004,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 113,
+"stars": 114,
 "topics": [],
 "url": "https://github.com/wtfwhs/tengu-decoded"
 },
@@ -31922,17 +32022,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643551.323284,
+"fetched": 1798252025.05786,
 "full": "x402-foundation/x402",
 "homepage": "https://x402.org",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-18T18:21:19Z",
+"pushed": "2026-12-23T19:43:21Z",
 "stack": [
 "Node.js"
 ],
-"stars": 6876,
+"stars": 6887,
 "topics": [],
 "url": "https://github.com/x402-foundation/x402"
 },
@@ -32092,7 +32192,7 @@
 "url": "https://github.com/xgbtxy/ap"
 },
 "xiaohuoshuan928/mcp-token-audit": {
-"fetched": 1797643551.6971965,
+"fetched": 1798252024.0711007,
 "ok": false
 },
 "xiayitian1212-tech/shop-agent-tracing": {
@@ -32260,19 +32360,23 @@
 "xmichupl/nodedrop-free-blueprints": {
 "archived": false,
 "branch": "main",
-"commands": [],
+"commands": [
+"node audit-n8n.mjs n8n/01-gmail-invoice-tracker-n8n.json"
+],
 "description": "Free production-ready n8n & Make.com AI automation JSON blueprints with deterministic JS guardrails (Gemini 2.5 Flash free tier, MIT)",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643552.37631,
+"fetched": 1798252025.0602918,
 "full": "xmichupl/getfusedrop-free-blueprints",
 "homepage": "https://getfusedrop.com",
-"language": null,
+"language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-14T21:26:23Z",
-"stack": [],
+"pushed": "2026-12-20T17:15:36Z",
+"stack": [
+"Node.js"
+],
 "stars": 0,
 "topics": [
 "ai-agents",
@@ -33159,17 +33263,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797643554.1882818,
+"fetched": 1798252024.8333237,
 "full": "zzunkie/yardlet",
 "homepage": "https://yardlet.app",
 "language": "Swift",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-18T23:26:41Z",
+"pushed": "2026-12-26T02:14:50Z",
 "stack": [
 "Swift"
 ],
-"stars": 50,
+"stars": 53,
 "topics": [
 "ade",
 "agent-multiplexer",
