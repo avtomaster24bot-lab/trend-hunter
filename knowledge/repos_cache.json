@@ -3347,6 +3347,31 @@
 ],
 "url": "https://github.com/arminamrol/learnloop"
 },
+"arpit2222/switchborad": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "",
+"env": [],
+"envfile": ".env.example",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798410545.0397,
+"full": "arpit2222/switchborad",
+"homepage": "https://switchborad.vercel.app",
+"language": "TypeScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-27T21:26:44Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/arpit2222/switchborad"
+},
 "arrivamail/arrivamail": {
 "archived": false,
 "branch": "main",
@@ -33474,6 +33499,39 @@
 "template"
 ],
 "url": "https://github.com/web-dev-mehedi/ai-prd-template"
+},
+"webinadvance/zytto": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -LsSf https://raw.githubusercontent.com/webinadvance/zytto/main/install.sh | sh"
+],
+"description": "Your AI doesn't need to know who John Smith is. Zytto masks private data on your computer before Claude Code and Antigravity CLI send it.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798410545.1953998,
+"full": "webinadvance/zytto",
+"homepage": "https://pypi.org/project/zytto/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-27T22:26:44Z",
+"stack": [
+"Python"
+],
+"stars": 3,
+"topics": [
+"anonymization",
+"antigravity",
+"claude-code",
+"codex-cli",
+"data-masking",
+"data-privacy",
+"gemini",
+"good-first-issue"
+],
+"url": "https://github.com/webinadvance/zytto"
 },
 "webinstudio-plugins/webin-agent-rules-guard": {
 "fetched": 1798376579.2614617,
