@@ -5632,13 +5632,13 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797721972.7671313,
+"fetched": 1798335747.0966635,
 "full": "cesarschiavoni/calib-mcp-server",
 "homepage": "https://calibmcp.com/mcp/",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-19T22:58:40Z",
+"pushed": "2026-12-25T14:13:34Z",
 "stack": [
 "Node.js"
 ],
@@ -16277,6 +16277,29 @@
 ],
 "url": "https://github.com/khorshedobs/macos-php-laravel-toolkit"
 },
+"kikao1991/top10gap-youtube-serp-dataset": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -sS \"https://top10gap.com/api/opportunities?niche=ecommerce-shopify&minScore=55&limit=5\"",
+"curl -sS \"https://top10gap.com/api/opportunities/best-shopify-app-for-abandoned-cart\""
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798335746.6572852,
+"full": "kikao1991/Top10Gap-YouTube-SERP-Dataset",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-27T01:30:07Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/kikao1991/Top10Gap-YouTube-SERP-Dataset"
+},
 "kiryazb/apirufy-mcp-examples": {
 "archived": false,
 "branch": "main",
@@ -21329,6 +21352,76 @@
 "topics": [],
 "url": "https://github.com/NGirchev/minibank-bench"
 },
+"ngrey9/ai-verification-workflow": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node scripts/verify-ai-pr.mjs . --strict",
+"node scripts/verify-ai-pr.mjs . --format markdown",
+"node scripts/verify-ai-pr.mjs . --format sarif --output ai-pr-gate.sarif.json",
+"npm test",
+"npm run test:ui"
+],
+"description": "Deterministic AI Engineering Playbook & Zero-Dep PR Verification Gate (CLI + SARIF 2.1.0 + Interactive Web Simulator) for Solana/Anchor & Enterprise Dev",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798335746.108872,
+"full": "NGrey9/ai-verification-workflow",
+"homepage": "https://ngrey9.github.io/ai-verification-workflow/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-27T01:05:57Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/NGrey9/ai-verification-workflow"
+},
+"ngrey9/runnerfuse": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm ci",
+"cp .env.example .env",
+"npm run typecheck",
+"npm run build",
+"npm test",
+"npm start",
+"docker build -t runnerfuse:1.0.0 .",
+"docker run -d \\",
+"curl -fsS http://127.0.0.1:3080/health"
+],
+"description": "Zero-cost GitHub App & CLI circuit breaker that detects runaway AI/CI workflow loops and tracks GitHub Actions runner spend with BigInt precision.",
+"env": [
+"RUNNERFUSE_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798335746.116061,
+"full": "NGrey9/runnerfuse",
+"homepage": "https://ngrey9.github.io/runnerfuse/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T14:40:04Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ci-cd",
+"circuit-breaker",
+"finops",
+"github-actions",
+"github-app",
+"typescript"
+],
+"url": "https://github.com/NGrey9/runnerfuse"
+},
 "nguyenybin2015/wardori": {
 "archived": false,
 "branch": "main",
@@ -23041,21 +23134,21 @@
 "npx skills add openapihub-dev/openapihub-examples",
 "curl -sS \"https://openapihub.dev/unified/markets/venues\"",
 "export API_HUB_KEY=\"your-key-from-openapihub\"",
-"bash examples/curl/discover_and_call.sh \"wallet portfolio\"",
-"python3 examples/python/quickstart.py --query \"perpetual funding rates\"",
-"node examples/typescript/quickstart.ts \"prediction markets\""
+"curl -sS \"https://openapihub.dev/unified/contracts/ethereum/0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48/inspect\"",
+"curl -sS \"https://openapihub.dev/unified/decode/ethereum/tx/0x330cfea7f3c60a59b94386a031ca8e0d16b3f260cb6ade4ecd4ba518f53db713\"",
+"bash examples/contract-triage/inspect_and_decode.sh"
 ],
 "description": "Python, TypeScript, cURL, and remote MCP quickstart examples for OpenAPI Hub (openapihub.dev)",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797721972.7872665,
+"fetched": 1798335746.132225,
 "full": "openapihub-dev/openapihub-examples",
 "homepage": "https://openapihub.dev",
 "language": null,
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T02:19:23Z",
+"pushed": "2026-12-20T19:01:25Z",
 "stack": [],
 "stars": 0,
 "topics": [
@@ -28169,18 +28262,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797681264.085522,
+"fetched": 1798335746.034061,
 "full": "StanislavV01/pdfctx",
 "homepage": "https://stanislavv01.github.io/pdfctx/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-14T21:33:37Z",
+"pushed": "2026-12-27T00:27:10Z",
 "stack": [
 "Python",
 "Docker"
 ],
-"stars": 814,
+"stars": 1222,
 "topics": [
 "agents",
 "ai-agents",
@@ -28633,6 +28726,37 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/Strive-Task/n8n-nodes-kanbano"
+},
+"stunlist1/safefetch": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -s -X POST https://safefetch.stunlist.com/api/scan \\"
+],
+"description": "Pay-per-call web sanitizer, prompt-injection firewall, and scam/phishing verifier for AI agents & humans (MCP + x402 Solana USDC + Stripe).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798335746.0575275,
+"full": "stunlist1/safefetch",
+"homepage": "https://safefetch.stunlist.com",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-27T01:11:51Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"cloudflare-workers",
+"mcp",
+"mcp-server",
+"prompt-injection",
+"security",
+"solana",
+"x402"
+],
+"url": "https://github.com/stunlist1/safefetch"
 },
 "subeenstudio/seo-audit-markdown-mcp": {
 "archived": false,
