@@ -2901,6 +2901,31 @@
 ],
 "url": "https://github.com/anthropics/claude-plugins-official"
 },
+"anthropics/knowledge-work-plugins": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude plugin marketplace add anthropics/knowledge-work-plugins",
+"claude plugin install sales@knowledge-work-plugins"
+],
+"description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798390903.9463744,
+"full": "anthropics/knowledge-work-plugins",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-18T19:16:27Z",
+"stack": [
+"Python"
+],
+"stars": 38695,
+"topics": [],
+"url": "https://github.com/anthropics/knowledge-work-plugins"
+},
 "anthropics/rattle": {
 "archived": false,
 "branch": "main",
@@ -5896,6 +5921,41 @@
 "mcp"
 ],
 "url": "https://github.com/chaladshop/mcp-doctor"
+},
+"chaladshop/seat-to-usage-pricing-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx chaladshop-seat-to-usage-pricing-kit self-test",
+"npx skills add chaladshop/seat-to-usage-pricing-kit --skill seat-to-usage-pricing-kit"
+],
+"description": "SaaS Seat-to-Usage & AI Outcome Pricing Simulator, Margin Leak Detector, Stripe Meter Blueprint & Guardrail Auditor (SUP001-SUP010). Python >=3.11 stdlib-only, exact Decimal USD accounting, 5-tool read-only stdio MCP.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798390903.9787524,
+"full": "chaladshop/seat-to-usage-pricing-kit",
+"homepage": "https://www.chaladshop.store",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T15:24:24Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-pricing",
+"finops",
+"mcp",
+"mit-license",
+"python",
+"saas-pricing",
+"stripe-billing",
+"usage-based-pricing"
+],
+"url": "https://github.com/chaladshop/seat-to-usage-pricing-kit"
 },
 "chaladshop/trello-claude-mcp-kit": {
 "archived": false,
@@ -17627,6 +17687,43 @@
 ],
 "url": "https://github.com/leozhou8966-tech/llm-api-pricing-live"
 },
+"liamriddell/notorious": {
+"archived": false,
+"branch": "main",
+"commands": [
+"deno install            # once per clone, in the root",
+"deno task page:dev      # run the app's page in a browser tab, reloading as you edit",
+"deno task dev           # open the app in a window",
+"deno task verify        # every gate: format, lint, typecheck, tests, boundaries, budgets, doc links, style"
+],
+"description": "The whiteboard your AI works on with you. A local first infinite canvas for Windows, macOS and Linux, with MCP for agents. AGPL-3.0.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798390903.9045238,
+"full": "LiamRiddell/Notorious",
+"homepage": "https://liamriddell.github.io/Notorious/",
+"language": "TypeScript",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-26T17:10:30Z",
+"stack": [
+"Deno",
+"Node.js"
+],
+"stars": 2,
+"topics": [
+"agpl",
+"ai-agents",
+"claude",
+"claude-code",
+"cross-platform",
+"deno",
+"desktop-app",
+"infinite-canvas"
+],
+"url": "https://github.com/LiamRiddell/Notorious"
+},
 "lida408/muse-family": {
 "archived": false,
 "branch": "main",
@@ -20703,6 +20800,37 @@
 "html"
 ],
 "url": "https://github.com/morluto/rea"
+},
+"mostafaibrahim17/claude-hyperbolic-guardrails": {
+"archived": false,
+"branch": "main",
+"commands": [
+"git clone https://github.com/HyperbolicLabs/hyperbolic-mcp.git && git -C hyperbolic-mcp checkout d2962d3",
+"cp claude-hyperbolic-guardrails/server/index.ts hyperbolic-mcp/src/index.ts",
+"cd hyperbolic-mcp && npm install && npm run build && cd ..",
+"claude mcp add --scope user hyperbolic-gpu \\",
+"mkdir -p ~/hyperbolic-guardrails",
+"cp claude-hyperbolic-guardrails/*.sh ~/hyperbolic-guardrails/ && chmod +x ~/hyperbolic-guardrails/*.sh",
+"export HYPERBOLIC_API_TOKEN=your-key HYPERBOLIC_BUDGET_USD=10 HYPERBOLIC_MAX_MINUTES=30 HYPERBOLIC_MAX_LIVE=1",
+"claude"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798390904.7510586,
+"full": "mostafaibrahim17/claude-hyperbolic-guardrails",
+"homepage": "",
+"language": "TypeScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-09-13T07:19:11Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/mostafaibrahim17/claude-hyperbolic-guardrails"
 },
 "mouhradbendjillali/trip-planner": {
 "archived": false,
@@ -24398,6 +24526,35 @@
 "typescript"
 ],
 "url": "https://github.com/pavel-up-lab/AIReachable"
+},
+"peakveimagine/stealth-x-auto-farm": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Stealth X Auto Farm 2026 — Rust-based stealth browser automation that runs hands-free auto farm sessions with headless profiles and bot detection evasion. Page updated 27 December 2026.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798390903.9382155,
+"full": "Peakveimagine/stealth-x-auto-farm",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-27T16:53:45Z",
+"stack": [],
+"stars": 113,
+"topics": [
+"automation",
+"bot",
+"bot-detection",
+"browser",
+"browser-automation",
+"headless",
+"headless-browser",
+"rust"
+],
+"url": "https://github.com/Peakveimagine/stealth-x-auto-farm"
 },
 "peroenajak123/sportmicro-odds-comparison-mcp": {
 "archived": false,
@@ -28875,6 +29032,42 @@
 "topics": [],
 "url": "https://github.com/stanwaw052010-coder/facechanger"
 },
+"starixs/stardive": {
+"archived": false,
+"branch": "main",
+"commands": [
+"make app && make open",
+"brew install --cask starixs/tap/stardive",
+"curl -fsSL https://cdn.jsdelivr.net/gh/starixs/StarDive@main/docs/install.sh | sh"
+],
+"description": "Native voice & screen AI agent for macOS & Windows: background AX actions, Agent Island, BYOK, Ollama & MCP. 原生语音桌面 AI Agent，人机交互新范式。",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798390904.0536568,
+"full": "starixs/StarDive",
+"homepage": "https://starixs.github.io/StarDive/",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-27T16:35:43Z",
+"stack": [
+"Python",
+"Make"
+],
+"stars": 1023,
+"topics": [
+"ai-agent",
+"bytedance",
+"chinese",
+"computer-use",
+"desktop-agent",
+"doubao",
+"doubao-seed",
+"gui-agent"
+],
+"url": "https://github.com/starixs/StarDive"
+},
 "starlinghq/starling": {
 "archived": false,
 "branch": "main",
@@ -32785,6 +32978,43 @@
 "mobile-agent"
 ],
 "url": "https://github.com/wangzan101/Mika"
+},
+"warezfr/skill-advisor": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSLO https://raw.githubusercontent.com/warezfr/skill-advisor/main/install.sh",
+"bash install.sh",
+"irm https://raw.githubusercontent.com/warezfr/skill-advisor/main/install.ps1 -OutFile install.ps1",
+"npm ci --omit=dev",
+"npm start",
+"node tools/skill-scan.mjs examples/skills"
+],
+"description": "Find, check, install and manage Agent Skills (SKILL.md) for AI coding agents. Prototype, catalogue of 242 rated skills, static security check.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798390904.5378144,
+"full": "warezfr/skill-advisor",
+"homepage": "https://span.observer",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-27T13:21:10Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [
+"agent-skills",
+"ai-agents",
+"claude-code",
+"cursor",
+"gemini-cli",
+"security",
+"skills"
+],
+"url": "https://github.com/warezfr/skill-advisor"
 },
 "warifudev/nanovec-code-mcp": {
 "archived": false,
