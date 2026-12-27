@@ -365,7 +365,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741866.17969,
+"fetched": 1798349351.9010456,
 "full": "871922384/jikeyan-research-mcp",
 "homepage": "https://jikeyan.cn",
 "language": "JavaScript",
@@ -4581,6 +4581,48 @@
 ],
 "url": "https://github.com/bitwarden/clients"
 },
+"blueheartsworkshop/vault-mem": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx @blueheartsworkshop/vault-mem install",
+"curl -fsSL https://raw.githubusercontent.com/BlueHeartsWorkShop/vault-mem/main/install.sh | sh",
+"curl -fsSL https://raw.githubusercontent.com/BlueHeartsWorkShop/vault-mem/main/uninstall.sh | sh",
+"npm install -g @blueheartsworkshop/vault-mem",
+"pnpm install",
+"pnpm build",
+"pnpm typecheck",
+"pnpm test",
+"cargo test --manifest-path crates/vault-mem-cli/Cargo.toml",
+"cargo build --release --manifest-path crates/vault-mem-cli/Cargo.toml"
+],
+"description": "Local-first LLM wiki & hybrid memory library (Markdown vault + SQLite FTS5/vector + MCP + Monitor)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798349349.0446475,
+"full": "BlueHeartsWorkShop/vault-mem",
+"homepage": "https://www.npmjs.com/package/@blueheartsworkshop/vault-mem",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-27T05:23:58Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-memory",
+"claude-code",
+"codex",
+"fts5",
+"hybrid-search",
+"knowledge-base",
+"llm",
+"llm-wiki"
+],
+"url": "https://github.com/BlueHeartsWorkShop/vault-mem"
+},
 "bmad-code-org/bmad-method": {
 "archived": false,
 "branch": "main",
@@ -5019,6 +5061,43 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/bryanphandhy/apexfetch-mcp"
+},
+"buibuibui9527/b2b-x402-mcp-gateway": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl \"https://b2b-x402-gateway.lushha21.workers.dev/preview/coingecko-trending\"",
+"curl -i \"https://b2b-x402-gateway.lushha21.workers.dev/v1/coingecko-trending\"",
+"curl -H \"X-API-Key: b2b_live_YOUR_KEY\" \"https://b2b-x402-gateway.lushha21.workers.dev/v1/report-token-risk\"",
+"curl -X POST \"https://b2b-x402-gateway.lushha21.workers.dev/mcp\" \\"
+],
+"description": "27-in-1 No-API-Key B2B, DeFi & Security Intelligence APIs + Remote MCP Server (x402 v2 Base Mainnet USDC)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798349349.0514786,
+"full": "buibuibui9527/b2b-x402-mcp-gateway",
+"homepage": "https://b2b-x402-gateway.lushha21.workers.dev",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-25T23:15:51Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"agent-skills",
+"ai-agents",
+"base",
+"cloudflare-workers",
+"coinbase-agentkit",
+"cybersecurity",
+"defi",
+"mcp"
+],
+"url": "https://github.com/buibuibui9527/b2b-x402-mcp-gateway"
 },
 "burntsushi/ripgrep": {
 "archived": false,
@@ -6160,17 +6239,17 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797741867.1501563,
+"fetched": 1798349351.4868643,
 "full": "chromium/chromium",
 "homepage": "https://chromium.googlesource.com/chromium/src/",
 "language": null,
 "license": "BSD-3-Clause",
 "ok": true,
-"pushed": "2026-12-20T04:34:05Z",
+"pushed": "2026-12-27T05:24:42Z",
 "stack": [
 "Node.js"
 ],
-"stars": 25610,
+"stars": 25676,
 "topics": [
 "browser",
 "chromium"
@@ -6192,7 +6271,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741867.474132,
+"fetched": 1798349351.0301244,
 "full": "chsharoze/enforced-approval",
 "homepage": "https://sharozeiftikhar.com/enforced-approval/",
 "language": "JavaScript",
@@ -6593,18 +6672,18 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"uv sync --extra desktop --extra voice --extra ultron-desktop --extra browser",
-"cd frontend && npm install && cd ..",
 "uv sync --extra desktop --extra voice --extra ultron-desktop --extra browser --group desktop-native",
+"cd frontend && npx -y npm@11.19.0 install && cd ..",
+"uv sync --extra desktop --extra voice --extra ultron-desktop --extra browser --python 3.11",
 "uv run ultron gui",
+"uv sync --extra desktop --extra voice --extra ultron-desktop --extra browser",
 "ollama pull qwen3.5:2b",
 "ollama run qwen3.5:2b \"Say hi in five words\"",
 "npm install -g omniroute",
 "uv run ultron                     # chat in the terminal",
-"uv run ultron init --preset deep-research --force",
-"uv run ultron ask \"Summarize this repo\""
+"uv run ultron init --preset deep-research --force"
 ],
-"description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+"description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
 "env": [
 "ANTHROPIC_API_KEY",
 "DEEPSEEK_API_KEY",
@@ -6617,27 +6696,27 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741865.1848745,
+"fetched": 1798349350.2875316,
 "full": "codeWithNitish01/OpenUltron",
 "homepage": "",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-19T10:56:48Z",
+"pushed": "2026-12-26T23:10:01Z",
 "stack": [
 "Python",
 "Make"
 ],
-"stars": 2005,
+"stars": 4971,
 "topics": [
+"ai-agent",
 "ai-assistant",
+"android",
+"computer-use",
 "jarvis",
 "llm",
 "local-first",
-"nemotron",
-"ollama",
-"openjarvis",
-"openrouter"
+"nemotron"
 ],
 "url": "https://github.com/codeWithNitish01/OpenUltron"
 },
@@ -7286,6 +7365,72 @@
 "obsidian"
 ],
 "url": "https://github.com/crisp-studio-free/ai-chat-vault-mcp"
+},
+"crisp-studio-free/crisp-evalgate": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node bin/crisp-evalgate.mjs run examples/support-bot-eval/suite.json --label baseline",
+"node bin/crisp-evalgate.mjs run examples/support-bot-eval/suite.json \\",
+"node bin/crisp-evalgate.mjs list",
+"node bin/crisp-evalgate.mjs diff",
+"node bin/crisp-evalgate.mjs report latest --format html --out report.html",
+"node bin/crisp-evalgate.mjs report latest --format junit --out junit.xml",
+"node bin/crisp-evalgate.mjs graders"
+],
+"description": "Crisp EvalGate — local, offline AI eval & regression gate for prompts and agents: zero-dependency CLI with 16 deterministic graders, run history, baseline regression diff, CI exit codes, 4 report formats and a 4-tool local MCP server. Public showcase (sample suites + reports); CLI & MCP ship in the $39 Pro package.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798349348.972213,
+"full": "crisp-studio-free/crisp-evalgate",
+"homepage": "https://crisp-studio-hub.pages.dev/crisp-evalgate/demo/",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-27T04:40:28Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-evals",
+"ci",
+"cli",
+"llm-evaluation",
+"mcp",
+"model-context-protocol",
+"nodejs",
+"prompt-engineering"
+],
+"url": "https://github.com/crisp-studio-free/crisp-evalgate"
+},
+"crisp-studio-free/crisp-polar-kit": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Crisp Polar Kit / Migrator — Cloudflare Workers + Polar.sh storefront starter, a Lemon Squeezy → Polar migration CLI (dry-run import plan, webhook diff, checklist) and a local MCP server. Public showcase; the Pro package ($49) ships from Polar.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798349350.5195658,
+"full": "crisp-studio-free/crisp-polar-kit",
+"homepage": "https://crisp-studio-hub.pages.dev/crisp-polar-kit/demo/",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-27T04:37:23Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"cli",
+"cloudflare-workers",
+"lemon-squeezy",
+"mcp",
+"migration",
+"model-context-protocol",
+"polar",
+"saas"
+],
+"url": "https://github.com/crisp-studio-free/crisp-polar-kit"
 },
 "crisp-studio-free/crisp-shrink": {
 "archived": false,
@@ -11316,7 +11461,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741867.4654956,
+"fetched": 1798349350.9235742,
 "full": "furkanorbeyi/mcp-n8n-huggingface-trending-models",
 "homepage": "https://apify.com/furkan_orbeyi/huggingface-trending-models",
 "language": null,
@@ -11382,7 +11527,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741866.5121589,
+"fetched": 1798349348.9733918,
 "full": "furkanorbeyi/mcp-n8n-nvd-cve-security-feed",
 "homepage": "https://apify.com/furkan_orbeyi/nvd-cve-security-feed",
 "language": null,
@@ -12757,13 +12902,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741866.7148025,
+"fetched": 1798349349.1225688,
 "full": "DexTradingApp/dextrading-skills",
 "homepage": "https://dextrading.com/mcp",
 "language": null,
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-17T21:40:47Z",
+"pushed": "2026-12-20T19:27:34Z",
 "stack": [],
 "stars": 0,
 "topics": [
@@ -12971,13 +13116,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741867.559382,
+"fetched": 1798349349.5256464,
 "full": "hermes-hq/hermes-ide",
 "homepage": "https://hermes-ide.com",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-14T12:08:20Z",
+"pushed": "2026-12-21T12:08:34Z",
 "stack": [
 "Node.js",
 "Make"
@@ -13382,6 +13527,43 @@
 "code-verification"
 ],
 "url": "https://github.com/HLIntel/Headron"
+},
+"hongfaqiu/rokbot": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd box && docker compose up -d --build",
+"npx rokbot                                               # Interactive full-screen TUI",
+"npx rokbot init --mode native --box-mode host --start    # Host Machine (no Docker)",
+"npx rokbot init --mode native --box-mode none --start    # Ultra-light No-Box (1C/512M–1G)",
+"npx rokbot init --mode docker --box-mode local --start   # Full Container Box via Docker"
+],
+"description": "The complete self-hosted local clone of GrokBot — multi-bot AI workspace on macOS, Windows, Linux, iOS, Android & Web with sandboxed cloud PCs, CUA, Point & Ask, realtime & screen voice, interactive Canvas pins, routines, plugins & remote access. | GrokBot 完美本地复刻版：私有化多 Bot AI 工作空间与六端原生客户端，支持沙箱云电脑、CUA 急停、指点快问、实时看屏语音、交互画布批注、定时任务、插件工作台与远程访问。",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798349349.9432411,
+"full": "hongfaqiu/rokbot",
+"homepage": "https://rokbot.cosfoc.com",
+"language": "TypeScript",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-27T03:01:51Z",
+"stack": [
+"Node.js"
+],
+"stars": 373,
+"topics": [
+"ai-agent",
+"ai-assistant",
+"android",
+"automation",
+"computer-use",
+"desktop-assistant",
+"docker",
+"electron"
+],
+"url": "https://github.com/hongfaqiu/rokbot"
 },
 "hooosberg/sop.md": {
 "archived": false,
@@ -15694,7 +15876,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741865.6567962,
+"fetched": 1798349349.6558099,
 "full": "kamalmosadegh/pdf-slice",
 "homepage": "https://kamalmosadegh.github.io/",
 "language": "Python",
@@ -15704,7 +15886,7 @@
 "stack": [
 "Python"
 ],
-"stars": 0,
+"stars": 1,
 "topics": [
 "ai-agents",
 "document-processing",
@@ -16495,6 +16677,40 @@
 "fetched": 1798119855.807404,
 "ok": false
 },
+"kobatolab-lab/sheets-duplicate-checker-starter": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Google Sheets duplicate checker without add-ons — free Google Apps Script to highlight duplicate rows (zero AI cost).",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798349351.477099,
+"full": "kobatolab-lab/sheets-duplicate-checker-starter",
+"homepage": "https://kobatolab.gumroad.com/l/sheets-duplicate-cleaner",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-27T04:30:04Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"automation",
+"data-cleaning",
+"duplicate-checker",
+"duplicate-detection",
+"google-apps-script",
+"google-sheets",
+"google-sheets-automation",
+"no-code"
+],
+"url": "https://github.com/kobatolab-lab/sheets-duplicate-checker-starter"
+},
 "kobatolab-lab/sheets-to-notion-starter": {
 "archived": false,
 "branch": "main",
@@ -16599,32 +16815,32 @@
 "pip install nemesis-harness",
 "export NEMESIS_API_KEY=\"...\"   # environment only; never a CLI argument, never a URL"
 ],
-"description": "Red-team harness for AI agents — deterministic leak grading, MCP rug-pull detection and obedience measurement",
+"description": "Deterministic red-team harness for AI agents: 286 shipped agent cases, chatbot testing, and offline MCP scanning.",
 "env": [
 "NEMESIS_API_KEY",
 "SNYK_TOKEN"
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741866.6777625,
+"fetched": 1798349349.3856115,
 "full": "kopekijay11-hub/nemesis",
-"homepage": "",
+"homepage": "https://pypi.org/project/nemesis-harness/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T04:13:12Z",
+"pushed": "2026-12-25T00:45:11Z",
 "stack": [
 "Python"
 ],
 "stars": 0,
 "topics": [
-"agent-security",
-"ai-security",
+"ai-agent-security",
+"ai-red-teaming",
 "llm-security",
-"mcp",
+"mcp-security",
 "prompt-injection",
-"python",
-"red-team"
+"red-team",
+"security-testing"
 ],
 "url": "https://github.com/kopekijay11-hub/nemesis"
 },
@@ -16997,6 +17213,44 @@
 ],
 "url": "https://github.com/langchain-ai/langgraph"
 },
+"langgenius/dify": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd docker",
+"cp .env.example .env",
+"docker compose up -d",
+"docker compose ps --all"
+],
+"description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798349349.5323558,
+"full": "langgenius/dify",
+"homepage": "https://dify.ai",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-27T05:01:58Z",
+"stack": [
+"Node.js",
+"Make",
+"Python"
+],
+"stars": 163779,
+"topics": [
+"agent",
+"agentic-ai",
+"agentic-framework",
+"agentic-workflow",
+"ai",
+"automation",
+"claude",
+"deepseek"
+],
+"url": "https://github.com/langgenius/dify"
+},
 "laserdata/laser-sdk-plugin": {
 "archived": false,
 "branch": "main",
@@ -17005,7 +17259,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741866.0299408,
+"fetched": 1798349349.477988,
 "full": "laserdata/laser-sdk-plugin",
 "homepage": "",
 "language": null,
@@ -17298,6 +17552,43 @@
 "llm-pricing"
 ],
 "url": "https://github.com/leozhou8966-tech/llm-api-pricing-live"
+},
+"lida408/muse-family": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm run setup:python",
+"npm test",
+"npm start"
+],
+"description": "Local-first, zero-npm-dependency Meta Muse (muse.ai) multi-agent orchestrator & native MCP server for Claude Code, Codex & Cursor · 缪缪世家",
+"env": [
+"MUSEHUB_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798349351.4622383,
+"full": "lida408/muse-family",
+"homepage": "https://lida408.github.io/muse-family/",
+"language": "JavaScript",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-27T03:35:59Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [
+"agent-orchestration",
+"ai-agents",
+"ai-orchestrator",
+"claude-code",
+"codex",
+"cursor",
+"local-first",
+"mcp"
+],
+"url": "https://github.com/lida408/muse-family"
 },
 "liguozheng-ac/lingbo-desk": {
 "archived": false,
@@ -19029,17 +19320,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741866.0838528,
+"fetched": 1798349349.8283932,
 "full": "microsoft/FreeHand",
 "homepage": "https://microsoft.github.io/FreeHand/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T02:04:43Z",
+"pushed": "2026-12-27T02:05:45Z",
 "stack": [
 "Python"
 ],
-"stars": 13709,
+"stars": 14821,
 "topics": [
 "agent-harness",
 "agentopt",
@@ -20004,13 +20295,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741867.9740832,
+"fetched": 1798349350.9318075,
 "full": "modelcontextprotocol/php-sdk",
 "homepage": "https://php.sdk.modelcontextprotocol.io",
 "language": "PHP",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-19T02:29:43Z",
+"pushed": "2026-12-26T01:42:45Z",
 "stack": [
 "Make",
 "PHP"
@@ -20481,7 +20772,7 @@
 "url": "https://github.com/Mr-Wolf-Dev/seo-audit-mcp-server"
 },
 "mrhlaingbwardev/agentic-hacking-skills": {
-"fetched": 1797741864.6993454,
+"fetched": 1798349349.980814,
 "ok": false
 },
 "munendra07-tech/agent-crashtest": {
@@ -20727,13 +21018,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741865.066726,
+"fetched": 1798349350.43988,
 "full": "my99lover-design/adradar-meta-ad-spy",
 "homepage": "",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T03:27:12Z",
+"pushed": "2026-12-22T07:29:39Z",
 "stack": [
 "Node.js"
 ],
@@ -21265,17 +21556,17 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797741866.5252597,
+"fetched": 1798349349.9306264,
 "full": "nexu-io/opentv",
-"homepage": "",
+"homepage": "https://open-design.ai/studio/short-drama",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-20T04:42:11Z",
+"pushed": "2026-12-27T05:23:43Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1643,
+"stars": 2667,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -22209,17 +22500,17 @@
 "php tests/test_agentkit_integration.php",
 "node mcp/test_mcp.mjs"
 ],
-"description": "31 Verifiable Public Data, KYB & AI Utility APIs (OFAC, LEI, SEC EDGAR, Web-to-Markdown, CNPJ, DNS/SSL) via HTTP x402 v2 (Base/Polygon/Arbitrum/Solana), 33-tool MCP Server & RapidAPI USD.",
+"description": "36 Zero-PII Public Data, KYB and Web3 Security APIs (x402-guard, Token Safety, OFAC, LEI, SEC EDGAR, CNPJ/CGU) via HTTP x402 v2, 38-tool MCP v2.3.2, $5 Stripe Pass and Pix.",
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797741867.053661,
+"fetched": 1798349350.0745509,
 "full": "oliveiratc/Grid402",
 "homepage": "https://grid402.online",
 "language": "PHP",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-19T20:46:42Z",
+"pushed": "2026-12-27T01:56:10Z",
 "stack": [
 "Node.js",
 "Docker",
@@ -22981,7 +23272,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741866.9624176,
+"fetched": 1798349349.8799026,
 "full": "openai/mcpfs",
 "homepage": "",
 "language": "Rust",
@@ -22991,7 +23282,7 @@
 "stack": [
 "Rust"
 ],
-"stars": 4116,
+"stars": 4273,
 "topics": [],
 "url": "https://github.com/openai/mcpfs"
 },
@@ -24835,15 +25126,15 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx @promptaudit/mcp@0.2.2 scan notes.txt",
-"git diff --no-ext-diff | npx @promptaudit/mcp@0.2.2 scan",
-"claude mcp add --transport stdio --scope project promptaudit -- npx -y @promptaudit/mcp@0.2.2",
-"npx @promptaudit/mcp@0.2.2 init",
-"npx @promptaudit/mcp@0.2.2 init --client cursor --write",
-"npx @promptaudit/mcp@0.2.2 mask notes.txt",
-"npx @promptaudit/mcp@0.2.2 init --client cursor",
-"npx @promptaudit/mcp@0.2.2 init --client claude",
-"npx @promptaudit/mcp@0.2.2 init --client claude --write",
+"npx @promptaudit/mcp@0.2.4 scan notes.txt",
+"git diff --no-ext-diff | npx @promptaudit/mcp@0.2.4 scan",
+"claude mcp add --transport stdio --scope project promptaudit -- npx -y @promptaudit/mcp@0.2.4",
+"npx @promptaudit/mcp@0.2.4 init",
+"npx @promptaudit/mcp@0.2.4 init --client cursor --write",
+"npx @promptaudit/mcp@0.2.4 mask notes.txt",
+"npx @promptaudit/mcp@0.2.4 init --client cursor",
+"npx @promptaudit/mcp@0.2.4 init --client claude",
+"npx @promptaudit/mcp@0.2.4 init --client claude --write",
 "claude mcp get promptaudit"
 ],
 "description": "PromptAudit MCP Server — Local PII and secret masking for AI agent workflows, Cursor and Claude Desktop. MIT CLI and stdio MCP server; reversible, zero runtime dependencies, no network calls.",
@@ -24852,13 +25143,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741867.0589056,
+"fetched": 1798349350.0510473,
 "full": "PromptAudit-SaaS/mcp",
 "homepage": "https://promptaudit.ch/shield",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-15T02:38:18Z",
+"pushed": "2026-12-27T02:15:58Z",
 "stack": [
 "Node.js"
 ],
@@ -26321,7 +26612,7 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1797741865.6458924,
+"fetched": 1798349350.4480622,
 "full": "RomanBashmakov/book2lessons",
 "homepage": "",
 "language": "Python",
@@ -27026,7 +27317,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741865.0712185,
+"fetched": 1798349351.0052042,
 "full": "scrossen/agent-crystals",
 "homepage": "",
 "language": "JavaScript",
@@ -27734,38 +28025,75 @@
 ],
 "url": "https://github.com/SinaMohammadi/mcp-probe"
 },
+"sinastxs/apify-b2b-ai-blueprints": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export APIFY_TOKEN=\"apify_api_xxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+"export APIFY_TOKEN=\"apify_api_xxx\"",
+"node examples/typescript/kyb-and-geo.ts kyb",
+"node examples/typescript/kyb-and-geo.ts geo",
+"node examples/typescript/kyb-and-geo.ts all",
+"python examples/python/run_actors.py kyb",
+"python examples/python/run_actors.py medtech",
+"python examples/python/run_actors.py all",
+"bash examples/curl/examples.sh kyb",
+"bash examples/curl/examples.sh geo"
+],
+"description": "Production blueprints, GitHub Actions, n8n workflows, Clay/Make.com templates, and Claude/Cursor MCP configs for EU KYB, MCP security monitoring, GEO/AI-readiness auditing, EU EPREL compliance, and MedTech recall tracking.",
+"env": [
+"APIFY_TOKEN",
+"GITHUB_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798349350.839395,
+"full": "sinastxs/apify-b2b-ai-blueprints",
+"homepage": "",
+"language": "PowerShell",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T23:21:10Z",
+"stack": [
+"PowerShell"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/sinastxs/apify-b2b-ai-blueprints"
+},
 "skalaskalolaz/llama-runner": {
 "archived": false,
 "branch": "master",
 "commands": [
 "curl -fsSL https://raw.githubusercontent.com/SkalaSkalolaz/llama-runner/master/install.sh | sh",
-"curl -fsSL .../install.sh | sh -s -- --version v1.11.5 --with-agents --with-default-model",
+"curl -fsSL .../install.sh | sh -s -- --version v1.15.0 --with-agents --with-default-model",
 "go build -o llama-runner ./cmd/llama-runner",
-"./llama-runner                  # llama-server + Claude Code (default)",
+"./llama-runner                  # llama-server + OpenCode (default agent)",
+"./llama-runner -claude          # llama-server + Claude Code",
 "./llama-runner -server          # llama-server only",
 "./llama-runner -webui-mcp-proxy # + search MCP server",
 "./llama-runner \\",
 "./llama-runner",
-"./llama-runner -switch-tool",
-"./llama-runner -download ~/GGUF/https://huggingface.co/org/repo/resolve/main/model.gguf"
+"./llama-runner -switch-tool"
 ],
 "description": "Program to run Claude Code with a single command using llama-server",
 "env": [
 "ANTHROPIC_API_KEY",
 "ANTHROPIC_BASE_URL",
+"API_KEY",
 "HF_TOKEN",
 "OPENAI_API_KEY",
 "ORCAROUTER_API_KEY"
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741867.9954474,
+"fetched": 1798349350.4204216,
 "full": "SkalaSkalolaz/llama-runner",
 "homepage": "",
 "language": "Go",
 "license": "BSD-3-Clause",
 "ok": true,
-"pushed": "2026-12-09T15:25:06Z",
+"pushed": "2026-12-26T17:32:31Z",
 "stack": [
 "Go"
 ],
@@ -28727,6 +29055,38 @@
 "topics": [],
 "url": "https://github.com/Strive-Task/n8n-nodes-kanbano"
 },
+"stunlist1/clauseguard": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -s -X POST https://clauseguard.stunlist.com/api/audit \\",
+"curl -s -X POST https://clauseguard.stunlist.com/api/url-audit \\"
+],
+"description": "Zero-retention contract, MSA, NDA, SOW, and SaaS ToS risk and redline engine for AI agents (MCP, A2A, x402).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798349348.9814022,
+"full": "stunlist1/clauseguard",
+"homepage": "https://clauseguard.stunlist.com",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-27T04:11:10Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"a2a",
+"ai-agents",
+"contracts",
+"legal",
+"mcp",
+"x402"
+],
+"url": "https://github.com/stunlist1/clauseguard"
+},
 "stunlist1/safefetch": {
 "archived": false,
 "branch": "main",
@@ -29360,25 +29720,34 @@
 "ollama pull llama4:scout   # Meta Llama 4 Scout — multimodal MoE",
 "ollama pull deepseek-r1    # DeepSeek R1 — deep reasoning model",
 "export OLLAMA_ORIGINS=\"*\" && ollama serve",
-"npm install",
-"npm run build"
+"claude mcp add synthux -- npx -y synthux-mcp",
+"npm install"
 ],
-"description": "Open-source AI-powered UX testing Chrome extension. Uses local Ollama + Gemma to evaluate interfaces with Nielsen's heuristics and synthetic user personas.",
+"description": "Open-source AI UX, WCAG 2.2 AA & Agent Experience (AX) audit Chrome extension + 17-tool MCP Server (synthux-mcp) with WebMCP, Agent Vision X-Ray, Local Ollama, Apple Intelligence & BYOK.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741867.7362661,
+"fetched": 1798349350.508843,
 "full": "synthuxapp/synthux",
-"homepage": "",
+"homepage": "https://synthux.app",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-07T03:07:24Z",
+"pushed": "2026-12-21T03:07:24Z",
 "stack": [
 "Node.js"
 ],
 "stars": 3,
-"topics": [],
+"topics": [
+"accessibility",
+"agent-experience",
+"ax-audit",
+"browser-agents",
+"chrome-extension",
+"mcp-server",
+"model-context-protocol",
+"ollama"
+],
 "url": "https://github.com/synthuxapp/synthux"
 },
 "ta0p1/resolvelab": {
@@ -30851,6 +31220,37 @@
 ],
 "url": "https://github.com/tw93/Mole"
 },
+"twkdevin/agent-skill-eval-sample": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 score.py eval_cases.jsonl demo_outputs.jsonl      # expect TOTAL 20/20 = 100%",
+"python3 score.py eval_cases.jsonl failing_outputs.jsonl   # expect TOTAL 0/20 = 0%"
+],
+"description": "Free 20-case regression sample for checking AI agent outputs. By Everyday Reset Studio — a small team, with assistant help. Disclosure: AI-assisted in production.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798349351.5830004,
+"full": "twkdevin/agent-skill-eval-sample",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2026-12-22T12:50:29Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agent-skills",
+"ai-agents",
+"developer-tools",
+"evaluation",
+"llm-testing"
+],
+"url": "https://github.com/twkdevin/agent-skill-eval-sample"
+},
 "tym83/agent-proof": {
 "archived": false,
 "branch": "main",
@@ -31456,7 +31856,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741865.1331515,
+"fetched": 1798349349.4140737,
 "full": "VIKRAM-1318/mcp-server-security-scanner",
 "homepage": "",
 "language": null,
@@ -32351,7 +32751,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741865.5723772,
+"fetched": 1798349351.427155,
 "full": "wayfarer6/RPA-SANDBOX-for-AI-Agent",
 "homepage": "",
 "language": "Python",
