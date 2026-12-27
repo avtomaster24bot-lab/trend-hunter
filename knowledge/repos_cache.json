@@ -2344,13 +2344,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797767940.5175648,
+"fetched": 1798376579.8794494,
 "full": "alkeke45-cpu/lens-extract-x402",
 "homepage": "https://lens-extract-x402.alkeke45.workers.dev",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T09:27:40Z",
+"pushed": "2026-12-27T08:48:11Z",
 "stack": [
 "Node.js"
 ],
@@ -3612,13 +3612,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797767939.896776,
+"fetched": 1798376579.5875378,
 "full": "asdat/rattle-agent-runtime",
 "homepage": "",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-20T11:14:43Z",
+"pushed": "2026-12-24T16:40:55Z",
 "stack": [
 "Python",
 "Docker"
@@ -4046,7 +4046,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797770391.7331843,
+"fetched": 1798376579.118512,
 "full": "badvision/obsidian-rag",
 "homepage": "",
 "language": "TypeScript",
@@ -5951,13 +5951,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797770391.7084541,
+"fetched": 1798376579.7412653,
 "full": "champzzang77/ai-pricing-network",
 "homepage": "",
 "language": "HTML",
 "license": null,
 "ok": true,
-"pushed": "2026-12-20T12:03:12Z",
+"pushed": "2026-12-27T07:23:56Z",
 "stack": [],
 "stars": 0,
 "topics": [],
@@ -9308,7 +9308,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797767940.7495167,
+"fetched": 1798376579.703937,
 "full": "dontmessdesign-hue/passgeo-mcp",
 "homepage": "https://getpassgeo.com",
 "language": "JavaScript",
@@ -18444,6 +18444,35 @@
 ],
 "url": "https://github.com/maebahesioru/musetter"
 },
+"maffiay/us-cpsc-fda-recall-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Live US CPSC & FDA Product Recall MCP Server + Free n8n Templates for Amazon FBA Sellers, 3PLs & AI Compliance Agents.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798376579.5983803,
+"full": "Maffiay/us-cpsc-fda-recall-mcp",
+"homepage": "https://apify.com/recallradar-hq/recall-radar-us-gov-monitor",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-27T03:42:25Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"amazon-fba",
+"apify",
+"compliance",
+"cpsc",
+"fda",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/Maffiay/us-cpsc-fda-recall-mcp"
+},
 "magna56/ai_daily_run": {
 "fetched": 1796594294.4672282,
 "ok": false
@@ -19076,7 +19105,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797767939.952894,
+"fetched": 1798376579.5732083,
 "full": "mert138/win-agent-mcp",
 "homepage": "",
 "language": "Python",
@@ -22013,13 +22042,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797767939.9031506,
+"fetched": 1798376579.378301,
 "full": "nisarg1212/StackX",
 "homepage": "https://stackxapp.com/cli",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-16T09:01:15Z",
+"pushed": "2026-12-24T13:53:27Z",
 "stack": [
 "Node.js"
 ],
@@ -22199,13 +22228,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797767940.6998656,
+"fetched": 1798376579.1383796,
 "full": "Noveum/api-market-mcp-server",
 "homepage": "https://api.market",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T06:14:38Z",
+"pushed": "2026-12-22T19:32:27Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -23863,6 +23892,26 @@
 ],
 "url": "https://github.com/oraios/serena"
 },
+"oreldm/llm-review-benchmarks-dataset": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Open CC-BY-4.0 benchmark dataset of 47 AI workflow, LLM agent, writing, voice & video SaaS platforms from LLM-Review.com",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798376580.1608012,
+"full": "Oreldm/llm-review-benchmarks-dataset",
+"homepage": "https://llm-review.com/",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-27T10:11:09Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Oreldm/llm-review-benchmarks-dataset"
+},
 "oskerine/mcp-doctor": {
 "archived": false,
 "branch": "main",
@@ -25410,6 +25459,38 @@
 "mcp-server"
 ],
 "url": "https://github.com/QA-army/mcp"
+},
+"qa-gary-parker/poc-playwright-mcp-find-vs-snapshot": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npx playwright install chrome   # if Chrome is not installed",
+"npm run experiment              # about 30 seconds, writes results/",
+"npm run report                  # tables only, from results/calls.json"
+],
+"description": "Playwright MCP browser_find vs a full snapshot: tokens on 10 page types",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798376579.0978222,
+"full": "qa-gary-parker/poc-playwright-mcp-find-vs-snapshot",
+"homepage": "https://garyparker.dev/blog/playwright-mcp-find-vs-full-snapshot",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-27T11:58:50Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai",
+"mcp",
+"playwright",
+"testing"
+],
+"url": "https://github.com/qa-gary-parker/poc-playwright-mcp-find-vs-snapshot"
 },
 "qdrant/qdrant": {
 "archived": false,
@@ -30882,6 +30963,40 @@
 ],
 "url": "https://github.com/Timothymycompc/solana-pulse-ai-agent-gateway"
 },
+"timurzj/kicad-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+".\\setup-windows-opencode.ps1 -Verify -SkipInstall -SkipBuild",
+".\\setup-windows-opencode.ps1 -Apply -Scope project -KiCadRoot \"D:\\Apps\\KiCad\\10.0\"",
+".\\setup-windows-opencode.ps1 -Apply -Scope project -SkipInstall -SkipBuild",
+"Export the board to Specctra DSN format.",
+"npm install",
+"pip3 install -r requirements.txt",
+"npm run build",
+"npm run dev",
+"npm run test:ts",
+"npm run test:py"
+],
+"description": "KiCAD MCP based on FastMCP",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798376579.1226275,
+"full": "TimurZJ/KiCAD-MCP",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T20:31:50Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/TimurZJ/KiCAD-MCP"
+},
 "titanguard132/webshare-mcp-ai-agent-starter": {
 "archived": false,
 "branch": "main",
@@ -32985,7 +33100,7 @@
 "url": "https://github.com/web-dev-mehedi/ai-prd-template"
 },
 "webinstudio-plugins/webin-agent-rules-guard": {
-"fetched": 1797767939.4433136,
+"fetched": 1798376579.2614617,
 "ok": false
 },
 "webmachinelearning/webmcp": {
@@ -34737,6 +34852,49 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/zambodotdev/langchain-zambo"
+},
+"zcl97630815-cpu/woofapi-openai-compatible-starter": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m venv .venv",
+"pip install -r requirements.txt",
+"export WOOFAPI_API_KEY=\"your-capped-sub-key\"",
+"export WOOFAPI_MODEL=\"your-model-name\"",
+"python python/chat.py",
+"npm install",
+"npm run chat",
+"python tools/workflow_cost.py --total-cost 18 --successful 82 --attempted 100 --retries 34"
+],
+"description": "OpenAI-compatible multi-model starter kit: ready-to-import n8n 429/503 failover workflow, Cursor/Cline/Roo Code 60s guides, capped-key security checklist & workflow cost calculator.",
+"env": [
+"WOOFAPI_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798376579.1156054,
+"full": "zcl97630815-cpu/woofapi-openai-compatible-starter",
+"homepage": "https://woofapi.com",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T11:06:19Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agent",
+"ai-agents",
+"api-cost",
+"claude-code",
+"cline",
+"cursor",
+"dify",
+"gemini-api"
+],
+"url": "https://github.com/zcl97630815-cpu/woofapi-openai-compatible-starter"
 },
 "zeekk0/openamika": {
 "archived": false,
