@@ -146,7 +146,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797791922.7591603,
+"fetched": 1798409099.3029351,
 "full": "12errh/antigravity-proxy",
 "homepage": "",
 "language": "TypeScript",
@@ -156,7 +156,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 50,
+"stars": 51,
 "topics": [
 "12errh",
 "antigravity",
@@ -287,7 +287,7 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797802016.3623233,
+"fetched": 1798409099.9278965,
 "full": "2scraper/flippa-scraper",
 "homepage": "https://2scraper.com/scrapers/flippa-scraper/",
 "language": "Python",
@@ -1896,7 +1896,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797802017.006395,
+"fetched": 1798409101.0033784,
 "full": "Alan-333333/n8n-b2b-lead-enrichment-template",
 "homepage": "",
 "language": null,
@@ -2655,7 +2655,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797802016.8813818,
+"fetched": 1798409099.714242,
 "full": "AndreyKholomeev/apify-jobs-and-willhaben-scrapers",
 "homepage": "https://apify.com/ak_scrapers",
 "language": "Python",
@@ -3935,7 +3935,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797802017.4264772,
+"fetched": 1798409100.5491085,
 "full": "AzureSkyProject/tlproject-intel-mcp",
 "homepage": "https://tlprojectlab.xyz/tools/",
 "language": "JavaScript",
@@ -5290,13 +5290,13 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797786820.8304229,
+"fetched": 1798409100.3651526,
 "full": "ByKite/datatoll-mcp",
 "homepage": "https://datatoll.app/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-05T23:47:05Z",
+"pushed": "2026-12-21T16:52:09Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -11620,7 +11620,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797802017.03104,
+"fetched": 1798409100.7500713,
 "full": "furkanorbeyi/mcp-n8n-remoteok-dev-jobs-feed",
 "homepage": "https://apify.com/furkan_orbeyi/remoteok-dev-jobs-feed",
 "language": null,
@@ -13321,6 +13321,44 @@
 ],
 "url": "https://github.com/heyvaldemar/aws-eks-reference-platform"
 },
+"heyvaldemar/kubernetes-air-gapped-ai-agent": {
+"archived": false,
+"branch": "main",
+"commands": [
+"make up                      # cluster, registry inside, signed model, boundary closed, everything installed from inside",
+"make test                    # prove the boundary and the model's way in",
+"make evals                   # run the agent through the evals and judge the run",
+"make check                   # the static checks and their planted violations",
+"make down                    # delete the cluster and undo the boundary on this host"
+],
+"description": "An AI agent in a Kubernetes cluster with no route to the internet. Six open models meet planted instructions every day; signed weights, tools only through MCP, signed evidence for eight NIST SP 800-53 controls. Daily on kind, weekly on AWS, Google Cloud and Azure. A reference, not production.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798409100.4705682,
+"full": "heyvaldemar/kubernetes-air-gapped-ai-agent",
+"homepage": "https://heyvaldemar.com/reference/ai-agent-regulated-environment/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-27T15:41:07Z",
+"stack": [
+"Make",
+"Python"
+],
+"stars": 2,
+"topics": [
+"agentgateway",
+"ai-agents",
+"ai-bom",
+"air-gapped",
+"cyclonedx",
+"gateway-api",
+"kind",
+"kubernetes"
+],
+"url": "https://github.com/heyvaldemar/kubernetes-air-gapped-ai-agent"
+},
 "hiapiai/hiapi-mcp": {
 "archived": false,
 "branch": "main",
@@ -14746,6 +14784,33 @@
 ],
 "url": "https://github.com/iuhh-sull/Relay-Workers"
 },
+"ivan-eremenko/cursor-llm-wiki-qmd": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g @tobilu/qmd",
+"cp .qmd/index.example.yml .qmd/index.yml",
+"cp .cursor/mcp.example.json .cursor/mcp.json",
+"python3 scripts/validate-wiki.py --vault example-vault"
+],
+"description": "Cursor skills, CLI wrappers, and a sample vault for a local LLM Wiki on QMD.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798409100.1906269,
+"full": "Ivan-Eremenko/cursor-llm-wiki-qmd",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-27T18:31:46Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Ivan-Eremenko/cursor-llm-wiki-qmd"
+},
 "ivan-vainberg/claude-schleuse": {
 "archived": false,
 "branch": "main",
@@ -15430,32 +15495,32 @@
 "branch": "main",
 "commands": [
 "npm install -g --ignore-scripts weixin-bridge-mcp",
-"npm install --ignore-scripts 'weixin-bridge-mcp@0.2.21'"
+"npm install --ignore-scripts 'weixin-bridge-mcp@0.3.4'"
 ],
-"description": "微信桥 · 在微信里继续电脑上的 AI 对话、收发文件、让多个助手协作。Resume Codex and Cursor chats in WeChat, exchange files and coordinate AI assistants via MCP.",
+"description": "微信桥 · 开源微信 MCP：在手机微信里续聊电脑上的 Codex、Cursor 等 AI，收发文件、多人多助手协作。Open-source WeChat MCP / Weixin Bridge: resume desktop AI chats (Codex, Cursor), exchange files and collaborate from your phone.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797786820.7624278,
+"fetched": 1798409099.332638,
 "full": "joinwell52-AI/weixin-bridge",
 "homepage": "https://joinwell52-ai.github.io/weixin-bridge/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T15:43:31Z",
+"pushed": "2026-12-27T16:29:16Z",
 "stack": [
 "Node.js"
 ],
-"stars": 3,
+"stars": 8,
 "topics": [
 "ai-agents",
+"ai-assistants",
+"ai-coding",
+"antigravity",
 "codeflowmu",
 "codex",
 "cursor",
-"mcp",
-"mcp-server",
-"multi-agent",
-"wechat"
+"file-sharing"
 ],
 "url": "https://github.com/joinwell52-AI/weixin-bridge"
 },
@@ -16255,13 +16320,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797802016.1702945,
+"fetched": 1798409100.874529,
 "full": "keptlive/vin-mcp",
 "homepage": "https://mcp.vin",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T14:08:35Z",
+"pushed": "2026-12-22T20:20:48Z",
 "stack": [
 "Node.js"
 ],
@@ -17024,13 +17089,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797802017.653155,
+"fetched": 1798409099.377822,
 "full": "KRONVEX/kronvex-cli",
 "homepage": "https://kronvex.org/cli",
 "language": "JavaScript",
-"license": "NOASSERTION",
+"license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-27T22:02:53Z",
+"pushed": "2026-12-27T15:46:27Z",
 "stack": [
 "Node.js"
 ],
@@ -20671,7 +20736,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797802016.900158,
+"fetched": 1798409099.8602617,
 "full": "mohamedaminehamdi/agents-wrapped",
 "homepage": "",
 "language": "HTML",
@@ -26896,7 +26961,7 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1797802016.178839,
+"fetched": 1798409100.327206,
 "full": "rodman682262/b2b-web-intel-mcp-n8n-templates",
 "homepage": "",
 "language": "Python",
@@ -26955,6 +27020,49 @@
 "github-copilot"
 ],
 "url": "https://github.com/rodri-oliveira-dev/agentic-engineering-skills"
+},
+"rohitg00/ai-engineering-from-scratch": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 phases/00-setup-and-tooling/01-dev-environment/code/verify.py --route beginner",
+"python3 phases/01-math-foundations/01-linear-algebra-intuition/code/vectors.py",
+"npx skills add rohitg00/ai-engineering-from-scratch",
+"python3 scripts/project_test.py retrieval-evaluation-lab \\",
+"python3 scripts/project_test.py agent-trace-debugger \\",
+"python3 scripts/project_test.py tool-call-firewall \\",
+"node --version",
+"npx --version",
+"python3 --version",
+"python3 scripts/install_skills.py <target>                                 # every skill, default --layout skills (nested)"
+],
+"description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798409099.823704,
+"full": "rohitg00/ai-engineering-from-scratch",
+"homepage": "https://aiengineeringfromscratch.com",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T14:36:32Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 84397,
+"topics": [
+"agent-swarm",
+"agents",
+"ai",
+"ai-agents",
+"ai-engineering",
+"computer-vision",
+"course",
+"deep-learning"
+],
+"url": "https://github.com/rohitg00/ai-engineering-from-scratch"
 },
 "romanbashmakov/book2lessons": {
 "archived": false,
@@ -27373,6 +27481,44 @@
 "nodejs"
 ],
 "url": "https://github.com/Sam-CodesAI/SutraDB"
+},
+"sameralnemary/agenttrustgate": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -i \"https://agent-safe-reader.agenttrustgate.workers.dev/read?url=https://example.org\"",
+"npm install agent-trust-gate-sdk",
+"pip install agent-trust-gate",
+"pip install \"agent-trust-gate[all]\"",
+"npx agent-trust-gate-mcp"
+],
+"description": "HTTP 402 Payment & On-Chain Reputation Protocol for AI Agents on Base (ERC-8004, x402, MCP Server, Node.js & Python SDKs).",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798409100.8841274,
+"full": "SamerAlnemary/AgentTrustGate",
+"homepage": "https://sameralnemary.github.io/AgentTrustGate/",
+"language": "Solidity",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-25T23:17:21Z",
+"stack": [
+"Node.js",
+"Solidity"
+],
+"stars": 1,
+"topics": [
+"ai-agent-payments",
+"ai-agents",
+"base",
+"base-mainnet",
+"erc-8004",
+"http-402",
+"kya",
+"mcp-server"
+],
+"url": "https://github.com/SamerAlnemary/AgentTrustGate"
 },
 "sammii-hk/create-mcp-server": {
 "archived": false,
@@ -29968,13 +30114,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797802016.2001984,
+"fetched": 1798409101.0957994,
 "full": "swayam5342/plugit",
 "homepage": "https://plugit.swayam.li/",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-17T02:24:27Z",
+"pushed": "2026-12-24T09:13:56Z",
 "stack": [
 "Go"
 ],
@@ -31479,7 +31625,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797802016.7830174,
+"fetched": 1798409099.8733664,
 "full": "Tthanh2k6/mcp-diet",
 "homepage": "https://lightwren.com/projects/mcp-diet/",
 "language": "JavaScript",
@@ -31717,8 +31863,8 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"gh release download v0.5.0 --repo tym83/agent-proof --pattern 'agent-proof_0.5.0_darwin_arm64'",
-"gh attestation verify agent-proof_0.5.0_darwin_arm64 --repo tym83/agent-proof",
+"gh release download v0.6.0 --repo tym83/agent-proof --pattern 'agent-proof_0.6.0_darwin_arm64'",
+"gh attestation verify agent-proof_0.6.0_darwin_arm64 --repo tym83/agent-proof",
 "claude plugin marketplace add tym83/agent-proof",
 "claude plugin install agent-proof@agent-proof"
 ],
@@ -31726,13 +31872,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797802018.0657806,
+"fetched": 1798409099.3452833,
 "full": "tym83/agent-proof",
 "homepage": "",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-17T21:09:01Z",
+"pushed": "2026-12-24T20:31:05Z",
 "stack": [
 "Go",
 "Make"
@@ -32267,7 +32413,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797802016.9383218,
+"fetched": 1798409100.0053031,
 "full": "vijay-ps/OfficePilot-MCP",
 "homepage": "https://office-pilot-mcp-site.vercel.app",
 "language": "Python",
@@ -32897,13 +33043,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797802018.0548503,
+"fetched": 1798409100.384839,
 "full": "wangdada8208/finhot-mcp",
 "homepage": "https://finhot.wangdada8208.xyz/en",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T14:49:33Z",
+"pushed": "2026-12-27T14:54:05Z",
 "stack": [
 "Node.js"
 ],
@@ -34496,6 +34642,35 @@
 "topics": [],
 "url": "https://github.com/yandex-cloud/k8s-csi-s3"
 },
+"yannabadie/agentrules-mcp-guard": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install --global --allow-remote=root https://github.com/yannabadie/agentrules-mcp-guard/releases/download/v1.0.1/agentrules-mcp-guard-1.0.1.tgz",
+"export AGENTRULES_LICENSE_KEY=\"AGMG1....\"               # Pro / Team",
+"npm install",
+"npm run typecheck",
+"npm test",
+"npm run package"
+],
+"description": "Local-only security linter & quick-fixes for MCP configs (mcp.json) and AI agent rules (AGENTS.md, CLAUDE.md, .cursorrules, .mdc)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798409099.3064241,
+"full": "yannabadie/agentrules-mcp-guard",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-27T21:39:03Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/yannabadie/agentrules-mcp-guard"
+},
 "yaogengzhu/manye-storyboard-kit": {
 "archived": false,
 "branch": "main",
@@ -34920,24 +35095,23 @@
 "yun87457-web/google-ads-transparency-mcp": {
 "archived": false,
 "branch": "main",
-"commands": [
-"curl -sG \"https://google-ads-transparency-creative-spy.p.rapidapi.com/search\" \\",
-"npx -y adpulse-google-ads-transparency-mcp"
-],
+"commands": [],
 "description": "Browserless Go MCP server for Google Ads Transparency creatives, YouTube video metadata, HTML5 clickTag URLs, and EU DSA reach.",
 "env": [
-"APIFY_TOKEN",
-"RAPIDAPI_KEY"
+"APIFY_TOKEN"
 ],
 "envfile": "",
-"fallback": [],
-"fetched": 1797802016.3367577,
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798409099.3583515,
 "full": "yun87457-web/google-ads-transparency-mcp",
 "homepage": "https://yun87457-web.github.io/google-ads-transparency-mcp/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T15:04:40Z",
+"pushed": "2026-12-27T21:02:28Z",
 "stack": [
 "Node.js"
 ],
