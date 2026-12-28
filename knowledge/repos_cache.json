@@ -2006,12 +2006,12 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx -y @aimarket/warden@0.43.5 scan",
+"npx -y @aimarket/warden@0.45.0 scan",
 "npx -y @aimarket/warden            # bin: warden-mcp",
 "npm run build && node dist/mcp-server.js",
-"npx -y @aimarket/warden@0.43.5 scan --project --lock warden.lock.json --update-lock   # write it, after reading the definitions",
+"npx -y @aimarket/warden@0.45.0 scan --project --lock warden.lock.json --update-lock   # write it, after reading the definitions",
 "git add warden.lock.json",
-"npx -y @aimarket/warden@0.43.5 scan --project --lock warden.lock.json                 # exit 1: a server is new, starts differently or lists other tools",
+"npx -y @aimarket/warden@0.45.0 scan --project --lock warden.lock.json                 # exit 1: a server is new, starts differently or lists other tools",
 "npm install @aimarket/warden",
 "npm install && npm run build && npm test"
 ],
@@ -2019,13 +2019,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797830127.4159656,
+"fetched": 1798437813.0798256,
 "full": "alexar76/warden",
 "homepage": "https://warden.modelmarket.dev",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T18:17:53Z",
+"pushed": "2026-12-27T09:18:44Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -3326,7 +3326,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797810154.441697,
+"fetched": 1798437813.1006997,
 "full": "arminamrol/learnloop",
 "homepage": "",
 "language": "Python",
@@ -3336,7 +3336,7 @@
 "stack": [
 "Python"
 ],
-"stars": 0,
+"stars": 5,
 "topics": [
 "agent-skills",
 "claude-code",
@@ -3346,6 +3346,43 @@
 "tutor"
 ],
 "url": "https://github.com/arminamrol/learnloop"
+},
+"arphyiii-hub/agent-web-toolkit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm test"
+],
+"description": "Zero-dependency MCP server & JS/Python SDKs giving AI agents 7 pure-HTTP web tools: CleanWeb, TableSnap, SEC EDGAR XBRL, SiteIntel, DepGuard CVE & DomainTrust DNS/DMARC/RDAP.",
+"env": [
+"APIFY_TOKEN",
+"RAPIDAPI_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798437812.9550111,
+"full": "arphyiii-hub/agent-web-toolkit",
+"homepage": "https://api-hub.arphyiii.homes/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-28T05:22:31Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"cloudflare-workers",
+"cve",
+"dmarc",
+"mcp",
+"mcp-server",
+"model-context-protocol"
+],
+"url": "https://github.com/arphyiii-hub/agent-web-toolkit"
 },
 "arpit2222/switchborad": {
 "archived": false,
@@ -9124,6 +9161,39 @@
 ],
 "url": "https://github.com/DIYgod/pinky"
 },
+"dkaraush/tinyasr": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cargo build --release --features c-api"
+],
+"description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798437813.7147079,
+"full": "dkaraush/tinyasr",
+"homepage": "https://dkaraush.github.io/tinyasr/web/",
+"language": "HTML",
+"license": "GPL-3.0",
+"ok": true,
+"pushed": "2026-12-23T10:43:28Z",
+"stack": [
+"Rust"
+],
+"stars": 1557,
+"topics": [
+"english",
+"farsi",
+"italian",
+"khmer",
+"model",
+"persian",
+"portuguese",
+"rust"
+],
+"url": "https://github.com/dkaraush/tinyasr"
+},
 "dmitry-fedotov-dev/kontakt": {
 "archived": false,
 "branch": "main",
@@ -9652,15 +9722,21 @@
 "description": "One flaw class, three agent frameworks: server-level MCP trust fail-open. Vendor-confirmed, fix merged, CI-verified anchors.",
 "env": [],
 "envfile": "",
-"fallback": [],
-"fetched": 1797830127.4430423,
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1798437813.7704234,
 "full": "DSHCorrectover/mcp-trust-failopen",
 "homepage": "",
-"language": null,
+"language": "Python",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-21T04:52:24Z",
-"stack": [],
+"pushed": "2026-12-22T14:36:48Z",
+"stack": [
+"Python"
+],
 "stars": 0,
 "topics": [],
 "url": "https://github.com/DSHCorrectover/mcp-trust-failopen"
@@ -10468,6 +10544,39 @@
 "topics": [],
 "url": "https://github.com/eventually-consistent-code-org/cairn2"
 },
+"evertonresende/agente-concierge": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd falso && npm ci && npx wrangler dev --port 8795",
+"curl -s http://127.0.0.1:8787/chat -H 'content-type: application/json' \\"
+],
+"description": "Framework-free stateful AI agent on Cloudflare Workers + DO SQLite: $0.0026/conversation, Prompt Caching, zero-args commit tool, 99.4%/91.7% evals & 1,702 Vitest tests.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798437813.3199666,
+"full": "evertonresende/agente-concierge",
+"homepage": "https://evertonresende.com/en/blog/stateful-agents-in-production",
+"language": "TypeScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-16T13:23:44Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"cloudflare-workers",
+"durable-objects",
+"llm-evals",
+"prompt-caching",
+"stateful-agents",
+"typescript"
+],
+"url": "https://github.com/evertonresende/agente-concierge"
+},
 "evgenyigumnov/freehand-subagents": {
 "archived": false,
 "branch": "main",
@@ -11143,7 +11252,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797830128.053711,
+"fetched": 1798437813.7059293,
 "full": "forgekit-mcp/mcp-servers",
 "homepage": "",
 "language": null,
@@ -28955,7 +29064,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797830127.437422,
+"fetched": 1798437813.3891883,
 "full": "spikeyjr/agent-autopilot-kit",
 "homepage": "",
 "language": "Shell",
@@ -29871,7 +29980,7 @@
 "npm run verify:sources # live arXiv API title match + HTTP/DOI Handle verification across all canonical sources",
 "npm start            # serves workbench UI, REST API, Scalar docs, and /mcp at http://127.0.0.1:4174",
 "npm run build:worker   # builds corpus + Cloudflare Vite edge bundle",
-"npm run deploy:pages   # deploys UI, REST API, Scalar /docs/, and /mcp to pretrain-index.pages.dev",
+"npm run deploy:pages   # deploys UI, REST API, Scalar /docs/, and /mcp to pretrainindex.org",
 "npm run cli -- search \"logit explosion\" --scale frontier",
 "npm run cli -- search \"rectified flow\" --modality robotics-action",
 "npm run cli -- diagnose loss-spike"
@@ -29880,17 +29989,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797830128.1132243,
+"fetched": 1798437813.0715966,
 "full": "Sudhendra/pretrain-index",
-"homepage": "https://pretrain-index.pages.dev",
+"homepage": "https://pretrainindex.org",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-21T04:45:11Z",
+"pushed": "2026-12-27T22:32:51Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1145,
+"stars": 1825,
 "topics": [
 "ai-agents",
 "cloudflare-pages",
