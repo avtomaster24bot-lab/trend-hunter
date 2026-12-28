@@ -228,6 +228,41 @@
 ],
 "url": "https://github.com/16bitSega/scraplibra-mcp"
 },
+"1jehuang/jcode": {
+"archived": false,
+"branch": "master",
+"commands": [
+"curl -fsSL https://jcode.sh/install | bash",
+"irm https://jcode.sh/install.ps1 | iex",
+"curl -fsSL https://jcode.sh/install | bash -s -- --prerelease"
+],
+"description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798485332.6339371,
+"full": "1jehuang/jcode",
+"homepage": "https://jcode.sh",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-28T03:26:44Z",
+"stack": [
+"Rust"
+],
+"stars": 24210,
+"topics": [
+"ai",
+"ai-agent",
+"ai-coding-agent",
+"claude",
+"cli",
+"coding-agent",
+"llm",
+"mcp"
+],
+"url": "https://github.com/1jehuang/jcode"
+},
 "21stware/bowel": {
 "archived": false,
 "branch": "main",
@@ -19419,6 +19454,10 @@
 ],
 "url": "https://github.com/maziyarpanahi/openmed"
 },
+"mcp/org.wardenprotocol": {
+"fetched": 1798485332.2192745,
+"ok": false
+},
 "mcpview/mcpview": {
 "archived": false,
 "branch": "main",
@@ -26477,6 +26516,31 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/quickstackmedia/ai-agent-vps-blueprints"
+},
+"quorumsealgroup/qsg-verify-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Read-only Model Context Protocol (MCP) server & stdio bridge for Quorum Seal Group catalog, SHA-256 verification, and FAR 2.101 eligibility",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798485332.5483162,
+"full": "quorumsealgroup/qsg-verify-mcp",
+"homepage": "https://mcp.qsgcyber.com/",
+"language": "JavaScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-28T18:09:25Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/quorumsealgroup/qsg-verify-mcp"
 },
 "qwenlm/qwen3-tts": {
 "archived": false,
