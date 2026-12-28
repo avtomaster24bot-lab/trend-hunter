@@ -1096,15 +1096,15 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797864965.0045402,
+"fetched": 1798474844.1362834,
 "full": "aeuphoraex/jinxai-nexus-mcp",
 "homepage": "https://aeuphoraex.github.io/jinxai-nexus-mcp/",
 "language": "HTML",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-21T07:18:54Z",
+"pushed": "2026-12-23T05:32:29Z",
 "stack": [],
-"stars": 0,
+"stars": 7,
 "topics": [
 "ai-host",
 "comfyui-alternative",
@@ -1157,6 +1157,52 @@
 "sglang"
 ],
 "url": "https://github.com/Aevonix/FlashAlign"
+},
+"affaan-m/ecc": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx ecc-universal@2.2.3 setup",
+"bash ./install.sh --target claude --modules hooks-runtime --enable-hooks",
+"npx ecc-universal@2.2.3 list-installed",
+"npx ecc-universal@2.2.3 doctor",
+"npx ecc-universal@2.2.3 repair",
+"npx ecc-universal@2.2.3 uninstall --dry-run",
+"npx ecc-universal@2.2.3 uninstall",
+"node scripts/ecc.js list-installed",
+"node scripts/ecc.js doctor",
+"node scripts/ecc.js repair"
+],
+"description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+"env": [
+"ANTHROPIC_BASE_URL",
+"ITO_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798474842.769811,
+"full": "affaan-m/ECC",
+"homepage": "https://ecc.tools",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-28T15:14:12Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 330842,
+"topics": [
+"ai-agents",
+"anthropic",
+"claude",
+"claude-code",
+"developer-tools",
+"llm",
+"mcp",
+"productivity"
+],
+"url": "https://github.com/affaan-m/ECC"
 },
 "ag-ui-protocol/ag-ui": {
 "archived": false,
@@ -2699,7 +2745,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797864964.9277906,
+"fetched": 1798474843.9986658,
 "full": "Animesh0764/toolshed",
 "homepage": "",
 "language": "TypeScript",
@@ -2789,17 +2835,17 @@
 "fallback": [
 "cargo build --release"
 ],
-"fetched": 1797868201.1371098,
+"fetched": 1798474843.4570596,
 "full": "anomalyco/hex",
 "homepage": "https://anoma.ly/hex",
 "language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-21T15:33:30Z",
+"pushed": "2026-12-28T16:14:41Z",
 "stack": [
 "Rust"
 ],
-"stars": 11361,
+"stars": 12272,
 "topics": [
 "dictation",
 "linux",
@@ -8064,6 +8110,29 @@
 ],
 "url": "https://github.com/danielwh2/sprite-stacking"
 },
+"dansasser/blender-agent": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -B tools/agent.py",
+"python -B tools/agent.py --init ../MyProject"
+],
+"description": "A portable AI agent for Blender video production: staging, rigging and expressions, animation, quality checks, clips, voices, sound design and mixing, under your direction.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798474843.9105372,
+"full": "dansasser/blender-agent",
+"homepage": "",
+"language": "HTML",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T13:15:34Z",
+"stack": [],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/dansasser/blender-agent"
+},
 "dansugc/reverse-engineer-marketing": {
 "archived": false,
 "branch": "main",
@@ -8780,6 +8849,7 @@
 "archived": false,
 "branch": "main",
 "commands": [
+"python3 scripts/build_openai_plugin_zip.py dist/openai",
 "docker build -t tickwire-mcp .",
 "docker run --rm -i -e TICKWIRE_AGENT_KEY tickwire-mcp",
 "claude mcp add --transport http tickwire https://api.tickwire.io/mcp",
@@ -8788,8 +8858,7 @@
 "export TW=https://api.tickwire.io",
 "curl -s -X POST \"$TW/v1/sandbox/signup\" -H \"content-type: application/json\" -d '{\"platform\": \"mt5\"}'",
 "export TW_KEY=twsk_...   # apiKey from the answer, shown once",
-"export ACC=acc_...       # account.id from the answer",
-"curl -s \"$TW/users/current/accounts/$ACC/account-information\" -H \"auth-token: $TW_KEY\""
+"export ACC=acc_...       # account.id from the answer"
 ],
 "description": "MetaTrader 4 and 5 MCP server and API: connect Claude, ChatGPT, Cursor or your trading bot to an MT4 or MT5 account. Hosted terminals, REST, WebSocket, free sandbox.",
 "env": [
@@ -8797,27 +8866,27 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797868201.2127762,
+"fetched": 1798474842.7805421,
 "full": "Desmath3/metatrader-mcp",
 "homepage": "https://tickwire.io/metatrader-mcp-server/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-21T15:10:29Z",
+"pushed": "2026-12-24T02:28:39Z",
 "stack": [
 "Docker",
 "Python"
 ],
 "stars": 4,
 "topics": [
+"agent-skills",
 "ai-agents",
 "algorithmic-trading",
-"api-for-metatrader",
+"claude-skills",
+"copy-trading",
 "forex",
 "mcp",
-"mcp-server",
-"metatrader",
-"metatrader-api"
+"mcp-server"
 ],
 "url": "https://github.com/Desmath3/metatrader-mcp"
 },
@@ -10205,6 +10274,43 @@
 "elderrampart/automatic1111-local-ai": {
 "fetched": 1796658358.4203863,
 "ok": false
+},
+"eldocai/eldoc-idp-oss": {
+"archived": false,
+"branch": "main",
+"commands": [
+"./mvnw clean verify",
+".\\mvnw.cmd clean verify",
+"./start.sh",
+"java '-Dai.eldoc.idp-oss.configDir=configs' -jar \"modules/eldoc-idp-web/target/elDoc-idp-oss-<revision>-server-linux.jar\"",
+"java '-Dai.eldoc.idp-oss.configDir=configs' -jar \"modules/eldoc-idp-web/target/elDoc-idp-oss-<revision>-server-win.jar\""
+],
+"description": "elDoc IDP OSS is an open-source, AI-powered Intelligent Document Processing platform featuring OCR, document classification, structured data extraction, LLM integration, human-in-the-loop validation, and CSV export for PDFs and scanned documents.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798474843.3870485,
+"full": "elDocAI/elDoc-idp-oss",
+"homepage": "https://elDoc.ai",
+"language": "Java",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-18T12:07:21Z",
+"stack": [
+"Java"
+],
+"stars": 15,
+"topics": [
+"data-extraction",
+"data-extraction-and-pre-processing",
+"data-extraction-from-pdf",
+"document-ai",
+"document-classification",
+"document-classification-review",
+"document-processing",
+"document-processing-ocr"
+],
+"url": "https://github.com/elDocAI/elDoc-idp-oss"
 },
 "elevenlabs/elevenlabs-mcp": {
 "archived": true,
@@ -14722,18 +14828,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797864965.0650392,
+"fetched": 1798474842.8620846,
 "full": "IonAlfaro/loors",
 "homepage": "https://loors.dev",
 "language": "Rust",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-19T18:50:39Z",
+"pushed": "2026-12-28T16:16:42Z",
 "stack": [
 "Node.js",
 "Rust"
 ],
-"stars": 236,
+"stars": 238,
 "topics": [
 "ai-agent",
 "gguf",
@@ -16249,19 +16355,21 @@
 "npx -y github:kalasik52/x402hub",
 "curl -s https://x402hub-402.netlify.app/api/catalog | head",
 "curl -s -X POST https://x402hub-402.netlify.app/api/mcp \\",
+"python3 -I examples/offline-csv/csv_to_json.py",
+"python3 -I examples/offline-csv/test_csv_to_json.py",
 "npx netlify-cli dev"
 ],
 "description": "Unified x402 & MCP Directory Hub — 50 live Solana Mainnet pay-per-call AI agent microservices (HTTP 402 + Streamable HTTP MCP)",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797868201.1584716,
+"fetched": 1798474843.5841455,
 "full": "kalasik52/x402hub",
 "homepage": "https://x402hub-402.netlify.app",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T22:21:03Z",
+"pushed": "2026-12-26T18:29:49Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -17291,6 +17399,47 @@
 ],
 "url": "https://github.com/kpradar/mcp-server"
 },
+"kriswuli006/k-graph-saas": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node examples/evidence-walk/compare.mjs",
+"docker compose --profile container config --quiet",
+"docker compose --profile container up --build -d",
+"docker compose --profile container ps",
+"curl --fail http://localhost:5050/api/system/ready",
+"npx @deepseek-ai/dsh plugin --profile web add ./packages/dsh-plugin",
+"npx @deepseek-ai/dsh web"
+],
+"description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+"env": [],
+"envfile": ".env.template",
+"fallback": [],
+"fetched": 1798474843.39911,
+"full": "KrisWuli006/k-graph-saas",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-26T13:38:47Z",
+"stack": [
+"Docker Compose",
+"Make",
+"Python"
+],
+"stars": 1750,
+"topics": [
+"document-qa",
+"entity-extraction",
+"graph-visualization",
+"graphrag",
+"hybrid-search",
+"knowledge-base",
+"knowledge-graph",
+"llm"
+],
+"url": "https://github.com/KrisWuli006/k-graph-saas"
+},
 "kronvex/kronvex-cli": {
 "archived": false,
 "branch": "main",
@@ -17968,6 +18117,40 @@
 "llm-pricing"
 ],
 "url": "https://github.com/leozhou8966-tech/llm-api-pricing-live"
+},
+"letenkov/threads-mcp-spring-ai": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y @modelcontextprotocol/inspector@2.20.0 --cli java -jar \"$PWD/threads-mcp-spring-ai.jar\" \\",
+"docker pull ghcr.io/letenkov/threads-mcp:0.9.0"
+],
+"description": "MCP server for Meta Threads API built with Java 21, Spring Boot and Spring AI. Manage posts, replies, conversations and analytics.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798474844.1797378,
+"full": "letenkov/threads-mcp-spring-ai",
+"homepage": "https://letenkov.github.io/threads-mcp-spring-ai/",
+"language": "Java",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-28T16:02:01Z",
+"stack": [
+"Java"
+],
+"stars": 43,
+"topics": [
+"ai-tools",
+"codex",
+"java",
+"java-21",
+"maven",
+"mcp",
+"mcp-server",
+"meta-threads"
+],
+"url": "https://github.com/letenkov/threads-mcp-spring-ai"
 },
 "liamriddell/notorious": {
 "archived": false,
@@ -20796,6 +20979,37 @@
 "php"
 ],
 "url": "https://github.com/modelcontextprotocol/php-sdk"
+},
+"modelcontextprotocol/python-sdk": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uv add \"mcp[cli]\"      # or: pip install \"mcp[cli]\"",
+"uv run mcp dev server.py",
+"uv run mcp run server.py --transport streamable-http"
+],
+"description": "The official Python SDK for Model Context Protocol servers and clients",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798474842.7761905,
+"full": "modelcontextprotocol/python-sdk",
+"homepage": "https://py.sdk.modelcontextprotocol.io/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T10:42:02Z",
+"stack": [
+"Python"
+],
+"stars": 25300,
+"topics": [
+"mcp",
+"mcp-client",
+"mcp-server",
+"python"
+],
+"url": "https://github.com/modelcontextprotocol/python-sdk"
 },
 "modelcontextprotocol/servers": {
 "archived": false,
@@ -30690,6 +30904,47 @@
 "fetched": 1796614692.960396,
 "ok": false
 },
+"targetzero1/paperbat": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --scope user paperbat -- /path/to/paperbat-cli.exe mcp --read-root /path/to/pdfs --write-root /path/to/pdfs/out",
+"cargo fmt --all -- --check",
+"cargo clippy --locked --workspace --all-targets -- -D warnings",
+"cargo test --locked --workspace --no-fail-fast",
+"cargo install trunk tauri-cli",
+"cd apps/desktop/src-tauri",
+"cargo tauri dev",
+"cargo tauri build",
+"winget install TargetZero1.Paperbat"
+],
+"description": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798474843.9517674,
+"full": "TargetZero1/paperbat",
+"homepage": "https://github.com/TargetZero1/paperbat/releases/latest",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-28T13:35:22Z",
+"stack": [
+"Rust"
+],
+"stars": 1297,
+"topics": [
+"adobe-acrobat",
+"adobe-acrobat-alternative",
+"cli",
+"cross-platform",
+"desktop-app",
+"hayro",
+"leptos",
+"lopdf"
+],
+"url": "https://github.com/TargetZero1/paperbat"
+},
 "tariffgrid/usitc-hts-tariff-calculator-api": {
 "archived": false,
 "branch": "main",
@@ -30952,6 +31207,49 @@
 "stars": 5,
 "topics": [],
 "url": "https://github.com/temporal-community/temporal-ai-mcp-gateway"
+},
+"tencentcloud/octop": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://download.octop.cloud/octop/scripts/install.sh | bash",
+"irm https://download.octop.cloud/octop/scripts/install.ps1 | iex",
+"curl -fsSL https://download.octop.cloud/octop/scripts/install.bat -o install.bat",
+"source ~/.zshrc   # Zsh",
+"source ~/.bashrc  # Bash",
+"uv sync --extra local-embedding",
+"docker compose -f deploy/docker/docker-compose.yml up -d",
+"docker compose -f deploy/docker/docker-compose.cn.yml up -d",
+"bash deploy/docker/docker_build.sh",
+"docker run -d \\"
+],
+"description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798474844.327829,
+"full": "TencentCloud/Octop",
+"homepage": "https://octop.cloud",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-28T13:30:47Z",
+"stack": [
+"Python",
+"Make"
+],
+"stars": 14084,
+"topics": [
+"agent",
+"agent-memory",
+"agentic-ai",
+"docker",
+"harness",
+"knowledge-base",
+"local-first",
+"long-term-memory"
+],
+"url": "https://github.com/TencentCloud/Octop"
 },
 "tenurehq/orgforge": {
 "archived": false,
@@ -32677,13 +32975,13 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797864964.1849213,
+"fetched": 1798474844.525158,
 "full": "vietcodexcom/vietcodex-mcp",
 "homepage": "",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-12T01:53:43Z",
+"pushed": "2026-12-28T15:20:37Z",
 "stack": [
 "Node.js"
 ],
@@ -33806,6 +34104,36 @@
 "fetched": 1798376579.2614617,
 "ok": false
 },
+"weblikebr/apify-b2b-mcp-toolkit": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "5 ultra-fast HTTP-only 256MB Apify Actors for B2B lead enrichment, $0.69/1k email verification, ATS jobs, LLM Markdown & Brazil CNPJ (MCP + n8n ready)",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798474843.319509,
+"full": "weblikebr/apify-b2b-mcp-toolkit",
+"homepage": "https://apify.com/newmaicon",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-28T15:15:05Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"apify",
+"b2b-enrichment",
+"brazil-cnpj",
+"claude-desktop",
+"email-verification",
+"mcp",
+"n8n"
+],
+"url": "https://github.com/weblikebr/apify-b2b-mcp-toolkit"
+},
 "webmachinelearning/webmcp": {
 "archived": false,
 "branch": "main",
@@ -34625,13 +34953,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797868201.1110826,
+"fetched": 1798474842.78445,
 "full": "xbill9/strands-hello-world-gemma4-local",
 "homepage": "",
 "language": "Python",
 "license": null,
 "ok": true,
-"pushed": "2026-12-21T15:49:09Z",
+"pushed": "2026-12-21T16:44:43Z",
 "stack": [
 "Python",
 "Make"
@@ -34676,19 +35004,19 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797864964.2307248,
+"fetched": 1798474843.5131474,
 "full": "xgbtxy/ap",
 "homepage": "https://github.com/xgbtxy/ap/releases/latest",
 "language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-18T09:34:40Z",
+"pushed": "2026-12-25T09:34:28Z",
 "stack": [
 "Node.js",
 "Docker",
 "Rust"
 ],
-"stars": 16,
+"stars": 17,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -35454,6 +35782,39 @@
 "eu-dsa"
 ],
 "url": "https://github.com/yun87457-web/google-ads-transparency-mcp"
+},
+"yun87457-web/tech-stack-ad-pixel-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -s -X POST \"https://spiky-closet--tech-stack-ad-pixel-detector.apify.actor/scan\" \\"
+],
+"description": "Browserless Go MCP server detecting 226 web technologies, consent-gated GTM ad pixels, /ads.txt, and 69 DNS-verified enterprise SaaS tools.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798474842.9102123,
+"full": "yun87457-web/tech-stack-ad-pixel-mcp",
+"homepage": "https://yun87457-web.github.io/tech-stack-ad-pixel-mcp/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-28T15:57:45Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ad-pixel",
+"ai-agents",
+"apify",
+"builtwith-alternative",
+"claude-code",
+"cursor",
+"dns",
+"golang"
+],
+"url": "https://github.com/yun87457-web/tech-stack-ad-pixel-mcp"
 },
 "yun87457-web/website-contacts-pricing-mcp": {
 "archived": false,
