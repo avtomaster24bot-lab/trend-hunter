@@ -6930,6 +6930,49 @@
 ],
 "url": "https://github.com/Comfy-Org/ComfyUI"
 },
+"condensate-io/core": {
+"archived": false,
+"branch": "main",
+"commands": [
+"./run_tests.sh",
+"python -m benchmarks.runners.run_contradiction --compare",
+"cp .env.example .env",
+"./start.sh",
+"git tag v1.2.3",
+"git push origin v1.2.3"
+],
+"description": "",
+"env": [
+"CONDENSATE_API_KEY",
+"GITHUB_TOKEN",
+"NPM_TOKEN"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798441173.3081167,
+"full": "condensate-io/core",
+"homepage": "https://www.condensate.io",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-28T06:09:18Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose",
+"Make"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"ai-memory-system",
+"cross-platform-agents",
+"data-sovereignty",
+"deterministic-ai",
+"own-your-data"
+],
+"url": "https://github.com/condensate-io/core"
+},
 "coneshare/coneshare": {
 "archived": false,
 "branch": "main",
@@ -13677,20 +13720,31 @@
 "archived": false,
 "branch": "main",
 "commands": [],
-"description": "Free B2B sample CSV datasets: 60 verified US commercial trucking fleets (FMCSA) + 52 Shopify apps & 205 tagged 1-2 star complaints",
-"env": [],
+"description": "Free B2B sample datasets (ATS jobs, SEC Form D startups, GEO/SEO/DMARC audits, tech stacks, FMCSA fleets, Shopify reviews) + 4 n8n workflows + MCP guides",
+"env": [
+"APIFY_TOKEN"
+],
 "envfile": "",
 "fallback": [],
-"fetched": 1797596945.5591571,
+"fetched": 1798441173.3006945,
 "full": "histurelinker/b2b-datasets-and-mcp-samples",
 "homepage": "",
 "language": null,
 "license": null,
 "ok": true,
-"pushed": "2026-12-18T11:40:18Z",
+"pushed": "2026-12-28T06:26:18Z",
 "stack": [],
 "stars": 0,
-"topics": [],
+"topics": [
+"apify",
+"ats-jobs",
+"b2b-leads",
+"geo-seo",
+"lead-enrichment",
+"mcp-server",
+"n8n-workflow",
+"sec-form-d"
+],
 "url": "https://github.com/histurelinker/b2b-datasets-and-mcp-samples"
 },
 "hkuds/cli-anything": {
@@ -15657,6 +15711,35 @@
 "file-sharing"
 ],
 "url": "https://github.com/joinwell52-AI/weixin-bridge"
+},
+"jokerzeng/traceguard-sentry-agent-demo": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm test",
+"npm run compare"
+],
+"description": "Catching silent duplicate refunds and a 93.7% token leak in a multi-turn AI agent with Sentry Agent Tracing",
+"env": [
+"OPENAI_API_KEY",
+"OPENAI_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798441176.4962208,
+"full": "JokerZeng/traceguard-sentry-agent-demo",
+"homepage": "",
+"language": "HTML",
+"license": null,
+"ok": true,
+"pushed": "2026-12-28T06:47:42Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/JokerZeng/traceguard-sentry-agent-demo"
 },
 "joselier3/kapso-python": {
 "archived": false,
@@ -20892,6 +20975,48 @@
 ],
 "url": "https://github.com/mohamedaminehamdi/agents-wrapped"
 },
+"mohitbansal321/ai-usage-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx ai-usage-mcp",
+"npx ai-usage-mcp setup",
+"claude mcp add ai-usage -s user -- npx -y ai-usage-mcp",
+"claude mcp add ai-usage -s user -- cmd /c npx -y ai-usage-mcp",
+"npm install -g ai-usage-mcp",
+"npx -y -p ai-usage-mcp ai-usage stats --today",
+"npm install",
+"npm run check          # typecheck, lint, format check, build, tests -- what CI runs",
+"npm run typecheck      # tsc, covering src and tests",
+"npm run lint           # eslint (type-aware)"
+],
+"description": "See what Claude Code, Codex CLI and OpenCode actually cost you: tokens, dollars, prompt-cache breaks and Pro/Max plan limits. Local MCP server + CLI, no account, nothing uploaded.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798441173.318398,
+"full": "MohitBansal321/ai-usage-mcp",
+"homepage": "https://www.npmjs.com/package/ai-usage-mcp",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-21T04:02:53Z",
+"stack": [
+"Node.js"
+],
+"stars": 1,
+"topics": [
+"ai-tools",
+"anthropic",
+"claude",
+"claude-code",
+"claude-code-plugin",
+"codex",
+"codex-cli",
+"cost-tracking"
+],
+"url": "https://github.com/MohitBansal321/ai-usage-mcp"
+},
 "molirforge/universal-quant-tournament-mcp": {
 "archived": false,
 "branch": "main",
@@ -24388,6 +24513,41 @@
 "kotlin"
 ],
 "url": "https://github.com/pachca/openapi"
+},
+"panniantong/agent-reach": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1798441173.2578514,
+"full": "Panniantong/Agent-Reach",
+"homepage": "https://agent-reach.ai",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-24T13:38:02Z",
+"stack": [
+"Python"
+],
+"stars": 127459,
+"topics": [
+"agent-infrastructure",
+"ai-agent",
+"ai-search",
+"automation",
+"bilibili",
+"claude-code",
+"cli",
+"cursor"
+],
+"url": "https://github.com/Panniantong/Agent-Reach"
 },
 "paperclipai/paperclip": {
 "archived": false,
