@@ -526,13 +526,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948685.2133968,
+"fetched": 1798556190.9143498,
 "full": "aapd-studio/omnideck-mcp",
 "homepage": "https://omnideck.cc",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-10-06T22:52:40Z",
+"pushed": "2026-12-23T18:24:45Z",
 "stack": [
 "Node.js"
 ],
@@ -2473,7 +2473,8 @@
 "branch": "main",
 "commands": [
 "curl -fsSL https://raw.githubusercontent.com/Allan-Ngugi-Nganga/sephira/main/scripts/install.sh | sh",
-"claude mcp add sephira -e SEPHIRA_DB=$PWD/sephira.db -- sephira mcp"
+"claude mcp add sephira -e SEPHIRA_DB=$PWD/sephira.db -- sephira mcp",
+"claude mcp add sephira -e SEPHIRA_DB=$PWD/sephira.db -e SEPHIRA_SCOPES=work -- sephira mcp"
 ],
 "description": "Sephira: memory that belongs to you, not to whichever AI app you are in. Local-first MCP memory server for coding agents, with scopes, OAuth/OIDC consent, an audit chain and sync (Go, SQLite).",
 "env": [
@@ -2481,18 +2482,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948683.3345625,
+"fetched": 1798556189.5911455,
 "full": "Allan-Ngugi-Nganga/sephira",
 "homepage": "https://ngugi.work/sephira/",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-22T08:24:32Z",
+"pushed": "2026-12-28T11:39:14Z",
 "stack": [
 "Go",
 "Make"
 ],
-"stars": 0,
+"stars": 8,
 "topics": [
 "ai-agents",
 "antigravity",
@@ -2633,13 +2634,53 @@
 ],
 "url": "https://github.com/alvinxiao2/qianyuan-guard"
 },
+"andrew-babo/gflow4ai": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd desktop            # Node.js 22+ and bun",
+"bun install           # ELECTRON_SKIP_BINARY_DOWNLOAD=1 if you only run tests",
+"bun run typecheck",
+"bun run test",
+"bun run package:win   # Windows folder + ZIP (needs a zip tool)",
+"cd ..",
+"bun install",
+"bun run dev"
+],
+"description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798556188.14166,
+"full": "andrew-babo/gflow4ai",
+"homepage": "https://gflow4ai.andrewbabo.com",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T10:59:01Z",
+"stack": [
+"Node.js"
+],
+"stars": 1729,
+"topics": [
+"ai-agents",
+"chatgpt",
+"claude",
+"cursor",
+"desktop-app",
+"electron",
+"google-flow",
+"image-generation"
+],
+"url": "https://github.com/andrew-babo/gflow4ai"
+},
 "andrew-babo/muse4ai": {
 "archived": false,
 "branch": "main",
 "commands": [
 "cd desktop            # Node.js 22+, no native modules",
 "npm install",
-"npm test              # 1,334 tests",
+"npm test              # 1,383 tests",
 "npm run build && npm start",
 "npm run package:win   # Windows ZIP + installer inputs",
 "npm run package:linux # Linux x64 tar.gz (experimental)",
@@ -2649,17 +2690,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948686.6460435,
+"fetched": 1798556188.6869671,
 "full": "andrew-babo/muse4ai",
 "homepage": "https://muse4ai.andrewbabo.com",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-22T03:27:49Z",
+"pushed": "2026-12-29T06:07:42Z",
 "stack": [
 "Node.js"
 ],
-"stars": 2804,
+"stars": 2933,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -2682,17 +2723,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948684.2167969,
+"fetched": 1798556190.221088,
 "full": "andrewngcanton-gif/MCP-SuperAssistant-G",
 "homepage": "",
 "language": "TypeScript",
 "license": "GPL-3.0",
 "ok": true,
-"pushed": "2026-12-19T11:17:07Z",
+"pushed": "2026-12-29T06:49:56Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1028,
+"stars": 1124,
 "topics": [
 "ai-agent",
 "aistudio",
@@ -2719,18 +2760,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948686.5786736,
+"fetched": 1798556189.9632454,
 "full": "andrewyng/openworker",
 "homepage": "http://openworker.com",
 "language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-22T06:24:51Z",
+"pushed": "2026-12-28T15:52:18Z",
 "stack": [
 "Python",
 "Rust"
 ],
-"stars": 24120,
+"stars": 24287,
 "topics": [],
 "url": "https://github.com/andrewyng/openworker"
 },
@@ -3779,7 +3820,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948684.1105788,
+"fetched": 1798556188.0884879,
 "full": "arzicom/nodtestresult",
 "homepage": "",
 "language": null,
@@ -4762,6 +4803,28 @@
 "bhukyabalu12/repdix-telegram-bot": {
 "fetched": 1798025995.9267771,
 "ok": false
+},
+"binbin7418-dotcom/n8n-workflows-newkwlab": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Importable n8n workflows: EmailCheck validation, YouTube citations, Shopify price/stock watch. Tools by newkwlab.com",
+"env": [
+"RAPIDAPI_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798556189.3680356,
+"full": "binbin7418-dotcom/n8n-workflows-newkwlab",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-29T12:33:18Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/binbin7418-dotcom/n8n-workflows-newkwlab"
 },
 "bitwarden/clients": {
 "archived": false,
@@ -6817,42 +6880,42 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"cd desktop",
+"cd clipy/desktop",
 "pnpm install --frozen-lockfile",
-"pnpm setup:native-deps  # macOS, once: downloads the FFmpeg framework",
+"pnpm setup:native-deps  # once: downloads FFmpeg on macOS and Windows, links it on Linux",
 "pnpm tauri:dev          # run it",
 "pnpm tauri:build        # build the app bundle, installer or Linux packages",
+"npx -y @clipy/cli@latest setup",
 "npm i -g @clipy/cli",
-"export CLIPY_MODEL_PROVIDER=ollama",
-"export CLIPY_MODEL=qwen2.5:3b",
-"set CLIPY_MODEL_PROVIDER=ollama",
-"set CLIPY_MODEL=qwen2.5:3b"
+"npm i -g playwright && npx playwright install chromium",
+"pnpm install",
+"pnpm build"
 ],
-"description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+"description": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948682.7466636,
+"fetched": 1798556188.7028663,
 "full": "clipy-recorder/clipy",
 "homepage": "https://clipy.online",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-10T23:04:33Z",
+"pushed": "2026-12-28T04:04:24Z",
 "stack": [
 "Node.js",
 "Rust"
 ],
-"stars": 5055,
+"stars": 6486,
 "topics": [
-"agent-readable",
 "ai-agents",
 "ai-screen-recorder",
-"arec",
 "claude-code",
+"claude-code-mod",
 "claude-code-plugin",
 "codex",
-"cursor"
+"cursor",
+"linux"
 ],
 "url": "https://github.com/clipy-recorder/clipy"
 },
@@ -8907,7 +8970,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948685.026044,
+"fetched": 1798556189.8891585,
 "full": "deepseek-ai/DeepSeek-V3",
 "homepage": "",
 "language": "Python",
@@ -8917,7 +8980,7 @@
 "stack": [
 "Python"
 ],
-"stars": 105052,
+"stars": 105094,
 "topics": [],
 "url": "https://github.com/deepseek-ai/DeepSeek-V3"
 },
@@ -9108,7 +9171,7 @@
 "env": [],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797948682.7448332,
+"fetched": 1798556190.6940877,
 "full": "DesmondSanctity/opencode-sentry",
 "homepage": "https://opencode-sentry.anonx.shop/",
 "language": "TypeScript",
@@ -9457,7 +9520,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948685.7186277,
+"fetched": 1798556188.0696793,
 "full": "DimitriFourny/vibeOS",
 "homepage": "",
 "language": "Rust",
@@ -9467,7 +9530,7 @@
 "stack": [
 "Rust"
 ],
-"stars": 1099,
+"stars": 1132,
 "topics": [],
 "url": "https://github.com/DimitriFourny/vibeOS"
 },
@@ -9919,17 +9982,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948683.7379441,
+"fetched": 1798556190.0591338,
 "full": "doorlessai/explainer-video",
 "homepage": "https://doorlessai.github.io/explainer-video/",
 "language": "HTML",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T11:53:42Z",
+"pushed": "2026-12-29T02:31:01Z",
 "stack": [
 "Node.js"
 ],
-"stars": 5263,
+"stars": 7667,
 "topics": [
 "agent-skills",
 "claude-code",
@@ -12897,24 +12960,24 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npm install --global --include=optional @gnawbit/tabretake@0.7.3",
-"npx skills@1.9.0 add \"https://github.com/gnawbit/tabretake.git#v0.7.3\" --skill tabretake"
+"npm install --global --include=optional @gnawbit/tabretake@0.8.1",
+"npx skills@1.9.0 add \"https://github.com/gnawbit/tabretake.git#v0.8.1\" --skill tabretake"
 ],
 "description": "Record web app demos once and replay them after UI changes. Export README GIFs and 9:16 videos locally with a CLI or AI coding agent.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948685.1133766,
+"fetched": 1798556188.089893,
 "full": "gnawbit/tabretake",
 "homepage": "https://gnawbit.github.io/tabretake/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-21T01:09:46Z",
+"pushed": "2026-12-28T02:20:32Z",
 "stack": [
 "Node.js"
 ],
-"stars": 190,
+"stars": 194,
 "topics": [
 "agent-skills",
 "claude-code",
@@ -14021,7 +14084,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948685.1238375,
+"fetched": 1798556190.4434557,
 "full": "himanshu748/llama-index-llms-gmicloud",
 "homepage": "",
 "language": "Python",
@@ -14881,6 +14944,57 @@
 ],
 "url": "https://github.com/IMBAwallet/agent-mcp"
 },
+"imeriosp/openbot-scripts": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 -m venv .venv && source .venv/bin/activate",
+"python3 -m pip install -e .            # base: requests",
+"python3 -m pip install -e \".[all]\"     # all extras (optional)",
+"cp -r optimization/openbot/skill/<slug>/ <target-workspace>/",
+"py -m venv .venv; .venv\\Scripts\\Activate.ps1",
+"py -m pip install -e \".[all]\"",
+"cp optimization/openbot/skill/<slug>/SKILL.fr.md <target>/",
+"cp common/llm/free_llm.en.py <target>/",
+"python3 <script> --help          # shows options (where supported)",
+"python3 <script> <args>          # run it"
+],
+"description": "Open-source Python CLI scripts and reusable AI agent skills from OpenBot and Grok Bot projects to save tokens while keeping high output quality.",
+"env": [
+"CONTEXT7_API_KEY",
+"GEMINI_API_KEY",
+"GH_TOKEN",
+"GITHUB_TOKEN",
+"GROQ_API_KEY",
+"OPENROUTER_API_KEY",
+"TAVILY_API_KEY",
+"TIKTOK_API_BASE"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798556190.6734185,
+"full": "imerioSp/openbot-scripts",
+"homepage": "https://openbot-scripts.pages.dev/",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-29T11:42:27Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [
+"agent-skills",
+"ai-agents",
+"ai-automation",
+"ai-tools",
+"automation",
+"cli",
+"developer-tools",
+"grok"
+],
+"url": "https://github.com/imerioSp/openbot-scripts"
+},
 "incendies/imageat-mcp": {
 "archived": false,
 "branch": "main",
@@ -15163,7 +15277,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948683.0542426,
+"fetched": 1798556189.459186,
 "full": "Ipiano/gdb-mcp",
 "homepage": "",
 "language": "Python",
@@ -18149,18 +18263,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948683.4202259,
+"fetched": 1798556190.0094273,
 "full": "langchain-ai/langgraph",
 "homepage": "https://docs.langchain.com/oss/python/langgraph/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-21T23:47:27Z",
+"pushed": "2026-12-29T05:17:54Z",
 "stack": [
 "Make",
 "Python"
 ],
-"stars": 46640,
+"stars": 46965,
 "topics": [
 "agents",
 "ai",
@@ -18849,7 +18963,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948684.1099205,
+"fetched": 1798556190.6929104,
 "full": "liufeng124lwx-ux/video2mp4-mcp",
 "homepage": "https://video2mp4.com/mcp/",
 "language": null,
@@ -19083,7 +19197,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948684.263756,
+"fetched": 1798556188.0671077,
 "full": "loperdev/wingsuit",
 "homepage": "https://www.fyltre.ai",
 "language": "Swift",
@@ -19093,7 +19207,7 @@
 "stack": [
 "Swift"
 ],
-"stars": 561,
+"stars": 586,
 "topics": [
 "accessibility",
 "ai-agent",
@@ -20799,7 +20913,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948686.3918877,
+"fetched": 1798556189.3758328,
 "full": "Minglink/dsh-jailbreak-workflow",
 "homepage": "",
 "language": "TypeScript",
@@ -20809,7 +20923,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 3216,
+"stars": 3509,
 "topics": [
 "ai-agents",
 "ai-safety",
@@ -21202,19 +21316,19 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1797948685.803683,
+"fetched": 1798556188.022433,
 "full": "modelcontextprotocol/csharp-sdk",
 "homepage": "https://csharp.sdk.modelcontextprotocol.io/",
 "language": "C#",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-21T06:31:21Z",
+"pushed": "2026-12-28T23:57:38Z",
 "stack": [
 "Node.js",
 "Make",
 "C#"
 ],
-"stars": 4703,
+"stars": 4719,
 "topics": [
 "csharp",
 "dotnet",
@@ -22979,6 +23093,45 @@
 "zero-dependencies"
 ],
 "url": "https://github.com/NGrey9/pinfence"
+},
+"ngrey9/rowfence": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node src/cli.ts audit fixtures/vulnerable-vibe-saas.sql --profile agency-client --format md",
+"node src/cli.ts audit fixtures/hardened-multitenant-saas.sql --profile regulated-soc2 --format sarif",
+"node src/cli.ts matrix fixtures/vulnerable-vibe-saas.sql",
+"node src/cli.ts fix fixtures/vulnerable-vibe-saas.sql --out rowfence-fix.sql",
+"node src/cli.ts pgtap fixtures/hardened-multitenant-saas.sql --out rls_isolation.pgtap.sql",
+"npm test"
+],
+"description": "Local-first, zero-dependency PostgreSQL & Supabase RLS Policy Auditor, Multi-Tenant Access Matrix Simulator, Zero-Downtime Migration Gate, pgTAP Test Generator & Official MCP stdio Server.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798556188.6910725,
+"full": "NGrey9/rowfence",
+"homepage": "https://ngrey9.github.io/rowfence/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T14:32:03Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"mcp",
+"nodejs",
+"pgtap",
+"postgresql",
+"rls",
+"row-level-security",
+"sarif",
+"security"
+],
+"url": "https://github.com/NGrey9/rowfence"
 },
 "ngrey9/runnerfuse": {
 "archived": false,
@@ -28414,17 +28567,17 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948686.1766148,
+"fetched": 1798556190.561264,
 "full": "saadkamal/opensky",
 "homepage": "https://saadkamal.github.io/opensky/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-22T14:00:38Z",
+"pushed": "2026-12-29T14:33:27Z",
 "stack": [
 "Node.js"
 ],
-"stars": 7277,
+"stars": 9645,
 "topics": [
 "ai-agent",
 "chatgpt",
@@ -32156,23 +32309,31 @@
 "thienphucnt/apify-mcp-utilities": {
 "archived": false,
 "branch": "main",
-"commands": [],
+"commands": [
+"node ci-pipelines/validate_ci.mjs",
+"node scripts/test-mcp-endpoint.mjs --offline --calls 500",
+"cd docker-runner",
+"docker compose run --rm apify-mcp-smoke --offline",
+"node sdk-starters/test_offline.mjs",
+"node ts-sdk/test_offline.mjs",
+"python python-sdk/test_offline.py",
+"cd go-sdk",
+"go test -v ./...",
+"node edge-cron/test_offline.mjs"
+],
 "description": "Five browserless TypeScript Apify Actors and Standby Streamable HTTP MCP servers with n8n workflows, GitHub Actions CI, and Node quickstart.",
 "env": [
 "APIFY_TOKEN"
 ],
 "envfile": "",
-"fallback": [
-"npm install",
-"npm run dev   # или npm start — смотрите scripts в package.json"
-],
-"fetched": 1797948685.0592422,
+"fallback": [],
+"fetched": 1798556191.1035302,
 "full": "thienphucnt/apify-mcp-utilities",
 "homepage": "https://apify.com/thienphucnt",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-22T13:23:34Z",
+"pushed": "2026-12-29T10:02:08Z",
 "stack": [
 "Node.js"
 ],
@@ -33295,6 +33456,49 @@
 ],
 "url": "https://github.com/upstash/context7"
 },
+"useoma/openmarketing.agency": {
+"archived": false,
+"branch": "main",
+"commands": [
+"mkdir -p ~/oma && cd ~/oma",
+"npm install -g openmarketing.agency",
+"pnpm add -g openmarketing.agency",
+"yarn global add openmarketing.agency",
+"bun add -g openmarketing.agency",
+"deno install -g -A -n oma npm:openmarketing.agency",
+"pipx install openmarketing.agency",
+"uv tool install openmarketing.agency",
+"pip install openmarketing.agency",
+"./oma cli install"
+],
+"description": "Open-source AI marketing agency that runs on your own server.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798556188.8958015,
+"full": "useoma/openmarketing.agency",
+"homepage": "https://openmarketing.agency",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-29T14:00:18Z",
+"stack": [
+"Make",
+"Python"
+],
+"stars": 19,
+"topics": [
+"marketing",
+"marketing-analytics",
+"marketing-automation",
+"marketing-cloud",
+"marketing-operations",
+"marketing-strategy",
+"marketing-tools",
+"marketing-website"
+],
+"url": "https://github.com/useoma/openmarketing.agency"
+},
 "usoftglobal/skillflare-open-ecosystem": {
 "archived": false,
 "branch": "main",
@@ -34230,18 +34434,18 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797948683.4414775,
+"fetched": 1798556189.262252,
 "full": "walidboulanouar/freefall",
 "homepage": "freefall.run",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-21T03:58:22Z",
+"pushed": "2026-12-29T13:48:32Z",
 "stack": [
 "Python",
 "Make"
 ],
-"stars": 39598,
+"stars": 46776,
 "topics": [
 "ai-agent",
 "claude",
@@ -34836,7 +35040,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948685.9558477,
+"fetched": 1798556189.3805513,
 "full": "wechat-numbshark/xrelaybot-mcp",
 "homepage": "https://xrelaybot.com",
 "language": "JavaScript",
@@ -35412,31 +35616,28 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'",
-"cargo build --release",
-"npm install sculta-3d          # JS/TS ESM + WASM library + CLI + MCP server",
-"npx -y sculta-3d eval --strict --out part.glb script.sculta",
-"npx -y -p sculta-3d sculta-mcp  # stdio MCP server",
 "curl -fsSL https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.sh | sh",
-"irm https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.ps1 | iex"
+"irm https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.ps1 | iex",
+"npx -y sculta-3d eval --out flange.glb --render flange.png <<'EOF'",
+"npm install sculta-3d"
 ],
 "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948684.8389127,
+"fetched": 1798556188.6647985,
 "full": "wrong-nebula/sculta",
 "homepage": "",
 "language": "Rust",
-"license": "GPL-3.0",
+"license": "MIT",
 "ok": true,
-"pushed": "2026-12-22T13:55:14Z",
+"pushed": "2026-12-29T09:22:53Z",
 "stack": [
 "Node.js",
 "Docker",
 "Rust"
 ],
-"stars": 35788,
+"stars": 41701,
 "topics": [
 "3d",
 "3mf",
@@ -36851,7 +37052,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797948684.5673237,
+"fetched": 1798556188.798205,
 "full": "zhongweiv/ai-subscription-guide",
 "homepage": "https://zhongweiv.github.io/ai-subscription-guide/",
 "language": "HTML",
