@@ -1672,6 +1672,26 @@
 ],
 "url": "https://github.com/ai-timon/timon"
 },
+"aiboss88/llm-api-pricing-2026": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Verified 2026 LLM API pricing datasets & multilingual comparison tables (DeepSeek, OpenAI, Claude, Gemini, Qwen, GLM) — powering aiboss88.com.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798513435.9173846,
+"full": "aiboss88/llm-api-pricing-2026",
+"homepage": "https://www.aiboss88.com/en/calculators/llm-api-cost",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-27T04:55:10Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/aiboss88/llm-api-pricing-2026"
+},
 "aifansx/antigravity-chrome": {
 "archived": false,
 "branch": "main",
@@ -2938,17 +2958,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797767940.5742166,
+"fetched": 1798513435.9260964,
 "full": "anthropics/claude-code",
 "homepage": "https://code.claude.com/docs/en/overview",
 "language": "TypeScript",
 "license": null,
 "ok": true,
-"pushed": "2026-12-19T22:05:14Z",
+"pushed": "2026-12-29T01:25:45Z",
 "stack": [
 "Node.js"
 ],
-"stars": 159829,
+"stars": 160835,
 "topics": [],
 "url": "https://github.com/anthropics/claude-code"
 },
@@ -13343,7 +13363,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797404639.9116907,
+"fetched": 1798513435.869598,
 "full": "HackerNews/API",
 "homepage": "",
 "language": null,
@@ -13351,7 +13371,7 @@
 "ok": true,
 "pushed": "2025-01-01T07:55:30Z",
 "stack": [],
-"stars": 13499,
+"stars": 13531,
 "topics": [],
 "url": "https://github.com/HackerNews/API"
 },
@@ -21230,6 +21250,42 @@
 ],
 "url": "https://github.com/modelcontextprotocol/python-sdk"
 },
+"modelcontextprotocol/registry": {
+"archived": false,
+"branch": "main",
+"commands": [
+"make dev-compose",
+"docker run -p 8080:8080 ghcr.io/modelcontextprotocol/registry:latest",
+"docker run -p 8080:8080 ghcr.io/modelcontextprotocol/registry:main",
+"docker run -p 8080:8080 ghcr.io/modelcontextprotocol/registry:v1.0.0",
+"docker run -p 8080:8080 ghcr.io/modelcontextprotocol/registry:main-20250906-abc123d",
+"curl -fsS --compressed http://localhost:8080/.well-known/ai-catalog.json | jq '.entries[0]'",
+"make publisher",
+"make check"
+],
+"description": "A community driven registry service for Model Context Protocol (MCP) servers.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798513436.1610646,
+"full": "modelcontextprotocol/registry",
+"homepage": "https://github.com/modelcontextprotocol/registry/tree/main/docs",
+"language": "Go",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-29T01:16:47Z",
+"stack": [
+"Docker Compose",
+"Go",
+"Make"
+],
+"stars": 7611,
+"topics": [
+"mcp",
+"mcp-servers"
+],
+"url": "https://github.com/modelcontextprotocol/registry"
+},
 "modelcontextprotocol/servers": {
 "archived": false,
 "branch": "main",
@@ -24494,19 +24550,19 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797135490.5383377,
+"fetched": 1798513435.9754043,
 "full": "openartifactsai/open-artifacts",
 "homepage": "https://open-artifacts.ai",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-13T04:06:37Z",
+"pushed": "2026-12-29T02:29:50Z",
 "stack": [
 "Node.js",
 "Docker",
 "Rust"
 ],
-"stars": 1528,
+"stars": 2204,
 "topics": [
 "agent-skills",
 "ai-agents",
