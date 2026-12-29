@@ -4536,13 +4536,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797975301.112913,
+"fetched": 1798586915.881707,
 "full": "bcode73/SamSec-libraries",
 "homepage": "",
 "language": "Go",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-21T09:27:02Z",
+"pushed": "2026-12-23T11:25:18Z",
 "stack": [
 "Go",
 "Make"
@@ -11356,6 +11356,52 @@
 ],
 "url": "https://github.com/fidemcheck/mvf-spec"
 },
+"fieldgridapi/fieldgrid-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http fieldgrid https://fg-api.viewcourier.com/mcp",
+"npx skills add fieldgridapi/fieldgrid-mcp",
+"curl -s \"https://fieldgrid-jobs-startup-data.p.rapidapi.com/v1/jobs?ats=greenhouse&company=stripe&limit=3\" \\",
+"curl -s \"https://fieldgrid-app-reviews-shopify-data.p.rapidapi.com/v1/shopify/store?domain=allbirds.com\" \\",
+"curl -s \"https://greenhouse-lever-ashby-jobs-api.p.rapidapi.com/v1/jobs?ats=greenhouse&company=stripe&limit=3\" \\",
+"curl -s \"https://app-store-reviews-ratings-api.p.rapidapi.com/v1/appstore/reviews?id=310633997&country=us\" \\",
+"claude mcp add fieldgrid -e APIFY_TOKEN=your_apify_token -- npx -y github:fieldgridapi/fieldgrid-mcp",
+"npm install",
+"npm test        # unit tests + a stdio JSON-RPC round trip (initialize, tools/list, tools/call)",
+"npm start       # stdio server"
+],
+"description": "MCP server for FieldGrid web-data tools: Shopify store leads, Google Ads Transparency, App Store & Google Play reviews, Shopify App Store. Per-call spend caps.",
+"env": [
+"APIFY_TOKEN",
+"YOUR_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798586915.8383234,
+"full": "fieldgridapi/fieldgrid-mcp",
+"homepage": "https://fieldgrid-mcp.pages.dev",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T23:01:51Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"agent-skills",
+"apify",
+"app-store-reviews",
+"claude-skills",
+"gemini-cli-extension",
+"google-ads",
+"mcp",
+"mcp-server"
+],
+"url": "https://github.com/fieldgridapi/fieldgrid-mcp"
+},
 "finnvy-ai/finnvy-mcp-agent-skills": {
 "archived": false,
 "branch": "main",
@@ -12081,7 +12127,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797975300.1653779,
+"fetched": 1798586915.8717291,
 "full": "furkanorbeyi/mcp-n8n-defillama-top-yields-pools",
 "homepage": "https://apify.com/furkan_orbeyi/defillama-top-yields-pools",
 "language": null,
@@ -18021,6 +18067,37 @@
 ],
 "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research"
 },
+"krazyarcher/reckon-agency-sdk-examples": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install apify-client",
+"python python/all_in_one_suite.py",
+"npm install apify-client",
+"node node/all_in_one_suite.mjs",
+"bash curl/all_in_one_suite.sh"
+],
+"description": "Python, Node.js and cURL examples for the Reckon Apify Actors (lead qualification, SEO audit, GEO/llms.txt)",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798586916.5813527,
+"full": "KrazyArcher/reckon-agency-sdk-examples",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T22:48:02Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/KrazyArcher/reckon-agency-sdk-examples"
+},
 "kriswuli006/k-graph-saas": {
 "archived": false,
 "branch": "main",
@@ -19883,7 +19960,8 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"pip install git+https://github.com/Mateidslx/mcp-ai-guardrails-server.git"
+"uvx mcp-ai-guardrails",
+"pip install mcp-ai-guardrails"
 ],
 "description": "Zero-dependency Python MCP server adding 7 deterministic AI Guardrails (Prompt Injection, SQL Safety, PII Redaction, JSON Repair, HMAC, EU E-Invoice, RAG Markdown) via RapidAPI.",
 "env": [
@@ -19891,15 +19969,16 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797980179.9677823,
+"fetched": 1798586916.5081925,
 "full": "Mateidslx/mcp-ai-guardrails-server",
-"homepage": "https://kai-docs.kai-apis.workers.dev",
+"homepage": "https://studio.mateidslx.dev",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-22T22:24:14Z",
+"pushed": "2026-12-27T18:17:55Z",
 "stack": [
-"Python"
+"Python",
+"Docker"
 ],
 "stars": 0,
 "topics": [
@@ -20601,36 +20680,36 @@
 "archived": false,
 "branch": "main",
 "commands": [
+"pip install zeroharness",
 "pip install -e .",
 "docker compose up --build -d",
 "curl http://127.0.0.1:8765/health",
-"docker build -t microharness:latest .",
-"docker run --rm -p 8765:8765 --env-file .env -v microharness_data:/data microharness:latest",
+"docker build -t zeroharness:latest .",
+"docker run --rm -p 8765:8765 --env-file .env -v zeroharness_data:/data zeroharness:latest",
 "python benchmarks/resource_bench.py --save benchmarks/baseline.json --markdown",
 "python benchmarks/resource_bench.py --compare benchmarks/baseline.json",
-"python -m harness.server --model nvidia:qwen/qwen4-35b-a3b --port 8765 --coding-tools",
 "cd tui",
 "node --experimental-strip-types src/index.ts --url http://127.0.0.1:8765"
 ],
-"description": "Zero-dependency Python agent harness with 225+ providers, SQLite WAL+FTS5 memory, live hot-reload, async swarm delegation, and a zero-dep TypeScript TUI.",
+"description": "Open-source, zero-dependency Python coding agent runtime and local Web UI ",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797980179.9939532,
-"full": "micro-harness/micro-harness",
-"homepage": "",
+"fetched": 1798586916.7918549,
+"full": "zeroharness-ai/zeroharness",
+"homepage": "https://zeroharness-ai.github.io/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-22T21:34:13Z",
+"pushed": "2026-12-29T21:22:21Z",
 "stack": [
 "Python",
 "Docker",
 "Docker Compose"
 ],
-"stars": 1,
+"stars": 19,
 "topics": [],
-"url": "https://github.com/micro-harness/micro-harness"
+"url": "https://github.com/zeroharness-ai/zeroharness"
 },
 "microsoft/autogen": {
 "archived": true,
@@ -22935,6 +23014,44 @@
 "typescript"
 ],
 "url": "https://github.com/nazeeh111/ToolScope"
+},
+"nearai/ironclaw": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl --proto '=https' --tlsv1.2 -LsSf \\",
+"irm \"https://github.com/nearai/ironclaw/releases/download/$IronClawReleaseTag/ironclaw-installer.ps1\" | iex",
+"cargo install --locked --path crates/app/ironclaw_cli",
+"cargo fmt",
+"cargo clippy --all --benches --tests --examples --all-features",
+"cargo test",
+"cargo test test_name"
+],
+"description": "IronClaw is an Agent OS focused on privacy, security and extensibility",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798586916.4994097,
+"full": "nearai/ironclaw",
+"homepage": "https://www.ironclaw.com",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-11-09T17:36:48Z",
+"stack": [
+"Docker",
+"Docker Compose",
+"Rust"
+],
+"stars": 12722,
+"topics": [
+"codeact",
+"openclaw",
+"rlm",
+"rust",
+"wasm"
+],
+"url": "https://github.com/nearai/ironclaw"
 },
 "network-user/dotlearn": {
 "archived": false,
@@ -26220,32 +26337,28 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npm install",
-"npm run build          # compile to out/",
-"npm run dist           # build the NSIS installer (release/)",
-"npm run dist:linux     # AppImage + deb (from a Linux environment)",
-"npm run dev            # electron-vite dev (window + HMR)",
-"npm test               # vitest",
-"npm run typecheck      # tsc (node + web configs)",
-"npm run lint           # eslint",
 "npm i -g piwright-server",
-"npm run serve                                   # dev build required first (npm run build)"
+"cd ui && npm install && npm run build && cd ..",
+"cargo build --release -p piwright-desktop --features custom-protocol",
+"cargo test -p piwright-core        # core test suites",
+"cd ui && npx vitest run            # UI tests",
+"cd ui && npx tsc --noEmit          # UI typecheck"
 ],
-"description": "Open-source desktop GUI for the pi coding agent — AI chat, agent-driven kanban, git branch graph, Monaco editor and terminal in one native Windows and Linux app. WSL support, MCP, Telegram notifications, remote access from a phone.",
+"description": "Open-source desktop GUI for the pi coding agent - AI chat, agent-driven kanban, git branch graph, Monaco editor and terminal in one app. Tauri 2 + Rust core with a React UI; WSL support, MCP, Telegram notifications, remote access from a phone.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797975301.6295779,
+"fetched": 1798586915.8160417,
 "full": "php-programmist/PiWright",
-"homepage": "",
-"language": "TypeScript",
+"homepage": "https://github.com/php-programmist/PiWright/releases/latest",
+"language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-19T12:15:02Z",
+"pushed": "2026-12-28T11:41:25Z",
 "stack": [
-"Node.js"
+"Rust"
 ],
-"stars": 14,
+"stars": 15,
 "topics": [
 "ade",
 "ai-agent",
@@ -26253,8 +26366,8 @@
 "coding-agent",
 "desktop-app",
 "developer-tools",
-"electron",
-"ide"
+"linux-app",
+"react"
 ],
 "url": "https://github.com/php-programmist/PiWright"
 },
@@ -27420,6 +27533,45 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/quorumsealgroup/qsg-verify-mcp"
+},
+"qwenlm/qwen-code": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.sh | bash",
+"irm https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/installation/install-qwen-standalone.ps1 | iex",
+"npm install -g @qwen-code/qwen-code@latest",
+"brew install qwen-code",
+"cd /path/to/your-project"
+],
+"description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798586915.8143718,
+"full": "QwenLM/qwen-code",
+"homepage": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-29T23:27:22Z",
+"stack": [
+"Node.js",
+"Docker",
+"Make"
+],
+"stars": 31678,
+"topics": [
+"agentic",
+"ai",
+"ai-agent",
+"ai-coding",
+"cli",
+"coding-agent",
+"developer-tools",
+"llm"
+],
+"url": "https://github.com/QwenLM/qwen-code"
 },
 "qwenlm/qwen3-tts": {
 "archived": false,
@@ -32925,13 +33077,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797975301.0748184,
+"fetched": 1798586916.461482,
 "full": "TitanGuard132/webshare-mcp-ai-agent-starter",
 "homepage": "",
 "language": "Shell",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-22T20:35:54Z",
+"pushed": "2026-12-27T21:02:02Z",
 "stack": [],
 "stars": 0,
 "topics": [
@@ -32939,10 +33091,10 @@
 "claude-code",
 "cursor",
 "mcp",
+"mcp-server",
 "model-context-protocol",
 "proxies",
-"venice-ai",
-"web-scraping"
+"venice-ai"
 ],
 "url": "https://github.com/TitanGuard132/webshare-mcp-ai-agent-starter"
 },
@@ -34318,17 +34470,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797975301.9244351,
+"fetched": 1798586915.7649097,
 "full": "vllm-project/vllm",
 "homepage": "https://vllm.ai",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-22T21:19:48Z",
+"pushed": "2026-12-29T22:03:16Z",
 "stack": [
 "Python"
 ],
-"stars": 99355,
+"stars": 99841,
 "topics": [
 "amd",
 "blackwell",
