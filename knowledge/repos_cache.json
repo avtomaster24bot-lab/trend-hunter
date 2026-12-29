@@ -6741,6 +6741,49 @@
 ],
 "url": "https://github.com/cli/cli"
 },
+"clickhouse/loom": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://github.com/ClickHouse/loom/releases/latest/download/install.sh -o loom-install.sh && sh loom-install.sh && rm loom-install.sh",
+"claude plugin marketplace add ClickHouse/loom",
+"claude plugin marketplace update loom",
+"claude plugin install clickhouse-loom@loom",
+"npx @clickhouse/loom-lite",
+"uvx --python 3.13 clickhouse-loom-lite",
+"pipx install --python 3.13 clickhouse-loom-lite && clickhouse-loom-lite",
+"docker compose --project-directory \"$HOME/.loom\" up -d --force-recreate loom"
+],
+"description": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798548655.4721804,
+"full": "ClickHouse/loom",
+"homepage": "https://loom.clickhouse.com/docs",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-29T12:50:34Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose",
+"Make"
+],
+"stars": 409,
+"topics": [
+"agent-memory",
+"agentic-memory",
+"ai-memory",
+"claude-code",
+"claude-code-plugin",
+"clickhouse",
+"code-intelligence",
+"code-search"
+],
+"url": "https://github.com/ClickHouse/loom"
+},
 "cline/cline": {
 "archived": false,
 "branch": "main",
@@ -7982,6 +8025,30 @@
 ],
 "url": "https://github.com/ctoldigital/axuse"
 },
+"cursor/plugins": {
+"archived": false,
+"branch": "main",
+"commands": [
+"gh api repos/cursor/plugins/statuses/<head-sha> \\"
+],
+"description": "Cursor plugin specification and official plugins",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798548655.382964,
+"full": "cursor/plugins",
+"homepage": "",
+"language": "TypeScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-29T09:20:19Z",
+"stack": [
+"Node.js"
+],
+"stars": 29201,
+"topics": [],
+"url": "https://github.com/cursor/plugins"
+},
 "cutetailbud/ff-ruyijs": {
 "archived": false,
 "branch": "main",
@@ -9172,6 +9239,39 @@
 "devsecops"
 ],
 "url": "https://github.com/dhruvil-codes/airgap"
+},
+"diasartem381/pipedream-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, app integrations and event sources, plus custom HTTP requests.",
+"env": [],
+"envfile": "",
+"fallback": [
+"cargo build --release"
+],
+"fetched": 1798548655.585653,
+"full": "diasartem381/pipedream-mcp",
+"homepage": "https://diasartem381.github.io/pipedream-mcp/",
+"language": "Rust",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-29T12:50:13Z",
+"stack": [
+"Rust"
+],
+"stars": 492,
+"topics": [
+"api",
+"automation",
+"cli",
+"data-flow",
+"developer-tools",
+"event-sourcing",
+"integration-flow",
+"ipaas"
+],
+"url": "https://github.com/diasartem381/pipedream-mcp"
 },
 "didroai/sap-ui-mcp": {
 "archived": false,
@@ -13328,6 +13428,28 @@
 "topics": [],
 "url": "https://github.com/gunnargrosch/remote-mcp-oauth-aws"
 },
+"gymdayfit/gymday-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http gymday https://gymday.fit/mcp"
+],
+"description": "Official MCP server documentation, server.json, and Claude/ChatGPT setup for GymDay (https://gymday.fit/)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798548654.6973243,
+"full": "GymDayFit/gymday-mcp",
+"homepage": "",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-28T15:45:58Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/GymDayFit/gymday-mcp"
+},
 "gyyguguy/b2b-lead-datasets-and-n8n-workflows": {
 "archived": false,
 "branch": "main",
@@ -16025,6 +16147,37 @@
 ],
 "url": "https://github.com/joinwell52-AI/weixin-bridge"
 },
+"joker-x-dev/defthand": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798548654.7311497,
+"full": "Joker-x-dev/DeftHand",
+"homepage": "https://hand.jokerxdev.com",
+"language": "Kotlin",
+"license": "GPL-3.0",
+"ok": true,
+"pushed": "2026-12-29T12:04:00Z",
+"stack": [
+"Kotlin"
+],
+"stars": 821,
+"topics": [
+"ai-agent",
+"android",
+"automation",
+"jetpack-compose",
+"kotlin",
+"llm",
+"local-llm",
+"macro"
+],
+"url": "https://github.com/Joker-x-dev/DeftHand"
+},
 "jokerzeng/traceguard-sentry-agent-demo": {
 "archived": false,
 "branch": "main",
@@ -17606,6 +17759,41 @@
 ],
 "url": "https://github.com/kpradar/mcp-server"
 },
+"krapcys1-maker/adaptive-agent-memory-research": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Does memory help LLM agents? Controlled experiments on agent memory and past examples in ALFWorld, TextCraft and ScienceWorld (Qwen, Llama, Claude Haiku 5.5, gpt-6-luna) with placebo and no-memory controls. Open per-task data, negative results included, CPU-only replication tasks.",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1798548655.385115,
+"full": "krapcys1-maker/adaptive-agent-memory-research",
+"homepage": "https://huggingface.co/datasets/aamr-lab/alfworld-memory-placebo",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-29T07:06:00Z",
+"stack": [
+"Python"
+],
+"stars": 10,
+"topics": [
+"agent-evaluation",
+"agent-memory",
+"ai-agents",
+"alfworld",
+"benchmark",
+"context-engineering",
+"episodic-memory",
+"in-context-learning"
+],
+"url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research"
+},
 "kriswuli006/k-graph-saas": {
 "archived": false,
 "branch": "main",
@@ -18572,6 +18760,40 @@
 "stars": 7,
 "topics": [],
 "url": "https://github.com/LioApply/LioApply"
+},
+"liteloadercc/liteloadercc": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798548655.2773843,
+"full": "LiteLoaderCC/LiteloaderCC",
+"homepage": "https://liteloadercc.github.io/LiteloaderCC/",
+"language": "JavaScript",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-29T09:31:31Z",
+"stack": [
+"Node.js"
+],
+"stars": 2918,
+"topics": [
+"anthropic",
+"anthropic-claude",
+"claude",
+"claude-code",
+"network",
+"network-analysis",
+"network-security",
+"reverse-enginnering"
+],
+"url": "https://github.com/LiteLoaderCC/LiteloaderCC"
 },
 "liubinwork-ux/chinese-llm-coding-kit": {
 "archived": false,
@@ -22715,6 +22937,49 @@
 "topics": [],
 "url": "https://github.com/NGrey9/ai-verification-workflow"
 },
+"ngrey9/pinfence": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node src/cli.ts scan fixtures/poisoned-unicode-and-tag.json --profile solo-dev --format text",
+"node src/cli.ts scan fixtures/poisoned-unicode-and-tag.json --format sarif --out pinfence.sarif",
+"node src/cli.ts scan fixtures/poisoned-unicode-and-tag.json --format csv --out audit.csv",
+"node src/cli.ts pin fixtures/rugpull-v1-trusted.json --profile ci-strict-gate --out mcp.lock.json",
+"node src/cli.ts verify fixtures/rugpull-v2-mutated.json --lock mcp.lock.json --format markdown",
+"node src/cli.ts diff fixtures/rugpull-v1-trusted.json fixtures/rugpull-v2-mutated.json --format json",
+"node src/cli.ts init --profile regulated-secops --project payments-api --client acme --out pinfence.policy.json",
+"node src/mcp-server.ts",
+"docker run -i --rm --network none ghcr.io/ngrey9/pinfence:v1.0.0",
+"npm test            # Unit + CLI E2E + live stdio MCP E2E + Strict-CSP/XSS/Registry/Parity tests"
+],
+"description": "Local-first, zero-dependency Node.js 24 MCP tool-poisoning scanner, stealth Unicode Tag-Block/BiDi decoder, SARIF 2.1.0 exporter, and cryptographic SHA-256 mcp.lock.json rug-pull verifier.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798548654.6966302,
+"full": "NGrey9/pinfence",
+"homepage": "https://ngrey9.github.io/pinfence/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T12:50:37Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"appsec",
+"local-first",
+"mcp",
+"mcp-security",
+"nodejs",
+"sarif",
+"tool-poisoning",
+"zero-dependencies"
+],
+"url": "https://github.com/NGrey9/pinfence"
+},
 "ngrey9/runnerfuse": {
 "archived": false,
 "branch": "main",
@@ -24795,6 +25060,46 @@
 "directory"
 ],
 "url": "https://github.com/OpenRootdev/toolindex"
+},
+"opensandbox-group/opensandbox": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx opensandbox-server@1.3.1 init-config ~/.sandbox.toml --example docker",
+"uvx opensandbox-server@1.3.1",
+"uv run --with opensandbox python quickstart.py",
+"pip install opensandbox",
+"npm install @alibaba-group/opensandbox",
+"dotnet add package Alibaba.OpenSandbox",
+"go get github.com/alibaba/OpenSandbox/sdks/sandbox/go",
+"pip install opensandbox-cli",
+"uv tool install opensandbox-cli",
+"pip install opensandbox-mcp==1.3.1"
+],
+"description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798548654.7074144,
+"full": "opensandbox-group/OpenSandbox",
+"homepage": "https://open-sandbox.ai",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-29T11:15:58Z",
+"stack": [
+"Go"
+],
+"stars": 18686,
+"topics": [
+"aaif",
+"ai",
+"ai-agent",
+"ai-infra",
+"kubernetes",
+"sandbox"
+],
+"url": "https://github.com/opensandbox-group/OpenSandbox"
 },
 "opfrags/tumaloop": {
 "archived": false,
@@ -35818,19 +36123,19 @@
 "node bin/mcp-token-budget-guard.mjs examples/bloated-enterprise-tools.json --optimize-preview | head -n 14",
 "npm run check      # node --check syntax verification",
 "npm run self-test  # Built-in CLI self-test",
-"npm test           # 23-test node:test suite"
+"npm test           # 46-test node:test suite"
 ],
 "description": "Zero-dependency Node 22 CLI & GitHub Action to audit MCP tool schema token bloat",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797922317.8786027,
+"fetched": 1798548654.7413547,
 "full": "yibai2175-ai/mcp-token-budget-guard",
 "homepage": "",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-22T04:28:05Z",
+"pushed": "2026-12-25T20:32:13Z",
 "stack": [
 "Node.js"
 ],
@@ -36078,6 +36383,50 @@
 ],
 "url": "https://github.com/ysunyang4/Nexus"
 },
+"yuanweizhang94-crypto/ywave-studio-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export YWAVE_API_KEY=\"yw_your_key_here\"",
+"npx -y --package=github:yuanweizhang94-crypto/ywave-studio-kit ywave-cli models --stable-only",
+"npx -y --package=github:yuanweizhang94-crypto/ywave-studio-kit ywave-cli budget --episodes 10 --shots 8 --duration 5 --resolution 720P",
+"node ./cli/ywave-cli.mjs batch ./examples/storyboard.sample.json --out ./renders --dry-run",
+"node ./cli/ywave-cli.mjs batch ./examples/storyboard.sample.json --out ./renders --stage all --concurrency 2",
+"node ./cli/ywave-cli.mjs balance",
+"node ./cli/ywave-cli.mjs image --prompt \"雨夜巷口侦探撑黑伞\" --ref ./lin_che.png --ratio 9:16 --wait --out ./s01.png",
+"node ./cli/ywave-cli.mjs video --prompt \"镜头从积水霓虹缓慢上摇\" --first-frame ./s01.png --duration 5 --resolution 480P --wait --out ./s01.mp4",
+"node ./cli/ywave-cli.mjs audio --text \"午夜十二点零七分，第三封匿名信到了。\" --voice 沉稳解说Pro --wait --out ./s01.mp3",
+"node ./cli/ywave-cli.mjs enhance --video ./s01.mp4 --resolution 1080p --wait --out ./s01_hd.mp4"
+],
+"description": "一帧漫剧工坊 (YWave Studio Kit): 零安装开源 AI 漫剧批量分镜工作台 + 可执行 MCP/CLI + 漫剧全链路 Agent Skill，原生直连 Seedance 2.6 / HappyWan 45s / 可灵 4.5 / 香蕉 3 / 去字幕 / 4K 超分 / Seed Audio",
+"env": [
+"YWAVE_API_BASE",
+"YWAVE_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798548655.3630354,
+"full": "yuanweizhang94-crypto/ywave-studio-kit",
+"homepage": "https://yuanweizhang94-crypto.github.io/ywave-studio-kit/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T11:46:38Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-video",
+"aigc",
+"claude-code",
+"mcp-server",
+"open-source",
+"seedance",
+"storyboard"
+],
+"url": "https://github.com/yuanweizhang94-crypto/ywave-studio-kit"
+},
 "yuminagaoten925-arch/japan-global-mcp-data-apis": {
 "archived": false,
 "branch": "main",
@@ -36114,6 +36463,42 @@
 "openfda"
 ],
 "url": "https://github.com/yuminagaoten925-arch/japan-global-mcp-data-apis"
+},
+"yun87457-web/adpulse-mcp-servers": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Ten browserless Go MCP servers, REST APIs, n8n templates, and Clay recipes for Google Ads, tech stacks, 13-ATS jobs, Workday, Greenhouse, Ashby, Lever, LinkedIn, site contacts, and SEC EDGAR.",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798548654.757476,
+"full": "yun87457-web/adpulse-mcp-servers",
+"homepage": "https://openagentgateway.shop/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T12:39:03Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ad-pixels",
+"ai-agents",
+"apify",
+"ats-jobs",
+"b2b-lead-generation",
+"claude-code",
+"cursor",
+"golang"
+],
+"url": "https://github.com/yun87457-web/adpulse-mcp-servers"
 },
 "yun87457-web/google-ads-transparency-mcp": {
 "archived": false,
