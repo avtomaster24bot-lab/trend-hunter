@@ -1005,13 +1005,13 @@
 "docker build -t app .",
 "docker run --rm -it app"
 ],
-"fetched": 1797894474.3116982,
+"fetched": 1798508742.0964408,
 "full": "ademolaaa/bethelmind-ai-b2b-esg-suite",
 "homepage": "https://huggingface.co/spaces/tosinoye/bethelmind-ai-b2b-suite",
 "language": "HTML",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-21T18:44:13Z",
+"pushed": "2026-12-28T09:31:47Z",
 "stack": [
 "Docker"
 ],
@@ -3149,6 +3149,34 @@
 ],
 "url": "https://github.com/apache/httpcomponents-core"
 },
+"apache/ossie-converters": {
+"archived": false,
+"branch": "main",
+"commands": [
+"git submodule update --init"
+],
+"description": "Apache Ossie, industry wide specification effort to standardize how we exchange semantic metadata across analytics, AI and BI platforms, providing a vendor neutral, single source of truth for semantic data. This is the Ossie converters.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798508741.3443813,
+"full": "apache/ossie-converters",
+"homepage": "https://ossie.apache.org/",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-28T06:35:05Z",
+"stack": [
+"Python"
+],
+"stars": 126,
+"topics": [
+"converters",
+"metadata",
+"semantic"
+],
+"url": "https://github.com/apache/ossie-converters"
+},
 "apoorvdarshan/dot-bridge": {
 "archived": false,
 "branch": "master",
@@ -4530,10 +4558,10 @@
 "make test-unit      # Run unit tests",
 "make format-check   # Check formatting only",
 "uv add litellm",
-"python litellm/scripts/build_core_distribution.py --out-dir dist/core",
-"python -m pip install dist/core/litellm_core-*.whl",
-"uv tool install 'litellm[proxy]'",
-"curl http://localhost:4000/v1/chat/completions \\"
+"uv build --package litellm-runtime --out-dir dist/runtime",
+"uv build litellm/packaging/litellm-core --out-dir dist/core",
+"python -m pip install dist/runtime/litellm_runtime-*.whl dist/core/litellm_core-*.whl",
+"python -m pip install -e . -e ./litellm/packaging/litellm-runtime"
 ],
 "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
 "env": [
@@ -4543,18 +4571,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797802018.195845,
+"fetched": 1798508741.3102927,
 "full": "BerriAI/litellm",
 "homepage": "https://docs.litellm.ai/docs/",
 "language": "Python",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-20T21:24:06Z",
+"pushed": "2026-12-29T01:45:34Z",
 "stack": [
 "Python",
 "Make"
 ],
-"stars": 65393,
+"stars": 66313,
 "topics": [
 "ai-gateway",
 "anthropic",
@@ -4748,6 +4776,40 @@
 "firefox"
 ],
 "url": "https://github.com/bitwarden/clients"
+},
+"blotato/contentskills": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm run setup",
+"npm start",
+"npm run setup -- --stack",
+"npm run dev"
+],
+"description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
+"env": [],
+"envfile": "env.example",
+"fallback": [],
+"fetched": 1798508742.0305347,
+"full": "blotato/contentskills",
+"homepage": "https://www.blotato.com",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T00:30:20Z",
+"stack": [
+"Node.js"
+],
+"stars": 1296,
+"topics": [
+"agent-skills",
+"ai-video-editing",
+"claude-code",
+"claude-skills",
+"codex",
+"video-editor"
+],
+"url": "https://github.com/blotato/contentskills"
 },
 "blueheartsworkshop/vault-mem": {
 "archived": false,
@@ -5475,13 +5537,13 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797894474.8935242,
+"fetched": 1798508741.3877885,
 "full": "byvasu/mcp-code",
 "homepage": "https://byvasu.github.io/mcp-code/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-21T19:45:35Z",
+"pushed": "2026-12-26T17:53:38Z",
 "stack": [
 "Python"
 ],
@@ -6730,6 +6792,30 @@
 "cursor"
 ],
 "url": "https://github.com/clipy-recorder/clipy"
+},
+"cloudflare/workers-oauth-provider": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install @cloudflare/workers-oauth-provider"
+],
+"description": "OAuth provider library for Cloudflare Workers",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798508741.444038,
+"full": "cloudflare/workers-oauth-provider",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T16:13:41Z",
+"stack": [
+"Node.js"
+],
+"stars": 1916,
+"topics": [],
+"url": "https://github.com/cloudflare/workers-oauth-provider"
 },
 "cloudmail-hq/cloudmail": {
 "archived": false,
@@ -12295,6 +12381,39 @@
 ],
 "url": "https://github.com/gaurshalendra2412/axi-runtime"
 },
+"gcuong2102/us-uk-eu-grants-tenders-radar": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST https://tp-api.neveruploadpdf.com/v1/mcp \\"
+],
+"description": "Live US SAM.gov, Grants.gov, EU TED (English AI-translated), UK Contracts Finder & AusTender API, MCP Server, Apify Scrapers & n8n Workflow",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798508741.931394,
+"full": "gcuong2102/us-uk-eu-grants-tenders-radar",
+"homepage": "https://gcuong2102.github.io/us-uk-eu-grants-tenders-radar/",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T00:50:58Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"apify",
+"austender",
+"b2b-leads",
+"eu-ted",
+"government-contracts",
+"govtech",
+"grants-gov",
+"mcp-server"
+],
+"url": "https://github.com/gcuong2102/us-uk-eu-grants-tenders-radar"
+},
 "gee-fox/geefox": {
 "archived": false,
 "branch": "main",
@@ -15235,6 +15354,39 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/jackvvo2/handoff-leak"
+},
+"jaegertracing/jaeger": {
+"archived": false,
+"branch": "main",
+"commands": [
+"docker run --rm --name jaeger \\"
+],
+"description": "CNCF Jaeger, a Distributed Tracing Platform",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798508742.154479,
+"full": "jaegertracing/jaeger",
+"homepage": "https://www.jaegertracing.io/",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-29T01:14:36Z",
+"stack": [
+"Go",
+"Make"
+],
+"stars": 23596,
+"topics": [
+"cncf",
+"distributed-tracing",
+"hacktoberfest",
+"jaeger",
+"observability",
+"opentelemetry",
+"tracing"
+],
+"url": "https://github.com/jaegertracing/jaeger"
 },
 "jagadeeshnagella/sql-smuggling-bench": {
 "archived": false,
@@ -18371,7 +18523,6 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"curl -fsSL https://typst.community/typst-install/install.sh | sh",
 "npm i -g lioapply",
 "pnpm install",
 "pnpm run build",
@@ -18386,13 +18537,13 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1797899034.0576184,
+"fetched": 1798508741.3352914,
 "full": "LioApply/LioApply",
 "homepage": "",
 "language": "TypeScript",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-20T03:49:15Z",
+"pushed": "2026-12-27T19:56:29Z",
 "stack": [
 "Node.js",
 "Docker",
@@ -19618,6 +19769,35 @@
 "mcp-server"
 ],
 "url": "https://github.com/MedLines/keepall"
+},
+"megamen32/agent-herder": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://github.com/megamen32/agent-herder/releases/download/dev/install.sh | sh -s -- --channel dev",
+"curl -fsSL https://github.com/megamen32/agent-herder/releases/download/dev/install.sh | sh -s -- --channel dev --start-local",
+"npm ci",
+"npm run build",
+"npm start -- --trusted-owner-profile /protected/owner.json --listen 127.0.0.1:18787 --web-root dist/web-static"
+],
+"description": "MCP server for monitoring and controlling coding agents (OpenCode, Claude Code, Codex CLI)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798508741.306048,
+"full": "megamen32/agent-herder",
+"homepage": "https://agentherder.bezrabotnyi.com/",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T01:44:55Z",
+"stack": [
+"Node.js",
+"Rust"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/megamen32/agent-herder"
 },
 "megdevsols/mcp-tool-lint": {
 "archived": false,
@@ -23255,6 +23435,39 @@
 "stars": 375,
 "topics": [],
 "url": "https://github.com/OHF-Voice/speech-to-phrase"
+},
+"okx/agent-trade-kit": {
+"archived": false,
+"branch": "github-main",
+"commands": [
+"npm install -g @okx_ai/okx-trade-mcp @okx_ai/okx-trade-cli",
+"git clone https://github.com/okx/agent-tradekit.git && cd okx-trade-mcp",
+"pnpm install && pnpm build"
+],
+"description": "OKX trading MCP server — connect AI agents to spot, swap, futures, options & grid bots via the Model Context Protocol.  ",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798508741.9532635,
+"full": "okx/agent-trade-kit",
+"homepage": "",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T03:49:45Z",
+"stack": [
+"Node.js"
+],
+"stars": 548,
+"topics": [
+"ai-agent",
+"crypto-trading",
+"mcp",
+"model-context-protocol",
+"okx",
+"typescript"
+],
+"url": "https://github.com/okx/agent-trade-kit"
 },
 "oliveiratc/402guard": {
 "archived": false,
@@ -27731,17 +27944,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797894474.2885976,
+"fetched": 1798508742.4860256,
 "full": "rustyardorg/rustyard",
 "homepage": "https://rustyard.store/",
 "language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-21T22:59:11Z",
+"pushed": "2026-12-29T00:39:16Z",
 "stack": [
 "Rust"
 ],
-"stars": 1065,
+"stars": 1914,
 "topics": [
 "ai-agents",
 "app-store",
@@ -34499,6 +34712,41 @@
 "whatsapp-business"
 ],
 "url": "https://github.com/WizMessage/wizmessage-mcp"
+},
+"wlsdks/ontology-atlas": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pnpm install",
+"pnpm desktop:dev",
+"pnpm checks:changed -- --run"
+],
+"description": "A desktop app for work you hand to AI agents. You and your agent keep a Markdown map of your code or of a customer's organization, and every line says what it rests on. macOS, Linux and Windows (beta), with an MCP server for Claude Code, Codex and Cursor. No account, no Atlas server. Open source (MIT).",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798508741.911021,
+"full": "wlsdks/ontology-atlas",
+"homepage": "https://ontologyatlas.com/en/download/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T01:38:11Z",
+"stack": [
+"Node.js"
+],
+"stars": 184,
+"topics": [
+"ai-agents",
+"claude-code",
+"code-visualization",
+"codebase",
+"codex",
+"coding-agents",
+"developer-tools",
+"forward-deployed-engineering"
+],
+"url": "https://github.com/wlsdks/ontology-atlas"
 },
 "wolfcw/libfaketime": {
 "archived": false,
