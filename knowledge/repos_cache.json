@@ -11867,6 +11867,45 @@
 ],
 "url": "https://github.com/founden-bot/llc-for-a-client-state-rules-2027"
 },
+"fournarin/claymation": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add fournarin/claymation",
+"npm install claymation three@0.162.0",
+"npx claymation bunny.js --mp4      # or --webp, --gif, --still 0.5 --size 4k, --glb for Blender",
+"npm run setup      # once",
+"node skills/claymation/scripts/render.mjs bunny.js --still 0.5 --watch",
+"npm install-scripts approve gl",
+"npm rebuild gl"
+],
+"description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798579389.3739066,
+"full": "fournarin/claymation",
+"homepage": "https://fournarin.github.io/claymation/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T20:19:37Z",
+"stack": [
+"Node.js"
+],
+"stars": 1838,
+"topics": [
+"agent-skills",
+"claude-code",
+"claude-skills",
+"claymation",
+"codex",
+"creative-coding",
+"procedural-animation",
+"stop-motion"
+],
+"url": "https://github.com/fournarin/claymation"
+},
 "foxitsoftware/foxit-pdf-api-mcp-server": {
 "archived": false,
 "branch": "main",
@@ -12727,6 +12766,51 @@
 "ide"
 ],
 "url": "https://github.com/get-bb/bb"
+},
+"getapi-pro/skills": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add getapi-pro/skills",
+"npx skills add getapi-pro/skills --skill getapi-pricing",
+"npx skills add getapi-pro/skills --skill getapi-image",
+"npx skills add getapi-pro/skills --skill getapi-video",
+"claude mcp add getapi -- npx -y getapi-mcp-server",
+"npx -y getapi-mcp-server config claude-desktop",
+"npx -y getapi-mcp-server config cherry-studio",
+"npx -y getapi-mcp-server config opencode",
+"npx -y getapi-mcp-server config cursor --with-key",
+"npx -y getapi-mcp-server doctor"
+],
+"description": "Official AI Agent Skills for GetAPI (getapi.pro): live USD model pricing comparison, AI image generation and editing, and async 4K video workflows via MCP.",
+"env": [
+"GETAPI_API_KEY",
+"YOUR_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798579388.406646,
+"full": "getapi-pro/skills",
+"homepage": "https://getapi.pro/skills",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T20:19:48Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agent-skills",
+"ai-agents",
+"claude-code",
+"claude-skills",
+"codex",
+"cursor",
+"getapi",
+"mcp"
+],
+"url": "https://github.com/getapi-pro/skills"
 },
 "getsentry/mobilebuildmcp": {
 "archived": false,
@@ -14010,17 +14094,17 @@
 "./install.sh --dry-run",
 "./install.sh"
 ],
-"description": "Official HiAPI Remote MCP server setup for Claude Code, Cursor, Codex & MCP clients — 300+ image, video, audio & LLM models with OAuth sign-in.",
+"description": "Official HiAPI Remote MCP server setup for Claude Code, Cursor, Codex & MCP clients — 150+ image, video, audio & LLM models with OAuth sign-in.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797955099.4824083,
+"fetched": 1798579388.8878798,
 "full": "HiAPIAI/hiapi-mcp",
 "homepage": "https://hiapi.ai/en/docs/agent/mcp?utm_source=github&utm_medium=about&utm_campaign=hiapi-mcp",
 "language": "Shell",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T10:11:10Z",
+"pushed": "2026-12-24T01:14:17Z",
 "stack": [],
 "stars": 0,
 "topics": [
@@ -14278,6 +14362,35 @@
 "code-verification"
 ],
 "url": "https://github.com/HLIntel/Headron"
+},
+"holtonma/hopper": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd ~/git/hopper && ./install.sh   # links ~/.local/bin/hopper and ~/.claude/skills/hopper",
+"gh auth refresh -h github.com -s project   # in a normal terminal: GitHub Projects need this scope",
+"make deps     # fetch pinned test tools (once)",
+"make hooks    # lint + unit tests on every commit",
+"make check    # lint and the full test suite"
+],
+"description": "Hopper CLI + installable skill for feeding your agents from GH issues",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798579388.6463342,
+"full": "holtonma/hopper",
+"homepage": "",
+"language": "Go",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T21:22:53Z",
+"stack": [
+"Make",
+"Go"
+],
+"stars": 2,
+"topics": [],
+"url": "https://github.com/holtonma/hopper"
 },
 "hongfaqiu/rokbot": {
 "archived": false,
@@ -17340,7 +17453,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797955099.3030663,
+"fetched": 1798579389.2563038,
 "full": "Khoangye536/earnmind-sentry-agent-tracing",
 "homepage": "",
 "language": "JavaScript",
@@ -19362,6 +19475,45 @@
 "qwen"
 ],
 "url": "https://github.com/lukeckprobierts/hemmingway-bench"
+},
+"lusor-ai/phone-cli": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install -g phone-cli",
+"claude mcp add phone-cli -- npx -y phone-cli mcp"
+],
+"description": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+"env": [
+"LUSOR_API_KEY",
+"OPENAI_API_KEY",
+"X86SIM_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798579388.5695145,
+"full": "lusor-ai/phone-cli",
+"homepage": "",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T18:04:09Z",
+"stack": [
+"Node.js",
+"Rust"
+],
+"stars": 166,
+"topics": [
+"adb",
+"ai-agent",
+"android",
+"android-automation",
+"blood",
+"claude-code",
+"cli",
+"codex"
+],
+"url": "https://github.com/lusor-ai/phone-cli"
 },
 "lymvista/deskdive": {
 "archived": false,
@@ -31831,6 +31983,39 @@
 ],
 "url": "https://github.com/taset-neo/taset"
 },
+"taxhoss/form-7004-validator": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -X POST https://www.taxhoss.com/api/v1/7004/validate \\"
+],
+"description": "Zero-dependency TypeScript IRS Form 7004 MeF pre-flight validator, 4-char Business Name Control calculator, IRC §7503 due dates, and rejection-code remediation for AI agents & tax platforms.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798579389.356152,
+"full": "taxhoss/form-7004-validator",
+"homepage": "https://www.taxhoss.com/form-7004-checker",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T02:43:55Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"form-7004",
+"irs",
+"irs-mef",
+"mcp",
+"tax-extension",
+"typescript",
+"validation"
+],
+"url": "https://github.com/taxhoss/form-7004-validator"
+},
 "team-telnyx/telnyx-contact-center-shared": {
 "archived": false,
 "branch": "master",
@@ -33602,6 +33787,49 @@
 ],
 "url": "https://github.com/utkarshvithal/apify-n8n-b2b-lead-pipeline"
 },
+"v0val0x/agentwire": {
+"archived": false,
+"branch": "main",
+"commands": [
+"brew install v0val0x/agentwire/agentwire",
+"curl -fsSL https://raw.githubusercontent.com/V0val0x/AgentWire/main/scripts/install.sh | bash",
+"cargo build --release --bin agentwire",
+"cargo run --bin rogue-agent-demo"
+],
+"description": "Single-binary Rust local firewall, Lazy MCP Tool Hydration proxy (94.1% token reduction), ratatui flight recorder, and zero-PII OpenTelemetry exporter for CLI/IDE coding agents.",
+"env": [
+"ANTHROPIC_BASE_URL",
+"DYNATRACE_TOKEN",
+"GEMINI_API_BASE",
+"GEMINI_BASE_URL",
+"OPENAI_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798579388.5284176,
+"full": "V0val0x/AgentWire",
+"homepage": "",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-29T20:13:54Z",
+"stack": [
+"Docker",
+"Rust"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude-code",
+"firewall",
+"mcp",
+"opentelemetry",
+"rust",
+"security",
+"tui"
+],
+"url": "https://github.com/V0val0x/AgentWire"
+},
 "vaibhavsw942/llm-chatbot": {
 "archived": false,
 "branch": "main",
@@ -34784,6 +35012,49 @@
 "veo"
 ],
 "url": "https://github.com/watchingyourback1/ai-video-pricing-index"
+},
+"waw666waw666/registerhub": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -r requirements.txt",
+"playwright install chromium",
+"python main.py --web --open",
+"python main.py doctor       # 运行真机可执行体检（Python / OpenCV / Chrome / 读写权限）",
+"python main.py --run demo   # 3 秒跑通离线靶场，产物原子落盘至 results/accounts.txt",
+"python main.py --web --open                         # 启动 Web 工作台 (:18886，就绪自动打开浏览器；设 REGISTERHUB_NO_BANNER=1 静默横幅)",
+"python main.py --list                               # 查看全部已装载适配器",
+"python main.py --scaffold my_site --url https://... # 嗅探目标表单并生成适配器骨架",
+"python main.py --from-har cap.har --site my_site --har-out sites/my_site.py  # 从 HAR 抓包提炼纯协议骨架",
+"python main.py --run my_site --count 1              # 单线程执行指定适配器"
+],
+"description": "万能注册机模板 — 注册一切 | Universal account registration automation framework with an AI agent",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798579388.6211035,
+"full": "waw666waw666/RegisterHub",
+"homepage": "https://waw666waw666.github.io/registerhub-demo/",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-29T16:02:30Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 1008,
+"topics": [
+"account-registration",
+"ai-agent",
+"anti-bot",
+"automation",
+"browser-automation",
+"captcha",
+"geo",
+"llms-txt"
+],
+"url": "https://github.com/waw666waw666/RegisterHub"
 },
 "wawy001/shotshine-agent": {
 "archived": false,
