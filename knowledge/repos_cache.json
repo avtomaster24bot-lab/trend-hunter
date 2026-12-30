@@ -937,19 +937,19 @@
 "fallback": [
 "docker compose up -d"
 ],
-"fetched": 1798053013.7145853,
+"fetched": 1798659953.4644845,
 "full": "activepieces/activepieces",
 "homepage": "https://www.activepieces.com",
 "language": "TypeScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-23T18:34:36Z",
+"pushed": "2026-12-30T19:16:21Z",
 "stack": [
 "Node.js",
 "Docker",
 "Docker Compose"
 ],
-"stars": 26267,
+"stars": 26398,
 "topics": [
 "ai-agent",
 "ai-agent-tools",
@@ -3876,18 +3876,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798053013.2942646,
+"fetched": 1798659954.9987085,
 "full": "arxhr007/lxask",
 "homepage": "https://arxhr007.github.io/lxask/",
 "language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-23T04:03:08Z",
+"pushed": "2026-12-29T21:47:28Z",
 "stack": [
 "Python",
 "Rust"
 ],
-"stars": 397,
+"stars": 412,
 "topics": [
 "ai",
 "cli",
@@ -4760,13 +4760,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798053013.7813623,
+"fetched": 1798659955.2022853,
 "full": "beskvladimir-create/askbase",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T07:53:28Z",
+"pushed": "2026-12-25T07:43:32Z",
 "stack": [
 "Python"
 ],
@@ -7279,6 +7279,52 @@
 "stars": 77,
 "topics": [],
 "url": "https://github.com/codex-tweaks/codex-tweaks"
+},
+"colombo-77/trapman": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm start",
+"npm run sim",
+"docker compose up --build",
+"docker compose exec trapman node src/token.js",
+"sudo apt-get update && sudo apt-get install -y git",
+"sudo git clone https://github.com/colombo-77/trapman.git /opt/trapman",
+"sudo bash /opt/trapman/deploy/setup.sh",
+"sudo bash /opt/trapman/deploy/reset.sh",
+"npm run token                                              # on your own machine",
+"cd /opt/trapman && sudo node src/token.js                  # on a server set up with deploy/setup.sh"
+],
+"description": "Endless honeypot maze for AI attack agents",
+"env": [
+"TRAP_SECRET"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798659954.3089497,
+"full": "colombo-77/Trapman",
+"homepage": "",
+"language": "JavaScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-30T17:46:15Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 580,
+"topics": [
+"ai-agents",
+"ai-security",
+"cyber-deception",
+"cybersecurity",
+"deception",
+"honeynet",
+"honeypot",
+"nodejs"
+],
+"url": "https://github.com/colombo-77/Trapman"
 },
 "comfy-org/comfyui": {
 "archived": false,
@@ -10521,15 +10567,15 @@
 "archived": false,
 "branch": "main",
 "commands": [],
-"description": "",
+"description": "Map your CI/CD and verify whether CLAUDE.md / AGENTS.md AI guardrails are enforced — single Go binary, no AI inside",
 "env": [],
 "envfile": "",
 "fallback": [
 "go build ./..."
 ],
-"fetched": 1798053013.7689729,
+"fetched": 1798659954.1515715,
 "full": "ecixou/gloriole",
-"homepage": "",
+"homepage": "https://ecix.ee",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
@@ -10537,8 +10583,16 @@
 "stack": [
 "Go"
 ],
-"stars": 0,
-"topics": [],
+"stars": 1,
+"topics": [
+"ai-guardrails",
+"ci-cd",
+"devsecops",
+"github-actions",
+"golang",
+"sarif",
+"static-analysis"
+],
 "url": "https://github.com/ecixou/gloriole"
 },
 "el4cteo/blender-skills": {
@@ -11418,7 +11472,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1798053014.622098,
+"fetched": 1798659954.8929791,
 "full": "fetchproof/skill",
 "homepage": "https://fetchproof.com",
 "language": "Python",
@@ -11767,7 +11821,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1798053013.2824104,
+"fetched": 1798659953.370236,
 "full": "flymilkbearman/ai-delta-agents-starter",
 "homepage": "https://apify.com/flymilkbear?fpr=u0e1o9",
 "language": "Python",
@@ -16394,6 +16448,49 @@
 ],
 "url": "https://github.com/jettsba/void"
 },
+"jimiejosh/simpac": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install simpac                # 56 KB zero-dependency core (pure Python 3.10+ stdlib)",
+"pip install \"simpac[semantic]\"    # + optional local offline ONNX neural vectors (BAAI/bge-small)",
+"pip install \"simpac[server]\"      # + optional hardened FastAPI HTTP server",
+"pip install \"simpac[all]\"         # Everything",
+"curl -fsSL https://github.com/jimiejosh/Simpac/releases/latest/download/simpac-linux-x64 -o simpac && chmod +x simpac",
+"./simpac shell brain.simpac",
+"curl -fsSL https://github.com/jimiejosh/Simpac/releases/latest/download/simpac-macos-arm64 -o simpac && chmod +x simpac",
+".\\simpac.exe shell brain.simpac",
+"python3 -m venv .venv && source .venv/bin/activate",
+"pip install -e \".[all,dev]\""
+],
+"description": "The 56 KB zero-dependency SQLite database that answers back in plain English and stops AI agent memory poisoning (SQL + JSON + FTS5 + Causal Taint Rollback + Stdio MCP)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798659954.5969853,
+"full": "jimiejosh/Simpac",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T19:44:08Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"agent-memory",
+"agent-memory-system",
+"ai-agents",
+"ai-agents-cli",
+"ai-agents-mcp",
+"causal-memory",
+"fts5",
+"llm"
+],
+"url": "https://github.com/jimiejosh/Simpac"
+},
 "jmbailey-bio/openaudit-agentgate": {
 "archived": false,
 "branch": "main",
@@ -19491,6 +19588,39 @@
 ],
 "url": "https://github.com/lkj1998/cardmove-bazi-python"
 },
+"localmaxxer/localmaxxer": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux.",
+"env": [],
+"envfile": "",
+"fallback": [
+"cargo build --release"
+],
+"fetched": 1798659954.0816681,
+"full": "LocalMaxxer/LocalMaxxer",
+"homepage": "https://LocalMaxxer.org",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T18:40:37Z",
+"stack": [
+"Rust"
+],
+"stars": 1270,
+"topics": [
+"ai-agent",
+"local-ai",
+"local-llm",
+"mixture-of-experts",
+"moe",
+"offline-ai",
+"qwen",
+"qwen4"
+],
+"url": "https://github.com/LocalMaxxer/LocalMaxxer"
+},
 "lockin2026ethan-pixel/druve-agents": {
 "archived": false,
 "branch": "main",
@@ -19881,25 +20011,25 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh",
-"cargo install --locked --git https://github.com/lymvista/DeskDive",
-"irm https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.ps1 | iex"
+"curl -fsSL https://deskdive.dev/install.sh | sh",
+"irm https://deskdive.dev/install.ps1 | iex",
+"cargo install --locked --git https://github.com/lymvista/DeskDive"
 ],
-"description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+"description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798053013.166787,
+"fetched": 1798659953.9799802,
 "full": "lymvista/DeskDive",
 "homepage": "https://deskdive.dev/",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-23T18:41:22Z",
+"pushed": "2026-12-29T13:16:48Z",
 "stack": [
 "Rust"
 ],
-"stars": 5785,
+"stars": 7265,
 "topics": [
 "claude-code",
 "codex",
@@ -21406,13 +21536,13 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1798053014.2937179,
+"fetched": 1798659954.9405727,
 "full": "mikrozar-cell/storeintel-mcp",
 "homepage": "https://storeintel.cab2web.com/audit",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-23T12:47:03Z",
+"pushed": "2026-12-29T09:13:57Z",
 "stack": [
 "Node.js",
 "Docker"
@@ -23019,6 +23149,40 @@
 "topics": [],
 "url": "https://github.com/my99lover-design/tuberadar-youtube-outlier-radar"
 },
+"mzee04/molt": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -r requirements.txt",
+"python -m molt serve            # http://localhost:8000, simulated mode (no keys)",
+"python -m pytest -q             # 67 tests",
+"pip install \"adaption>=0.17\"",
+"export ADAPTION_API_KEY=...     # never commit it",
+"python -m molt baseline",
+"python -m molt collect --n 300",
+"python -m molt status"
+],
+"description": "Molt: an agent that trains its own cheaper model from its own mistakes with Adaption AutoScientist, and switches only when the new model wins on held-out cases.",
+"env": [
+"ADAPTION_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798659954.1154027,
+"full": "Mzee04/molt",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T18:15:47Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Mzee04/molt"
+},
 "n-yokomachi/podium": {
 "archived": false,
 "branch": "main",
@@ -23151,6 +23315,40 @@
 "stars": 1204,
 "topics": [],
 "url": "https://github.com/n8n-io/n8n-nodes-starter"
+},
+"n8n-io/nod": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pnpm start"
+],
+"description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798659953.3569927,
+"full": "n8n-io/nod",
+"homepage": "https://nod.n8n.io/",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-30T19:28:40Z",
+"stack": [
+"Node.js",
+"Docker Compose"
+],
+"stars": 8199,
+"topics": [
+"agents",
+"ai-agent",
+"ai-assistant",
+"anthropic",
+"automation",
+"browser-automation",
+"computer-use",
+"electron"
+],
+"url": "https://github.com/n8n-io/nod"
 },
 "nace-ai/kapitsa": {
 "archived": false,
@@ -24867,30 +25065,30 @@
 "claude mcp add esp32agent -- npx -y esp32agent mcp",
 "npx @midscene/ios-esp32   # start Midscene Connect at http://127.0.0.1:5820"
 ],
-"description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
+"description": "Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798053013.1184387,
+"fetched": 1798659953.3437853,
 "full": "onehumanbeing/esp32-iphone-agent",
 "homepage": "https://manina.ai/llm?ref=github",
 "language": "Swift",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-23T16:20:59Z",
+"pushed": "2026-12-30T15:51:21Z",
 "stack": [
 "Swift"
 ],
-"stars": 6399,
+"stars": 6552,
 "topics": [
 "ai-agent",
 "airplay",
 "claude-code",
+"claude-code-iphone",
 "computer-use",
 "esp32",
 "esp32-s3",
-"ios",
-"ios-automation"
+"ios"
 ],
 "url": "https://github.com/onehumanbeing/esp32-iphone-agent"
 },
@@ -26037,6 +26235,39 @@
 ],
 "url": "https://github.com/oskerine/mcp-doctor"
 },
+"ouroboros-sentinel/mcp-security-bench": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python run_benchmark.py"
+],
+"description": "Reproducible 80-fixture MCP security benchmark (Ouroboros Sentinel Edge vs Bandit vs Semgrep) across 16 MITRE CWE & MCP-POISON checks.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798659953.3928921,
+"full": "ouroboros-sentinel/mcp-security-bench",
+"homepage": "https://ouroboros-sentinel.dev/benchmarks",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-30T19:26:37Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-security",
+"bandit",
+"cwe",
+"mcp",
+"mcp-security",
+"model-context-protocol",
+"owasp",
+"security-benchmark"
+],
+"url": "https://github.com/ouroboros-sentinel/mcp-security-bench"
+},
 "outcrawlai/scout": {
 "archived": false,
 "branch": "main",
@@ -26770,17 +27001,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798053013.83248,
+"fetched": 1798659954.1385345,
 "full": "pibotspace/PiBot",
 "homepage": "https://pibot.space",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-23T10:37:05Z",
+"pushed": "2026-12-29T12:11:49Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1042,
+"stars": 1078,
 "topics": [
 "acp",
 "agent-client-protocol",
@@ -28821,7 +29052,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798053013.9035363,
+"fetched": 1798659953.6671853,
 "full": "riseandignite/minimail",
 "homepage": "",
 "language": "TypeScript",
@@ -37268,6 +37499,41 @@
 "manga"
 ],
 "url": "https://github.com/zzVictorz/manye-storyboard-kit"
+},
+"yepinggu66/mcp-sentry": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uvx mcp-agentwall bench",
+"pipx install mcp-agentwall"
+],
+"description": "Stop Claude Code & Cursor from burning  overnight in MCP retry loops. Zero-dependency local firewall, DLP & 1s rollback (uvx mcp-agentwall).",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798659954.8596838,
+"full": "yepinggu66/mcp-sentry",
+"homepage": "https://useagentwall.com",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T17:32:11Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"agentwall",
+"ai-security",
+"circuit-breaker",
+"claude-code",
+"claude-desktop",
+"cursor",
+"firewall",
+"mcp"
+],
+"url": "https://github.com/yepinggu66/mcp-sentry"
 },
 "yezk-code/wipecode": {
 "archived": false,
