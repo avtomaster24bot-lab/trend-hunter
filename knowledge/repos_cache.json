@@ -1752,6 +1752,34 @@
 ],
 "url": "https://github.com/AIFansX/Antigravity-Chrome"
 },
+"aifrit20269-glitch/n8n-ai-workflow-templates": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Clean, import-ready n8n v1.x AI automation workflow JSON templates (RSS-to-Telegram AI digest, uptime alerter, lead qualifier, competitor watcher) + free 2026 AI cost calculators.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798673548.3526902,
+"full": "aifrit20269-glitch/n8n-ai-workflow-templates",
+"homepage": "https://aifrit20269-glitch.github.io/store.html",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-29T13:18:21Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-automation",
+"automation-templates",
+"n8n",
+"n8n-workflows",
+"no-code",
+"telegram-bot",
+"workflow-automation"
+],
+"url": "https://github.com/aifrit20269-glitch/n8n-ai-workflow-templates"
+},
 "aindeev/agent-chrome-relay": {
 "archived": false,
 "branch": "main",
@@ -9061,6 +9089,41 @@
 ],
 "url": "https://github.com/DeadInternetStudios/unslop-godot"
 },
+"deadinternetstudios/wet-pixels": {
+"archived": false,
+"branch": "main",
+"commands": [
+"Export its sprite sheet.",
+"python3 -m venv .venv",
+"python -m pip install ."
+],
+"description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798673548.331735,
+"full": "DeadInternetStudios/wet-pixels",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T17:56:17Z",
+"stack": [
+"Python"
+],
+"stars": 1758,
+"topics": [
+"2d-graphics",
+"agent-skills",
+"ai-agents",
+"aseprite",
+"claude-code",
+"codex",
+"dynamic-lighting",
+"game-art"
+],
+"url": "https://github.com/DeadInternetStudios/wet-pixels"
+},
 "deepg16/klamingo-mcp": {
 "archived": false,
 "branch": "main",
@@ -10642,29 +10705,27 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npm i -g @el4cteo/fast-anything",
+"npm install --global @el4cteo/fast-anything",
 "npm ci",
 "npm run build",
-"node dist/cli.js go --bundle --cwd examples/ts-invoices",
-"cp -r \"$(npm root -g)/@el4cteo/fast-anything/examples/ts-invoices\" invoices",
-"cd my-app"
+"node dist/cli.js --cwd examples/ts-invoices"
 ],
 "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798025990.040522,
+"fetched": 1798673547.8233182,
 "full": "EL4CTEO/fast-anything",
 "homepage": "https://fastanything.com",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-22T19:44:31Z",
+"pushed": "2026-12-30T21:03:41Z",
 "stack": [
 "Node.js",
 "Rust"
 ],
-"stars": 8193,
+"stars": 8698,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -10895,6 +10956,46 @@
 ],
 "url": "https://github.com/emirflux/slimdom"
 },
+"enescingoz/awesome-n8n-templates": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "655 free n8n workflow templates for AI agents, RAG chatbots, Gmail, Google Sheets, Telegram and more. Browse 17 categories, compare triggers and setup requirements, and download JSON files to import into n8n.",
+"env": [
+"AINESTRA_API_KEY",
+"APIFY_TOKEN",
+"FLOO_KEY",
+"IGNAV_API_KEY"
+],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1798673547.8503788,
+"full": "enescingoz/awesome-n8n-templates",
+"homepage": "https://n8n.partnerlinks.io/h1pwwf5m4toe",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-30T22:36:47Z",
+"stack": [
+"Python"
+],
+"stars": 27042,
+"topics": [
+"ai-agents",
+"ai-automation",
+"automation",
+"automation-templates",
+"awesome",
+"awesome-list",
+"integration",
+"low-code"
+],
+"url": "https://github.com/enescingoz/awesome-n8n-templates"
+},
 "entsforge/mcp-audit": {
 "archived": false,
 "branch": "main",
@@ -10967,6 +11068,39 @@
 "learning"
 ],
 "url": "https://github.com/EricJujianZou/rederive"
+},
+"erkamyaman/rust-anything": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cargo install rust-anything"
+],
+"description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798673548.2371986,
+"full": "erkamyaman/rust-anything",
+"homepage": "https://rustanything.ai",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T22:43:05Z",
+"stack": [
+"Rust"
+],
+"stars": 18891,
+"topics": [
+"agent-skills",
+"claude-code",
+"cli",
+"code-migration",
+"codex",
+"ffi",
+"golang",
+"java"
+],
+"url": "https://github.com/erkamyaman/rust-anything"
 },
 "erkamyaman/unslop-anything": {
 "archived": false,
@@ -12087,6 +12221,35 @@
 "united-states"
 ],
 "url": "https://github.com/founden-bot/llc-for-a-client-state-rules-2027"
+},
+"founden-bot/us-cpap-prices-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Open US cash-pay CPAP price dataset across 5 OEM brands (ResMed, Philips DreamWear, Fisher & Paykel, Luna G3, Transcend Micro: 81 MPNs, 8 US shops) + free read-only MCP server by CPAPcompare.com",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798673547.8376107,
+"full": "founden-bot/us-cpap-prices-mcp",
+"homepage": "https://cpapcompare.com",
+"language": null,
+"license": null,
+"ok": true,
+"pushed": "2026-12-30T23:26:49Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"cpap",
+"healthcare-data",
+"hsa-fsa",
+"mcp-server",
+"philips-dreamwear",
+"price-comparison",
+"resmed",
+"sleep-apnea"
+],
+"url": "https://github.com/founden-bot/us-cpap-prices-mcp"
 },
 "fournarin/claymation": {
 "archived": false,
@@ -14436,6 +14599,49 @@
 "kubernetes"
 ],
 "url": "https://github.com/heyvaldemar/kubernetes-air-gapped-ai-agent"
+},
+"heyvaldemar/live-office": {
+"archived": false,
+"branch": "main",
+"commands": [
+"docker compose up -d",
+"docker compose logs init        # prints the one-time page link http://localhost:8080/?t=<token>",
+"python3 tools/wire_check.py --show",
+"docker compose run --rm -T init hook --host laptop | python3 hook/install.py --conf - --cli claude,codex",
+"docker compose run --rm -T init names --host laptop | python3 hook/install.py --names -",
+"python3 tools/wire_check.py --names --show",
+"docker compose up -d --build",
+"python3 -I tts/fetch_models.py --dest tts-models",
+"docker compose --profile voices up -d --build",
+"python3 -I tts/fetch_models.py --dest tts-models --include ru-denis --include ru-dmitri"
+],
+"description": "Your AI agents as people in a pixel-art office, on any screen. What leaves each machine is one signed datagram of eight fields, nothing from a tool's input.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798673547.8624427,
+"full": "heyvaldemar/live-office",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T05:27:38Z",
+"stack": [
+"Docker Compose",
+"Node.js"
+],
+"stars": 2,
+"topics": [
+"agent-hooks",
+"ai-agents",
+"claude-code",
+"codex",
+"coding-agents",
+"dashboard",
+"docker-compose",
+"gemini-cli"
+],
+"url": "https://github.com/heyvaldemar/live-office"
 },
 "hiapiai/hiapi-mcp": {
 "archived": false,
@@ -20546,7 +20752,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798066232.3643448,
+"fetched": 1798673547.765186,
 "full": "MaverickFraser39/ai-agent-user-agents",
 "homepage": "",
 "language": "TypeScript",
@@ -28783,6 +28989,31 @@
 "topics": [],
 "url": "https://github.com/refactorroom/bot-team-loop-engineering"
 },
+"reggiebro/2026-archive": {
+"archived": false,
+"branch": "master",
+"commands": [
+"npm create astro@latest -- --template minimal"
+],
+"description": "Personal 2026 archive — DEV New Year Challenge submission",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798673547.9863327,
+"full": "Reggiebro/2026-archive",
+"homepage": "",
+"language": "Astro",
+"license": null,
+"ok": true,
+"pushed": "2026-12-30T23:26:56Z",
+"stack": [
+"Node.js",
+"Astro"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Reggiebro/2026-archive"
+},
 "reillywalter/win-dev-doctor": {
 "archived": false,
 "branch": "main",
@@ -32807,6 +33038,40 @@
 ],
 "url": "https://github.com/TargetZero1/paperbat"
 },
+"taricpulse/n8n-nodes-taricpulse": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Official n8n community node & AI Agent Tool for EU customs duties (TARIC), CN 2027 migration, CBAM, EUDR, and official customs changes.",
+"env": [],
+"envfile": "",
+"fallback": [
+"npm install",
+"npm run dev   # или npm start — смотрите scripts в package.json"
+],
+"fetched": 1798673548.3784473,
+"full": "taricpulse/n8n-nodes-taricpulse",
+"homepage": "https://taricpulse.com/docs",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T12:40:14Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agent-tool",
+"cbam",
+"cn2027",
+"eu-customs",
+"eudr",
+"n8n",
+"n8n-community-node-package",
+"taric"
+],
+"url": "https://github.com/taricpulse/n8n-nodes-taricpulse"
+},
 "tariffgrid/usitc-hts-tariff-calculator-api": {
 "archived": false,
 "branch": "main",
@@ -34851,6 +35116,35 @@
 "memory"
 ],
 "url": "https://github.com/hindsightai/hindsight"
+},
+"vellumlabs/llm-wiki-kit": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude"
+],
+"description": "Keep the decisions your code can't show, and what they replaced, in a cited markdown wiki Claude Code maintains (Karpathy's LLM-wiki idea as a drop-in template)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798673548.2535732,
+"full": "vellumlabs/llm-wiki-kit",
+"homepage": "",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-23T11:06:09Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"anthropic",
+"claude",
+"claude-code",
+"knowledge-base",
+"llm",
+"wiki"
+],
+"url": "https://github.com/vellumlabs/llm-wiki-kit"
 },
 "vercel-labs/agent-desktop": {
 "archived": false,
