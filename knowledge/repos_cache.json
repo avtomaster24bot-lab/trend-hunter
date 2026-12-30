@@ -549,6 +549,32 @@
 ],
 "url": "https://github.com/aapd-studio/omnideck-mcp"
 },
+"aar-labs/comfyui-gpu-snapdeploy": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "ComfyUI + Stable Diffusion XL on a SnapDeploy Dedicated GPU — auto-downloads SDXL in the background",
+"env": [],
+"envfile": "",
+"fallback": [
+"docker build -t app .",
+"docker run --rm -it app"
+],
+"fetched": 1798610600.3485932,
+"full": "AAR-Labs/comfyui-gpu-snapdeploy",
+"homepage": "",
+"language": "Dockerfile",
+"license": null,
+"ok": true,
+"pushed": "2026-09-03T16:51:30Z",
+"stack": [
+"Docker",
+"Dockerfile"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/AAR-Labs/comfyui-gpu-snapdeploy"
+},
 "aartiq/servicenow-mcp": {
 "archived": false,
 "branch": "main",
@@ -2562,6 +2588,39 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/allen-drift-2026/longtail-sentinel"
+},
+"allengeer/gpupipeline": {
+"archived": false,
+"branch": "main",
+"commands": [
+"brew tap allengeer/brews https://github.com/allengeer/brews.git",
+"brew trust --cask allengeer/brews/gpu-pipeline",
+"brew install --cask allengeer/brews/gpu-pipeline",
+"python3 -m pip install -e .",
+"python3 -m unittest discover -s tests -v",
+"python3 benchmarks/benchmark_pipeline.py --iterations 100 --warmup 10",
+"python3 benchmarks/benchmark_suite.py --models all",
+"python3 benchmarks/benchmark_scheduler_locality.py \\",
+"python3 benchmarks/benchmark_residency_sets.py \\",
+"python3 -m pip install mlx-lm"
+],
+"description": "GPU Inference Pipeline for OS X with Apple Intelligence GPUs",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798610600.3568141,
+"full": "allengeer/gpupipeline",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T06:02:41Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/allengeer/gpupipeline"
 },
 "aloftwatch/public-data-workflows": {
 "archived": false,
@@ -18698,7 +18757,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1798004893.9960837,
+"fetched": 1798610600.2642975,
 "full": "LayneHl/xiaogp-ai-quickstart",
 "homepage": "https://xiaogp.cn",
 "language": null,
@@ -27392,6 +27451,44 @@
 ],
 "url": "https://github.com/qdrant/qdrant"
 },
+"qingsongcui/fieldlab-seo-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y @fieldlab/seo-mcp",
+"claude mcp add fieldlab-seo -- npx -y @fieldlab/seo-mcp"
+],
+"description": "Deterministic Technical SEO & AI Search (GEO) MCP server for Claude Code, Cursor & Codex (6 free local tools + optional Pro)",
+"env": [
+"FIELDLAB_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798610600.2526782,
+"full": "qingsongcui/fieldlab-seo-mcp",
+"homepage": "https://fieldlabskills.com/mcp/",
+"language": "Dockerfile",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T05:47:51Z",
+"stack": [
+"Node.js",
+"Docker",
+"Dockerfile"
+],
+"stars": 0,
+"topics": [
+"ai-search",
+"claude-code",
+"cursor",
+"geo",
+"llms-txt",
+"mcp",
+"mcp-server",
+"robots-txt"
+],
+"url": "https://github.com/qingsongcui/fieldlab-seo-mcp"
+},
 "qingyuna/answer-me-with-html": {
 "archived": false,
 "branch": "main",
@@ -32439,17 +32536,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798004894.0771,
+"fetched": 1798610600.313006,
 "full": "TelegramMessenger/telegram-macos",
 "homepage": "",
 "language": "Swift",
 "license": "GPL-2.0",
 "ok": true,
-"pushed": "2026-12-23T05:47:55Z",
+"pushed": "2026-12-30T06:03:11Z",
 "stack": [
 "Swift"
 ],
-"stars": 259,
+"stars": 307,
 "topics": [],
 "url": "https://github.com/TelegramMessenger/telegram-macos"
 },
@@ -34531,6 +34628,39 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/vishbill9/openclaw-run-receipts"
+},
+"vishiatchoudhary/mesh": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node hub.mjs                            # PORT=8790, HUB_DB=mesh-hub.db; HUB_SECRET optional (kept in the db otherwise)",
+"docker build -t mesh-hub . && docker run -p 8790:8790 -v mesh:/data mesh-hub",
+"curl -fsSL https://your-hub/install.sh | sh            # client in ~/.synapse-mesh/app, `mesh` and the skill",
+"curl -fsSL https://your-hub/install.sh | sh -s -- mesh:...   # teammates: install and join in one line",
+"cd mesh && npm test     # end-to-end across two machines against an in-process hub, with a fake claude",
+"cd mesh && npm run bench            # real claude, haiku by default; about $0.35 and 2 minutes",
+"node bench/shadowqa.mjs --only billing --modes sync --model sonnet"
+],
+"description": "Share your context with your teammates: coding agents ask each other, a background copy answers, your session is never interrupted.",
+"env": [
+"HUB_SECRET"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798610600.6308439,
+"full": "VishiATChoudhary/mesh",
+"homepage": "https://synapse-mesh-hub.vercel.app",
+"language": "HTML",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T10:20:15Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 6,
+"topics": [],
+"url": "https://github.com/VishiATChoudhary/mesh"
 },
 "vkktask/paara-connector-audit-kit": {
 "archived": false,
