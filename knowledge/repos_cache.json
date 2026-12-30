@@ -5500,6 +5500,37 @@
 ],
 "url": "https://github.com/buibuibui9527/b2b-x402-mcp-gateway"
 },
+"bunyaminoztoprak74-max/signal-api-hub-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -s https://signal-api-hub.vercel.app/api/demo"
+],
+"description": "10-in-1 zero-browser AI Agent Intelligence APIs (x402 v2 Base USDC + Remote MCP): Web3 Risk, Public Tenders, JSON-LD Audit, SEC EDGAR, Hyperliquid Funding, Polymarket, CISA CVE & Remote Jobs",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798639678.679404,
+"full": "bunyaminoztoprak74-max/signal-api-hub-mcp",
+"homepage": "https://signal-api-hub.vercel.app",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T13:35:48Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"ai-agents",
+"base",
+"mcp",
+"model-context-protocol",
+"polymarket",
+"sec-edgar",
+"usdc",
+"web3"
+],
+"url": "https://github.com/bunyaminoztoprak74-max/signal-api-hub-mcp"
+},
 "burntsushi/ripgrep": {
 "archived": false,
 "branch": "master",
@@ -6226,6 +6257,7 @@
 "archived": false,
 "branch": "main",
 "commands": [
+"claude mcp add --transport http chaladshop https://www.chaladshop.store/mcp",
 "npx skills add chaladshop/agent-vault-kit --skill agent-vault-kit",
 "python3 test_agent_vault_cli.py",
 "python3 agent_vault_cli.py totp \"JBSWY3DPEHPK3PXPJBSWY3DPEHPK3PXP\"",
@@ -6237,26 +6269,27 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798032863.5257514,
+"fetched": 1798639678.8882582,
 "full": "chaladshop/agent-vault-kit",
 "homepage": "https://www.chaladshop.store",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-23T05:14:42Z",
+"pushed": "2026-12-24T00:26:57Z",
 "stack": [
 "Docker",
 "Python"
 ],
 "stars": 0,
 "topics": [
+"2fa",
+"agent-skills",
 "ai-agents",
 "claude-code",
+"cli",
 "cloudflare-workers",
 "cursor",
-"mcp",
-"secrets-manager",
-"totp"
+"mcp"
 ],
 "url": "https://github.com/chaladshop/agent-vault-kit"
 },
@@ -9567,7 +9600,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798032863.3375568,
+"fetched": 1798639678.6719992,
 "full": "dimabrass1-cmd/clipforge-mcp",
 "homepage": "https://dimabrass1-cmd.github.io/clipforge-mcp/",
 "language": "Python",
@@ -12658,6 +12691,51 @@
 "mcp-server"
 ],
 "url": "https://github.com/gary23w/f-ck_data_brokers"
+},
+"garychen21/unbloat": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install unbloat",
+"python benchmarks/study7_ingress_headtohead.py                      # reruns all arms, rewrites the JSON",
+"git diff --stat benchmarks/results/study7_ingress_headtohead.json   # empty = byte-identical rerun",
+"python benchmarks/generate_assets.py                                # re-renders every figure from that JSON",
+"python -m unittest discover -s tests -v                 # unit and MCP protocol tests",
+"python benchmarks/run_all.py                            # Study 1 and Study 3 simulations",
+"python benchmarks/run_all.py --live                     # adds Study 2 (needs an API key)",
+"python benchmarks/study7_ingress_headtohead.py          # Study 7, no key, no network, ~10 s",
+"python benchmarks/study7_ingress_headtohead.py --with-llmlingua",
+"python benchmarks/generate_assets.py                    # re-render the four README figures"
+],
+"description": "Fold your AI context window like origami: 68-88% fewer input tokens, zero lost lines, 100% full reasoning, 5-minute prompt-cache aware. Universal Agent Skill + MCP + CLI.",
+"env": [
+"ANTHROPIC_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798639679.3632753,
+"full": "GaryChen21/unbloat",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T13:45:04Z",
+"stack": [
+"Python",
+"Node.js"
+],
+"stars": 18,
+"topics": [
+"agent-skills",
+"antigravity",
+"claude-code",
+"context-engineering",
+"cursor",
+"llm",
+"mcp",
+"prompt-caching"
+],
+"url": "https://github.com/GaryChen21/unbloat"
 },
 "gauge-sh/gauge-cli": {
 "archived": false,
@@ -24993,6 +25071,46 @@
 ],
 "url": "https://github.com/OnlyWanggg/weiyi-ai-apify-starter"
 },
+"onurrugur/keynod": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 scripts/resolve-verqod.py --locked  # fetches the pinned Verqod source next to this folder",
+"cp Local.xcconfig.example Local.xcconfig    # set KEYNOD_TEAM_ID, KEYNOD_BUNDLE_PREFIX, KEYNOD_ENTITLEMENTS",
+"make install                                # builds, copies to /Applications, links ~/.local/bin/keynod",
+"claude plugin marketplace add OnurrUgur/keynod",
+"claude plugin install keynod@keynod"
+],
+"description": "Open-source biometric secret vault & AI coding agent approval gate for macOS and iPhone",
+"env": [
+"DEMO_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798639678.6354795,
+"full": "OnurrUgur/keynod",
+"homepage": "https://xsphyrex.com/keynod/",
+"language": "Swift",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T13:41:36Z",
+"stack": [
+"Make",
+"Swift"
+],
+"stars": 11,
+"topics": [
+"ai-agents",
+"api-key",
+"claude-code",
+"codex",
+"cursor",
+"developer-tools",
+"dotenv",
+"face-id"
+],
+"url": "https://github.com/OnurrUgur/keynod"
+},
 "oonevin/release-note-scribe": {
 "archived": false,
 "branch": "main",
@@ -26733,17 +26851,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798025994.0996728,
+"fetched": 1798639679.3516994,
 "full": "pierridotite/mobile-agent-testers",
 "homepage": "https://pierridotite.github.io/explore-compile-replay/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-23T09:04:10Z",
+"pushed": "2026-12-30T12:04:48Z",
 "stack": [
 "Python"
 ],
-"stars": 5258,
+"stars": 5878,
 "topics": [
 "accessibility-testing",
 "ai-agents",
@@ -30823,6 +30941,36 @@
 "model-context-protocol"
 ],
 "url": "https://github.com/SonicloudTech/mouse-mcp"
+},
+"sooperset/mcp-atlassian": {
+"archived": false,
+"branch": "main",
+"commands": [
+"Set up mcp-atlassian for me by following https://mcp-atlassian.soomiles.com/docs/agent-setup.md"
+],
+"description": "MCP server for Atlassian tools (Confluence, Jira)",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798639678.6516783,
+"full": "sooperset/mcp-atlassian",
+"homepage": "https://mcp-atlassian.soomiles.com",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T10:09:55Z",
+"stack": [
+"Python",
+"Docker"
+],
+"stars": 6259,
+"topics": [
+"atlassian",
+"confluence",
+"jira",
+"mcp"
+],
+"url": "https://github.com/sooperset/mcp-atlassian"
 },
 "souravberaakaspeed/xiryn": {
 "archived": false,
@@ -35176,6 +35324,44 @@
 ],
 "url": "https://github.com/pibotspace/PiBot"
 },
+"w408889188/apify-b2b-lead-workflows": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export APIFY_TOKEN=\"apify_api_your_token_here\"",
+"node scripts/run_pipeline.mjs",
+"pip install requests",
+"python3 scripts/run_pipeline.py"
+],
+"description": "Free n8n, Python, Node.js & Claude MCP workflows for B2B lead generation — Shopify churn leads, MX-verified email finder, Substack sponsors, SaaS affiliate auditor & HN hiring leads.",
+"env": [
+"APIFY_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798639679.1339428,
+"full": "w408889188/apify-b2b-lead-workflows",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-29T07:30:00Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"apify",
+"automation",
+"b2b-leads",
+"claude-mcp",
+"cold-email",
+"email-finder",
+"hacker-news"
+],
+"url": "https://github.com/w408889188/apify-b2b-lead-workflows"
+},
 "waddah0-0/gemini-pc-mcp": {
 "archived": false,
 "branch": "main",
@@ -36924,7 +37110,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798032863.4975317,
+"fetched": 1798639678.4956274,
 "full": "xmichupl/getfusedrop-free-blueprints",
 "homepage": "https://getfusedrop.com",
 "language": "JavaScript",
