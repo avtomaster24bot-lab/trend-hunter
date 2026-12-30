@@ -2042,6 +2042,35 @@
 ],
 "url": "https://github.com/alchaincyf/huashu-motion"
 },
+"alex13slem/ledgertray-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Official remote MCP server for LedgerTray - query receipts, VAT summaries, and approve invoices stored in your Google Drive & Sheets.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798598965.6369524,
+"full": "alex13slem/ledgertray-mcp",
+"homepage": "https://ledgertray.com",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T01:15:11Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"accounting",
+"claude",
+"cursor",
+"google-drive",
+"google-sheets",
+"mcp",
+"mcp-server",
+"model-context-protocol"
+],
+"url": "https://github.com/alex13slem/ledgertray-mcp"
+},
 "alexander-shustanov/rattle-playground": {
 "archived": false,
 "branch": "main",
@@ -13396,6 +13425,49 @@
 "topics": [],
 "url": "https://github.com/grafana/agento11y"
 },
+"gramcrewhq/telegram-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add GramCrew -- gramcrew mcp",
+"docker run -it --rm \"${volumes[@]}\" \"$image\" config set-api",
+"docker run -it --rm \"${volumes[@]}\" \"$image\" login --alias Work",
+"docker run -it --rm \"${volumes[@]}\" \"$image\" serve",
+"docker run --rm \"${volumes[@]}\" \"$image\" chats",
+"docker run --rm \"${volumes[@]}\" \"$image\" allow 123456789  # replace with your chat ID",
+"docker run -i --rm -e GRAMCREW_TELEGRAM_API_ID -e GRAMCREW_TELEGRAM_API_HASH \\",
+"go install github.com/GramCrewHQ/telegram-mcp/cmd/gramcrew@latest",
+"npm install -g @gramcrew/telegram-mcp",
+"mkdir -p /tmp/samples"
+],
+"description": "Multi-account Telegram MCP connector that lets AI tools such as Claude and ChatGPT read the chats you pick and draft replies.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798598965.7554758,
+"full": "GramCrewHQ/telegram-mcp",
+"homepage": "https://gramcrew.com",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-28T14:54:09Z",
+"stack": [
+"Docker",
+"Go"
+],
+"stars": 3,
+"topics": [
+"ai-agent",
+"chatgpt",
+"claude",
+"golang",
+"mcp",
+"model-context-protocol",
+"telegram",
+"telegram-mcp"
+],
+"url": "https://github.com/GramCrewHQ/telegram-mcp"
+},
 "graphicle-ai/graphicle": {
 "archived": false,
 "branch": "main",
@@ -16753,6 +16825,39 @@
 "llm"
 ],
 "url": "https://github.com/justxor/deepseek-local-guide-ru"
+},
+"juw12/agent-lessons": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python tools/build.py \\"
+],
+"description": "675 hard-won lessons from shipping 60+ projects with AI coding agents (OpenCode, Claude Code, Codex, Copilot). Drop into AGENTS.md so your agent doesn't relearn them.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798598965.659531,
+"full": "juw12/agent-lessons",
+"homepage": "https://juw12.github.io/p/agent-lessons/",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-11-26T10:47:04Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"agents-md",
+"ai-agents",
+"claude-code",
+"codex",
+"copilot",
+"developer-tools",
+"lessons-learned",
+"opencode"
+],
+"url": "https://github.com/juw12/agent-lessons"
 },
 "juw12/lineup": {
 "archived": false,
@@ -29769,6 +29874,50 @@
 ],
 "url": "https://github.com/shawn1905/zero-proxy-mcp-suite"
 },
+"shawndarke/airoute-cli": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx airoute-cli --help",
+"npm install -g airoute-cli",
+"npx airoute-cli doctor --tool claude-code",
+"npx airoute-cli doctor --tool codex",
+"npx airoute-cli doctor --file ~/.gemini/.env",
+"npx airoute-cli setup claude-code --dry-run",
+"npx airoute-cli setup claude-code --key sk-YOUR_AIROUTE_KEY",
+"npx airoute-cli setup claude-code --rollback",
+"npx airoute-cli models",
+"npx airoute-cli skills --q seo"
+],
+"description": "Zero-dependency CLI to diagnose, sanitize, and configure Claude Code, OpenAI Codex, Gemini CLI & Continue for AIRoute native API endpoints.",
+"env": [
+"AIROUTE_API_KEY",
+"ANTHROPIC_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798598965.58134,
+"full": "ShawnDarke/airoute-cli",
+"homepage": "https://airoute.pro",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T01:59:03Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"claude-code",
+"codex-cli",
+"developer-tools",
+"gemini-cli",
+"llm-router",
+"mcp",
+"openrouter-alternative"
+],
+"url": "https://github.com/ShawnDarke/airoute-cli"
+},
 "shimo4228/unwritten-textbook": {
 "archived": false,
 "branch": "main",
@@ -35027,7 +35176,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797993458.6854038,
+"fetched": 1798598965.6330957,
 "full": "warmsum/web2cli",
 "homepage": "",
 "language": "Python",
