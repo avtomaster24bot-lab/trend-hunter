@@ -7153,6 +7153,30 @@
 ],
 "url": "https://github.com/clipy-recorder/clipy"
 },
+"cloudflare/security-audit-skill": {
+"archived": false,
+"branch": "main",
+"commands": [
+"mkdir -p \"$SKILLS\""
+],
+"description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798709919.0554848,
+"full": "cloudflare/security-audit-skill",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-17T12:50:39Z",
+"stack": [
+"Node.js"
+],
+"stars": 91451,
+"topics": [],
+"url": "https://github.com/cloudflare/security-audit-skill"
+},
 "cloudflare/workers-oauth-provider": {
 "archived": false,
 "branch": "main",
@@ -8048,7 +8072,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1798102899.4025664,
+"fetched": 1798709918.3814652,
 "full": "creditferry/examples",
 "homepage": "https://creditferry.dev",
 "language": "TypeScript",
@@ -11613,7 +11637,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798102898.7630959,
+"fetched": 1798709919.1127625,
 "full": "f158547f-coder/c-remote-mcp",
 "homepage": "https://c-remote.com/ai-agent",
 "language": "JavaScript",
@@ -14344,6 +14368,34 @@
 "crypto"
 ],
 "url": "https://github.com/DexTradingApp/dextrading-skills"
+},
+"harshavardhan17/cartographer": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "One concept per day, taught by building an agent that maps an unfamiliar codebase",
+"env": [
+"OPENROUTER_API_KEY"
+],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1798709919.0350406,
+"full": "Harshavardhan17/cartographer",
+"homepage": "https://harshakatkam.dev/series/agent-series",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-31T09:30:29Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Harshavardhan17/cartographer"
 },
 "haydenschmitty/floorplan": {
 "archived": false,
@@ -17324,6 +17376,55 @@
 ],
 "url": "https://github.com/JosssphZhou/poki"
 },
+"jovancoding/network-ai": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install network-ai",
+"npx ts-node examples/08-control-plane-stress-demo.ts",
+"npx -y -p network-ai@12.0.0 network-ai-server --port 3001",
+"npx ts-node bin/mcp-server.ts --port 3001",
+"curl http://localhost:3001/health   # { \"status\": \"ok\", \"tools\": <n>, \"uptime\": <ms> }",
+"curl http://localhost:3001/tools    # full tool list",
+"node -e \"const c=require('crypto'),s=c.randomBytes(32).toString('hex');console.log('secret      ',s);console.log('secretSha256',c.createHash('sha256').update(s).digest('hex'))\"",
+"npx -y -p network-ai@12.0.0 network-ai-server --port 3001 --agents-file agents.json",
+"npx ts-node bin/cli.ts bb set status running --agent cli",
+"npx ts-node bin/cli.ts bb get status"
+],
+"description": "The traffic light for AI agents — decide which agents go, wait, or stop. Shared state, guardrails, budgets, and a kill switch across 32 frameworks. TypeScript/Node.",
+"env": [
+"A2A_SECRET",
+"CAPABILITY_KEY",
+"NPM_TOKEN",
+"OPENAI_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798709919.3053296,
+"full": "Jovancoding/Network-AI",
+"homepage": "https://network-ai.org/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T10:29:47Z",
+"stack": [
+"Python",
+"Node.js",
+"Docker"
+],
+"stars": 96,
+"topics": [
+"agent-framework",
+"agent-orchestration",
+"ai-agents",
+"autogen",
+"blackboard",
+"blackboard-architecture",
+"crewai",
+"hermes"
+],
+"url": "https://github.com/Jovancoding/Network-AI"
+},
 "jparmar4/awesome-youtube-creator-tools": {
 "archived": false,
 "branch": "main",
@@ -18811,7 +18912,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798102898.8128276,
+"fetched": 1798709918.377017,
 "full": "kpradar/mcp-server",
 "homepage": "https://kpradar.com",
 "language": null,
@@ -24171,22 +24272,22 @@
 "node tools/unitylab.mjs install --game \"C:\\Projects\\MyUnityGame\"",
 "claude mcp add --scope user unity -- \"%LOCALAPPDATA%\\UnityLab\\tools\\unitylab.exe\" mcp"
 ],
-"description": "Free, open-source MCP server and instant live Hot Reload for Unity — built for AI coding agents.",
+"description": "Free, open-source ~0.15s Live C# Hot Reload (standalone, no AI required) & Unity MCP Server for Claude, Codex, Gemini, and Cursor.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798102899.5010176,
+"fetched": 1798709918.3756824,
 "full": "ngdinhanh/UnityLab",
 "homepage": "https://ngdinhanh.github.io/UnityLab/",
 "language": "C#",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-24T08:38:56Z",
+"pushed": "2026-12-25T10:22:36Z",
 "stack": [
 "Node.js",
 "C#"
 ],
-"stars": 0,
+"stars": 5,
 "topics": [
 "ai-agent",
 "automation",
@@ -24194,8 +24295,8 @@
 "codex",
 "csharp",
 "cursor",
-"developer-tools",
-"game-development"
+"game-development",
+"gamedev"
 ],
 "url": "https://github.com/ngdinhanh/UnityLab"
 },
@@ -25088,6 +25189,48 @@
 "hermes-agent"
 ],
 "url": "https://github.com/Oathbreaker-AI/glm-5.3-abliterated"
+},
+"odrin/rhizome-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx rhizome-mcp init",
+"npx rhizome-mcp connect codex",
+"curl -fsSL https://raw.githubusercontent.com/Odrin/rhizome-mcp/main/scripts/install.sh | sh",
+"irm https://raw.githubusercontent.com/Odrin/rhizome-mcp/main/scripts/install.ps1 | iex",
+"npx skills add Odrin/rhizome-mcp --skill rhizome-task-workflow",
+"npx skills add Odrin/rhizome-mcp --skill rhizome-execution-plan",
+"npx rhizome-mcp board --serve",
+"npx rhizome-mcp board",
+"npx rhizome-mcp board --output board.html",
+"npx rhizome-mcp board --epic ISSUE-42 --preview"
+],
+"description": "Crash-safe task tracking for AI coding agents over MCP: expiring leases, resumable attempts, version-pinned reviews. One Go binary, one SQLite file per project.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798709918.6409485,
+"full": "Odrin/rhizome-mcp",
+"homepage": "https://odrin.github.io/rhizome-mcp/",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-30T14:08:22Z",
+"stack": [
+"Go"
+],
+"stars": 1,
+"topics": [
+"agent-coordination",
+"ai-agents",
+"claude-code",
+"coding-agents",
+"developer-tools",
+"golang",
+"issue-tracker",
+"local-first"
+],
+"url": "https://github.com/Odrin/rhizome-mcp"
 },
 "ohf-voice/speech-to-phrase": {
 "archived": false,
@@ -26755,6 +26898,42 @@
 "stars": 873,
 "topics": [],
 "url": "https://github.com/OWASP/www-project-ai-testing-guide"
+},
+"owlfoundry/owlspace": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://github.com/owlfoundry/owlspace/releases/latest/download/install.sh | sh",
+"irm https://github.com/owlfoundry/owlspace/releases/latest/download/install.ps1 | iex"
+],
+"description": "Open-source & cloud workspace where small teams and AI agents collaborate across machines on one Kanban board, channels, files, and Remote MCP.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798709918.444126,
+"full": "owlfoundry/owlspace",
+"homepage": "https://owlspace.app",
+"language": "Rust",
+"license": "AGPL-3.0",
+"ok": true,
+"pushed": "2026-12-31T04:31:21Z",
+"stack": [
+"Docker",
+"Rust",
+"Make"
+],
+"stars": 4,
+"topics": [
+"acp",
+"agent-orchestration",
+"ai-agents",
+"claude-code",
+"codex",
+"collaboration",
+"gemini-cli",
+"kanban"
+],
+"url": "https://github.com/owlfoundry/owlspace"
 },
 "pachca/openapi": {
 "archived": false,
@@ -31894,6 +32073,45 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/spikeyjr/agent-autopilot-kit"
+},
+"sportsprojects/kickoffapi-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Official MCP server for KickoffAPI — live football scores, 1,245+ leagues, 1872–2027 archives, odds & xG for AI agents",
+"env": [
+"KICKOFFAPI_KEY"
+],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -e ."
+],
+"fetched": 1798709918.3910112,
+"full": "sportsprojects/kickoffapi-mcp",
+"homepage": "https://kickoffapi.com",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-31T09:38:35Z",
+"stack": [
+"Node.js",
+"Docker",
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude",
+"football",
+"football-api",
+"mcp",
+"mcp-server",
+"soccer-api",
+"sports-data"
+],
+"url": "https://github.com/sportsprojects/kickoffapi-mcp"
 },
 "sproshchaev/agent-worktree-isolation-demo": {
 "archived": false,
@@ -37627,6 +37845,43 @@
 "topics": [],
 "url": "https://github.com/wtfwhs/tengu-decoded"
 },
+"ww1049282751/ada-pdf-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y github:ww1049282751/ada-pdf-mcp --version",
+"npx -y github:ww1049282751/ada-pdf-mcp",
+"npm run check:syntax",
+"npm test"
+],
+"description": "Zero-cost, zero-upload local MCP server for deterministic ISO 14289-1 (PDF/UA) accessibility auditing, DOJ ADA Title II 3-bucket triage, and WCAG 2.1 AA HTML5 + WordPress Gutenberg reflow.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798709919.2511477,
+"full": "ww1049282751/ada-pdf-mcp",
+"homepage": "https://civicreflow.crisplo.com",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-31T08:40:22Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"accessibility",
+"ada",
+"gutenberg",
+"mcp",
+"model-context-protocol",
+"pdf",
+"pdf-ua",
+"wcag"
+],
+"url": "https://github.com/ww1049282751/ada-pdf-mcp"
+},
 "x402-foundation/x402": {
 "archived": false,
 "branch": "main",
@@ -38938,7 +39193,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1798102898.779716,
+"fetched": 1798709919.1061618,
 "full": "zen-studio-labs/aliexpress-mcp",
 "homepage": "https://apify.com/zen-studio/aliexpress-scraper",
 "language": "Python",
