@@ -1729,13 +1729,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798091478.039387,
+"fetched": 1798697051.9109116,
 "full": "AIFansX/Antigravity-Chrome",
 "homepage": "https://github.com/AIFansX/Antigravity-Chrome#readme",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-16T06:45:42Z",
+"pushed": "2026-12-24T14:36:27Z",
 "stack": [
 "Node.js"
 ],
@@ -2549,6 +2549,42 @@
 "provenance"
 ],
 "url": "https://github.com/AlienatedAliens/epistemic-guard"
+},
+"alisharjeell/buadive": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cargo build --locked --release --workspace",
+"cargo test --locked --workspace",
+"cargo test --locked -p buadive-cursor --test overlay -- --ignored",
+"npm install --prefix \"$HOME/.buadive/freebuff\" --ignore-scripts --no-audit --no-fund @codebuff/sdk@0.10.7"
+],
+"description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798697052.686476,
+"full": "AliSharjeell/BUADive",
+"homepage": "",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-31T02:54:10Z",
+"stack": [
+"Rust"
+],
+"stars": 1328,
+"topics": [
+"ai-agent",
+"computer-use",
+"computer-vision",
+"desktop-automation",
+"local-first",
+"rust",
+"speech-recognition",
+"ui-automation"
+],
+"url": "https://github.com/AliSharjeell/BUADive"
 },
 "alkeke45-cpu/lens-extract-x402": {
 "archived": false,
@@ -4241,7 +4277,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1798091477.3394575,
+"fetched": 1798697052.366401,
 "full": "avionicharshit-byte/kirana-voice-agent",
 "homepage": "",
 "language": "Python",
@@ -5386,37 +5422,8 @@
 "url": "https://github.com/bowmark-ai/mcp"
 },
 "brooks-fedor61/letta-memgpt": {
-"archived": false,
-"branch": "main",
-"commands": [],
-"description": "Letta MemGPT is an open-source agent framework for building stateful LLM agents with persistent memory. Supports tiered memory management, self-editing memory blocks and tool calling, with local deployment on Windows.",
-"env": [],
-"envfile": "",
-"fallback": [
-"cargo build --release"
-],
-"fetched": 1798091478.375842,
-"full": "brooks-fedor61/letta-memgpt",
-"homepage": "https://brooks-fedor61.github.io/letta-memgpt/",
-"language": "Rust",
-"license": "NOASSERTION",
-"ok": true,
-"pushed": "2026-12-23T00:08:00Z",
-"stack": [
-"Rust"
-],
-"stars": 99,
-"topics": [
-"beginner-letta-memgpt",
-"codex",
-"continual-learning",
-"fastapi",
-"langchain",
-"letta",
-"letta-alternative",
-"letta-memgpt"
-],
-"url": "https://github.com/brooks-fedor61/letta-memgpt"
+"fetched": 1798697051.171058,
+"ok": false
 },
 "browserbase/stagehand": {
 "archived": false,
@@ -6780,17 +6787,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798091477.3802826,
+"fetched": 1798697052.8280332,
 "full": "ChromeDevTools/chrome-devtools-mcp",
 "homepage": "https://developer.chrome.com/docs/devtools/agents",
 "language": "TypeScript",
 "license": "BSD-3-Clause",
 "ok": true,
-"pushed": "2026-12-23T16:10:19Z",
+"pushed": "2026-12-30T12:28:44Z",
 "stack": [
 "Node.js"
 ],
-"stars": 64364,
+"stars": 65041,
 "topics": [
 "browser",
 "chrome",
@@ -8055,6 +8062,47 @@
 "topics": [],
 "url": "https://github.com/creditferry/examples"
 },
+"crewaiinc/crewai": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add crewaiinc/skills",
+"python3 --version",
+"curl -LsSf https://astral.sh/uv/install.sh | sh",
+"wget -qO- https://astral.sh/uv/install.sh | sh",
+"uv tool install crewai",
+"uv tool update-shell",
+"uv tool list",
+"uv tool install crewai --upgrade",
+"cd latest_ai_development",
+"uv sync --all-groups --all-extras"
+],
+"description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+"env": [
+"SERPER_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798697052.170134,
+"full": "crewAIInc/crewAI",
+"homepage": "https://crewai.com",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T23:22:06Z",
+"stack": [
+"Python"
+],
+"stars": 62429,
+"topics": [
+"agents",
+"ai",
+"ai-agents",
+"aiagentframework",
+"llms"
+],
+"url": "https://github.com/crewAIInc/crewAI"
+},
 "crisp-studio-free/ai-chat-vault-mcp": {
 "archived": false,
 "branch": "main",
@@ -8271,6 +8319,44 @@
 "pdf-api"
 ],
 "url": "https://github.com/crispmade/pdf-mcp"
+},
+"csa7mdm/dotnetdevmcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add dotnetdevmcp -- dnx DotNetDevMCP --yes",
+"docker build -t dotnetdevmcp https://github.com/csa7mdm/DotNetDevMCP.git#v0.4.0",
+"dotnet build -c Release",
+"dotnet test -c Release",
+"dotnet run --project src/DotNetDevMCP.Server -- --help"
+],
+"description": "The Roslyn Compiler MCP for .NET AI Agents — 32 compiler-backed tools: exact symbol graph, safe refactoring, dotnet_test_affected & DAG build/test.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798697052.5563293,
+"full": "csa7mdm/DotNetDevMCP",
+"homepage": "https://csa7mdm.github.io/DotNetDevMCP/",
+"language": "C#",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-31T01:59:02Z",
+"stack": [
+"Docker",
+"C#"
+],
+"stars": 1,
+"topics": [
+"ai-agents",
+"ai-coding-agents",
+"ai-tools",
+"claude-code",
+"code-analysis",
+"codex",
+"csharp",
+"cursor"
+],
+"url": "https://github.com/csa7mdm/DotNetDevMCP"
 },
 "ctasca/spechatch": {
 "archived": false,
@@ -12012,7 +12098,7 @@
 "url": "https://github.com/Flintcode12-gif/windows-game-modlist-installer"
 },
 "flux-systems-dev/flux": {
-"fetched": 1798091477.5582607,
+"fetched": 1798697051.226254,
 "ok": false
 },
 "flymilkbearman/ai-delta-agents-starter": {
@@ -14999,6 +15085,51 @@
 ],
 "url": "https://github.com/HLIntel/Headron"
 },
+"hobie1kenobi/agentic-crypto-swarm-prototype": {
+"archived": false,
+"branch": "master",
+"commands": [
+"cd packages/wallet && npm install",
+"cd packages/agents && pip install -r requirements.txt",
+"npm run create-accounts",
+"npm run orchestrate",
+"npm run swarm          # LangGraph only (no simulation)",
+"npm run simulation     # 10-user revenue loop only",
+"npm run harness:local"
+],
+"description": "Agentic Swarm Marketplace: MCP + x402 machine-paid SKUs — XRPL (T54) and Base USDC — for contract triage, audits, monitoring, and agent commerce. Streamable HTTP for Smithery/Glama/Cursor; public discovery on api host.",
+"env": [
+"OLLAMA_API_KEY",
+"OLLAMA_BASE_URL",
+"PIMLICO_API_KEY"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798697053.219017,
+"full": "Hobie1Kenobi/agentic-crypto-swarm-prototype",
+"homepage": "https://agentic-swarm-marketplace.com",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-31T05:47:46Z",
+"stack": [
+"Python",
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"agent2agent",
+"base",
+"glamai",
+"machine2machine",
+"mcp-server",
+"skuselect",
+"smithery-ai",
+"x402-agent"
+],
+"url": "https://github.com/Hobie1Kenobi/agentic-crypto-swarm-prototype"
+},
 "holtonma/hopper": {
 "archived": false,
 "branch": "main",
@@ -16204,23 +16335,26 @@
 "commands": [
 ".\\manage.ps1 -Action SetupSandbox -Groups base",
 ".\\manage.ps1 -Action Configure",
-".\\manage.ps1 -Action Install",
+".\\manage.ps1 -Action Install -SyncAntigravity",
 ".\\manage.ps1 -Action Check",
-"node .\\relay.mjs wait $job.job_id",
-"node .\\relay.mjs ask $job.job_id \"修复第一个失败用例\"",
-"node .\\relay.mjs collect $job.job_id"
+".\\relay.cmd wait $job.job_id",
+".\\relay.cmd ask $job.job_id \"修复第一个失败用例\"",
+".\\relay.cmd collect $job.job_id",
+".\\relay.cmd doctor",
+".\\relay.cmd disk",
+".\\relay.cmd prune"
 ],
 "description": "Sandboxed Windows + WSL2 coding-agent workbench & MCP server for untrusted LLM APIs — copy vetting, per-command approval, and local gateways (Magpie / LiteLLM / Ollama). | 面向第三方 API 的 Windows + WSL2 隔离沙箱工作台与 MCP 服务",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798091477.8658438,
+"fetched": 1798697051.76831,
 "full": "iuhh-sull/Relay-Workers",
 "homepage": "",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-22T06:12:57Z",
+"pushed": "2026-12-27T09:15:55Z",
 "stack": [
 "Node.js"
 ],
@@ -19349,19 +19483,19 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1798091477.731877,
+"fetched": 1798697052.8860373,
 "full": "Lee-xeo/Claude-Cage",
 "homepage": "https://lee-xeo.github.io/Claude-Cage/",
 "language": "Go",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-24T05:47:52Z",
+"pushed": "2026-12-31T05:58:19Z",
 "stack": [
 "Node.js",
 "Go",
 "Make"
 ],
-"stars": 12492,
+"stars": 13010,
 "topics": [],
 "url": "https://github.com/Lee-xeo/Claude-Cage"
 },
@@ -21405,37 +21539,8 @@
 "url": "https://github.com/mozap01/localcpa"
 },
 "micha3l8/agent-os": {
-"archived": false,
-"branch": "main",
-"commands": [],
-"description": "Agent Os is an operating-system-style workspace for developers and tinkerers on Windows, combining a local file index with a plugin-based task runner for scripted automation.",
-"env": [],
-"envfile": "",
-"fallback": [
-"cargo build --release"
-],
-"fetched": 1798091477.5273385,
-"full": "micha3l8/agent-os",
-"homepage": "https://micha3l8.github.io/agent-os/",
-"language": "Rust",
-"license": "NOASSERTION",
-"ok": true,
-"pushed": "2026-12-23T00:06:41Z",
-"stack": [
-"Rust"
-],
-"stars": 98,
-"topics": [
-"agent",
-"agent-os",
-"agent-os-advanced-tutorial",
-"agent-os-basics",
-"agent-os-desktop",
-"agent-os-setup-guide",
-"agent-os-tutorial",
-"agent-os-workflow-tips"
-],
-"url": "https://github.com/micha3l8/agent-os"
+"fetched": 1798697051.1612263,
+"ok": false
 },
 "micro-harness/micro-harness": {
 "archived": false,
@@ -24524,7 +24629,7 @@
 "url": "https://github.com/nisarg1212/StackX"
 },
 "nohosa001-pixel/security-gate-x402": {
-"fetched": 1798091477.0596662,
+"fetched": 1798697051.5626025,
 "ok": false
 },
 "nohosa001-pixel/x402-cleanweb-agent": {
@@ -24642,17 +24747,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798091477.5148165,
+"fetched": 1798697052.0129237,
 "full": "swarmcns/swarmcns",
 "homepage": "https://swarmcns.ai",
 "language": "Python",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-22T15:31:59Z",
+"pushed": "2026-12-31T05:42:08Z",
 "stack": [
 "Python"
 ],
-"stars": 187,
+"stars": 198,
 "topics": [
 "agent-harness",
 "agent-orchestration",
@@ -26167,6 +26272,37 @@
 "security-research"
 ],
 "url": "https://github.com/openbin-ai/binny"
+},
+"openbmb/minicpm-o": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "See, listen, and speak while thinking and acting.",
+"env": [],
+"envfile": "",
+"fallback": [
+"python -m venv .venv",
+"source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
+"pip install -r requirements.txt"
+],
+"fetched": 1798697052.0412238,
+"full": "OpenBMB/MiniCPM-o",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-31T01:27:37Z",
+"stack": [
+"Python"
+],
+"stars": 27790,
+"topics": [
+"minicpm",
+"minicpm-o",
+"minicpm-v",
+"multi-modal"
+],
+"url": "https://github.com/OpenBMB/MiniCPM-o"
 },
 "openbmb/pilotdeck": {
 "archived": false,
@@ -31468,7 +31604,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1795492897.161128,
+"fetched": 1798697053.0734727,
 "full": "smhanov/laconic",
 "homepage": "",
 "language": "Go",
@@ -31478,7 +31614,7 @@
 "stack": [
 "Go"
 ],
-"stars": 262,
+"stars": 263,
 "topics": [],
 "url": "https://github.com/smhanov/laconic"
 },
