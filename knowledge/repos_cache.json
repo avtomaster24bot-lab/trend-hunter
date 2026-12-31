@@ -973,7 +973,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798152530.9398036,
+"fetched": 1798759641.9441874,
 "full": "adamgraymon/baitmesh",
 "homepage": "",
 "language": "Python",
@@ -1135,7 +1135,7 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1798153561.050727,
+"fetched": 1798759641.8881128,
 "full": "adyshinyo/warung-agent-sentry",
 "homepage": "",
 "language": "Python",
@@ -6349,7 +6349,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798152530.9115307,
+"fetched": 1798759641.9504766,
 "full": "Cetus-Lab/mcp-servers",
 "homepage": "https://apify.com/cetus",
 "language": null,
@@ -11016,23 +11016,23 @@
 "cargo test",
 "cargo test --release -p rust-blender-mcp --test e2e -- --ignored   # needs Blender"
 ],
-"description": "Blender MCP, in Rust. 20x faster tool calls.",
+"description": "Your blender workflows now faster",
 "env": [
 "BMCP_TOKEN"
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1797993458.6609988,
+"fetched": 1798759642.1875036,
 "full": "EL4CTEO/rust-blender-mcp",
 "homepage": "",
 "language": "Rust",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-23T00:39:37Z",
+"pushed": "2026-12-31T22:06:46Z",
 "stack": [
 "Rust"
 ],
-"stars": 1705,
+"stars": 1858,
 "topics": [
 "3d",
 "3d-modeling",
@@ -14009,6 +14009,46 @@
 "topics": [],
 "url": "https://github.com/GoogleChrome/modern-web-guidance"
 },
+"gorbenborgen-maker/callbrace": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install callbrace",
+"uvx callbrace serve --upstream http://127.0.0.1:11434 --port 8787 --smart-stream --trace",
+"pip install -e .",
+"docker run --rm -p 8787:8787 ghcr.io/gorbenborgen-maker/callbrace:latest serve --host 0.0.0.0 --upstream http://host.docker.internal:11434 --smart-stream",
+"docker compose up -d",
+"export OLLAMA_CONTEXT_LENGTH=32768"
+],
+"description": "Drop-in OpenAI / Anthropic / Responses repair proxy and multi-backend router for local LLM tool calling, MCP schemas, KV cache stability, and Structured Outputs.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798759641.9586527,
+"full": "gorbenborgen-maker/callbrace",
+"homepage": "https://pypi.org/project/callbrace/",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-31T23:00:45Z",
+"stack": [
+"Python",
+"Docker",
+"Docker Compose"
+],
+"stars": 0,
+"topics": [
+"docker",
+"llama-cpp",
+"llm-proxy",
+"lm-studio",
+"local-llm",
+"mcp",
+"ollama",
+"open-webui"
+],
+"url": "https://github.com/gorbenborgen-maker/callbrace"
+},
 "gotchubruvv/x-ray": {
 "archived": false,
 "branch": "main",
@@ -14315,8 +14355,9 @@
 "npm test",
 "npm run deploy",
 "npm run add-user -- you@example.com",
-"npm test           # 67 tests: the MCP client SDK runs the whole flow against the app in memory, plus checks on the synthesized stack",
-"npm run test:live  # the deployed stack, with a real browser through Cognito and the consent page",
+"npm test                   # 78 tests: the MCP client SDK runs the whole flow against the app in memory, plus checks on the synthesized stack",
+"npm run test:dynamo        # DynamoStore against DynamoDB Local in Docker (needs Docker)",
+"npm run test:live          # the deployed stack, with a real browser through Cognito and the consent page",
 "npx cdk bootstrap aws://$(aws sts get-caller-identity --query Account --output text)/us-east-1",
 "npm run deploy -- -c waf=true                        # add -c wafLimit=50 to change the limit",
 "npx cdk destroy RemoteMcpOauthWaf -c waf=true --exclusively"
@@ -14325,13 +14366,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798153561.0244734,
+"fetched": 1798759642.8159711,
 "full": "gunnargrosch/remote-mcp-oauth-aws",
 "homepage": "",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-24T22:31:15Z",
+"pushed": "2026-12-31T12:52:55Z",
 "stack": [
 "Node.js"
 ],
@@ -32864,6 +32905,41 @@
 "ppc"
 ],
 "url": "https://github.com/storepulselabs/google-ads-transparency-n8n-monitor"
+},
+"storytold/effectcraft": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cargo run --release -p effectcraft          # the app (add `-- --demo` to open the demo project)",
+"cargo run --release -p effectcraft-cli -- render --out intro.mp4    # render the demo headless",
+"cargo xtask web --serve 8765                # the browser build on http://127.0.0.1:8765/ (docs/web.md)",
+"brew install --cask effectcraft    # the app",
+"brew install effectcraft-cli       # the command-line tool",
+"sudo apt install libgcc-s1 libxkbcommon0 libasound2 libvulkan1 mesa-vulkan-drivers libwayland-client0 \\"
+],
+"description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798759642.0274184,
+"full": "storytold/effectcraft",
+"homepage": "https://getartcraft.com/apps/effectcraft",
+"language": "Rust",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-31T23:22:50Z",
+"stack": [
+"Rust"
+],
+"stars": 10338,
+"topics": [
+"art",
+"compositing",
+"compositing-software",
+"motion-graphics",
+"rust"
+],
+"url": "https://github.com/storytold/effectcraft"
 },
 "stqnbapxao-source/pdf-table-diff": {
 "archived": false,
