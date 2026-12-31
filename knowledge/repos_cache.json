@@ -1820,6 +1820,43 @@
 ],
 "url": "https://github.com/aindeev/agent-chrome-relay"
 },
+"airea2026/agent-stack-deploy": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node deploy.mjs list                     # 6 free recipes",
+"node deploy.mjs add filesystem --client=claude --set dirs=.",
+"node deploy.mjs verify filesystem --set dirs=.",
+"npm test        # unit tests, no network required",
+"npm run pack    # builds dist/agent-stack-deploy-starter.zip and dist/agent-stack-deploy-kit.zip"
+],
+"description": "One command to wire an MCP server into Claude Code, Cursor, VS Code or Claude Desktop and smoke-test it. Zero dependencies, MIT.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798679410.8887613,
+"full": "Airea2026/agent-stack-deploy",
+"homepage": "https://airea2026.github.io/agent-stack-brief/deploy-kit.html",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-31T00:58:00Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"claude",
+"cli",
+"cursor",
+"deploy",
+"developer-tools",
+"mcp",
+"model-context-protocol"
+],
+"url": "https://github.com/Airea2026/agent-stack-deploy"
+},
 "airgap-mcp/airgap-mcp": {
 "fetched": 1797611000.5083077,
 "ok": false
@@ -3301,6 +3338,47 @@
 "cursor"
 ],
 "url": "https://github.com/AntonioCardenas/unmistakable"
+},
+"anzy-renlab-ai/scout-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -sSL https://scout.renlab.ai/cli | python3 - roast https://yourapp.com/pricing --pr-comment",
+"npx -y github:anzy-renlab-ai/scout-mcp roast https://yourapp.com/pricing",
+"npx -y github:anzy-renlab-ai/scout-mcp ab \"$29/seat/mo\" \"$49/workspace (free viewers)\"",
+"npx -y github:anzy-renlab-ai/scout-mcp ask <slug> \"What if viewer seats are free?\"",
+"claude mcp add --transport http scout https://scout.renlab.ai/mcp",
+"npx skills add anzy-renlab-ai/scout-mcp",
+"mkdir -p ~/.claude/skills/scout-buyers && curl -sL https://scout.renlab.ai/skill.md > ~/.claude/skills/scout-buyers/SKILL.md"
+],
+"description": "Give Claude Code, Cursor & AI agents skeptical US buyers via MCP — instant URL/pricing roasts, A/B showdowns, live buyer interrogation & PR reviews (0 API key to start)",
+"env": [
+"SCOUT_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798679410.1781354,
+"full": "anzy-renlab-ai/scout-mcp",
+"homepage": "https://scout.renlab.ai/agents",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T04:40:32Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"agent-skill",
+"ai-agents",
+"claude-code",
+"cursor",
+"github-action",
+"mcp",
+"mcp-server",
+"model-context-protocol"
+],
+"url": "https://github.com/anzy-renlab-ai/scout-mcp"
 },
 "apache/httpcomponents-core": {
 "archived": false,
@@ -15761,17 +15839,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797741865.0872626,
+"fetched": 1798679410.2321482,
 "full": "infinitary-labs/infinitary-apps",
 "homepage": "https://getinfinitary.com",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-20T04:42:44Z",
+"pushed": "2026-12-31T01:10:03Z",
 "stack": [
 "Node.js"
 ],
-"stars": 1693,
+"stars": 2159,
 "topics": [
 "agent-orchestration",
 "ai-agents",
@@ -27015,6 +27093,74 @@
 "topics": [],
 "url": "https://github.com/peroenajak123/sportmicro-odds-comparison-mcp"
 },
+"perplexityai/perplexity": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://releases.perplexity.ai/install.sh | sh",
+"irm https://releases.perplexity.ai/install.ps1 | iex",
+"cd ~/src/my-app"
+],
+"description": "Perplexity CLI: Computer in your terminal",
+"env": [
+"PERPLEXITY_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798679410.0627313,
+"full": "perplexityai/perplexity",
+"homepage": "https://www.perplexity.ai",
+"language": null,
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-25T21:54:49Z",
+"stack": [],
+"stars": 214,
+"topics": [
+"ai",
+"cli",
+"developer-tools",
+"perplexity"
+],
+"url": "https://github.com/perplexityai/perplexity"
+},
+"perry2004/project-alice": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pnpm install && pnpm start",
+"export ALICE_BASE_URL=https://<endpoint>/v1 ALICE_API_KEY=<key>"
+],
+"description": "Drop an AI agent into a world you composed: real environment, fake information.",
+"env": [
+"ALICE_API_KEY",
+"ALICE_BASE_URL"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798679410.124566,
+"full": "Perry2004/project-alice",
+"homepage": "https://alice.perryz.net",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T14:33:19Z",
+"stack": [
+"Node.js"
+],
+"stars": 7,
+"topics": [
+"agent-evaluation",
+"ai-agents",
+"ai-safety",
+"evaluation",
+"llm",
+"llm-agents",
+"microvm",
+"real-world-ai"
+],
+"url": "https://github.com/Perry2004/project-alice"
+},
 "petarjs/ploink": {
 "archived": false,
 "branch": "main",
@@ -28684,6 +28830,34 @@
 ],
 "url": "https://github.com/ragleap/ragleap-core"
 },
+"raimondasl/persistgym": {
+"archived": false,
+"branch": "main",
+"commands": [
+"uv sync",
+"uv run pytest -q",
+"uv run python -m analysis.arc_h4",
+"uv run python -m analysis.arc_h5",
+"uv run python -m analysis.figures"
+],
+"description": "When does the agent harness matter? State demand vs harness mechanisms, ARC-AGI-3 attribution, and a provider-neutral state component",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798679410.4621043,
+"full": "raimondasl/persistgym",
+"homepage": "",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-22T15:30:33Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [],
+"url": "https://github.com/raimondasl/persistgym"
+},
 "ranausmanai/contentroof-mcp": {
 "archived": false,
 "branch": "main",
@@ -30129,13 +30303,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798072299.2439024,
+"fetched": 1798679410.858557,
 "full": "sanfeng666/open-intel-mcp",
 "homepage": "https://sanfeng666.github.io/open-intel-mcp/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-24T00:10:05Z",
+"pushed": "2026-12-24T02:18:10Z",
 "stack": [
 "Node.js"
 ],
@@ -31329,6 +31503,48 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/smocke20-lab/morse-feed-mcp"
+},
+"snyk/agent-scan": {
+"archived": false,
+"branch": "main",
+"commands": [
+"export SNYK_TOKEN=your-api-token-here",
+"uv sync",
+"uv run -m src.agent_scan.run",
+"uvx snyk-agent-scan@0.5.17",
+"uvx snyk-agent-scan@0.5.17 ~/.vscode/mcp.json",
+"uvx snyk-agent-scan@0.5.17 ~/path/to/my/SKILL.md",
+"uvx snyk-agent-scan@0.5.17 ~/.claude/skills",
+"uvx snyk-agent-scan@latest",
+"uvx snyk-agent-scan@latest ~/.vscode/mcp.json",
+"uvx snyk-agent-scan@latest ~/path/to/my/SKILL.md"
+],
+"description": "Security scanner for AI agents, MCP servers and agent skills.",
+"env": [
+"SNYK_TOKEN"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798679410.4569514,
+"full": "snyk/agent-scan",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-28T16:40:30Z",
+"stack": [
+"Python",
+"Make"
+],
+"stars": 3415,
+"topics": [
+"agent",
+"ai",
+"mcp",
+"modelcontextprotocol",
+"security"
+],
+"url": "https://github.com/snyk/agent-scan"
 },
 "sonawanemayur/agentscan": {
 "archived": false,
