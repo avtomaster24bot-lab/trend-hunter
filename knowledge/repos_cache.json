@@ -13005,6 +13005,30 @@
 ],
 "url": "https://github.com/future-agi/omega"
 },
+"fxstudiomumbai/turncheck": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node cli.cjs examples/good.json",
+"node cli.cjs examples/order.json",
+"node cli.cjs --request examples/request.json"
+],
+"description": "",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798739960.8142536,
+"full": "fxstudiomumbai/turncheck",
+"homepage": "",
+"language": "HTML",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-31T17:11:50Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/fxstudiomumbai/turncheck"
+},
 "gabrielanhaia/hexagonal-python-examples": {
 "archived": false,
 "branch": "main",
@@ -15888,24 +15912,24 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npx skills add imagine-art/CreativeWorkshop-for-Agents",
+"npx skills add imagine-art/CreativeWorkshop-for-Agents --skill creative-workshop --agent claude-code codex --yes",
 "Set up https://github.com/imagine-art/CreativeWorkshop-for-Agents"
 ],
 "description": "Creative tools for Claude and AI agents: a free, offline MCP server for image and video editing, background removal, audio, PDF, SVG, 3D and fonts.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798132892.6434703,
+"fetched": 1798739960.9236784,
 "full": "imagine-art/CreativeWorkshop-for-Agents",
 "homepage": "https://imagine-art.github.io/CreativeWorkshop-for-Agents/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-24T13:06:17Z",
+"pushed": "2026-12-31T17:44:10Z",
 "stack": [
 "Python"
 ],
-"stars": 85,
+"stars": 158,
 "topics": [
 "agent-tools",
 "audio-processing",
@@ -18156,7 +18180,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798132893.192485,
+"fetched": 1798739960.8104146,
 "full": "kentsmallt/mcp-guard-lite",
 "homepage": "https://kentsmallt.github.io/devsecops-kits/",
 "language": "Python",
@@ -28656,6 +28680,39 @@
 "testing"
 ],
 "url": "https://github.com/qa-gary-parker/poc-playwright-mcp-find-vs-snapshot"
+},
+"qaisermehdi3-coder/qvunex": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -s localhost:8000/metrics > before.txt",
+"curl -s localhost:8000/metrics > after.txt",
+"python3 qvunex_single.py --reconcile before.txt after.txt --gpu-rate 0.83",
+"pip install qvunex",
+"curl -s localhost:8000/metrics > before.txt   # right after the health check",
+"curl -s localhost:8000/metrics > after.txt    # just before teardown",
+"python3 qvunex_single.py --reconcile before.txt after.txt --gpu-rate 1.72 --window 161",
+"python3 qvunex_single.py --reconcile before.txt after.txt --gpu-rate 2.689 --window 226 --boot 160.2 --tail 60",
+"mkdir -p snaps",
+"curl -s localhost:8000/metrics > snaps/$(date +%s).txt   # repeat every 5 minutes"
+],
+"description": "Measure what your AI inference actually costs. Local only, no dependencies.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798739960.9650967,
+"full": "qaisermehdi3-coder/qvunex",
+"homepage": "",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-31T17:52:36Z",
+"stack": [
+"Python"
+],
+"stars": 2,
+"topics": [],
+"url": "https://github.com/qaisermehdi3-coder/qvunex"
 },
 "qdrant/qdrant": {
 "archived": false,
