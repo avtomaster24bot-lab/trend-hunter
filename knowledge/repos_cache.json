@@ -694,18 +694,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1797409854.7043056,
+"fetched": 1798822206.3432753,
 "full": "aaryanrwt/athena",
 "homepage": "",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-16T07:14:48Z",
+"pushed": "2027-01-01T16:48:46Z",
 "stack": [
 "Python",
 "Docker"
 ],
-"stars": 32,
+"stars": 38,
 "topics": [
 "ast",
 "blast-radius",
@@ -11231,33 +11231,33 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"cargo test",
-"cargo build --release"
+"curl -fsSL https://raw.githubusercontent.com/emirflux/slimdom/main/install.sh | sh",
+"cargo install --git https://github.com/emirflux/slimdom"
 ],
-"description": "Ultra-fast 3.2 MB Rust CLI & MCP server that compresses bloated HTML by 90-97% into agent-ready commerce data & clickable action maps (MIT)",
+"description": "3.20 MB Rust HTML-to-Agent reader & MCP server for Claude Code, Cursor & computer-use agents — cuts web tokens by 90%-97% in ~1 ms, zero browser.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798205640.2654402,
+"fetched": 1798822205.701902,
 "full": "emirflux/slimdom",
 "homepage": "https://ornitorank.me",
 "language": "Rust",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-25T12:51:05Z",
+"pushed": "2026-12-27T15:09:59Z",
 "stack": [
 "Rust"
 ],
-"stars": 1,
+"stars": 3,
 "topics": [
 "ai-agents",
 "claude-code",
 "cli",
 "cursor",
+"developer-tools",
 "ecommerce",
 "html-parser",
-"llm",
-"mcp"
+"llm"
 ],
 "url": "https://github.com/emirflux/slimdom"
 },
@@ -12803,7 +12803,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1798213815.6658797,
+"fetched": 1798822205.7055888,
 "full": "furkanorbeyi/mcp-n8n-eu-ted-procurement-notices",
 "homepage": "https://apify.com/furkan_orbeyi/eu-ted-procurement-notices",
 "language": null,
@@ -14884,6 +14884,41 @@
 "google-ads"
 ],
 "url": "https://github.com/hermoso-ai/hermoso"
+},
+"hershykoh/balancry-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http balancry https://balancry.com/mcp",
+"npm test"
+],
+"description": "Read-only Personal Finance MCP server bridge for Balancry (16 tools, Streamable HTTP + stdio, OAuth 2.1 + instant demo sandbox)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798822205.6512167,
+"full": "hershykoh/balancry-mcp",
+"homepage": "https://balancry.com/mcp-personal-finance",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T18:51:13Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"budgeting",
+"claude-desktop",
+"cursor",
+"gemini-cli",
+"gemini-cli-extension",
+"mcp",
+"mcp-server",
+"model-context-protocol"
+],
+"url": "https://github.com/hershykoh/balancry-mcp"
 },
 "heygen-com/hyperframes": {
 "archived": false,
@@ -22575,17 +22610,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798205639.0540648,
+"fetched": 1798822206.330211,
 "full": "mksglu/context-mode",
 "homepage": "https://contextmode.ai/engine",
 "language": "JavaScript",
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-25T12:50:37Z",
+"pushed": "2027-01-01T08:01:19Z",
 "stack": [
 "Node.js"
 ],
-"stars": 44433,
+"stars": 45560,
 "topics": [
 "antigravity",
 "claude",
@@ -28085,6 +28120,48 @@
 ],
 "url": "https://github.com/pingdotgg/t3code"
 },
+"pingdotgg/t3os": {
+"archived": false,
+"branch": "main",
+"commands": [
+"Set up t3os for me. Run this command, then follow ~/t3os/setup/PLAYBOOK.md:",
+"sh -c 'd=$(mktemp -d ~/.t3os.XXXXXX) && curl -fsSL https://github.com/pingdotgg/t3os/releases/latest/download/t3os.tar.gz | tar xzf - -C \"$d\" && mv \"$d/t3os\" ~ && rmdir \"$d\"'",
+"sudo ln -s /etc/apparmor.d/bwrap-userns-restrict /etc/apparmor.d/disable/",
+"sudo apparmor_parser -R /etc/apparmor.d/bwrap-userns-restrict",
+"sudo vgrename $(sudo pvs --noheadings -o vg_uuid /dev/sda3) old-disk",
+"sudo vgchange -ay old-disk",
+"sudo lvs old-disk",
+"sudo mount /dev/old-disk/home /mnt",
+"sudo mv /etc/t3os/wifi.yaml /etc/t3os/wifi.yaml.off",
+"sudo rm /etc/netplan/61-t3os-wifi.yaml"
+],
+"description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798822206.2895207,
+"full": "pingdotgg/t3os",
+"homepage": "https://t3os.dev",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2027-01-01T06:57:20Z",
+"stack": [
+"Python"
+],
+"stars": 2302,
+"topics": [
+"ai-agents",
+"autoinstall",
+"claude-code",
+"codex",
+"computer-use",
+"homelab",
+"mini-pc",
+"self-hosted"
+],
+"url": "https://github.com/pingdotgg/t3os"
+},
 "piotrzapolski/booksy-mcp": {
 "fetched": 1797135487.0175226,
 "ok": false
@@ -31512,6 +31589,43 @@
 ],
 "url": "https://github.com/ShawnDarke/airoute-cli"
 },
+"shijie617/duomika-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"docker build -t duomika-mcp .",
+"docker run -i --rm duomika-mcp",
+"npx skills add shijie617/duomika-mcp",
+"mkdir -p .cursor/rules && \\",
+"curl -fsSL https://raw.githubusercontent.com/shijie617/duomika-mcp/main/.cursor/rules/duomika-html5-publish.mdc \\"
+],
+"description": "Official Remote MCP Server (Streamable HTTP) for Duomika (duomika.com) — 100% ad-free HTML5 & WebGL web games arcade. Publish & hot-patch games directly from Claude, Cursor, Codex & AI agents.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798822206.244028,
+"full": "shijie617/duomika-mcp",
+"homepage": "https://duomika.com/for-agents",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2027-01-01T12:21:51Z",
+"stack": [
+"Node.js",
+"Docker"
+],
+"stars": 0,
+"topics": [
+"ai-games",
+"html5-games",
+"mcp",
+"mcp-server",
+"model-context-protocol",
+"remote-mcp",
+"webgl"
+],
+"url": "https://github.com/shijie617/duomika-mcp"
+},
 "shimo4228/unwritten-textbook": {
 "archived": false,
 "branch": "main",
@@ -32767,6 +32881,45 @@
 "topics": [],
 "url": "https://github.com/Statera-Library/02_Vol_08_AMR_Operations_Deployment_and_MLOps"
 },
+"stavencross/bdesk": {
+"archived": false,
+"branch": "main",
+"commands": [
+"set -euo pipefail",
+"curl -fLO \"$base/$name.tar.gz\"",
+"curl -fLO \"$base/$name.tar.gz.sha256\"",
+"bash \"$name/install.sh\"",
+"export PATH=\"$HOME/.local/bin:$PATH\"",
+"export BDESK_SESSION_ID=\"$(cat /proc/sys/kernel/random/uuid)\"",
+"cp -RT \"$root/current/provider/extension\" \"$root/extension\""
+],
+"description": "Give your agent a Linux desktop of its own. A private workspace, Chrome automation and human takeover for Bazzite KDE.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798822205.699856,
+"full": "StavenCross/bdesk",
+"homepage": "https://bdesk.pages.dev/",
+"language": "Rust",
+"license": "MIT",
+"ok": true,
+"pushed": "2027-01-01T16:42:56Z",
+"stack": [
+"Rust"
+],
+"stars": 5,
+"topics": [
+"accessibility",
+"agent-desktop",
+"ai-agents",
+"bazzite",
+"browser-automation",
+"codex",
+"computer-use",
+"desktop-automation"
+],
+"url": "https://github.com/StavenCross/bdesk"
+},
 "stemirkhan/gigachat-4-benchmarks": {
 "archived": false,
 "branch": "main",
@@ -32840,40 +32993,8 @@
 "url": "https://github.com/stickerdaniel/linkedin-mcp-server"
 },
 "stimqq/videotextremover-mcp": {
-"archived": false,
-"branch": "main",
-"commands": [
-"claude mcp add videotextremover -- npx -y videotextremover-mcp"
-],
-"description": "Official MCP server for VideoTextRemover.ai: remove burned-in subtitles, captions & on-screen text from videos with AI, and download social videos from Claude, Cursor & Windsurf.",
-"env": [
-"VIDEOTEXTREMOVER_API_KEY"
-],
-"envfile": "",
-"fallback": [],
-"fetched": 1798205639.7179804,
-"full": "stimQQ/videotextremover-mcp",
-"homepage": "https://videotextremover.ai/mcp",
-"language": "TypeScript",
-"license": "MIT",
-"ok": true,
-"pushed": "2026-12-10T16:26:13Z",
-"stack": [
-"Node.js",
-"Docker"
-],
-"stars": 0,
-"topics": [
-"ai-video",
-"claude",
-"cursor",
-"mcp",
-"mcp-server",
-"model-context-protocol",
-"subtitle-remover",
-"video-editing"
-],
-"url": "https://github.com/stimQQ/videotextremover-mcp"
+"fetched": 1798822205.5205805,
+"ok": false
 },
 "stlify/stlify-mcp": {
 "archived": false,
@@ -34543,18 +34664,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1796009636.9115262,
+"fetched": 1798822206.1938398,
 "full": "thedotmack/claude-mem",
 "homepage": "https://claude-mem.ai",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-11-30T00:44:01Z",
+"pushed": "2027-01-01T11:29:21Z",
 "stack": [
 "Node.js",
 "Docker Compose"
 ],
-"stars": 120684,
+"stars": 124855,
 "topics": [
 "ai",
 "ai-agents",
@@ -37423,7 +37544,7 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"go build -o bin/ ./cmd/...",
+"go build -o bin/dive-launcher ./cmd/dive-launcher",
 "make fuzz FUZZ_TIME=10s",
 "make bench",
 "make visual-offline"
@@ -37432,18 +37553,18 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798205639.044448,
+"fetched": 1798822205.6154652,
 "full": "web-casa/divemakeup",
 "homepage": "https://dive.makeup",
 "language": "Go",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-24T17:25:40Z",
+"pushed": "2026-12-31T04:45:01Z",
 "stack": [
 "Go",
 "Make"
 ],
-"stars": 1461,
+"stars": 1622,
 "topics": [
 "ai-agent",
 "byok",
@@ -38000,7 +38121,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798205639.6487277,
+"fetched": 1798822206.403483,
 "full": "wolffe/content-mcp",
 "homepage": "https://getbutterfly.com/build-a-wordpress-mcp-plugin-from-scratch/",
 "language": "PHP",
