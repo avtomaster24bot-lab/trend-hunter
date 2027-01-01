@@ -9,7 +9,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233807.2594478,
+"fetched": 1798847642.8426337,
 "full": "0x-auth/thread-mathematics",
 "homepage": "",
 "language": "Python",
@@ -503,7 +503,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233806.2203648,
+"fetched": 1798847641.3560917,
 "full": "nodebudget/nodebudget-vps-bench",
 "homepage": "https://nodebudget.dev/benchmarks/",
 "language": "Python",
@@ -1550,17 +1550,17 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1798233807.0874622,
+"fetched": 1798847641.940466,
 "full": "agno-agi/agno",
 "homepage": "https://docs.agno.com",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-24T16:10:03Z",
+"pushed": "2027-01-01T23:50:57Z",
 "stack": [
 "Python"
 ],
-"stars": 43625,
+"stars": 43673,
 "topics": [
 "agents",
 "ai",
@@ -3411,32 +3411,32 @@
 "branch": "main",
 "commands": [
 "npx skills add AntonioCardenas/unmistakable",
+"python3 scripts/detect_slop.py evals/fixtures/slop-landing.html",
+"python3 scripts/detect_slop.py evals/fixtures/unmistakable-landing.html",
 "python3 scripts/detect_slop.py src/",
 "python3 scripts/detect_slop.py src/ --fail-on P1",
 "cd evals/fixtures && python3 ../../scripts/detect_slop.py slop-landing.html",
 "python3 ../../scripts/detect_slop.py unmistakable-landing.html",
 "python3 scripts/detect_slop.py src/                      # human-readable report with fixes",
 "python3 scripts/detect_slop.py src/ --fail-on P1         # exit 2 only for P0/P1 findings",
-"python3 scripts/detect_slop.py src/ --json               # machine-readable for agents",
-"python3 scripts/detect_slop.py src/ --sarif > out.sarif  # GitHub code scanning",
-"python3 scripts/detect_slop.py --list-rules              # all 57 rules"
+"python3 scripts/detect_slop.py src/ --json               # machine-readable for agents"
 ],
-"description": "Anti-slop frontend design skill for coding agents: bans purple gradients, neon glows, glass cards, heavy shadows, and mixed icon sets, keeps micrographics in one graphic language, with a 57-rule offline scanner, living design systems",
+"description": "Stop shipping AI-looking UI. Design skill and 57-rule offline scanner for coding agents. MIT, no API key, no network.",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233808.8908217,
+"fetched": 1798847642.9342213,
 "full": "AntonioCardenas/unmistakable",
-"homepage": "",
+"homepage": "https://dev.to/turingsoracle/unmistakable-skill-offline-ai-ui-slop-scanner-design-system-1oai",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-24T08:22:19Z",
+"pushed": "2026-12-27T10:14:35Z",
 "stack": [
 "Node.js",
 "Python"
 ],
-"stars": 9,
+"stars": 17,
 "topics": [
 "agent-skills",
 "ai",
@@ -3591,7 +3591,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233805.9974706,
+"fetched": 1798847642.5872731,
 "full": "apoorvdarshan/dot-bridge",
 "homepage": "",
 "language": "JavaScript",
@@ -4768,19 +4768,19 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1798233807.165846,
+"fetched": 1798847643.365435,
 "full": "basicmachines-co/basic-memory",
 "homepage": "https://basicmemory.com",
 "language": "Python",
 "license": "AGPL-3.0",
 "ok": true,
-"pushed": "2026-12-25T05:54:02Z",
+"pushed": "2027-01-01T17:13:58Z",
 "stack": [
 "Python",
 "Docker",
 "Docker Compose"
 ],
-"stars": 5093,
+"stars": 5180,
 "topics": [
 "ai",
 "claude",
@@ -5366,7 +5366,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233808.2916448,
+"fetched": 1798847642.94771,
 "full": "bogdanvelesca/bridgebell-relay",
 "homepage": "https://bridgebell.app",
 "language": "JavaScript",
@@ -9010,6 +9010,46 @@
 "topics": [],
 "url": "https://github.com/Dao-AILab/flash-attention"
 },
+"darkrishabh/simple-agent-store": {
+"archived": false,
+"branch": "main",
+"commands": [
+"docker compose up --build -d --wait",
+"claude mcp add --transport http simpleagentstore http://127.0.0.1:4311/mcp",
+"npm ci",
+"npm run dashboard",
+"npm run mcp:http",
+"npm run check",
+"npm test",
+"npm run build",
+"npm audit"
+],
+"description": "Dead simple, user-owned storage shared across AI agents. SQLite core, MCP adapters, and a local dashboard.",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798847640.4626403,
+"full": "darkrishabh/simple-agent-store",
+"homepage": "https://darkrishabh.github.io/simple-agent-store/",
+"language": "TypeScript",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2027-01-01T23:14:19Z",
+"stack": [
+"Node.js",
+"Docker",
+"Docker Compose"
+],
+"stars": 1,
+"topics": [
+"ai-agents",
+"mcp",
+"object-store",
+"sqlite",
+"typescript"
+],
+"url": "https://github.com/darkrishabh/simple-agent-store"
+},
 "data-privacy-stack/presidio": {
 "archived": false,
 "branch": "main",
@@ -10019,7 +10059,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233807.429137,
+"fetched": 1798847642.0096552,
 "full": "Dima120596/1C_ZIP",
 "homepage": "",
 "language": null,
@@ -12602,6 +12642,39 @@
 ],
 "url": "https://github.com/founden-bot/llc-for-a-client-state-rules-2027"
 },
+"founden-bot/runpod-templates": {
+"archived": false,
+"branch": "main",
+"commands": [
+"docker run --gpus all -p 8080:8080 -v openwebui:/workspace \\"
+],
+"description": "One-click RunPod templates for ComfyUI (Wan 2.2 and Z-Image Turbo, models included), Open WebUI with Ollama, and InvokeAI",
+"env": [
+"API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798847642.0760057,
+"full": "founden-bot/runpod-templates",
+"homepage": "https://fastgpu.co/one-click-gpu-setups",
+"language": "Shell",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2027-01-01T23:16:08Z",
+"stack": [],
+"stars": 0,
+"topics": [
+"basalt",
+"blackwell",
+"cloud-gpu",
+"comfyui",
+"comfyui-workflow",
+"invokeai",
+"llm",
+"ollama"
+],
+"url": "https://github.com/founden-bot/runpod-templates"
+},
 "founden-bot/us-cpap-prices-mcp": {
 "archived": false,
 "branch": "main",
@@ -13546,7 +13619,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1798233808.5956275,
+"fetched": 1798847641.227847,
 "full": "Gerard-yun/Apify_project",
 "homepage": "",
 "language": "JavaScript",
@@ -17441,7 +17514,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233806.778917,
+"fetched": 1798847642.7331984,
 "full": "JohnWayneeee/free-seo-mcp",
 "homepage": "",
 "language": "Python",
@@ -17451,7 +17524,7 @@
 "stack": [
 "Python"
 ],
-"stars": 12,
+"stars": 14,
 "topics": [
 "ahrefs-alternative",
 "claude-code",
@@ -19629,13 +19702,13 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1798233806.6953125,
+"fetched": 1798847641.8721411,
 "full": "LancasterAgentic/universalmcp",
 "homepage": "https://universalmcp.app",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T07:34:32Z",
+"pushed": "2027-01-01T14:47:27Z",
 "stack": [
 "Docker",
 "Node.js"
@@ -21492,20 +21565,20 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233807.9136438,
+"fetched": 1798847640.46052,
 "full": "maziyarpanahi/openmed",
 "homepage": "https://openmed.life/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-25T00:17:41Z",
+"pushed": "2027-01-01T19:49:29Z",
 "stack": [
 "Python",
 "Docker",
 "Docker Compose",
 "Make"
 ],
-"stars": 6313,
+"stars": 6365,
 "topics": [
 "android",
 "clinical-nlp",
@@ -22501,7 +22574,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233807.3289485,
+"fetched": 1798847642.7293532,
 "full": "minia2auk/x402-check",
 "homepage": "",
 "language": "JavaScript",
@@ -26135,7 +26208,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233806.5989165,
+"fetched": 1798847642.3020434,
 "full": "OnlyWanggg/weiyi-ai-apify-starter",
 "homepage": "https://apify.com/weiyi-ai",
 "language": null,
@@ -27478,7 +27551,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233806.0971818,
+"fetched": 1798847641.0343664,
 "full": "parallel-ai-inc/google-ads-skills",
 "homepage": "https://www.withparallel.ai/skills",
 "language": "Python",
@@ -29269,13 +29342,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233806.5214808,
+"fetched": 1798847640.5194464,
 "full": "quickads-ai/quickads-mcp",
 "homepage": "https://www.quickads.ai/mcp",
 "language": null,
 "license": "NOASSERTION",
 "ok": true,
-"pushed": "2026-12-22T14:17:51Z",
+"pushed": "2026-12-30T14:19:16Z",
 "stack": [],
 "stars": 0,
 "topics": [
@@ -29429,7 +29502,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233807.833494,
+"fetched": 1798847643.199543,
 "full": "QwenLM/Qwen3-TTS",
 "homepage": "",
 "language": "Python",
@@ -29439,7 +29512,7 @@
 "stack": [
 "Python"
 ],
-"stars": 15485,
+"stars": 15667,
 "topics": [],
 "url": "https://github.com/QwenLM/Qwen3-TTS"
 },
@@ -29683,6 +29756,28 @@
 "youtube-shorts"
 ],
 "url": "https://github.com/ranausmanai/contentroof-mcp"
+},
+"ransombydesign-cpu/pickhash-agent-plugin": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http pickhash https://pickhash.com/api/mcp"
+],
+"description": "Open-source read-only PickHash MCP integration for auditing public sports-model records and receipts.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798847641.6554465,
+"full": "ransombydesign-cpu/pickhash-agent-plugin",
+"homepage": "",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2027-01-01T16:16:19Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/ransombydesign-cpu/pickhash-agent-plugin"
 },
 "rapumatra-code/tailscope": {
 "archived": false,
@@ -30834,13 +30929,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798238847.245756,
+"fetched": 1798847641.2204974,
 "full": "Sabdikay/rigdiff",
 "homepage": "",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-25T22:21:32Z",
+"pushed": "2026-12-31T19:45:01Z",
 "stack": [
 "Node.js"
 ],
@@ -31410,19 +31505,19 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233806.5611913,
+"fetched": 1798847641.2481804,
 "full": "seeARMS/keystone",
 "homepage": "https://keystone.armstr.ng",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-24T13:02:08Z",
+"pushed": "2027-01-01T23:32:54Z",
 "stack": [
 "Python",
 "Docker",
 "Docker Compose"
 ],
-"stars": 1731,
+"stars": 1795,
 "topics": [
 "ai-key",
 "ai-port",
@@ -35054,7 +35149,7 @@
 "url": "https://github.com/TiallaGames/agentos-local"
 },
 "tidybytetools/agent-cost-saver": {
-"archived": false,
+"archived": true,
 "branch": "main",
 "commands": [
 "npx skills add tidybytetools/agent-cost-saver",
@@ -35066,13 +35161,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798233808.324312,
+"fetched": 1798847640.3869028,
 "full": "tidybytetools/agent-cost-saver",
 "homepage": "https://tidybytetools.com/tools/agent-cost-saver/",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-08T23:47:30Z",
+"pushed": "2026-12-30T01:05:48Z",
 "stack": [
 "Python"
 ],
@@ -35350,17 +35445,17 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1798233805.9263303,
+"fetched": 1798847640.4576595,
 "full": "todoist/todoist-mcp",
 "homepage": "",
 "language": "TypeScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-24T18:18:00Z",
+"pushed": "2026-12-31T15:21:43Z",
 "stack": [
 "Node.js"
 ],
-"stars": 570,
+"stars": 572,
 "topics": [],
 "url": "https://github.com/todoist/todoist-mcp"
 },
@@ -39097,7 +39192,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798238847.3790047,
+"fetched": 1798847642.0778,
 "full": "zzVictorz/manye-storyboard-kit",
 "homepage": "https://zzvictorz.github.io/manye-storyboard-kit/",
 "language": "JavaScript",
@@ -39689,23 +39784,23 @@
 "yun87457-web/website-contacts-pricing-mcp": {
 "archived": false,
 "branch": "main",
-"commands": [],
+"commands": [
+"export APIFY_TOKEN=\"your_apify_token\"   # optional — works keyless in limited trial mode",
+"npx -y sitebrief-website-contacts-pricing-mcp"
+],
 "description": "Browserless Go MCP server for MX-checked emails, Cloudflare decoded emails, contact forms, socials, SaaS pricing, and /llms.txt briefs.",
 "env": [
 "APIFY_TOKEN"
 ],
 "envfile": "",
-"fallback": [
-"npm install",
-"npm run dev   # или npm start — смотрите scripts в package.json"
-],
-"fetched": 1798233806.9621,
+"fallback": [],
+"fetched": 1798847640.5334961,
 "full": "yun87457-web/website-contacts-pricing-mcp",
 "homepage": "https://yun87457-web.github.io/website-contacts-pricing-mcp/",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-24T22:51:02Z",
+"pushed": "2026-12-29T02:41:46Z",
 "stack": [
 "Node.js"
 ],
@@ -40132,7 +40227,7 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -e ."
 ],
-"fetched": 1798233807.6984932,
+"fetched": 1798847641.173199,
 "full": "zsky-ai/skills",
 "homepage": "https://zsky.ai/mcp-setup",
 "language": "Python",
