@@ -125,6 +125,43 @@
 ],
 "url": "https://github.com/0xsline/OpenChatCut"
 },
+"0xtolgadegen/smsbulk-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx -y smsbulk-mcp",
+"npm install && npm run build"
+],
+"description": "SMSBulk MCP server for SMS and email verification: virtual phone numbers and OTP codes for AI agents (Claude, Cursor). SMS-Activate alternative.",
+"env": [
+"SMSBULK_API_KEY",
+"SMSBULK_BASE_URL"
+],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798787933.4449577,
+"full": "0xtolgadegen/smsbulk-mcp",
+"homepage": "https://smsbulk.net/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-31T21:07:29Z",
+"stack": [
+"Node.js"
+],
+"stars": 9,
+"topics": [
+"5sim-review",
+"ai-agents",
+"email-verification",
+"email-verification-mcp",
+"mcp-server",
+"model-context-protocol",
+"otp",
+"phone-verification"
+],
+"url": "https://github.com/0xtolgadegen/smsbulk-mcp"
+},
 "12errh/antigravity-proxy": {
 "archived": false,
 "branch": "main",
