@@ -3211,6 +3211,43 @@
 "topics": [],
 "url": "https://github.com/anomalyco/opencode"
 },
+"anshin000/gatebykey-vds": {
+"archived": false,
+"branch": "main",
+"commands": [
+"bash setup.sh --stage \"$preview\"",
+"python3 -m venv .venv",
+"python -m pip install -r gate_connector/requirements-selfhost.txt",
+"python -m unittest discover -s tests -v",
+"bash setup.sh --plan"
+],
+"description": "Self-hosted API key protection for AI apps and payments. Enforce model, usage and checkout limits on your own Debian server with no inbound ports.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798832817.9834101,
+"full": "anshin000/gatebykey-vds",
+"homepage": "https://gatebykey.com/",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2027-01-01T19:42:33Z",
+"stack": [
+"Python"
+],
+"stars": 1,
+"topics": [
+"ai-agents",
+"api-gateway",
+"api-key-management",
+"api-key-security",
+"api-security",
+"debian",
+"developer-tools",
+"devsecops"
+],
+"url": "https://github.com/anshin000/gatebykey-vds"
+},
 "anthropics/claude-code": {
 "archived": false,
 "branch": "main",
@@ -11778,6 +11815,44 @@
 ],
 "url": "https://github.com/f158547f-coder/c-remote-mcp"
 },
+"fanowl/social-media-skills": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add fanowl/social-media-skills",
+"claude plugin marketplace add fanowl/social-media-skills",
+"claude plugin install fanowl@fanowl",
+"python -m unittest discover -s tests   # no network, no key",
+"claude plugin validate ."
+],
+"description": "Agent skills for researching public social media data: competitor ads, comments, transcripts, brand comparison and mentions. Works with Claude Code and Cursor.",
+"env": [
+"FANOWL_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798832817.9723656,
+"full": "fanowl/social-media-skills",
+"homepage": "https://fanowl.dev/mcp",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-31T13:58:47Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ad-library",
+"agent-skills",
+"claude-code",
+"cursor",
+"mcp",
+"social-media",
+"transcripts"
+],
+"url": "https://github.com/fanowl/social-media-skills"
+},
 "fanqi89/dsh-craft-anything": {
 "archived": false,
 "branch": "main",
@@ -17795,6 +17870,45 @@
 "rust"
 ],
 "url": "https://github.com/julianosig/easi.run"
+},
+"juliusbrussee/caveman": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx @caveman-ai/cli@latest",
+"irm https://raw.githubusercontent.com/JuliusBrussee/caveman/v5.1.0/install.ps1 | iex",
+"npx skills add JuliusBrussee/caveman -g",
+"claude plugin marketplace add JuliusBrussee/caveman && claude plugin install caveman@caveman",
+"curl -fsSL https://raw.githubusercontent.com/JuliusBrussee/caveman/v5.1.0/install.sh | bash"
+],
+"description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798832817.9488351,
+"full": "JuliusBrussee/caveman",
+"homepage": "https://docs.caveman.so/caveman",
+"language": "Go",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2026-12-29T21:35:16Z",
+"stack": [
+"Node.js",
+"Docker",
+"Go"
+],
+"stars": 129866,
+"topics": [
+"ai",
+"anthropic",
+"caveman",
+"claude",
+"claude-code",
+"llm",
+"meme",
+"prompt-engineering"
+],
+"url": "https://github.com/JuliusBrussee/caveman"
 },
 "justxor/deepseek-local-guide-ru": {
 "archived": false,
@@ -30216,6 +30330,40 @@
 "llm"
 ],
 "url": "https://github.com/rivet-dev/agents"
+},
+"rjbizsolution23-wq/rj-model-router-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"pip install -e \".[dev]\"",
+"uvicorn rj_model_router.api:app --host 127.0.0.1 --port 8080"
+],
+"description": "Free-First Multi-Provider AI Model Router, Circuit Breaker, Hard Cost Guard & FastMCP Server by RJ Business Solutions (Apache-2.0 + CLA)",
+"env": [],
+"envfile": ".env.example",
+"fallback": [],
+"fetched": 1798832817.8986895,
+"full": "rjbizsolution23-wq/rj-model-router-mcp",
+"homepage": "https://rjbusinesssolutions.org",
+"language": "Python",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2027-01-01T17:05:14Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"cloudflare-workers-ai",
+"cost-optimization",
+"fastmcp",
+"llm-router",
+"mcp",
+"model-context-protocol",
+"ollama"
+],
+"url": "https://github.com/rjbizsolution23-wq/rj-model-router-mcp"
 },
 "rociiu/talorys": {
 "archived": false,
