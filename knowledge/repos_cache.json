@@ -6724,7 +6724,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798177410.8652208,
+"fetched": 1798785103.0691445,
 "full": "chinamodelwire/china-model-router",
 "homepage": "",
 "language": null,
@@ -9195,7 +9195,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798177410.2997317,
+"fetched": 1798785104.0123522,
 "full": "dazevich/go-hybrid-rag",
 "homepage": "",
 "language": "Go",
@@ -11617,7 +11617,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798177409.781571,
+"fetched": 1798785104.3649435,
 "full": "evgenyigumnov/freehand-subagents",
 "homepage": "",
 "language": "Shell",
@@ -12961,7 +12961,7 @@
 "npx @future-agi/omega --version",
 "npm install @future-agi/omega-core @future-agi/omega-sdk @future-agi/omega-memory",
 "pip install omega-client",
-"docker pull ghcr.io/future-agi/omega-server:1.10.0   # ghcr.io/future-agi/omega-*",
+"docker pull ghcr.io/future-agi/omega-server:1.17.2   # ghcr.io/future-agi/omega-*",
 "sh -eu -c 'f=$(mktemp); trap \"rm -f \\\"$f\\\"\" EXIT; curl -fsSL https://raw.githubusercontent.com/future-agi/omega/main/scripts/install-remote.sh -o \"$f\" && sh \"$f\" --github'",
 "cd app && npm install",
 "cp .env.example .env                                   # add your vendor key",
@@ -12980,19 +12980,19 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1798177409.769968,
+"fetched": 1798785103.8317266,
 "full": "future-agi/omega",
 "homepage": "https://futureagi.com",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-25T05:39:57Z",
+"pushed": "2027-01-01T06:25:04Z",
 "stack": [
 "Node.js",
 "Docker",
 "Docker Compose"
 ],
-"stars": 4815,
+"stars": 8452,
 "topics": [
 "agent-framework",
 "ai-agents",
@@ -15485,17 +15485,17 @@
 "fallback": [
 "cargo build --release"
 ],
-"fetched": 1798177409.755432,
+"fetched": 1798785103.985997,
 "full": "hridaya423/kelvin",
 "homepage": "https://trykelvin.app/",
 "language": "Rust",
 "license": "GPL-3.0",
 "ok": true,
-"pushed": "2026-12-25T05:36:12Z",
+"pushed": "2027-01-01T03:35:26Z",
 "stack": [
 "Rust"
 ],
-"stars": 1073,
+"stars": 1741,
 "topics": [
 "ai-agents",
 "autorouter",
@@ -18675,6 +18675,39 @@
 "stars": 0,
 "topics": [],
 "url": "https://github.com/kikao1991/Top10Gap-YouTube-SERP-Dataset"
+},
+"kingao294/voicedive": {
+"archived": false,
+"branch": "main",
+"commands": [
+"curl -fsSL https://raw.githubusercontent.com/KinGao294/voicedive/main/scripts/install.sh | sh"
+],
+"description": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voice-control your Mac, all AI agents, WeChat & Feishu for pennies/hr.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798785103.0985246,
+"full": "KinGao294/voicedive",
+"homepage": "",
+"language": "Swift",
+"license": "NOASSERTION",
+"ok": true,
+"pushed": "2026-12-31T22:22:23Z",
+"stack": [
+"Swift"
+],
+"stars": 337,
+"topics": [
+"accessibility",
+"ai-agent",
+"apple-silicon",
+"automation",
+"claude-code",
+"codex",
+"computer-use",
+"cursor"
+],
+"url": "https://github.com/KinGao294/voicedive"
 },
 "kiryazb/apirufy-mcp-examples": {
 "archived": false,
@@ -25881,17 +25914,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798180285.1547039,
+"fetched": 1798785103.9434888,
 "full": "OnlyTerp/TerpPilot",
-"homepage": "",
+"homepage": "https://onlyterp.github.io/TerpPilot/",
 "language": "Python",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-25T06:31:18Z",
+"pushed": "2027-01-01T06:25:46Z",
 "stack": [
 "Python"
 ],
-"stars": 334,
+"stars": 694,
 "topics": [
 "ai-agent",
 "chatgpt",
@@ -29443,7 +29476,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1798177409.774843,
+"fetched": 1798785103.7410748,
 "full": "rapumatra-code/tailscope",
 "homepage": "",
 "language": "Python",
@@ -31171,7 +31204,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798177409.8093793,
+"fetched": 1798785103.1699476,
 "full": "SEO-Gravity/image-brief-kit",
 "homepage": "https://seo-gravity.ru/",
 "language": "JavaScript",
@@ -31181,7 +31214,7 @@
 "stack": [
 "Node.js"
 ],
-"stars": 0,
+"stars": 1,
 "topics": [
 "canvas",
 "chatgpt",
@@ -33037,7 +33070,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1798177410.409875,
+"fetched": 1798785103.1605175,
 "full": "Strive-Task/n8n-nodes-kanbano",
 "homepage": "",
 "language": "TypeScript",
@@ -33195,17 +33228,17 @@
 "node tabgecko.mjs page click <PROFILE_ID> @e1 --humanized",
 "node tabgecko.mjs page click-at <PROFILE_ID> 320 180 --button left --humanized"
 ],
-"description": "Official MCP stdio bridge, SKILL.md, Playwright/n8n examples, and client configs for TabGecko Anti-Detect Browser (452 MCP tools)",
+"description": "Official MIT MCP stdio bridge, SKILL.md, Playwright/n8n examples & configs for TabGecko v0.7.36 (Chromium 160/161 Beta + Firefox 153.9 ESR, 452 MCP tools, default ?toolset=core)",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798177410.3872666,
+"fetched": 1798785103.7335076,
 "full": "Sucukdeluxe/tabgecko-mcp",
 "homepage": "https://tabgecko.com",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-25T02:03:45Z",
+"pushed": "2026-12-27T19:18:29Z",
 "stack": [
 "Node.js"
 ],
@@ -33213,12 +33246,12 @@
 "topics": [
 "agent-skills",
 "anti-detect-browser",
+"antidetect-browser",
 "browser-automation",
 "chrome-devtools",
 "chromium",
 "claude",
-"claude-code",
-"codex"
+"claude-code"
 ],
 "url": "https://github.com/Sucukdeluxe/tabgecko-mcp"
 },
@@ -36551,6 +36584,35 @@
 ],
 "url": "https://github.com/volcengine/OpenViking"
 },
+"voltagent/claude-code-skills": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798785103.2366493,
+"full": "VoltAgent/claude-code-skills",
+"homepage": "https://getdesign.md/design-md-pro",
+"language": null,
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-31T17:07:58Z",
+"stack": [],
+"stars": 38754,
+"topics": [
+"agent-skills",
+"ai-agents",
+"awesome-list",
+"claude-code",
+"claude-code-skills",
+"claude-skills",
+"codex",
+"codex-skills"
+],
+"url": "https://github.com/VoltAgent/claude-code-skills"
+},
 "vonisthegoat/sellerprofit-lab": {
 "archived": false,
 "branch": "main",
@@ -39489,6 +39551,31 @@
 "gemini-api"
 ],
 "url": "https://github.com/zcl97630815-cpu/woofapi-openai-compatible-starter"
+},
+"zcqiand/codex-book": {
+"archived": false,
+"branch": "master",
+"commands": [
+"npm install -g @openai/codex",
+"npm install"
+],
+"description": "Codex 从入门到项目实践 - 代码清单",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798785103.3085668,
+"full": "zcqiand/codex-book",
+"homepage": "https://author.xiangru.uk/books/codex/",
+"language": "TypeScript",
+"license": null,
+"ok": true,
+"pushed": "2026-12-30T12:35:48Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/zcqiand/codex-book"
 },
 "zeekk0/openamika": {
 "archived": false,
