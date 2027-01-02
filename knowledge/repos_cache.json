@@ -5200,6 +5200,46 @@
 ],
 "url": "https://github.com/bitwarden/clients"
 },
+"biubrave/x402-settlement-verifier": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node examples/seller-guard-node.mjs                                   # Node seller guard: settled 200, replayed 409, rejected 402",
+"npx x402-settlement-verifier audit https://seller.example.com/paid --markdown  # x402 hygiene -> issue-ready table",
+"npx x402-settlement-verifier prepay https://seller.example.com/paid            # decision allow/warn/block + grade/score/reasons",
+"npx x402-settlement-verifier verify --tx 0x… --pay-to 0x… --amount 1000 --network eip155:84532  # share-safe summary",
+"npx x402-settlement-verifier redact < result.json                              # offline: no network, no keys",
+"curl -sS -X POST https://api.usebiu.com/v1/x402/verify \\",
+"node examples/free-api-replay.mjs",
+"npm test"
+],
+"description": "Read-only x402 & Circle USDC settlement verifier, pre-pay guard, seller replay middleware & remote MCP server (Base, EVM, Solana). Zero keys, zero funds moved.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798872580.611168,
+"full": "biubrave/x402-settlement-verifier",
+"homepage": "https://usebiu.com",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2027-01-02T05:51:14Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"agentic-commerce",
+"ai-agents",
+"base",
+"eip-3009",
+"erc-8004",
+"mcp",
+"mcp-server",
+"payment-verification"
+],
+"url": "https://github.com/biubrave/x402-settlement-verifier"
+},
 "blotato/contentskills": {
 "archived": false,
 "branch": "main",
@@ -13912,6 +13952,37 @@
 ],
 "url": "https://github.com/gitroomhq/postiz-app"
 },
+"giuliocsr/browser-automata": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude plugin install browser-automata --marketplace giuliocsr/browser-automata"
+],
+"description": "The best browser automation you can get — your real browser's twin for Claude Code: real-profile cloning, real-window rendering, enforced pacing & tripwires, humanized OS input.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798872580.3010752,
+"full": "giuliocsr/browser-automata",
+"homepage": "",
+"language": "Shell",
+"license": "MIT",
+"ok": true,
+"pushed": "2027-01-02T06:17:33Z",
+"stack": [],
+"stars": 9,
+"topics": [
+"ai-agents",
+"anti-bot",
+"browser-automation",
+"browser-plugin",
+"claude-code",
+"firefox",
+"firefox-extension",
+"humanized-input"
+],
+"url": "https://github.com/giuliocsr/browser-automata"
+},
 "glincker/awesome-selfhosted-ai": {
 "archived": false,
 "branch": "main",
@@ -16944,6 +17015,26 @@
 ],
 "url": "https://github.com/jaegertracing/jaeger"
 },
+"jaesung212/honest-ledger-2026": {
+"archived": false,
+"branch": "main",
+"commands": [],
+"description": "The Honest Ledger — my 2026 archive",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798872580.2069104,
+"full": "Jaesung212/honest-ledger-2026",
+"homepage": "",
+"language": "HTML",
+"license": null,
+"ok": true,
+"pushed": "2027-01-02T06:40:46Z",
+"stack": [],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/Jaesung212/honest-ledger-2026"
+},
 "jagadeeshnagella/sql-smuggling-bench": {
 "archived": false,
 "branch": "main",
@@ -17465,6 +17556,40 @@
 "claude-code"
 ],
 "url": "https://github.com/joenayer/computer-use-mini"
+},
+"joeymonki/awesome-sell-without-stripe": {
+"archived": false,
+"branch": "main",
+"commands": [
+"node bin/fee-calc.mjs --revenue 2000 --price 29",
+"node bin/fee-calc.mjs --revenue 5000 --price 49 --json"
+],
+"description": "Curated 2027 guide, 20-country non-Stripe payout rail matrix, and zero-dependency CLI fee calculator for indie creators selling digital products globally.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798872580.389543,
+"full": "JoeyMonki/awesome-sell-without-stripe",
+"homepage": "https://biostore.cc/sell-without-stripe",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2027-01-01T15:49:00Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"awesome-list",
+"creator-economy",
+"digital-products",
+"global-payouts",
+"indie-hackers",
+"lemon-squeezy",
+"monetization",
+"payoneer"
+],
+"url": "https://github.com/JoeyMonki/awesome-sell-without-stripe"
 },
 "john201-del/phrasesplice": {
 "archived": false,
@@ -28604,6 +28729,40 @@
 ],
 "url": "https://github.com/pokushko/evonova-causal-guard"
 },
+"ponceau5/sievewire": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm run demo",
+"npx sievewire http --target https://remote-mcp.example.com/mcp --port 8787"
+],
+"description": "Zero-dependency runtime firewall & rug-pull detector for MCP servers (stdio + Streamable HTTP/SSE)",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798872580.2244911,
+"full": "Ponceau5/sievewire",
+"homepage": "",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2027-01-01T11:04:27Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-security",
+"claude-code",
+"cursor",
+"firewall",
+"mcp",
+"model-context-protocol",
+"nodejs",
+"prompt-injection"
+],
+"url": "https://github.com/Ponceau5/sievewire"
+},
 "pooonggg/signaldelta-n8n-clay-kit": {
 "archived": false,
 "branch": "main",
@@ -36642,6 +36801,39 @@
 ],
 "url": "https://github.com/vercel-labs/agent-desktop"
 },
+"versatly/trustline-mcp": {
+"archived": false,
+"branch": "main",
+"commands": [
+"claude mcp add --transport http trustline https://trustline.app/api/mcp",
+"claude mcp add --transport http trustline https://trustline.app/api/mcp \\"
+],
+"description": "Remote MCP server for Trustline Sign: agents send documents, people sign.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798872580.231202,
+"full": "Versatly/trustline-mcp",
+"homepage": "https://trustline.app",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-31T21:54:54Z",
+"stack": [
+"Node.js"
+],
+"stars": 0,
+"topics": [
+"ai-agents",
+"e-signature",
+"gemini-cli-extension",
+"mcp",
+"mcp-registry",
+"mcp-server",
+"model-context-protocol"
+],
+"url": "https://github.com/Versatly/trustline-mcp"
+},
 "vertovhq/omniframe": {
 "archived": false,
 "branch": "main",
@@ -40029,6 +40221,50 @@
 "deepseek"
 ],
 "url": "https://github.com/yzx00123/llm-api-monitor"
+},
+"zafer-liu/data-analysis-agent": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python -m venv .venv",
+"iwr -useb https://raw.githubusercontent.com/Zafer-Liu/Data-Analysis-Agent/main/install.ps1 | iex",
+"cd $env:USERPROFILE\\.data-analysis-agent\\Data-Analysis-Agent",
+"python app.py",
+"curl -fsSL https://raw.githubusercontent.com/Zafer-Liu/Data-Analysis-Agent/main/install.sh | sh",
+"export PATH=\"$HOME/.local/bin:$PATH\"",
+"source .venv/bin/activate",
+"python -m pip install -r requirements.txt",
+"pip install -r requirements.txt",
+"pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple"
+],
+"description": "Self-hosted AI data analyst and text-to-SQL workspace for Excel, CSV, Parquet, PDF tables, and SQL databases. Turn plain-language questions into verifiable SQL, 41 charts, statistical forecasts, and Word/Excel/PPT reports. Ollama & OpenAI-compatible LLMs. Apache-2.0.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798872580.2749345,
+"full": "Zafer-Liu/Data-Analysis-Agent",
+"homepage": "https://sage-agent.online/",
+"language": "Python",
+"license": "Apache-2.0",
+"ok": true,
+"pushed": "2027-01-02T05:13:19Z",
+"stack": [
+"Python",
+"Node.js",
+"Docker"
+],
+"stars": 2700,
+"topics": [
+"agent",
+"ai",
+"ai-agent",
+"ai-agents",
+"ai-tools",
+"analytics",
+"business-intelligence",
+"charts"
+],
+"url": "https://github.com/Zafer-Liu/Data-Analysis-Agent"
 },
 "zambodotdev/langchain-zambo": {
 "archived": false,
