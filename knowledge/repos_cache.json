@@ -5672,7 +5672,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798263472.9858966,
+"fetched": 1798869212.7058496,
 "full": "bryanphandhy/apexfetch-mcp",
 "homepage": "",
 "language": "JavaScript",
@@ -5809,7 +5809,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252025.603496,
+"fetched": 1798869213.624675,
 "full": "business-science/ai-data-science-team",
 "homepage": "",
 "language": "Python",
@@ -5819,7 +5819,7 @@
 "stack": [
 "Python"
 ],
-"stars": 5541,
+"stars": 5545,
 "topics": [
 "agents",
 "ai",
@@ -7792,34 +7792,34 @@
 "archived": false,
 "branch": "main",
 "commands": [
+"npx -y @context-dot-dev/blood-browser@latest html example.com",
+".\\install.ps1 -AddToPath",
 "curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh",
-"npx -y @context-dot-dev/blood-browser html example.com",
-"docker run --rm ghcr.io/context-dot-dev/blood-browser html example.com",
-"docker run --rm -p 127.0.0.1:9222:9222 -e BLOOD_BROWSER_TOKEN=secret ghcr.io/context-dot-dev/blood-browser",
+"docker run --rm --pull=always ghcr.io/context-dot-dev/blood-browser:latest html example.com",
+"docker run --rm --pull=always -p 127.0.0.1:9222:9222 -e BLOOD_BROWSER_TOKEN=secret ghcr.io/context-dot-dev/blood-browser:latest",
+"claude mcp add blood-browser -- \"$(command -v blood-browser)\" mcp",
+"curl http://127.0.0.1:9222/v1/html -H 'Content-Type: application/json' -d '{\"url\":\"https://example.com\"}'",
 "sudo apt-get install clang-18 lld-18 curl git ca-certificates fonts-liberation",
 "gh repo clone context-dot-dev/blood-browser && cd blood-browser",
-"./install.sh doctor",
-"./install.sh build",
-"claude mcp add blood-browser -- \"$(command -v blood-browser)\" mcp",
-"curl http://127.0.0.1:9222/v1/html -H 'Content-Type: application/json' -d '{\"url\":\"https://example.com\"}'"
+"./install.sh doctor"
 ],
 "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252025.6307662,
+"fetched": 1798869212.6420925,
 "full": "context-dot-dev/blood-browser",
 "homepage": "https://bloodbrowser.context.dev",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-26T02:26:42Z",
+"pushed": "2027-01-02T05:47:39Z",
 "stack": [
 "Docker",
 "Docker Compose",
 "Node.js"
 ],
-"stars": 334,
+"stars": 6440,
 "topics": [
 "automation",
 "blood",
@@ -9707,13 +9707,13 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252025.6454206,
+"fetched": 1798869214.1016889,
 "full": "DeshuGoyel/autopilot-hub",
 "homepage": "",
 "language": "HTML",
 "license": null,
 "ok": true,
-"pushed": "2026-12-26T00:34:12Z",
+"pushed": "2027-01-02T00:34:12Z",
 "stack": [],
 "stars": 0,
 "topics": [],
@@ -10449,7 +10449,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252025.5598717,
+"fetched": 1798869213.1146877,
 "full": "donnbl/n8n-workflow-templates-dataset-apify",
 "homepage": "",
 "language": "JavaScript",
@@ -11249,7 +11249,7 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1798252026.0731726,
+"fetched": 1798869213.1029432,
 "full": "elevenlabs/elevenlabs-mcp",
 "homepage": "https://elevenlabs.io/blog/introducing-elevenlabs-mcp",
 "language": "Python",
@@ -11260,7 +11260,7 @@
 "Python",
 "Docker"
 ],
-"stars": 1566,
+"stars": 1575,
 "topics": [
 "elevenlabs",
 "elevenlabs-api",
@@ -12219,18 +12219,18 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252026.1480653,
+"fetched": 1798869212.563355,
 "full": "firecrawl/firecrawl-mcp-server",
 "homepage": "https://firecrawl.dev",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-25T05:44:48Z",
+"pushed": "2026-12-31T13:21:03Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
-"stars": 8139,
+"stars": 8199,
 "topics": [
 "batch-processing",
 "claude",
@@ -13116,7 +13116,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252026.1137016,
+"fetched": 1798869213.5582602,
 "full": "furkanorbeyi/mcp-n8n-us-treasury-fx-rates",
 "homepage": "https://apify.com/furkan_orbeyi/us-treasury-fx-rates",
 "language": null,
@@ -15331,16 +15331,16 @@
 "archived": false,
 "branch": "main",
 "commands": [
-"npm install",
+"npm ci",
 "npm run build",
 "mkdir -p ~/.n8n/nodes",
 "cd ~/.n8n/nodes",
-"npm install /path/to/n8n-nodes-gmicloud",
+"npm install \"./$archive\"",
+"npm install",
 "npm run lint",
 "npm test",
 "npm run dev   # starts n8n with this package loaded",
-"export GMI_API_KEY=...",
-"npm run test:e2e"
+"export GMI_API_KEY=..."
 ],
 "description": "n8n community node for GMI Cloud inference (chat model + AI Agent support)",
 "env": [
@@ -15348,13 +15348,13 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1798252025.0054529,
+"fetched": 1798869213.2636838,
 "full": "himanshu748/n8n-nodes-gmicloud",
 "homepage": "",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-11-29T19:16:23Z",
+"pushed": "2026-12-30T03:20:40Z",
 "stack": [
 "Node.js"
 ],
@@ -16061,19 +16061,19 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252024.3610206,
+"fetched": 1798869212.6022987,
 "full": "iflytek/skillhub",
 "homepage": "https://skill.xfyun.cn",
 "language": "Java",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-25T08:20:26Z",
+"pushed": "2026-12-31T03:33:28Z",
 "stack": [
 "Docker Compose",
 "Make",
 "Java"
 ],
-"stars": 5614,
+"stars": 5640,
 "topics": [
 "agent-framework",
 "ai-agent",
@@ -19107,7 +19107,7 @@
 ],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252026.204428,
+"fetched": 1798869212.5138729,
 "full": "kkvlabs/ga4-gsc-mcp",
 "homepage": "https://www.npmjs.com/package/ga4-gsc-mcp",
 "language": "TypeScript",
@@ -20634,6 +20634,48 @@
 ],
 "url": "https://github.com/lokeshkamarath-web/bill-shock-auditor"
 },
+"lokospace-ai/lokospace-ai-desktop": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npm install",
+"npm run verify          # Verify 6 workspace packages & 101 public sdk_contract actions",
+"npm run demo:adapter    # Mount Trade Quote + SOP human-gate in LokoKernel sandbox",
+"npm run demo            # Run Weekly Meeting Planner in-memory extraction & storage test",
+"npm run check:plugins   # Run loko-devkit check --load (dynamic mount + zero-leak disposal)",
+"claude mcp add --transport http lokospace https://mcp.sheverai.com/mcp",
+"node packages/sdk-mcp/bin/loko-mcp.mjs --stdio",
+"npx loko-devkit create full-stack ./my-plugin",
+"npx loko-devkit check --load ./my-plugin",
+"npx loko-devkit pack ./my-plugin -o ./my-plugin.lokoharness"
+],
+"description": "Multi-agent AI desktop & MIT Plugin SDK (v4.2.0). Bring Claude Code, Codex & DeepSeek Harness into one group chat with SOP human approvals, MCP & .lokoharness plugins.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798869213.586815,
+"full": "lokospace-ai/LokoSpace-AI-Desktop",
+"homepage": "https://lokospace.com/",
+"language": "TypeScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-30T14:22:30Z",
+"stack": [
+"Node.js"
+],
+"stars": 132,
+"topics": [
+"agent-harness",
+"agent-orchestration",
+"ai-desktop",
+"ai-plugins",
+"claude-code",
+"codex",
+"coding-agents",
+"deepseek-harness"
+],
+"url": "https://github.com/lokospace-ai/LokoSpace-AI-Desktop"
+},
 "longdang2072/mcp-crm-demo": {
 "archived": false,
 "branch": "main",
@@ -20838,6 +20880,42 @@
 "mcp-tools"
 ],
 "url": "https://github.com/lowdevco/System-Operator"
+},
+"lrw98/trackquant-open-sports-benchmarks": {
+"archived": false,
+"branch": "main",
+"commands": [
+"python3 verify_live_benchmarks.py",
+"python3 examples/pacequant_quickstart.py"
+],
+"description": "Open out-of-sample probability calibration benchmarks, RSS/llms.txt feeds, and Remote HTTP MCP / OpenAPI 3.1 quickstarts for AU/JP/FR/UK/HK racing & US NBA/MLB.",
+"env": [
+"PACEQUANT_API_KEY"
+],
+"envfile": "",
+"fallback": [],
+"fetched": 1798869212.0900245,
+"full": "lrw98/trackquant-open-sports-benchmarks",
+"homepage": "https://pacequant.com",
+"language": "Python",
+"license": "MIT",
+"ok": true,
+"pushed": "2027-01-02T03:30:15Z",
+"stack": [
+"Python"
+],
+"stars": 0,
+"topics": [
+"hkjc",
+"horse-racing",
+"jra",
+"llms-txt",
+"mcp-server",
+"mlb-statcast",
+"monte-carlo",
+"nba-analytics"
+],
+"url": "https://github.com/lrw98/trackquant-open-sports-benchmarks"
 },
 "ltvspot/library-of-alexandria-mcp": {
 "archived": false,
@@ -21240,6 +21318,31 @@
 "model-context-protocol"
 ],
 "url": "https://github.com/mailtd/mailtd-cli"
+},
+"manveer/llmclient-stateless-mcp-server": {
+"archived": false,
+"branch": "main",
+"commands": [
+"cd llmclient-stateless-mcp-server/python"
+],
+"description": "Python and TypeScript examples for llmclient.dev's stateless MCP build guide",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798869212.1055365,
+"full": "manveer/llmclient-stateless-mcp-server",
+"homepage": "",
+"language": "Python",
+"license": null,
+"ok": true,
+"pushed": "2027-01-02T03:47:03Z",
+"stack": [
+"Docker",
+"Python"
+],
+"stars": 0,
+"topics": [],
+"url": "https://github.com/manveer/llmclient-stateless-mcp-server"
 },
 "marketbrief247-pixel/mcp-budget": {
 "archived": false,
@@ -22006,7 +22109,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252024.9136875,
+"fetched": 1798869213.7157593,
 "full": "metaxxoo/filzra-compliance-mcp",
 "homepage": "https://www.filzra.com/tools/",
 "language": "JavaScript",
@@ -22700,7 +22803,7 @@
 "curl -fsSL https://raw.githubusercontent.com/mirabase/mirabase/main/scripts/install.sh | sh",
 "docker compose -f compose.quickstart.yml exec engine node dist/starter/main.js demo",
 "docker compose -f compose.quickstart.yml up -d --wait",
-"docker run -d --name mirabase -p 127.0.0.1:4010:4010 -v mirabase-data:/var/lib/mirabase mirabase/mirabase:0.11.8",
+"docker run -d --name mirabase -p 127.0.0.1:4010:4010 -v mirabase-data:/var/lib/mirabase mirabase/mirabase:0.12.0",
 "docker logs -f mirabase                                               # wait for \"Mirabase is ready\", then Ctrl-C",
 "docker exec mirabase node /app/dist/starter/main.js demo",
 "npx @mirabase/migrate mem0 memories.json            # prints the plan; nothing is sent",
@@ -22718,18 +22821,18 @@
 ],
 "envfile": ".env.example",
 "fallback": [],
-"fetched": 1798263472.5391984,
+"fetched": 1798869213.1745505,
 "full": "mirabase/mirabase",
 "homepage": "https://mirabase.io",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-26T05:30:54Z",
+"pushed": "2027-01-02T03:11:37Z",
 "stack": [
 "Node.js",
 "Docker Compose"
 ],
-"stars": 1660,
+"stars": 2319,
 "topics": [
 "agent-context",
 "agent-memory",
@@ -24627,17 +24730,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252025.3895893,
+"fetched": 1798869213.678834,
 "full": "nexu-io/opengame",
 "homepage": "https://open-design.ai/studio/game",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-25T22:50:58Z",
+"pushed": "2027-01-01T19:49:09Z",
 "stack": [
 "Node.js"
 ],
-"stars": 7745,
+"stars": 8363,
 "topics": [
 "agent-skills",
 "ai-agents",
@@ -29729,31 +29832,33 @@
 "commands": [
 "claude mcp add --transport http contentroof https://contentroof.com/mcp"
 ],
-"description": "Hosted remote MCP server for generating finished narrated 1080p videos, 3D simulations, and microdramas in 14 languages from Claude, ChatGPT, or Cursor.",
-"env": [],
+"description": "Hosted Streamable HTTP MCP server & stdio bridge for ContentRoof: generate finished narrated 1080p videos (22 Explainer designs, 3D films & sims) in 14 languages.",
+"env": [
+"CONTENTROOF_API_KEY"
+],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252024.4207437,
+"fetched": 1798869212.677759,
 "full": "ranausmanai/contentroof-mcp",
 "homepage": "https://contentroof.com/mcp",
 "language": "JavaScript",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-13T12:29:54Z",
+"pushed": "2026-12-31T23:36:19Z",
 "stack": [
 "Node.js",
 "Docker"
 ],
 "stars": 0,
 "topics": [
+"3d-simulation",
+"ai-video",
 "ai-video-generator",
 "chatgpt",
 "claude",
 "cursor",
-"instagram-reels",
-"mcp",
-"mcp-server",
-"youtube-shorts"
+"explainer-video",
+"instagram-reels"
 ],
 "url": "https://github.com/ranausmanai/contentroof-mcp"
 },
@@ -31290,7 +31395,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252025.9179454,
+"fetched": 1798869212.2346897,
 "full": "sarvarbekabdupattoyev/dictator-win",
 "homepage": "https://diktator.uz/",
 "language": "Python",
@@ -31300,7 +31405,7 @@
 "stack": [
 "Python"
 ],
-"stars": 1293,
+"stars": 1290,
 "topics": [
 "agent-memory",
 "ai-agent",
@@ -32091,7 +32196,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252025.3799934,
+"fetched": 1798869212.1299868,
 "full": "signalforge-mcp/signalforge-mcp",
 "homepage": "https://apify.com/signalforge_mcp",
 "language": "Shell",
@@ -35227,17 +35332,17 @@
 "source .venv/bin/activate   # Windows: .venv\\Scripts\\activate",
 "pip install -r requirements.txt"
 ],
-"fetched": 1797830127.4027882,
+"fetched": 1798869212.041502,
 "full": "TiElixir/blender-anything",
 "homepage": "",
 "language": "Python",
 "license": "MIT",
 "ok": true,
-"pushed": "2026-12-21T02:13:38Z",
+"pushed": "2027-01-02T05:40:26Z",
 "stack": [
 "Python"
 ],
-"stars": 1656,
+"stars": 2930,
 "topics": [
 "3d-reconstruction",
 "agent-skills",
@@ -35621,11 +35726,11 @@
 "url": "https://github.com/trina-app/trina-ax"
 },
 "truonggiang0111/google-news-url-decoder": {
-"fetched": 1798252024.536819,
+"fetched": 1798869212.2402754,
 "ok": false
 },
 "truonggiang0111/n8n-nodes-b2b-market-intel": {
-"fetched": 1798252025.1435995,
+"fetched": 1798869211.8160558,
 "ok": false
 },
 "tsahospital-beep/wa-mcp": {
@@ -38645,7 +38750,7 @@
 "npm install",
 "npm run dev   # или npm start — смотрите scripts в package.json"
 ],
-"fetched": 1798252025.045942,
+"fetched": 1798869212.0750291,
 "full": "wtfwhs/tengu-decoded",
 "homepage": "",
 "language": "JavaScript",
@@ -38710,17 +38815,17 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252025.05786,
+"fetched": 1798869213.1390748,
 "full": "x402-foundation/x402",
 "homepage": "https://x402.org",
 "language": "TypeScript",
 "license": "Apache-2.0",
 "ok": true,
-"pushed": "2026-12-23T19:43:21Z",
+"pushed": "2026-12-31T14:01:25Z",
 "stack": [
 "Node.js"
 ],
-"stars": 6887,
+"stars": 6896,
 "topics": [],
 "url": "https://github.com/x402-foundation/x402"
 },
@@ -39089,7 +39194,7 @@
 "env": [],
 "envfile": "",
 "fallback": [],
-"fetched": 1798252025.0602918,
+"fetched": 1798869213.1497607,
 "full": "xmichupl/getfusedrop-free-blueprints",
 "homepage": "https://getfusedrop.com",
 "language": "JavaScript",
@@ -39838,6 +39943,48 @@
 "stars": 1,
 "topics": [],
 "url": "https://github.com/yushman/phasm"
+},
+"yuzhang-zhong/roblox-style-video": {
+"archived": false,
+"branch": "main",
+"commands": [
+"npx skills add https://github.com/yuzhang-zhong/roblox-style-video --skill roblox-style-video",
+"gh skill install yuzhang-zhong/roblox-style-video roblox-style-video@v1.16.0",
+"node scripts/director.mjs --script templates/screenplay_template.txt --out out/seat-war/episode.json   # + shotlist.md, story_arc.svg",
+"node scripts/render_preview.mjs --spec out/seat-war/episode.json --out-dir out/seat-war/draft --quality draft",
+"node scripts/render_preview.mjs --spec out/seat-war/episode.json --out-dir out/seat-war/final --quality high",
+"node scripts/shot_compiler.mjs --spec out/seat-war/episode.json --engine kling --lang zh-en --out out/seat-war/kling.md",
+"node scripts/assemble_clips.mjs --spec out/seat-war/episode.json --clips out/seat-war/clips --out out/seat-war/final.mp4",
+"SET cafe: base=none sky=#fde68a,#fff7ed floor=wood_planks:#c69260,#b6824f wall=#fef3c7,#fde68a",
+"SET corner: world=street:golden floor=pavers   # a whole town street around the set: buildings, lamps, trees, cars, walkers",
+"node scripts/render_preview.mjs --spec templates/custom_story_spec.json --out-dir out/subway-demo --backend auto --style clear --force"
+],
+"description": "Make Roblox-style videos from a script. Free local MP4 rendering, R6/R15 character direction, storyboards, optional AI video prompts and clip editing. Agent Skill for Claude Code and Codex.",
+"env": [],
+"envfile": "",
+"fallback": [],
+"fetched": 1798869213.5940573,
+"full": "yuzhang-zhong/roblox-style-video",
+"homepage": "https://yuzhang-zhong.github.io/roblox-style-video/",
+"language": "JavaScript",
+"license": "MIT",
+"ok": true,
+"pushed": "2026-12-31T02:59:03Z",
+"stack": [
+"Node.js"
+],
+"stars": 81,
+"topics": [
+"agent-skill",
+"agent-skills",
+"ai-video",
+"claude-code",
+"claude-code-plugin",
+"claude-skill",
+"claude-skills",
+"codex-skill"
+],
+"url": "https://github.com/yuzhang-zhong/roblox-style-video"
 },
 "yzh317179958/enterprise-sop-ai-automation-blueprint": {
 "fetched": 1798632169.1069167,
